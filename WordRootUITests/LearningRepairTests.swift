@@ -52,9 +52,9 @@ final class LearningRepairTests: XCTestCase {
         app.launchArguments += ["-wordroot.familyStudy.family.port", "finished"]
         app.launch()
         openFamilyCards()
-        for id in port.prefix(2) {
+        for (i, id) in port.prefix(2).enumerated() {
             tap("cards.choice." + id)
-            tap("cards.next")
+            XCTAssertTrue(app.staticTexts["第 \(i + 2) 张 · 共 8 张"].waitForExistence(timeout: 5))
         }
         tap("cards.unknown")
         XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("transport"))
@@ -63,22 +63,39 @@ final class LearningRepairTests: XCTestCase {
         tap("family.recapCards")
         XCTAssertTrue(app.staticTexts["第 4 张 · 共 9 张"].waitForExistence(timeout: 5))
         tap("cards.choice." + port[3])
-        tap("cards.next")
         app.terminate()
         app.launch()
         openFamilyCards()
         let remaining = [port[4], port[2], port[5], port[6], port[7]]
         XCTAssertTrue(app.staticTexts["第 5 张 · 共 9 张"].waitForExistence(timeout: 5))
-        for id in remaining {
+        for (i, id) in remaining.enumerated() {
+            XCTAssertTrue(app.staticTexts["第 \(i + 5) 张 · 共 9 张"].waitForExistence(timeout: 5))
             tap("cards.choice." + id)
             if id == port[2] { XCTAssertEqual(app.staticTexts["cards.nextDate"].label, retryDate) }
-            tap("cards.next")
         }
-        XCTAssertTrue(app.staticTexts["这一轮练完了"].exists)
+        XCTAssertTrue(app.staticTexts["这一轮练完了"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["共练了 8 个用法，第一次就选对了 7 个。"].exists)
         tap("cards.close")
         tap("family.recapCards")
         XCTAssertTrue(app.staticTexts["第 1 张 · 共 8 张"].waitForExistence(timeout: 5))
+    }
+
+    func testCorrectFeedbackCanBeHeldAndManualContinueAdvancesOnlyOnce() {
+        app.launchArguments += ["-wordroot.familyStudy.family.port", "finished"]
+        app.launch()
+        openFamilyCards()
+        tap("cards.choice." + port[0])
+        app.buttons["cards.hold"].tap()
+        tap("cards.answer.audio.word")
+        let second = app.staticTexts["第 2 张 · 共 8 张"]
+        let rushing = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == true"), object: second)
+        rushing.isInverted = true
+        XCTAssertEqual(XCTWaiter.wait(for: [rushing], timeout: 2), .completed)
+        XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("进口"))
+        tap("cards.next")
+        XCTAssertTrue(second.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["cards.choice." + port[1]].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["cards.next"].exists)
     }
 
     private func openFamilyCards() {

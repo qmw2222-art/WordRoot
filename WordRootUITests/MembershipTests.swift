@@ -94,7 +94,6 @@ final class MembershipTests: XCTestCase {
         XCTAssertTrue(studiedWord.waitForExistence(timeout: 8))
         studiedWord.tap()
         XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("form"))
-        tap("cards.next")
         XCTAssertTrue(app.staticTexts["cards.done"].waitForExistence(timeout: 5))
         tap("cards.close")
         openDay(11)

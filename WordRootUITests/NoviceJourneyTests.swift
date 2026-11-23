@@ -50,10 +50,11 @@ final class NoviceJourneyTests: XCTestCase {
 
     func testFamilyCardsReturnStraightToTheNextWord() {
         reachCards()
-        for id in port {
+        for (i, id) in port.enumerated() {
+            XCTAssertTrue(app.staticTexts["第 \(i + 1) 张 · 共 8 张"].waitForExistence(timeout: 5))
             tap("cards.choice." + id)
-            tap("cards.next")
         }
+        XCTAssertTrue(app.buttons["cards.close"].waitForExistence(timeout: 5))
         XCTAssertEqual(app.buttons["cards.close"].label, "继续学 I（我）")
         tap("cards.close")
         XCTAssertTrue(app.staticTexts["course.word"].waitForExistence(timeout: 5))
@@ -62,9 +63,9 @@ final class NoviceJourneyTests: XCTestCase {
 
     func testHomeResumesExactCardAndClearsItAfterFinishing() {
         reachCards()
-        for id in port.prefix(3) {
+        for (i, id) in port.prefix(3).enumerated() {
+            XCTAssertTrue(app.staticTexts["第 \(i + 1) 张 · 共 8 张"].waitForExistence(timeout: 5))
             tap("cards.choice." + id)
-            if id != port[2] { tap("cards.next") }
         }
         app.terminate()
         app.launch()
@@ -75,9 +76,9 @@ final class NoviceJourneyTests: XCTestCase {
         resume.tap()
         XCTAssertTrue(app.staticTexts["第 4 张 · 共 8 张"].waitForExistence(timeout: 5))
         XCTAssertEqual(app.staticTexts["cards.prompt"].label, "听到的词是什么意思？")
-        for id in port.dropFirst(3) {
+        for (i, id) in port.dropFirst(3).enumerated() {
+            XCTAssertTrue(app.staticTexts["第 \(i + 4) 张 · 共 8 张"].waitForExistence(timeout: 5))
             tap("cards.choice." + id)
-            tap("cards.next")
         }
         tap("cards.close")
         XCTAssertTrue(app.buttons["course.start"].waitForExistence(timeout: 5))

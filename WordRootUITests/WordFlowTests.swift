@@ -147,8 +147,7 @@ final class WordFlowTests: XCTestCase {
         tap("cards.mode.meaning")
         app.buttons["cards.choice.sense.export.goods"].tap()
         XCTAssertEqual(app.staticTexts["cards.nextDate"].label, date)
-        tap("cards.next")
-        XCTAssertTrue(app.staticTexts["cards.done"].exists)
+        XCTAssertTrue(app.staticTexts["cards.done"].waitForExistence(timeout: 5))
         app.terminate(); app.launch()
         XCTAssertEqual(app.buttons["home.due"].value as? String, "共有3个词到期")
     }

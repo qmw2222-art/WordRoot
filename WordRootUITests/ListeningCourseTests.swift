@@ -67,6 +67,7 @@ final class ListeningCourseTests: XCTestCase {
                 if i == 1 { snapshot("hearMeaning") }
                 if i == 3 { XCTAssertTrue(app.staticTexts["刚才那张，再想一次"].exists); snapshot("retry") }
                 answer.tap()
+                app.buttons["cards.hold"].tap()
             }
             let feedback = app.staticTexts["cards.feedback"]
             XCTAssertTrue(feedback.waitForExistence(timeout: 4))
@@ -122,9 +123,11 @@ final class ListeningCourseTests: XCTestCase {
             XCTAssertTrue(answer.label.contains(item.2), answer.label)
             answer.tap()
             XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains(item.1))
-            tap("cards.next")
+            if index + 1 < family.count {
+                XCTAssertTrue(app.staticTexts["第 \(index + 2) 张 · 共 8 张"].waitForExistence(timeout: 5))
+            }
         }
-        XCTAssertTrue(app.staticTexts["cards.done"].exists)
+        XCTAssertTrue(app.staticTexts["cards.done"].waitForExistence(timeout: 5))
     }
 
     func testReturningLearnerCompletesOnlyMissingFamilyWords() {
@@ -194,7 +197,7 @@ final class ListeningCourseTests: XCTestCase {
         snapshot("unknown")
         tap("cards.next"); tap("cards.mode.spelling"); tap("cards.choice.sense.import.goods")
         XCTAssertEqual(app.staticTexts["cards.nextDate"].label, date)
-        tap("cards.next"); tap("cards.close")
+        tap("cards.close")
         XCTAssertFalse(due.exists)
         app.terminate(); app.launch()
         XCTAssertFalse(app.tabBars.buttons["复习"].exists)

@@ -12,6 +12,10 @@ struct MemoryCardsView: View {
     @Environment(\.modelContext) private var context
     @Environment(SpeechPlayer.self) private var speaker
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
+    @Environment(\.accessibilitySwitchControlEnabled) private var switchControl
+    @State private var reviewingAnswer = false
     @State private var mode: ListeningAnswer = .meaning
     @State private var queue: [ListeningQuestion]
     @State private var index = 0
@@ -80,8 +84,15 @@ struct MemoryCardsView: View {
 
     private var question: ListeningQuestion? { queue.indices.contains(index) ? queue[index] : nil }
 
+    private var autoAdvanceID: UUID? {
+        guard let question, nextDue != nil, chosen == question.wordID, !reviewingAnswer,
+              scenePhase == .active, !voiceOver, !switchControl, speaker.activeID == nil else { return nil }
+        return question.id
+    }
+
     var body: some View {
         let automaticQuestion = ready ? question : nil
+        let answeredID = autoAdvanceID
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 if !ready {
@@ -108,12 +119,22 @@ struct MemoryCardsView: View {
                     if heard || nextDue != nil {
                         if nextDue == nil {
                             HStack(spacing: 10) { answerModes }
+                        } else {
+                            HStack {
+                                Text((chosen == q.wordID ? "选对了。 " : "再记一下。 ") + word.word + " · " + word.meaning)
+                                    .font(.headline).accessibilityIdentifier("cards.feedback")
+                                Spacer()
+                                if answeredID != nil {
+                                    Button("再看一下") { reviewingAnswer = true }
+                                        .font(.subheadline).frame(minHeight: 44)
+                                        .accessibilityIdentifier("cards.hold")
+                                }
+                            }
                         }
                         ForEach(q.options.compactMap { lexicon.word(id: $0) }) { option in choice(option, for: q, mode: mode) }
                         if let date = nextDue {
-                            Text((chosen == q.wordID ? "选对了。 " : "再记一下。 ") + word.word + " · " + word.meaning)
-                                .font(.headline).accessibilityIdentifier("cards.feedback")
                             WordPronunciationRow(word: word, prefix: "cards.answer", audioID: "cards.answer." + q.wordID)
+                                .simultaneousGesture(TapGesture().onEnded { reviewingAnswer = true })
                             Text(word.combined ?? word.plainCue ?? word.memoryCue).accessibilityIdentifier("cards.clue")
                             if let chosen, chosen != q.wordID, let other = lexicon.word(id: chosen) {
                                 HStack(spacing: 5) {
@@ -126,9 +147,6 @@ struct MemoryCardsView: View {
                             }
                             Text("下次复习 · " + nextRecallDescription(date)).font(.subheadline)
                                 .foregroundStyle(MapStyle.secondary).accessibilityIdentifier("cards.nextDate")
-                            Button(index + 1 == queue.count ? "看本轮小结" : "下一张") { advance() }
-                                .buttonStyle(.borderedProminent).tint(MapStyle.accent).foregroundStyle(MapStyle.onAccent)
-                                .accessibilityIdentifier("cards.next")
                         } else {
                             Button("想不起来") { submit(nil, for: q) }.frame(minHeight: 44)
                                 .accessibilityIdentifier("cards.unknown")
@@ -140,14 +158,21 @@ struct MemoryCardsView: View {
                     Text("这一轮练完了").font(.title.bold()).accessibilityIdentifier("cards.done")
                     Text("共练了 \(initialCount) 个用法，第一次就选对了 \(initialCount - missed.count) 个。")
                     Text(missed.isEmpty ? "这些词到期时，会出现在课程首页。" : "有 \(missed.count) 个词还要练，到期时会先在课程首页出现。")
-                    Button(finishTitle) {
-                        if let onFinish { onFinish() } else { dismiss() }
-                    }.buttonStyle(.borderedProminent).tint(MapStyle.accent).foregroundStyle(MapStyle.onAccent)
-                        .accessibilityIdentifier("cards.close")
                 }
             }.frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity).padding(20)
         }
         .id(question?.id)
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            if let q = question, nextDue != nil {
+                footerButton(index + 1 == queue.count ? "看本轮小结" : "下一张", id: "cards.next") {
+                    advance(from: q.id)
+                }
+            } else if ready, question == nil {
+                footerButton(finishTitle, id: "cards.close") {
+                    if let onFinish { onFinish() } else { dismiss() }
+                }
+            }
+        }
         .background(MapStyle.page.ignoresSafeArea()).foregroundStyle(MapStyle.ink)
         .navigationTitle("听音卡片").navigationBarTitleDisplayMode(.inline).toolbar(.visible, for: .navigationBar)
         .onAppear { if !ready { resume() } }
@@ -155,10 +180,30 @@ struct MemoryCardsView: View {
             guard let automaticQuestion, !Task.isCancelled, nextDue == nil else { return }
             play(automaticQuestion)
         }
+        .task(id: answeredID) {
+            guard let answeredID else { return }
+            do { try await Task.sleep(for: .milliseconds(1500)) } catch { return }
+            guard !Task.isCancelled, autoAdvanceID == answeredID else { return }
+            advance(from: answeredID)
+        }
+        .onChange(of: scenePhase) { _, phase in
+            if phase != .active, nextDue != nil { reviewingAnswer = true }
+        }
         .onChange(of: speaker.lastCompletedID) { _, id in
             if let id, id == question?.audioID { heard = true }
         }
         .onDisappear { stop() }
+    }
+
+    private func footerButton(_ title: String, id: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title).font(.headline)
+                .frame(maxWidth: .infinity, minHeight: 52)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.borderedProminent).tint(MapStyle.accent).foregroundStyle(MapStyle.onAccent)
+        .accessibilityIdentifier(id)
+        .padding(.horizontal, 16).padding(.vertical, 6).background(MapStyle.page)
     }
 
     @ViewBuilder private var answerModes: some View {
@@ -224,13 +269,14 @@ struct MemoryCardsView: View {
 
     private func play(_ q: ListeningQuestion) {
         guard let word = lexicon.word(id: q.wordID) else { return }
+        if nextDue != nil { reviewingAnswer = true }
         if speaker.activeID == q.audioID { speaker.stop(id: q.audioID) }
         LessonPlaybackTrace.note("question \(q.audioID) \(q.wordID)")
         playbackFailed = !speaker.toggle(id: q.audioID, text: word.word, pronunciation: word.pronunciation)
     }
 
     private func submit(_ option: Word?, for q: ListeningQuestion) {
-        guard heard, nextDue == nil else { return }
+        guard heard, nextDue == nil, question?.id == q.id else { return }
         let correct = option?.id == q.wordID
         let answer = option.map { mode.label($0) } ?? "想不起来"
         do {
@@ -255,6 +301,7 @@ struct MemoryCardsView: View {
             queue = updatedQueue
             missed = updatedMissed
             saveFailed = false
+            reviewingAnswer = false
             chosen = option?.id
             nextDue = date
         } catch {
@@ -263,8 +310,10 @@ struct MemoryCardsView: View {
         }
     }
 
-    private func advance() {
+    private func advance(from id: UUID) {
+        guard question?.id == id, nextDue != nil else { return }
         stop()
+        reviewingAnswer = false
         heard = false; playbackFailed = false; chosen = nil; nextDue = nil; saveFailed = false
         index += 1
     }

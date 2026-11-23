@@ -27,6 +27,23 @@ final class CardNavigationTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["第 3 张 · 共 8 张"].waitForExistence(timeout: 5))
     }
 
+    func testAChoiceMadeDuringQuestionReplayStillMovesOn() {
+        app.launchArguments += ["-wordroot.familyStudy.family.port", "finished"]
+        app.launch()
+        tap("course.start")
+        tap("course.family.all")
+        tap("family.recapCards")
+        for (index, id) in ["sense.import.goods", "sense.export.goods"].enumerated() {
+            tap("cards.choice." + id)
+            XCTAssertTrue(app.staticTexts["第 \(index + 2) 张 · 共 8 张"].waitForExistence(timeout: 5))
+        }
+        let answer = app.buttons["cards.choice.sense.transport.carry"]
+        XCTAssertTrue(answer.waitForExistence(timeout: 5))
+        app.buttons["cards.listen"].tap()
+        answer.tap()
+        XCTAssertTrue(app.staticTexts["第 4 张 · 共 8 张"].waitForExistence(timeout: 5))
+    }
+
     func testWrongHomeChoiceWaitsForAnEdgeTapThenRetryFinishesAutomatically() {
         app.launchEnvironment["WORDROOT_TEST_DUE_WORD"] = "basic.like"
         app.launch()
