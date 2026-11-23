@@ -14,6 +14,7 @@ struct HomeLearningProgress: View {
     let lessons: [CourseDayRecord]
     let studyDefaults: UserDefaults
     let completedDayCount: Int
+    let pendingReview: FamilyPracticeProgress?
     let start: ([Word]) -> Void
 
     private struct Item {
@@ -55,13 +56,22 @@ struct HomeLearningProgress: View {
         let dueDates = Set(items.map(\.due).filter { $0 > now })
         TimelineView(.explicit([now] + dueDates.sorted())) { clock in
             let due = items.filter { $0.due <= clock.date }
-            if !due.isEmpty {
-                Button { start(due.prefix(10).map(\.word)) } label: {
-                    Label("练到期的听音卡 · \(min(due.count, 10)) 个词", systemImage: "ear")
+            if let pendingReview {
+                Button {
+                    start(pendingReview.targetIDs.compactMap { lexicon.word(id: $0) })
+                } label: {
+                    Label("继续到期听音卡 · 第 \(pendingReview.nextIndex + 1) 张，共 \(pendingReview.questions.count) 张", systemImage: "ear")
                         .font(.headline).frame(minHeight: 44)
                 }.buttonStyle(.plain).accessibilityIdentifier("home.due")
+            } else if !due.isEmpty {
+                let count = min(due.count, FamilyPracticeProgress.homeRoundLimit)
+                let title = due.count > count
+                    ? "到期听音卡 · 共 \(due.count) 个词，本轮练 \(count) 个"
+                    : "练到期的听音卡 · \(count) 个词"
+                Button { start(due.prefix(count).map(\.word)) } label: {
+                    Label(title, systemImage: "ear").font(.headline).frame(minHeight: 44)
+                }.buttonStyle(.plain).accessibilityIdentifier("home.due")
                     .accessibilityValue("共有\(due.count)个词到期")
-                    .accessibilityHint("每轮最多练十个词")
             }
         }
         Divider().overlay(MapStyle.onAccent.opacity(0.24))

@@ -38,9 +38,11 @@ struct CourseView: View {
     }
 
     private var suggestedDay: CourseDay? {
-        if let lastOpened = records.first, let day = course.day(forRecord: lastOpened.day),
-           !lastOpened.isFinished(in: day) { return day }
-        return course.days.first { !completedDays.contains($0.id) }
+        for record in records {
+            if let day = course.day(forRecord: record.day), !record.isFinished(in: day) { return day }
+        }
+        let completed = completedDays
+        return course.days.first { !completed.contains($0.id) }
     }
 
     var body: some View {
@@ -97,7 +99,12 @@ struct CourseView: View {
                 }
             }
         }
-        .sheet(item: $review) { MemoryCardsSheet(words: $0.words, lexicon: lexicon, family: $0.family) }
+        .sheet(item: $review) { MemoryCardsSheet(words: $0.words, lexicon: lexicon, family: $0.family, isHomeReview: $0.family == nil) }
+    }
+
+    private var pendingReview: FamilyPracticeProgress? {
+        guard let saved = familyPractice.first(where: { $0.key == FamilyPracticeProgress.homeReviewKey }) else { return nil }
+        return try? saved.progress(in: lexicon)
     }
 
     private var header: some View {
@@ -115,30 +122,6 @@ struct CourseView: View {
 
     private var today: some View {
         VStack(alignment: .leading, spacing: 12) {
-            ForEach(familyPractice, id: \.key) { saved in
-                if let progress = try? saved.progress(in: lexicon),
-                   let first = progress.targetIDs.first, let family = lexicon.entry(id: first)?.family {
-                    Button {
-                        review = ReviewRound(words: progress.targetIDs.compactMap { lexicon.word(id: $0) },
-                                             family: family)
-                    } label: {
-                        VStack(alignment: .leading, spacing: 3) {
-                            Label("继续 \(family.root) 听音卡 · 第 \(progress.nextIndex + 1) 张",
-                                  systemImage: "speaker.wave.2")
-                                .font(.headline)
-                            if progress.targetIDs.count < family.words.count, let word = lexicon.word(id: first) {
-                                Text("\(word.studyLabel) 等 \(progress.targetIDs.count) 个词").font(.footnote)
-                            }
-                        }
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.horizontal, 15).frame(minHeight: 48)
-                        .foregroundStyle(MapStyle.pine)
-                        .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 13))
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("home.resumeCards." + saved.key)
-                }
-            }
             if let day = suggestedDay, let family = lexicon.family(id: day.familyID) {
                 let words = day.words(in: lexicon)
                 let step = records.first { $0.day == day.recordID }?.position(in: day) ?? 0
@@ -205,8 +188,33 @@ struct CourseView: View {
                 }
             }
             HomeLearningProgress(lexicon: lexicon, course: course, lessons: records,
-                                 studyDefaults: studyDefaults, completedDayCount: completedDays.count) { words in
+                                 studyDefaults: studyDefaults, completedDayCount: completedDays.count,
+                                 pendingReview: pendingReview) { words in
                 review = ReviewRound(words: words)
+            }
+            ForEach(familyPractice.filter { $0.key != FamilyPracticeProgress.homeReviewKey }, id: \.key) { saved in
+                if let progress = try? saved.progress(in: lexicon),
+                   let first = progress.targetIDs.first, let family = lexicon.entry(id: first)?.family {
+                    Button {
+                        review = ReviewRound(words: progress.targetIDs.compactMap { lexicon.word(id: $0) },
+                                             family: family)
+                    } label: {
+                        VStack(alignment: .leading, spacing: 3) {
+                            Label("继续 \(family.root) 听音卡 · 第 \(progress.nextIndex + 1) 张",
+                                  systemImage: "speaker.wave.2")
+                                .font(.headline)
+                            if progress.targetIDs.count < family.words.count, let word = lexicon.word(id: first) {
+                                Text("\(word.studyLabel) 等 \(progress.targetIDs.count) 个词").font(.footnote)
+                            }
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.horizontal, 15).frame(minHeight: 48)
+                        .foregroundStyle(MapStyle.pine)
+                        .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 13))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("home.resumeCards." + saved.key)
+                }
             }
 
         }

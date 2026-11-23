@@ -8,6 +8,16 @@ enum CourseUpgradeFixture {
     static func prepare(_ name: String, container: ModelContainer, defaults: UserDefaults) throws {
         let context = ModelContext(container)
         let course = try DailyCourse.bundled.get()
+        if name == "talk-backup" {
+            guard let day = course[1] else { throw BackupError.invalidSnapshot }
+            let key = "wordroot.talk.\(day.unitID)"
+            guard let before = defaults.data(forKey: key) else { throw BackupError.invalidSnapshot }
+            let backup = try BackupService.export(from: context, defaults: defaults)
+            defaults.removeObject(forKey: key)
+            try BackupService.restore(backup, into: context, defaults: defaults)
+            guard defaults.data(forKey: key) == before else { throw BackupError.invalidSnapshot }
+            return
+        }
         guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
         if name == "alias-backup" {
             try exerciseMigration(context: context, course: course, defaults: defaults)
@@ -15,7 +25,11 @@ enum CourseUpgradeFixture {
         }
         let parts = name.split(separator: "-")
         guard parts.count == 2, let number = Int(parts[1]), let day = course[number] else { throw BackupError.invalidSnapshot }
-        let finished = ["finished", "yesterday", "replay"].contains(parts[0])
+        if parts[0] == "legacytalk" {
+            let key = day.speakingRevision.map { "v\($0).0" } ?? "0"
+            defaults.set(try JSONEncoder().encode([key: "Hot tea, please."]), forKey: "wordroot.talk.\(day.unitID)")
+        }
+        let finished = ["finished", "yesterday", "replay", "legacytalk"].contains(parts[0])
         let date = parts[0] == "yesterday" ? Calendar.current.date(byAdding: .day, value: -1, to: Date())! : Date()
         let row = CourseDayRecord(day: day.recordID, step: finished && parts[0] != "replay" ? day.storedStep(for: day.lastStep) : 0,
                                   updatedAt: date, completedAt: finished ? date : nil)

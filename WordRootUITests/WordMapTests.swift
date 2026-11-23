@@ -117,7 +117,10 @@ final class WordMapTests: XCTestCase {
         app.terminate()
         app.launch()
         app.tabBars.buttons["记录"].tap()
-        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS '作答：出口'")).firstMatch.waitForExistence(timeout: 4))
+        let result = app.staticTexts["history.result.sense.export.goods"].firstMatch
+        XCTAssertTrue(result.waitForExistence(timeout: 4))
+        XCTAssertTrue(result.label.contains("选对"))
+        XCTAssertTrue(app.staticTexts["history.word.sense.export.goods"].firstMatch.label.contains("出口"))
     }
 
     func testBeginnerCanStartQuietlyAndResumeTheActualWord() {

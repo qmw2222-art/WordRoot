@@ -8,8 +8,16 @@ struct LearningSnapshot: Codable {
     let attempts: [AttemptSnapshot]
     let courseDays: [CourseDaySnapshot]?
     var familyRounds: [FamilyRoundBackup]? = nil
+    var dueReview: Data? = nil
     var familyCursors: [String: String]? = nil
     var spokenPractice: [String: Data]? = nil
+    var savedRounds: [FamilyRoundBackup] {
+        var all = familyRounds ?? []
+        if let dueReview {
+            all.append(FamilyRoundBackup(key: FamilyPracticeProgress.homeReviewKey, payload: dueReview))
+        }
+        return all
+    }
 }
 
 struct FamilyRoundBackup: Codable {
@@ -97,7 +105,8 @@ enum BackupService {
                 reviewCards: cards,
                 attempts: attempts,
                 courseDays: courseDays,
-                familyRounds: rounds,
+                familyRounds: rounds.filter { $0.key != FamilyPracticeProgress.homeReviewKey },
+                dueReview: rounds.first { $0.key == FamilyPracticeProgress.homeReviewKey }?.payload,
                 familyCursors: cursors,
                 spokenPractice: defaults.dictionaryRepresentation().filter { validPracticeKey($0.key) }.compactMapValues { $0 as? Data }
             )
@@ -134,8 +143,10 @@ enum BackupService {
               }) else {
             throw BackupError.invalidSnapshot
         }
-        if let rounds = snapshot.familyRounds, !rounds.isEmpty {
-            guard snapshot.formatVersion >= 5, Set(rounds.map(\.key)).count == rounds.count,
+        let rounds = snapshot.savedRounds
+        if !rounds.isEmpty {
+            guard snapshot.formatVersion >= 5, snapshot.dueReview == nil || snapshot.formatVersion >= 8,
+                  Set(rounds.map(\.key)).count == rounds.count,
                   let lexicon = try? Lexicon.bundled.get(),
                   rounds.allSatisfy({ item in
                       guard let round = try? JSONDecoder().decode(FamilyPracticeProgress.self, from: item.payload) else { return false }
@@ -204,7 +215,7 @@ enum BackupService {
         try context.fetch(FetchDescriptor<CourseDayRecord>()).forEach(context.delete)
 
         try context.fetch(FetchDescriptor<FamilyPracticeRecord>()).forEach(context.delete)
-        for item in snapshot.familyRounds ?? [] {
+        for item in snapshot.savedRounds {
             context.insert(FamilyPracticeRecord(key: item.key, payload: item.payload))
         }
         for item in snapshot.reviewCards {

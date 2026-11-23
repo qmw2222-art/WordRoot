@@ -101,9 +101,12 @@ private struct HistoryView: View {
                         ForEach(records) { record in
                             VStack(alignment: .leading, spacing: 5) {
                                 if let word = lexicon.word(id: record.senseID) {
-                                    Text(word.word).font(.headline)
+                                    Text(record.abilityRawValue == LearningAbility.choiceRecognition.rawValue
+                                         ? "\(word.word) · \(word.meaning)" : word.word)
+                                        .font(.headline).accessibilityIdentifier("history.word." + record.senseID)
                                 }
-                                Text("作答：\(record.firstAnswer)")
+                                Text(answerDescription(record))
+                                    .accessibilityIdentifier("history.result." + record.senseID)
                                 Text("\(abilityName(record.abilityRawValue)) · \(record.answeredAt.formatted())")
                                     .font(.footnote).foregroundStyle(.secondary)
                             }
@@ -117,6 +120,19 @@ private struct HistoryView: View {
                 }
             }
             .navigationTitle("学习记录")
+        }
+    }
+
+    private func answerDescription(_ record: LearningAttemptRecord) -> String {
+        guard record.abilityRawValue == LearningAbility.choiceRecognition.rawValue else {
+            return "作答：\(record.firstAnswer)"
+        }
+        let context = record.wasShownAnswer ? "回练时" : "第一次"
+        switch record.outcomeRawValue {
+        case "correct": return context + "选对了“" + record.firstAnswer + "”"
+        case "incorrect" where record.firstAnswer == "想不起来": return context + "没想起来"
+        case "incorrect": return context + "选错了，当时选了“" + record.firstAnswer + "”"
+        default: return "当时的作答是“" + record.firstAnswer + "”"
         }
     }
 

@@ -27,16 +27,16 @@ struct MemoryCardsView: View {
     @State private var saveFailed = false
     @State private var ready = false
     @State private var loadFailed = false
-    private let familyKey: String?
+    private let practiceKey: String?
     private let lexicon: Lexicon
-    let initialCount: Int
+    private var originalQuestions: [ListeningQuestion] { queue.filter { $0.retryDate == nil } }
     private let familyName: String?
 
     private let finishTitle: String
     private let onFinish: (() -> Void)?
 
     init(words: [Word], lexicon: Lexicon, family: WordFamily? = nil,
-         finishTitle: String = "完成", onFinish: (() -> Void)? = nil) {
+         isHomeReview: Bool = false, finishTitle: String = "完成", onFinish: (() -> Void)? = nil) {
         self.finishTitle = finishTitle
         self.onFinish = onFinish
         var seen: Set<String> = []
@@ -66,9 +66,10 @@ struct MemoryCardsView: View {
             return ListeningQuestion(wordID: word.id, options: options.map(\.id).shuffled())
         }
         self.lexicon = lexicon
-        familyKey = family.map { FamilyPracticeProgress.key(familyID: $0.id, targets: targets.map(\.id)) }
+        practiceKey = isHomeReview
+            ? FamilyPracticeProgress.homeReviewKey
+            : family.map { FamilyPracticeProgress.key(familyID: $0.id, targets: targets.map(\.id)) }
         familyName = family?.root
-        initialCount = questions.count
         _queue = State(initialValue: questions)
     }
 
@@ -156,8 +157,25 @@ struct MemoryCardsView: View {
                 } else {
                     Image(systemName: "rectangle.stack.badge.checkmark").font(.largeTitle).foregroundStyle(MapStyle.pine)
                     Text("这一轮练完了").font(.title.bold()).accessibilityIdentifier("cards.done")
-                    Text("共练了 \(initialCount) 个用法，第一次就选对了 \(initialCount - missed.count) 个。")
-                    Text(missed.isEmpty ? "这些词到期时，会出现在课程首页。" : "有 \(missed.count) 个词还要练，到期时会先在课程首页出现。")
+                    let originals = originalQuestions
+                    Text("共练了 \(originals.count) 个用法，第一次就选对了 \(originals.count - missed.count) 个。")
+                    if !missed.isEmpty {
+                        Text("这次再记一下").font(.headline).accessibilityAddTraits(.isHeader)
+                        ForEach(originals.filter { missed.contains($0.wordID) }) { item in
+                            if let word = lexicon.word(id: item.wordID) {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("\(word.word) · \(word.meaning)").font(.headline)
+                                        .accessibilityIdentifier("cards.missed." + word.id)
+                                    HStack(spacing: 6) {
+                                        if let ipa = word.pronunciation { Text(verbatim: "/\(ipa)/").foregroundStyle(MapStyle.secondary) }
+                                        SpeechButton(id: "cards.recap." + word.id, text: word.word, pronunciation: word.pronunciation,
+                                                     label: "听 " + word.word, identifier: "cards.missed." + word.id + ".audio")
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    Text("这些词到期时，会出现在课程首页。")
                 }
             }.frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity).padding(20)
         }
@@ -241,7 +259,7 @@ struct MemoryCardsView: View {
 
     private func resume() {
         do {
-            if let familyKey, let saved = try FamilyPracticeRecord.fetch(familyKey, in: context),
+            if let practiceKey, let saved = try FamilyPracticeRecord.fetch(practiceKey, in: context),
                let progress = try saved.progress(in: lexicon) {
                 queue = progress.questions
                 index = progress.nextIndex
@@ -254,8 +272,8 @@ struct MemoryCardsView: View {
     }
 
     private func saveProgress(questions: [ListeningQuestion], missed: Set<String>) throws {
-        guard let familyKey else { return }
-        let saved = try FamilyPracticeRecord.fetch(familyKey, in: context)
+        guard let practiceKey else { return }
+        let saved = try FamilyPracticeRecord.fetch(practiceKey, in: context)
         guard index + 1 < questions.count else {
             if let saved { context.delete(saved) }
             return
@@ -264,7 +282,7 @@ struct MemoryCardsView: View {
                                               missed: missed, spelling: mode == .spelling)
         let payload = try JSONEncoder().encode(progress)
         if let saved { saved.payload = payload }
-        else { context.insert(FamilyPracticeRecord(key: familyKey, payload: payload)) }
+        else { context.insert(FamilyPracticeRecord(key: practiceKey, payload: payload)) }
     }
 
     private func play(_ q: ListeningQuestion) {
@@ -328,10 +346,11 @@ struct MemoryCardsSheet: View {
     let words: [Word]
     let lexicon: Lexicon
     var family: WordFamily? = nil
+    var isHomeReview = false
 
     var body: some View {
         NavigationStack {
-            MemoryCardsView(words: words, lexicon: lexicon, family: family, onFinish: { dismiss() })
+            MemoryCardsView(words: words, lexicon: lexicon, family: family, isHomeReview: isHomeReview, onFinish: { dismiss() })
                 .toolbar { ToolbarItem(placement: .cancellationAction) { Button("关闭") { dismiss() }.accessibilityIdentifier("cards.dismiss") } }
         }
     }

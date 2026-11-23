@@ -18,6 +18,9 @@ struct ListeningQuestion: Codable, Identifiable {
 }
 
 struct FamilyPracticeProgress: Codable {
+    static let homeReviewKey = "home.due"
+    static let homeRoundLimit = 10
+
     let questions: [ListeningQuestion]
     let nextIndex: Int
     let missed: Set<String>
@@ -32,13 +35,19 @@ struct FamilyPracticeProgress: Codable {
     }
 
     func isValid(for key: String, in lexicon: Lexicon) -> Bool {
-        let parts = key.components(separatedBy: "|")
-        guard let familyID = parts.first, let family = lexicon.family(id: familyID) else { return false }
         let targets = targetIDs
+        let allowed: Set<String>
+        if key == Self.homeReviewKey {
+            guard (1...Self.homeRoundLimit).contains(targets.count) else { return false }
+            allowed = lexicon.familySenseIDs.union(lexicon.basicWords.keys)
+        } else {
+            guard let familyID = key.components(separatedBy: "|").first,
+                  let family = lexicon.family(id: familyID),
+                  key == Self.key(familyID: familyID, targets: targets) else { return false }
+            allowed = Set(family.words.map(\.id))
+        }
         let repeated = questions.filter { $0.retryDate != nil }.map(\.wordID)
-        let allowed = Set(family.words.map(\.id))
         return (1..<max(1, questions.count)).contains(nextIndex)
-            && key == Self.key(familyID: familyID, targets: targets)
             && Set(targets).count == targets.count && Set(targets).isSubset(of: allowed)
             && Set(repeated) == missed && repeated.count == missed.count && missed.isSubset(of: targets)
             && Set(questions.map(\.id)).count == questions.count
