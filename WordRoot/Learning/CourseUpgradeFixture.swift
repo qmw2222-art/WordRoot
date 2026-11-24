@@ -8,6 +8,41 @@ enum CourseUpgradeFixture {
     static func prepare(_ name: String, container: ModelContainer, defaults: UserDefaults) throws {
         let context = ModelContext(container)
         let course = try DailyCourse.bundled.get()
+        if name == "reset-from-v7" {
+            let data = try BackupService.export(from: context, defaults: defaults)
+            let current = try BackupService.validate(data)
+            let earlier = LearningSnapshot(formatVersion: 7, exportedAt: .now, reviewCards: current.reviewCards,
+                                          attempts: current.attempts, courseDays: current.courseDays)
+            try BackupService.restore(JSONEncoder().encode(earlier), into: context, defaults: defaults)
+            return
+        }
+        if name == "recall-backlog" || name == "expired-retry" {
+            guard try context.fetchCount(FetchDescriptor<ReviewCardRecord>()) == 0,
+                  try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
+            if name == "recall-backlog" {
+                for day in course.days.prefix(2) {
+                    let age = day.id == 1 ? -4 : -1
+                    let finished = Calendar.current.date(byAdding: .day, value: age, to: .now)!
+                    let row = CourseDayRecord(day: day.recordID, step: day.storedStep(for: day.lastStep),
+                                              updatedAt: finished, completedAt: finished)
+                    row.studiedIDs = day.lessonIDs
+                    context.insert(row)
+                }
+            } else {
+                let word = "drink.drink"
+                let original = ListeningQuestion(wordID: word, options: [word, "basic.water"])
+                let due = try CourseReview.grade(word, as: .again, attemptID: original.id, in: context,
+                                                 now: Date.now.addingTimeInterval(-3600))
+                let retry = ListeningQuestion(wordID: word, options: original.options, retryDate: due)
+                let round = FamilyPracticeProgress(questions: [original, retry], nextIndex: 1,
+                                                   missed: [word], spelling: false)
+                context.insert(FamilyPracticeRecord(key: FamilyPracticeProgress.homeReviewKey,
+                                                    payload: try JSONEncoder().encode(round)))
+            }
+            try context.save()
+            return
+        }
+
         if name == "talk-backup" {
             guard let day = course[1] else { throw BackupError.invalidSnapshot }
             let key = "wordroot.talk.\(day.unitID)"

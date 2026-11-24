@@ -9,7 +9,7 @@ struct RootView: View {
     @State private var migrationFailed = false
     @State private var tab: Tab = .course
     @State private var requestedWord: String?
-    @Query private var courseRecords: [CourseDayRecord]
+    @Query(sort: \CourseDayRecord.updatedAt, order: .reverse) private var courseRecords: [CourseDayRecord]
 
     let studyDefaults: UserDefaults
 
@@ -45,7 +45,8 @@ struct RootView: View {
                 }
                 .tabItem { Label("课程", systemImage: "book") }
                 .tag(Tab.course)
-                FamilyMapView(lexicon: lexicon, course: course, requestedWord: $requestedWord)
+                FamilyMapView(lexicon: lexicon, course: course,
+                              suggestedFamilyID: course?.nextStudyDay(in: courseRecords)?.familyID, requestedWord: $requestedWord)
                     .tabItem { Label("地图", systemImage: "map") }
                     .tag(Tab.map)
                 HistoryView(lexicon: lexicon, course: course)

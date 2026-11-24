@@ -37,13 +37,7 @@ struct CourseView: View {
         })
     }
 
-    private var suggestedDay: CourseDay? {
-        for record in records {
-            if let day = course.day(forRecord: record.day), !record.isFinished(in: day) { return day }
-        }
-        let completed = completedDays
-        return course.days.first { !completed.contains($0.id) }
-    }
+    private var suggestedDay: CourseDay? { course.nextStudyDay(in: records) }
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -286,5 +280,18 @@ struct CourseView: View {
         .background(MapStyle.page)
         .navigationTitle(phase.title)
         .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+extension DailyCourse {
+    /// Both home and the first visit to the map use the most recently opened unfinished lesson.
+    func nextStudyDay(in recentRecords: [CourseDayRecord]) -> CourseDay? {
+        var completed: Set<Int> = []
+        for record in recentRecords {
+            guard let lesson = day(forRecord: record.day) else { continue }
+            if !record.isFinished(in: lesson) { return lesson }
+            completed.insert(lesson.id)
+        }
+        return days.first { !completed.contains($0.id) }
     }
 }

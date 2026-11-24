@@ -288,7 +288,7 @@ final class WordMapTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["map.title"].waitForExistence(timeout: 8))
         tap("map.directory")
         tap("directory.family." + root)
-        XCTAssertTrue(app.navigationBars["全部词根"].waitForNonExistence(timeout: 4))
+        XCTAssertTrue(app.navigationBars["全部词族"].waitForNonExistence(timeout: 4))
         XCTAssertTrue(app.descendants(matching: .any)["map.root"].firstMatch.waitForExistence(timeout: 4))
     }
 

@@ -56,6 +56,8 @@ struct TransferPracticeView: View {
                     editing = false
                     reveal.toggle()
                     if reveal {
+                        // Preserve what the learner wrote before showing or playing the model.
+                        if typedEnglish { saveAnswer() }
                         update { $0.sawModel = true }
                         _ = speaker.toggle(id: sound, text: prompt.answer)
                     } else { speaker.stop(id: sound) }

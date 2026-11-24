@@ -120,6 +120,9 @@ struct MemoryCardsView: View {
                     if heard || nextDue != nil {
                         if nextDue == nil {
                             HStack(spacing: 10) { answerModes }
+                            ForEach(q.options.compactMap { lexicon.word(id: $0) }) { option in
+                                choice(option, for: q, mode: mode)
+                            }
                         } else {
                             HStack {
                                 Text((chosen == q.wordID ? "选对了。 " : "再记一下。 ") + word.word + " · " + word.meaning)
@@ -132,11 +135,27 @@ struct MemoryCardsView: View {
                                 }
                             }
                         }
-                        ForEach(q.options.compactMap { lexicon.word(id: $0) }) { option in choice(option, for: q, mode: mode) }
                         if let date = nextDue {
                             WordPronunciationRow(word: word, prefix: "cards.answer", audioID: "cards.answer." + q.wordID)
                                 .simultaneousGesture(TapGesture().onEnded { reviewingAnswer = true })
+                            if chosen != q.wordID, let parts = word.parts, parts.count > 1 {
+                                Text(parts.map { "\($0.text)（\($0.meaning)）" }.joined(separator: " + "))
+                                    .font(.headline).foregroundStyle(MapStyle.pine)
+                                    .accessibilityIdentifier("cards.wordParts")
+                            }
                             Text(word.combined ?? word.plainCue ?? word.memoryCue).accessibilityIdentifier("cards.clue")
+                            if chosen != q.wordID, (word.parts?.count ?? 0) < 2 {
+                                VStack(alignment: .leading, spacing: 3) {
+                                    HStack {
+                                        Text(word.example).font(.body).accessibilityIdentifier("cards.example")
+                                        SpeechButton(id: "cards.example." + word.id, text: word.example,
+                                                     label: "听例句", identifier: "cards.exampleAudio")
+                                            .labelStyle(.iconOnly)
+                                    }
+                                    Text(word.translation).font(.subheadline).foregroundStyle(MapStyle.secondary)
+                                        .accessibilityIdentifier("cards.exampleTranslation")
+                                }
+                            }
                             if let chosen, chosen != q.wordID, let other = lexicon.word(id: chosen) {
                                 HStack(spacing: 5) {
                                     Text("刚才选的是 \(other.word) · \(other.meaning)")
@@ -241,19 +260,17 @@ struct MemoryCardsView: View {
     }
 
     private func choice(_ option: Word, for q: ListeningQuestion, mode: ListeningAnswer) -> some View {
-        let correct = nextDue != nil && q.wordID == option.id
-        let wrong = nextDue != nil && chosen == option.id && !correct
-        return Button { submit(option, for: q) } label: {
+        Button { submit(option, for: q) } label: {
             HStack {
                 Text(mode.label(option)).font(.body.weight(.medium))
                 Spacer(minLength: 8)
-                Image(systemName: correct ? "checkmark.circle.fill" : wrong ? "xmark.circle.fill" : "circle").accessibilityHidden(true)
+                Image(systemName: "circle").accessibilityHidden(true)
             }
-            .foregroundStyle(correct ? MapStyle.pine : MapStyle.ink).padding(.horizontal, 14).frame(minHeight: 47)
-            .background(correct ? MapStyle.tintSurface : MapStyle.surface, in: RoundedRectangle(cornerRadius: 12))
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(correct || wrong ? MapStyle.pine : MapStyle.line, lineWidth: correct || wrong ? 2 : 1))
+            .foregroundStyle(MapStyle.ink).padding(.horizontal, 14).frame(minHeight: 47)
+            .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(MapStyle.line, lineWidth: 1))
             .contentShape(Rectangle())
-        }.buttonStyle(.plain).disabled(nextDue != nil)
+        }.buttonStyle(.plain)
             .accessibilityLabel(mode.label(option)).accessibilityIdentifier("cards.choice." + option.id)
     }
 

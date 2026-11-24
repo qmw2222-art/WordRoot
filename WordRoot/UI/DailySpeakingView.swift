@@ -8,6 +8,7 @@ struct DailySpeakingView: View {
     @State private var draft = ""
     @State private var reveal = false
     @State private var translation = false
+    @State private var showingDialogue = false
     @FocusState private var editing: Bool
     let day: CourseDay
 
@@ -18,7 +19,18 @@ struct DailySpeakingView: View {
 
     private var turn: SpeakingMission.Turn { day.speakingMission.turns[index] }
     private var replies: [String: String] { (try? JSONDecoder().decode([String: String].self, from: saved)) ?? [:] }
-    private var key: String { day.speakingRevision.map { "v\($0).\(index)" } ?? String(index) }
+    private func turnKey(_ turnIndex: Int) -> String {
+        day.speakingRevision.map { "v\($0).\(turnIndex)" } ?? String(turnIndex)
+    }
+    private var key: String { turnKey(index) }
+    private let legacySpoken = "我已自己开口回答"
+    private var firstAnswerTitle: String {
+        switch replies[key + ".firstMode"] {
+        case "unaided": "你先想到的说法"
+        case "assisted": "看过示范后记下的说法"
+        default: "之前记下的说法"
+        }
+    }
     private var conversation: [CourseDay.Line] {
         day.speakingMission.turns.flatMap { [.init(text: $0.partner, translation: $0.partnerZH), .init(text: $0.reply, translation: $0.replyZH)] }
     }
@@ -34,8 +46,16 @@ struct DailySpeakingView: View {
                 DisclosureGroup("看这句话的中文", isExpanded: $translation) { Text(turn.partnerZH).frame(maxWidth: .infinity, alignment: .leading) }
                 Divider()
                 Text("换你了，按自己的情况回一句。").font(.headline)
-                if let reply = replies[key] {
+                if let reply = replies[key], reply != legacySpoken {
+                    Text(firstAnswerTitle).font(.headline)
                     Text(reply).foregroundStyle(MapStyle.pine).accessibilityIdentifier("talk.myReply")
+                }
+                if let later = replies[key + ".later"] {
+                    Text("后来补充的说法").font(.headline)
+                    Text(later).accessibilityIdentifier("talk.laterReply")
+                }
+                if replies[key + ".spoken"] != nil || replies[key] == legacySpoken {
+                    Text("已记下这次口头尝试").font(.subheadline).foregroundStyle(MapStyle.secondary)
                 }
                 if day.speakingRevision != nil, let earlier = replies[String(index)] {
                     DisclosureGroup("查看上版练习里记下的回答") { Text(earlier) }
@@ -43,7 +63,10 @@ struct DailySpeakingView: View {
                 answerControls
                 Button(reveal ? "收起示例" : "听一种说法") {
                     reveal.toggle()
-                    if reveal { _ = speaker.toggle(id: sound + ".model", text: turn.reply) }
+                    if reveal {
+                        rememberModel(for: [index])
+                        _ = speaker.toggle(id: sound + ".model", text: turn.reply)
+                    } else { speaker.stop(id: sound + ".model") }
                 }.frame(minHeight: 44).accessibilityIdentifier("talk.reveal")
                 if reveal {
                     Text(turn.reply).font(.system(.title3, design: .serif)).accessibilityIdentifier("talk.model")
@@ -55,7 +78,7 @@ struct DailySpeakingView: View {
                     Button("回到第一句") { setTurn(0) }
                     Button("回到学习") { dismiss() }.buttonStyle(.borderedProminent)
                 }
-                DisclosureGroup("听这课的完整对话") {
+                DisclosureGroup("听这课的完整对话", isExpanded: $showingDialogue) {
                     VStack(alignment: .leading, spacing: 8) {
                         ForEach(conversation.indices, id: \.self) { index in
                             Text(conversation[index].text).font(.system(.body, design: .serif))
@@ -64,34 +87,81 @@ struct DailySpeakingView: View {
                         SpeechButton(id: "talk.\(day.id).dialogue", dialogue: conversation.map(\.text),
                                      label: "听整段对话", identifier: "talk.dialogue")
                     }.frame(maxWidth: .infinity, alignment: .leading)
-                }.padding(.top, 6)
+                }
+                .onChange(of: showingDialogue) { _, expanded in
+                    if expanded { rememberModel(for: Array(day.speakingMission.turns.indices)) }
+                }
+                .padding(.top, 6)
             }.frame(maxWidth: .infinity, alignment: .leading).padding(20)
         }
         .background(MapStyle.page.ignoresSafeArea()).navigationTitle("用今天的词开口")
         .navigationBarTitleDisplayMode(.inline).toolbar(.visible, for: .navigationBar)
-        .onDisappear { stopAudio() }
+        .onDisappear { storeDraft(); stopAudio() }
     }
 
     private var answerControls: some View {
         Group {
-                Button("记为已口头尝试") { store("我已自己开口回答") }.accessibilityIdentifier("talk.spoken")
+                Button("记为已口头尝试") {
+                    var updated = replies
+                    recordDraft(in: &updated)
+                    updated[key + ".spoken"] = "yes"
+                    persist(updated)
+                }.accessibilityIdentifier("talk.spoken")
                 HStack {
                     TextField("也可以记下自己的回答", text: $draft).textFieldStyle(.roundedBorder)
                         .textInputAutocapitalization(.sentences).focused($editing).submitLabel(.done)
-                        .onSubmit { if !draft.isEmpty { store(draft) } }.accessibilityIdentifier("talk.reply")
-                    Button("记下") { store(draft) }.disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                        .onSubmit(storeDraft).accessibilityIdentifier("talk.reply")
+                    Button("记下", action: storeDraft).disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
                         .accessibilityIdentifier("talk.save")
                 }
         }
     }
 
-    private func store(_ reply: String) {
-        var updated = replies
-        updated[key] = reply.trimmingCharacters(in: .whitespacesAndNewlines)
-        if let data = try? JSONEncoder().encode(updated) { saved = data; draft = ""; editing = false }
+    private func recordDraft(in updated: inout [String: String]) {
+        let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty else { return }
+        if updated[key] == legacySpoken {
+            updated[key + ".spoken"] = "yes"
+            updated.removeValue(forKey: key)
+        }
+        if updated[key] == nil {
+            updated[key] = text
+            updated[key + ".firstMode"] = updated[key + ".modelSeen"] == nil ? "unaided" : "assisted"
+        } else {
+            updated[key + ".later"] = text
+        }
     }
+
+    private func persist(_ updated: [String: String]) {
+        if let data = try? JSONEncoder().encode(updated) {
+            saved = data
+            draft = ""
+            editing = false
+        }
+    }
+
+    private func storeDraft() {
+        guard !draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
+        var updated = replies
+        recordDraft(in: &updated)
+        persist(updated)
+    }
+
+    private func rememberModel(for indices: [Int]) {
+        var updated = replies
+        recordDraft(in: &updated)
+        for index in indices { updated[turnKey(index) + ".modelSeen"] = "yes" }
+        persist(updated)
+    }
+
     private func setTurn(_ next: Int) {
-        stopAudio(); index = next; reveal = false; translation = false; draft = ""; editing = false
+        storeDraft()
+        stopAudio()
+        index = next
+        reveal = false
+        translation = false
+        draft = ""
+        editing = false
     }
     private func stopAudio() {
         if let id = speaker.activeID, id.hasPrefix("talk.\(day.id).") { speaker.stop(id: id) }

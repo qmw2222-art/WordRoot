@@ -3,7 +3,7 @@ import UIKit
 
 struct FamilyMapView: View {
     @Environment(SubscriptionService.self) private var subscription
-    @AppStorage("wordroot.currentFamily") private var familyID = "family.port"
+    @AppStorage("wordroot.currentFamily") private var familyID = ""
     @AppStorage("wordroot.lastReadWord") private var lastReadWord = ""
     @FocusState private var searchFocused: Bool
     @State private var path: [Route] = []
@@ -11,6 +11,7 @@ struct FamilyMapView: View {
     @State private var showingDirectory = false
     let lexicon: Lexicon
     let course: DailyCourse?
+    let suggestedFamilyID: String?
     @Binding var requestedWord: String?
 
     private enum Route: Hashable {
@@ -19,7 +20,9 @@ struct FamilyMapView: View {
         case familyStudy(String)
     }
 
-    private var family: WordFamily { lexicon.family(id: familyID) ?? lexicon.families[0] }
+    private var family: WordFamily {
+        lexicon.family(id: familyID) ?? suggestedFamilyID.flatMap { lexicon.family(id: $0) } ?? orderedFamilies[0]
+    }
     private var orderedFamilies: [WordFamily] {
         lexicon.families.sorted {
             (course?.firstDayByFamily[$0.id] ?? Int.max, $0.root) <
@@ -124,7 +127,7 @@ struct FamilyMapView: View {
                     .foregroundStyle(MapStyle.pine)
                     .accessibilityAddTraits(.isHeader)
                     .accessibilityIdentifier("map.title")
-                Text("从一个词根出发，沿关联继续学。")
+                Text("从词根或熟词出发，学一组有关联的词。")
                     .font(.subheadline)
                     .foregroundStyle(MapStyle.secondary)
             }
@@ -141,7 +144,7 @@ struct FamilyMapView: View {
             }
             .buttonStyle(.plain)
             .foregroundStyle(MapStyle.pine)
-            .accessibilityLabel("查看全部词根")
+            .accessibilityLabel("查看全部词族")
             .accessibilityIdentifier("map.directory")
         }
     }
@@ -183,7 +186,8 @@ struct FamilyMapView: View {
             familyPicker
             if canOpen(family) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("\(family.root) · \(family.meaning)").font(.headline).foregroundStyle(MapStyle.pine)
+                    Text("\(family.rootKind) \(family.root) · \(family.meaning)").font(.headline).foregroundStyle(MapStyle.pine)
+                        .accessibilityIdentifier("map.family.headline")
                     WordOverviewGrid(words: family.words, prefix: "catalog.") { openWord($0) }
                 }
                 NavigationLink(value: Route.familyStudy(family.id)) {
@@ -204,7 +208,7 @@ struct FamilyMapView: View {
 
             MapPanel {
                 VStack(alignment: .leading, spacing: 9) {
-                    MapSectionTitle(title: "词根讲解", symbol: "book")
+                    MapSectionTitle(title: family.rootKind + "讲解", symbol: "book")
                     Text(family.explanation)
                         .font(.callout)
                         .foregroundStyle(MapStyle.ink)
@@ -258,7 +262,7 @@ struct FamilyMapView: View {
         .defaultScrollAnchor(.leading)
         .scrollIndicators(.hidden)
         .accessibilityElement(children: .contain)
-        .accessibilityLabel("切换词根")
+        .accessibilityLabel("切换词族")
     }
 
     private var searchResults: some View {
@@ -274,12 +278,12 @@ struct FamilyMapView: View {
                 basicSearchRow(first)
             }
             if !families.isEmpty {
-                Text("词根").font(.headline).foregroundStyle(MapStyle.pine).accessibilityAddTraits(.isHeader)
+                Text("词族").font(.headline).foregroundStyle(MapStyle.pine).accessibilityAddTraits(.isHeader)
                 ForEach(families) { candidate in
                     Button {
                         selectFamily(candidate)
                     } label: {
-                        MapListRow(title: candidate.root, subtitle: candidate.meaning,
+                        MapListRow(title: candidate.root, subtitle: candidate.rootKind + " · " + candidate.meaning,
                                    symbol: canOpen(candidate) ? nil : "lock")
                     }
                     .buttonStyle(.plain)
@@ -471,7 +475,7 @@ private struct FamilyDirectory: View {
                 HStack {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(family.root).font(.system(.headline, design: .serif))
-                        Text(family.meaning).font(.subheadline).foregroundStyle(.secondary)
+                        Text(family.rootKind + " · " + family.meaning).font(.subheadline).foregroundStyle(.secondary)
                     }
                     Spacer()
                     if isLocked(family) {
@@ -487,8 +491,8 @@ private struct FamilyDirectory: View {
         .overlay {
             if results.isEmpty { ContentUnavailableView.search(text: query) }
         }
-        .navigationTitle("全部词根")
-        .searchable(text: $query, prompt: "找词根或中文含义")
+        .navigationTitle("全部词族")
+        .searchable(text: $query, prompt: "找词根、熟词或中文含义")
     }
 }
 
