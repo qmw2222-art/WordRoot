@@ -27,6 +27,24 @@ final class MembershipTests: XCTestCase {
         store?.clearTransactions()
     }
 
+    func testNewCoursePortIsFreeBeforeFormAndOffersMatch() {
+        app.launchEnvironment.removeValue(forKey: "WORDROOT_TEST_LEGACY_DAY")
+        app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "finished-10"
+        app.launch()
+        openDay(10)
+        XCTAssertTrue(app.staticTexts["course.done"].waitForExistence(timeout: 6))
+        XCTAssertTrue(app.buttons["course.recapCards"].label.contains("port"))
+        tap("course.followingDay")
+        assertOffers()
+        mapSearch("port")
+        tap("search.family.port")
+        XCTAssertTrue(app.buttons["map.family.all"].waitForExistence(timeout: 5))
+        mapSearch("form")
+        tap("search.family.form")
+        tap("map.membership")
+        assertOffers()
+    }
+
     func testFreeDayTenThenNextDayAndMapBoundaries() {
         app.launch()
         openDay(10)

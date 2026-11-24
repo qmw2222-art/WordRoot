@@ -1,6 +1,9 @@
 import Foundation
 import Observation
 import StoreKit
+#if DEBUG
+import UIKit
+#endif
 
 enum MembershipPlan: String, CaseIterable, Identifiable {
     case monthly, yearly, lifetime
@@ -45,12 +48,34 @@ final class SubscriptionService {
     private(set) var needsPurchaseVerification = false
     private(set) var action = Action.idle
     private(set) var message: String?
+    let isPersonalTest: Bool
     var hasAccess: Bool { activePlan != nil }
 
     @ObservationIgnored private var refreshGeneration = 0
     @ObservationIgnored private var expirationTask: Task<Void, Never>?
 
+    init(defaults: UserDefaults = .standard) {
+        #if DEBUG
+        let key = "dev.wordroot.personalLifetimeDevice"
+        if let deviceID = UIDevice.current.identifierForVendor?.uuidString {
+            if ProcessInfo.processInfo.environment["WORDROOT_GRANT_PERSONAL_LIFETIME"] == "1" {
+                defaults.set(deviceID, forKey: key)
+            }
+            isPersonalTest = defaults.string(forKey: key) == deviceID
+        } else {
+            isPersonalTest = false
+        }
+        #else
+        isPersonalTest = false
+        #endif
+        if isPersonalTest {
+            activePlan = .lifetime
+            checkedEntitlements = true
+        }
+    }
+
     func monitor() async {
+        guard !isPersonalTest else { return }
         async let initial: Void = refresh()
         async let statuses: Void = observeSubscriptionChanges()
         for await result in Transaction.updates {
@@ -71,6 +96,7 @@ final class SubscriptionService {
     }
 
     func refresh() async {
+        guard !isPersonalTest else { return }
         refreshGeneration += 1
         let generation = refreshGeneration
         var permanent = false
@@ -122,7 +148,7 @@ final class SubscriptionService {
     }
 
     func load() async {
-        guard action == .idle, products.count < MembershipPlan.allCases.count else { return }
+        guard !isPersonalTest, action == .idle, products.count < MembershipPlan.allCases.count else { return }
         action = .loading
         defer { action = .idle }
         do {
@@ -169,7 +195,7 @@ final class SubscriptionService {
     }
 
     func restore() async {
-        guard action == .idle else { return }
+        guard !isPersonalTest, action == .idle else { return }
         action = .restoring
         defer { action = .idle }
         message = nil

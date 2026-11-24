@@ -5,7 +5,17 @@ struct DailySpeakingView: View {
     @Environment(\.dismiss) private var dismiss
     @AppStorage private var saved: Data
     @State private var index = 0
-    @State private var draft = ""
+    private var draft: String { replies[key + ".draft"] ?? "" }
+    private var editingDraft: Binding<String> {
+        Binding(get: { draft }, set: { text in
+            let draftKey = key + ".draft"
+            let value = text.isEmpty ? nil : text
+            var updated = replies
+            guard updated[draftKey] != value else { return }
+            updated[draftKey] = value
+            if let data = try? JSONEncoder().encode(updated) { saved = data }
+        })
+    }
     @State private var reveal = false
     @State private var translation = false
     @State private var showingDialogue = false
@@ -96,7 +106,7 @@ struct DailySpeakingView: View {
         }
         .background(MapStyle.page.ignoresSafeArea()).navigationTitle("用今天的词开口")
         .navigationBarTitleDisplayMode(.inline).toolbar(.visible, for: .navigationBar)
-        .onDisappear { storeDraft(); stopAudio() }
+        .onDisappear { stopAudio() }
     }
 
     private var answerControls: some View {
@@ -108,7 +118,7 @@ struct DailySpeakingView: View {
                     persist(updated)
                 }.accessibilityIdentifier("talk.spoken")
                 HStack {
-                    TextField("也可以记下自己的回答", text: $draft).textFieldStyle(.roundedBorder)
+                    TextField("也可以记下自己的回答", text: editingDraft).textFieldStyle(.roundedBorder)
                         .textInputAutocapitalization(.sentences).focused($editing).submitLabel(.done)
                         .onSubmit(storeDraft).accessibilityIdentifier("talk.reply")
                     Button("记下", action: storeDraft).disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
@@ -118,6 +128,7 @@ struct DailySpeakingView: View {
     }
 
     private func recordDraft(in updated: inout [String: String]) {
+        updated.removeValue(forKey: key + ".draft")
         let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !text.isEmpty else { return }
         if updated[key] == legacySpoken {
@@ -135,7 +146,6 @@ struct DailySpeakingView: View {
     private func persist(_ updated: [String: String]) {
         if let data = try? JSONEncoder().encode(updated) {
             saved = data
-            draft = ""
             editing = false
         }
     }
@@ -160,7 +170,6 @@ struct DailySpeakingView: View {
         index = next
         reveal = false
         translation = false
-        draft = ""
         editing = false
     }
     private func stopAudio() {

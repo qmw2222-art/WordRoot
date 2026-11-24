@@ -7,6 +7,8 @@ struct TransferEntry: Codable {
     var firstMode: String?
     var laterAnswer: String?
     var completed = false
+    var draft: String?
+    var oralMode: String?
 }
 
 enum TransferJournal {
@@ -23,7 +25,13 @@ struct TransferPracticeView: View {
     @Environment(SpeechPlayer.self) private var speaker
     @Environment(\.dismiss) private var dismiss
     @AppStorage(TransferJournal.storageKey) private var saved = Data()
-    @State private var draft = ""
+    private var draft: String { entry.draft ?? "" }
+    private var editingDraft: Binding<String> {
+        Binding(get: { draft }, set: { text in
+            let value = text.isEmpty ? nil : text
+            if entry.draft != value { update { $0.draft = value } }
+        })
+    }
     @State private var reveal = false
     @FocusState private var editing: Bool
     private var prompt: TransferPrompt { later ? day.nextTransfer : day.transfer }
@@ -46,8 +54,14 @@ struct TransferPracticeView: View {
                     Text("后来补充的说法").font(.headline)
                     Text(after)
                 }
-                TextField("写下自己的英语（可跳过）", text: $draft, axis: .vertical)
-                    .textFieldStyle(.roundedBorder).focused($editing).accessibilityIdentifier("transfer.draft")
+                if let oralMode = entry.oralMode {
+                    Text(oralMode == "assisted" ? "已记下这次听过示范后的口头尝试" : "已记下这次独立的口头尝试")
+                        .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                }
+                TextField("写下自己的英语（可跳过）", text: editingDraft)
+                    .textFieldStyle(.roundedBorder).focused($editing)
+                    .textInputAutocapitalization(.sentences).submitLabel(.done)
+                    .onSubmit(saveAnswer).accessibilityIdentifier("transfer.draft")
                 if !draft.isEmpty {
                     Button("保存这句英语", action: saveAnswer).disabled(!typedEnglish)
                         .accessibilityIdentifier("transfer.save")
@@ -68,11 +82,23 @@ struct TransferPracticeView: View {
                     Text(prompt.answer).font(.system(.title3, design: .serif)).accessibilityIdentifier("transfer.model")
                     Text(prompt.translation).foregroundStyle(MapStyle.secondary)
                 }
-                Button("练完，返回") {
-                    if typedEnglish { saveAnswer() }
-                    update { $0.completed = true }
-                    dismiss()
-                }.buttonStyle(.borderedProminent).accessibilityIdentifier("transfer.done")
+                if typedEnglish || entry.firstAnswer != nil {
+                    Button("完成这次练习") {
+                        if typedEnglish { saveAnswer() }
+                        update { $0.completed = true }
+                        dismiss()
+                    }.buttonStyle(.borderedProminent).accessibilityIdentifier("transfer.done")
+                } else {
+                    Button("我已口头回答，完成练习") {
+                        update {
+                            $0.oralMode = $0.sawModel ? "assisted" : "unaided"
+                            $0.completed = true
+                        }
+                        dismiss()
+                    }.buttonStyle(.borderedProminent).accessibilityIdentifier("transfer.oral")
+                }
+                Button("稍后再练") { dismiss() }
+                    .frame(minHeight: 44).accessibilityIdentifier("transfer.later")
             }.frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity).padding(20)
         }
         .background(MapStyle.page.ignoresSafeArea()).navigationTitle(later ? "隔天换个条件" : "换个条件试一句")
@@ -84,12 +110,12 @@ struct TransferPracticeView: View {
         guard typedEnglish else { return }
         let answer = draft.trimmingCharacters(in: .whitespacesAndNewlines)
         update { row in
+            row.draft = nil
             if row.firstAnswer == nil {
                 row.firstAnswer = answer
                 row.firstMode = row.sawModel ? "assisted" : "unaided"
             } else { row.laterAnswer = answer }
         }
-        draft = ""
         editing = false
     }
 

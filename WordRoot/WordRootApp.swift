@@ -3,13 +3,23 @@ import SwiftUI
 
 @main
 struct WordRootApp: App {
-    @State private var subscription = SubscriptionService()
+    @State private var subscription: SubscriptionService
     fileprivate static let learningModels: [any PersistentModel.Type] = [
         LearningAttemptRecord.self, ReviewCardRecord.self, CourseDayRecord.self, FamilyPracticeRecord.self
     ]
     #if DEBUG
-    private let testRun = TestRun()
+    private let testRun: TestRun?
     #endif
+
+    init() {
+        #if DEBUG
+        let run = TestRun()
+        testRun = run
+        _subscription = State(initialValue: SubscriptionService(defaults: run?.defaults ?? .standard))
+        #else
+        _subscription = State(initialValue: SubscriptionService())
+        #endif
+    }
 
     var body: some Scene {
         WindowGroup {

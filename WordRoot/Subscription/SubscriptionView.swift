@@ -30,7 +30,9 @@ struct SubscriptionView: View {
                     Label(plan == .lifetime ? "已永久解锁" : "已开通" + plan.title, systemImage: "checkmark.circle.fill")
                         .font(.headline)
                         .accessibilityIdentifier("membership.active")
-                    Text("全部 100 天的课程、词根地图和练习都可以使用。")
+                    Text(subscription.isPersonalTest
+                         ? "这台手机已开通个人测试权限。全部 100 天的课程、词根地图和练习都可以使用。"
+                         : "全部 100 天的课程、词根地图和练习都可以使用。")
                 } else {
                     if let context { Text(context).font(.headline) }
                     if subscription.needsPurchaseVerification {
@@ -78,18 +80,20 @@ struct SubscriptionView: View {
             } else if subscription.holdsSubscription {
                 Text("你还有一份有效订阅，可在「管理订阅」中关闭自动续费。")
             }
-            Section {
-                Button("恢复购买") { Task { await subscription.restore() } }
-                    .disabled(subscription.action != .idle)
-                    .accessibilityIdentifier("membership.restore")
-                Button("管理订阅") { showManagement = true }
-                if subscription.action != .idle { ProgressView() }
-                if let message = subscription.message {
-                    Text(message).font(.footnote).accessibilityIdentifier("membership.message")
+            if !subscription.isPersonalTest {
+                Section {
+                    Button("恢复购买") { Task { await subscription.restore() } }
+                        .disabled(subscription.action != .idle)
+                        .accessibilityIdentifier("membership.restore")
+                    Button("管理订阅") { showManagement = true }
+                    if subscription.action != .idle { ProgressView() }
+                    if let message = subscription.message {
+                        Text(message).font(.footnote).accessibilityIdentifier("membership.message")
+                    }
                 }
             }
         }
-        .navigationTitle(subscription.hasAccess ? "课程与购买" : "开通完整课程")
+        .navigationTitle(subscription.isPersonalTest ? "个人测试权限" : subscription.hasAccess ? "课程与购买" : "开通完整课程")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar)
         .manageSubscriptionsSheet(isPresented: $showManagement)

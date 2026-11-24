@@ -183,7 +183,7 @@ enum BackupService {
             try CourseReview.mergeLegacySenses(in: context)
             try context.save()
             replaceFamilyCursors(with: snapshot.familyCursors ?? [:], defaults: defaults)
-            if let practice = snapshot.spokenPractice { replacePractice(with: practice, defaults: defaults) }
+            replacePractice(with: snapshot.spokenPractice ?? [:], defaults: defaults)
         } catch {
             context.rollback()
             throw error

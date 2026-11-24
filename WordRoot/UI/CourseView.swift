@@ -12,12 +12,12 @@ struct CourseView: View {
     private func nextRecall(at date: Date) -> CourseDay? {
         let journal = TransferJournal.decode(recallData)
         let today = Calendar.current.startOfDay(for: date)
-        return records.compactMap { record -> CourseDay? in
+        return records.compactMap { record -> (completed: Date, day: CourseDay)? in
             guard let finished = record.completedAt, finished < today,
                   let day = course.day(forRecord: record.day), record.isFinished(in: day),
                   journal[TransferJournal.key(day.unitID, later: true)]?.completed != true else { return nil }
-            return day
-        }.first
+            return (finished, day)
+        }.min { ($0.completed, $0.day.id) < ($1.completed, $1.day.id) }?.day
     }
     @AppStorage("wordroot.course.autoGuide") private var autoGuide = true
     let course: DailyCourse

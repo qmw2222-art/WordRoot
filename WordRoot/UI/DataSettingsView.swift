@@ -50,8 +50,8 @@ struct DataSettingsView: View {
                 Button("删除本机学习记录", role: .destructive) { confirmingDelete = true }
                 if let message { Text(message).foregroundStyle(.secondary) }
             }
-            Section("课程与购买") {
-                NavigationLink("开通完整课程与恢复购买") { SubscriptionView() }
+            Section(subscription.isPersonalTest ? "课程权限" : "课程与购买") {
+                NavigationLink(subscription.isPersonalTest ? "个人测试 · 已永久解锁" : "开通完整课程与恢复购买") { SubscriptionView() }
                     .accessibilityIdentifier("settings.membership")
             }
         }
@@ -73,6 +73,9 @@ struct DataSettingsView: View {
                 pendingRestore = data
                 let lessonCount = snapshot.courseDays?.count ?? 0
                 restoreDetails = "\(snapshot.exportedAt.formatted()) 的备份含 \(lessonCount) 天课程进度、\(snapshot.attempts.count) 条作答和 \(snapshot.reviewCards.count) 张卡片。恢复会替换本机记录。"
+                if snapshot.spokenPractice == nil {
+                    restoreDetails += "这份旧备份没有表达练习。恢复后，本机现有的表达回答和草稿也会清除。"
+                }
                 confirmingRestore = true
             } catch {
                 message = "无法读取这份备份。当前记录已保留。"

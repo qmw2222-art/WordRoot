@@ -92,7 +92,8 @@ private func reviewDate(_ date: Date) -> String {
 }
 
 func nextRecallDescription(_ due: Date, now: Date = .now) -> String {
-    let seconds = max(0, due.timeIntervalSince(now))
+    if due <= now { return "已到复习时间（" + reviewDate(due) + "）" }
+    let seconds = due.timeIntervalSince(now)
     let days = Calendar.current.dateComponents([.day], from: Calendar.current.startOfDay(for: now),
                                                to: Calendar.current.startOfDay(for: due)).day ?? 0
     let interval = days > 0 ? "\(days) 天后" : seconds < 3600 ? "\(max(1, Int(ceil(seconds / 60)))) 分钟后" : "今天稍后"
