@@ -45,6 +45,37 @@ final class MembershipTests: XCTestCase {
         assertOffers()
     }
 
+    func testPersonalLifetimeSurvivesLearningRestoreAndStaysInItsProfile() {
+        app.launchEnvironment.removeValue(forKey: "WORDROOT_TEST_LEGACY_DAY")
+        app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "finished-10"
+        app.launchEnvironment["WORDROOT_GRANT_PERSONAL_LIFETIME"] = "1"
+        app.launch()
+        showSettingsOffers()
+        XCTAssertTrue(app.staticTexts["membership.active"].waitForExistence(timeout: 8))
+        app.terminate()
+
+        app.launchEnvironment.removeValue(forKey: "WORDROOT_GRANT_PERSONAL_LIFETIME")
+        app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "reset-from-v7"
+        app.launch()
+        showSettingsOffers()
+        XCTAssertTrue(app.staticTexts["membership.active"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["membership.active"].label.contains("永久"))
+        XCTAssertFalse(app.buttons["membership.buy.lifetime"].exists)
+        openDay(11)
+        XCTAssertTrue(app.staticTexts["course.root"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.staticTexts["course.root"].label, "form")
+        mapSearch("form")
+        tap("search.family.form")
+        XCTAssertTrue(app.buttons["map.family.all"].waitForExistence(timeout: 8))
+        app.terminate()
+
+        app.launchEnvironment["WORDROOT_UI_TEST_RUN"] = UUID().uuidString
+        app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "finished-10"
+        app.launch()
+        openDay(11)
+        assertOffers()
+    }
+
     func testFreeDayTenThenNextDayAndMapBoundaries() {
         app.launch()
         openDay(10)
