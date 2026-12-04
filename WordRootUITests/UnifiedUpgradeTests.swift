@@ -80,6 +80,61 @@ final class UnifiedUpgradeTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["你先想到的说法"].exists)
     }
 
+    func testChangingTurnsLeavesEachUnsubmittedAnswerEditable() {
+        open("finished-1")
+        tap("course.phase.daily")
+        tap("course.day.1")
+        tap("course.talk")
+        let field = app.textFields["talk.reply"]
+        field.tap()
+        field.typeText("Some")
+        tap("talk.follow")
+        field.tap()
+        field.typeText("No")
+        tap("回到第一句")
+        XCTAssertEqual(field.value as? String, "Some")
+        XCTAssertFalse(app.staticTexts["talk.myReply"].exists)
+        tap("talk.follow")
+        XCTAssertEqual(field.value as? String, "No")
+        XCTAssertFalse(app.staticTexts["talk.myReply"].exists)
+        tap("talk.save")
+        XCTAssertEqual(app.staticTexts["talk.myReply"].label, "No")
+    }
+
+    func testOralAttemptPreservesDraftWithoutClaimingAWrittenAnswer() {
+        open("finished-1")
+        tap("course.phase.daily")
+        tap("course.day.1")
+        tap("course.talk")
+        let field = app.textFields["talk.reply"]
+        field.tap()
+        field.typeText("Some")
+        tap("talk.spoken")
+        XCTAssertTrue(app.staticTexts["已记下这次口头尝试"].exists)
+        XCTAssertFalse(app.staticTexts["talk.myReply"].exists)
+        XCTAssertEqual(field.value as? String, "Some")
+        app.terminate()
+        app.launch()
+        tap("course.phase.daily")
+        tap("course.day.1")
+        tap("course.talk")
+        XCTAssertTrue(app.staticTexts["已记下这次口头尝试"].exists)
+        XCTAssertEqual(field.value as? String, "Some")
+        field.tap()
+        field.typeText(" water.")
+        tap("talk.save")
+        XCTAssertEqual(app.staticTexts["talk.myReply"].label, "Some water.")
+        XCTAssertTrue(app.staticTexts["你先想到的说法"].exists)
+        XCTAssertEqual(app.staticTexts["talk.oralContext"].label, "第一次开口时还没看示范")
+        tap("talk.reveal")
+        tap("talk.spoken")
+        XCTAssertEqual(app.staticTexts["talk.oralContext"].label, "第一次开口时还没看示范")
+        tap("talk.follow")
+        tap("talk.reveal")
+        tap("talk.spoken")
+        XCTAssertEqual(app.staticTexts["talk.oralContext"].label, "第一次开口前已看过示范")
+    }
+
     func testPostponingOrOnlyHearingTheModelKeepsRecallUntilAnExplicitAnswer() {
         open("yesterday-1")
         tap("home.transfer")
@@ -94,6 +149,24 @@ final class UnifiedUpgradeTests: XCTestCase {
         app.terminate()
         app.launch()
         XCTAssertFalse(app.buttons["home.transfer"].exists)
+    }
+
+    func testTransferOralContextKeepsFirstAttemptModeAfterReentry() {
+        open("finished-1")
+        tap("course.phase.daily")
+        tap("course.day.1")
+        tap("course.transfer")
+        tap("transfer.oral")
+        tap("course.transfer")
+        XCTAssertTrue(app.staticTexts["已记下这次独立的口头尝试"].exists)
+        tap("transfer.reveal")
+        tap("transfer.later")
+        tap("course.transfer")
+        tap("transfer.oral")
+
+        tap("course.transfer")
+        XCTAssertTrue(app.staticTexts["已记下这次独立的口头尝试"].exists)
+        XCTAssertFalse(app.staticTexts["已记下这次听过示范后的口头尝试"].exists)
     }
 
     func testOverdueLessonsAreOfferedInCompletionOrderEvenAfterARevisit() {

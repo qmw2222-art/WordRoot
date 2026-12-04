@@ -59,6 +59,21 @@ final class WordMapTests: XCTestCase {
         assertWord("transportation")
     }
 
+    func testStandaloneBasicWordCanBeResumedFromMapAfterRelaunch() {
+        app.tabBars.buttons["地图"].tap()
+        let search = app.textFields["map.search"]
+        search.tap()
+        search.typeText("bag")
+        tap("search.basic.bag")
+        XCTAssertEqual(app.staticTexts["word.word"].label, "bag")
+
+        app.terminate()
+        app.launch()
+        app.tabBars.buttons["地图"].tap()
+        tap("map.resume")
+        XCTAssertEqual(app.staticTexts["word.word"].label, "bag")
+    }
+
     func testSearchAndAnotherFamilyUseTheSameDetails() async throws {
         try await usePurchasedCourse()
         selectFamily("form")

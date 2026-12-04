@@ -122,10 +122,7 @@ struct DataSettingsView: View {
 
     private func deleteHistory() {
         do {
-            try context.fetch(FetchDescriptor<LearningAttemptRecord>()).forEach(context.delete)
-            try context.fetch(FetchDescriptor<ReviewCardRecord>()).forEach(context.delete)
-            try context.fetch(FetchDescriptor<CourseDayRecord>()).forEach(context.delete)
-            try context.fetch(FetchDescriptor<FamilyPracticeRecord>()).forEach(context.delete)
+            try BackupService.clearLearningRows(in: context)
             try context.save()
             BackupService.replaceFamilyCursors(with: [:], defaults: studyDefaults)
             BackupService.replacePractice(with: [:], defaults: studyDefaults)

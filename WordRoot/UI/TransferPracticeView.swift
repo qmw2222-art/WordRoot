@@ -1,5 +1,17 @@
 import SwiftUI
 
+enum PracticeAnswerMode: String {
+    case unaided, assisted
+
+    init(sawModel: Bool) {
+        self = sawModel ? .assisted : .unaided
+    }
+
+    static func first(_ existing: String?, sawModel: Bool) -> String {
+        existing ?? Self(sawModel: sawModel).rawValue
+    }
+}
+
 /// An English answer entered before a model is heard is distinct from a listening-card choice.
 struct TransferEntry: Codable {
     var sawModel = false
@@ -91,7 +103,7 @@ struct TransferPracticeView: View {
                 } else {
                     Button("我已口头回答，完成练习") {
                         update {
-                            $0.oralMode = $0.sawModel ? "assisted" : "unaided"
+                            $0.oralMode = PracticeAnswerMode.first($0.oralMode, sawModel: $0.sawModel)
                             $0.completed = true
                         }
                         dismiss()
@@ -113,7 +125,7 @@ struct TransferPracticeView: View {
             row.draft = nil
             if row.firstAnswer == nil {
                 row.firstAnswer = answer
-                row.firstMode = row.sawModel ? "assisted" : "unaided"
+                row.firstMode = PracticeAnswerMode(sawModel: row.sawModel).rawValue
             } else { row.laterAnswer = answer }
         }
         editing = false

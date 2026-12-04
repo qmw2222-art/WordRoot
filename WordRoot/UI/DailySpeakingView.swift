@@ -65,7 +65,13 @@ struct DailySpeakingView: View {
                     Text(later).accessibilityIdentifier("talk.laterReply")
                 }
                 if replies[key + ".spoken"] != nil || replies[key] == legacySpoken {
-                    Text("已记下这次口头尝试").font(.subheadline).foregroundStyle(MapStyle.secondary)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text("已记下这次口头尝试")
+                        if let mode = replies[key + ".spoken"], ["unaided", "assisted"].contains(mode) {
+                            Text(mode == "unaided" ? "第一次开口时还没看示范" : "第一次开口前已看过示范")
+                                .accessibilityIdentifier("talk.oralContext")
+                        }
+                    }.font(.subheadline).foregroundStyle(MapStyle.secondary)
                 }
                 if day.speakingRevision != nil, let earlier = replies[String(index)] {
                     DisclosureGroup("查看上版练习里记下的回答") { Text(earlier) }
@@ -113,8 +119,9 @@ struct DailySpeakingView: View {
         Group {
                 Button("记为已口头尝试") {
                     var updated = replies
-                    recordDraft(in: &updated)
-                    updated[key + ".spoken"] = "yes"
+                    if updated[key] != legacySpoken {
+                        updated[key + ".spoken"] = PracticeAnswerMode.first(updated[key + ".spoken"], sawModel: updated[key + ".modelSeen"] != nil)
+                    }
                     persist(updated)
                 }.accessibilityIdentifier("talk.spoken")
                 HStack {
@@ -137,7 +144,7 @@ struct DailySpeakingView: View {
         }
         if updated[key] == nil {
             updated[key] = text
-            updated[key + ".firstMode"] = updated[key + ".modelSeen"] == nil ? "unaided" : "assisted"
+            updated[key + ".firstMode"] = PracticeAnswerMode(sawModel: updated[key + ".modelSeen"] != nil).rawValue
         } else {
             updated[key + ".later"] = text
         }
@@ -165,7 +172,6 @@ struct DailySpeakingView: View {
     }
 
     private func setTurn(_ next: Int) {
-        storeDraft()
         stopAudio()
         index = next
         reveal = false

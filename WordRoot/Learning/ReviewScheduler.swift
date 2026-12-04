@@ -35,26 +35,6 @@ enum ReviewScheduler {
         )
     }
 
-    static func dueQueue<T>(
-        _ items: [(item: T, dueAt: Date, isWeak: Bool)],
-        now: Date = .now,
-        limit: Int
-    ) -> [T] {
-        guard limit > 0 else { return [] }
-        return items.filter { $0.dueAt <= now }.sorted {
-            if $0.isWeak != $1.isWeak { return !$0.isWeak }
-            return $0.dueAt < $1.dueAt
-        }.prefix(limit).map(\.item)
-    }
-
-    static func newItemAllowance(
-        dailyBudgetSeconds: TimeInterval,
-        estimatedDueReviewSeconds: TimeInterval,
-        desiredNewItems: Int
-    ) -> Int {
-        guard desiredNewItems > 0, dailyBudgetSeconds > estimatedDueReviewSeconds else { return 0 }
-        return desiredNewItems
-    }
 }
 
 extension ReviewScheduleState {

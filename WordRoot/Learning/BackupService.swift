@@ -124,6 +124,13 @@ enum BackupService {
         let course = (try? DailyCourse.bundled.get())?.preservingLegacyRecords(Set(courseDays.map(\.day)))
         guard Set(snapshot.reviewCards.map(\.id)).count == snapshot.reviewCards.count,
               Set(snapshot.attempts.map(\.id)).count == snapshot.attempts.count,
+              snapshot.reviewCards.allSatisfy({
+                  LearningAbility(rawValue: $0.abilityRawValue) != nil &&
+                  (try? JSONDecoder().decode(ReviewScheduleState.self, from: $0.stateData)) != nil
+              }),
+              snapshot.attempts.allSatisfy({
+                  LearningAbility(rawValue: $0.abilityRawValue) != nil && AnswerOutcome(rawValue: $0.outcomeRawValue) != nil
+              }),
               snapshot.formatVersion == 1 || snapshot.courseDays != nil,
               Set(courseDays.map(\.day)).count == courseDays.count,
               courseDays.allSatisfy({
@@ -209,29 +216,20 @@ enum BackupService {
         for (key, cursor) in cursors { defaults.set(cursor, forKey: key) }
     }
 
-    private static func replace(with snapshot: LearningSnapshot, context: ModelContext) throws {
+    static func clearLearningRows(in context: ModelContext) throws {
         try context.fetch(FetchDescriptor<LearningAttemptRecord>()).forEach(context.delete)
         try context.fetch(FetchDescriptor<ReviewCardRecord>()).forEach(context.delete)
         try context.fetch(FetchDescriptor<CourseDayRecord>()).forEach(context.delete)
-
         try context.fetch(FetchDescriptor<FamilyPracticeRecord>()).forEach(context.delete)
+    }
+
+    private static func replace(with snapshot: LearningSnapshot, context: ModelContext) throws {
+        try clearLearningRows(in: context)
         for item in snapshot.savedRounds {
             context.insert(FamilyPracticeRecord(key: item.key, payload: item.payload))
         }
         for item in snapshot.reviewCards {
-            guard let ability = LearningAbility(rawValue: item.abilityRawValue),
-                  let state = try? JSONDecoder().decode(ReviewScheduleState.self, from: item.stateData) else {
-                throw BackupError.invalidSnapshot
-            }
-            let record = try ReviewCardRecord(
-                id: item.id,
-                senseID: item.senseID,
-                ability: ability,
-                isWeakCard: item.isWeakCard,
-                state: state
-            )
-            record.updatedAt = item.updatedAt
-            context.insert(record)
+            context.insert(ReviewCardRecord(snapshot: item))
         }
         for day in snapshot.courseDays ?? [] {
             let record = CourseDayRecord(day: day.day, step: day.step, updatedAt: day.updatedAt, completedAt: day.completedAt)
@@ -239,38 +237,7 @@ enum BackupService {
             context.insert(record)
         }
         for item in snapshot.attempts {
-            guard let ability = LearningAbility(rawValue: item.abilityRawValue) else {
-                throw BackupError.invalidSnapshot
-            }
-            let record = LearningAttemptRecord(
-                reviewAttemptID: item.reviewAttemptID,
-                senseID: item.senseID,
-                ability: ability,
-                firstAnswer: item.firstAnswer,
-                evaluation: AnswerEvaluation(
-                    outcome: AnswerOutcome(rawValue: item.outcomeRawValue) ?? .needsReview,
-                    normalizedAnswer: item.normalizedAnswer,
-                    usedAssistance: item.usedAssistance,
-                    isIndependentEvidence: item.independentEvidence
-                ),
-                wasShownAnswer: item.wasShownAnswer,
-                answeredAt: item.answeredAt
-            )
-            record.id = item.id
-            record.timeZoneIdentifier = item.timeZoneIdentifier
-            record.independentEvidence = item.independentEvidence
-            context.insert(record)
-        }
-    }
-}
-
-private extension AnswerOutcome {
-    init?(rawValue: String) {
-        switch rawValue {
-        case "correct": self = .correct
-        case "incorrect": self = .incorrect
-        case "needsReview": self = .needsReview
-        default: return nil
+            context.insert(LearningAttemptRecord(snapshot: item))
         }
     }
 }

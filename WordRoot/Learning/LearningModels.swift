@@ -58,6 +58,15 @@ final class ReviewCardRecord {
         self.updatedAt = .now
     }
 
+    init(snapshot: ReviewCardSnapshot) {
+        id = snapshot.id
+        senseID = snapshot.senseID
+        abilityRawValue = snapshot.abilityRawValue
+        isWeakCard = snapshot.isWeakCard
+        stateData = snapshot.stateData
+        updatedAt = snapshot.updatedAt
+    }
+
     var state: ReviewScheduleState? {
         try? JSONDecoder().decode(ReviewScheduleState.self, from: stateData)
     }
@@ -97,11 +106,26 @@ final class LearningAttemptRecord {
         self.abilityRawValue = ability.rawValue
         self.firstAnswer = firstAnswer
         self.normalizedAnswer = evaluation.normalizedAnswer
-        self.outcomeRawValue = String(describing: evaluation.outcome)
+        self.outcomeRawValue = evaluation.outcome.rawValue
         self.usedAssistance = evaluation.usedAssistance
         self.independentEvidence = evaluation.isIndependentEvidence && !wasShownAnswer
         self.wasShownAnswer = wasShownAnswer
         self.answeredAt = answeredAt
         self.timeZoneIdentifier = TimeZone.current.identifier
+    }
+
+    init(snapshot: AttemptSnapshot) {
+        id = snapshot.id
+        reviewAttemptID = snapshot.reviewAttemptID
+        senseID = snapshot.senseID
+        abilityRawValue = snapshot.abilityRawValue
+        firstAnswer = snapshot.firstAnswer
+        normalizedAnswer = snapshot.normalizedAnswer
+        outcomeRawValue = snapshot.outcomeRawValue
+        usedAssistance = snapshot.usedAssistance
+        independentEvidence = snapshot.independentEvidence
+        wasShownAnswer = snapshot.wasShownAnswer
+        answeredAt = snapshot.answeredAt
+        timeZoneIdentifier = snapshot.timeZoneIdentifier
     }
 }

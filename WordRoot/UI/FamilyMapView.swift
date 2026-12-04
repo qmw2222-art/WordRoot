@@ -60,28 +60,8 @@ struct FamilyMapView: View {
                 switch route {
                 case .word(let id):
                     MembershipGate(free: course?.isFree(wordID: id) == true, context: "学习这个词和它的用法") {
-                        if let entry = lexicon.entry(id: id) {
-                            WordDetailView(
-                                word: entry.word,
-                                family: entry.family,
-                                openWord: { openWord($0) },
-                                returnToFamily: { selectFamily(entry.family) },
-                                practice: { path.append(.practice(id)) }
-                            )
-                            .task {
-                                lastReadWord = id
-                                familyID = entry.family.id
-                            }
-                        }
-                        else if let basic = lexicon.basicWords[id] {
-                            ScrollView {
-                                VStack(alignment: .leading, spacing: 14) {
-                                    StudyCard(word: basic, prefix: "word", soundID: "map.word." + id)
-                                    Button("用记忆卡练这个词") { path.append(.practice(id)) }
-                                        .buttonStyle(.bordered).accessibilityIdentifier("word.practice")
-                                }.frame(maxWidth: .infinity, alignment: .leading).padding(20)
-                            }.navigationTitle(basic.word).navigationBarTitleDisplayMode(.inline)
-                                .toolbar(.visible, for: .navigationBar).background(MapStyle.page.ignoresSafeArea())
+                        if let word = lexicon.word(id: id) {
+                            wordDetail(word).onAppear { lastReadWord = word.id }
                         }
                     }
                 case .practice(let id):
@@ -116,6 +96,28 @@ struct FamilyMapView: View {
                     }
                 }
             }
+        }
+    }
+
+    @ViewBuilder private func wordDetail(_ word: Word) -> some View {
+        if let entry = lexicon.entry(id: word.id) {
+            WordDetailView(
+                word: entry.word,
+                family: entry.family,
+                openWord: openWord,
+                returnToFamily: { selectFamily(entry.family) },
+                practice: { path.append(.practice(word.id)) }
+            )
+            .onAppear { familyID = entry.family.id }
+        } else {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    StudyCard(word: word, prefix: "word", soundID: "map.word." + word.id)
+                    Button("用记忆卡练这个词") { path.append(.practice(word.id)) }
+                        .buttonStyle(.bordered).accessibilityIdentifier("word.practice")
+                }.frame(maxWidth: .infinity, alignment: .leading).padding(20)
+            }.navigationTitle(word.word).navigationBarTitleDisplayMode(.inline)
+                .toolbar(.visible, for: .navigationBar).background(MapStyle.page.ignoresSafeArea())
         }
     }
 
@@ -215,11 +217,11 @@ struct FamilyMapView: View {
                         .fixedSize(horizontal: false, vertical: true)
                 }
             }
-            if let entry = lexicon.entry(id: lastReadWord), canOpen(entry.family) {
+            if let word = lexicon.word(id: lastReadWord), canOpen(word) {
                 Button {
-                    openWord(entry.word)
+                    openWord(word)
                 } label: {
-                    MapListRow(title: "继续学 \(entry.word.word)", subtitle: entry.family.root, symbol: "bookmark")
+                    MapListRow(title: "继续学 \(word.word)", subtitle: lexicon.entry(id: word.id)?.family.root ?? word.meaning, symbol: "bookmark")
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("map.resume")
@@ -275,7 +277,7 @@ struct FamilyMapView: View {
                     .accessibilityIdentifier("search.empty")
             }
             if let first = basic.first, first.word.localizedStandardCompare(searchTerm) == .orderedSame {
-                basicSearchRow(first)
+                searchRow(first, subtitle: first.meaning)
             }
             if !families.isEmpty {
                 Text("词族").font(.headline).foregroundStyle(MapStyle.pine).accessibilityAddTraits(.isHeader)
@@ -293,31 +295,23 @@ struct FamilyMapView: View {
             if !entries.isEmpty {
                 Text("单词").font(.headline).foregroundStyle(MapStyle.pine).accessibilityAddTraits(.isHeader)
                 ForEach(entries) { entry in
-                    wordRow(entry.word, in: entry.family, identifierPrefix: "search.")
+                    searchRow(entry.word, subtitle: entry.word.formation)
                 }
             }
-            ForEach(basic.filter { $0.word.localizedStandardCompare(searchTerm) != .orderedSame }) { basicSearchRow($0) }
+            ForEach(basic.filter { $0.word.localizedStandardCompare(searchTerm) != .orderedSame }) { searchRow($0, subtitle: $0.meaning) }
         }
     }
 
-    private func basicSearchRow(_ word: Word) -> some View {
-        Button {
-            searchFocused = false
-            path.append(.word(word.id))
-        } label: {
-            MapListRow(title: word.word, subtitle: word.meaning, symbol: subscription.hasAccess || course?.isFree(wordID: word.id) == true ? nil : "lock")
-        }.buttonStyle(.plain).accessibilityIdentifier("search." + word.id)
-    }
-
-    private func wordRow(_ word: Word, in family: WordFamily, identifierPrefix: String) -> some View {
-        Button {
-            openWord(word)
-        } label: {
-            MapListRow(title: word.word, subtitle: word.formation,
-                       symbol: canOpen(family) ? nil : "lock")
+    private func searchRow(_ word: Word, subtitle: String) -> some View {
+        Button { openWord(word) } label: {
+            MapListRow(title: word.word, subtitle: subtitle, symbol: canOpen(word) ? nil : "lock")
         }
         .buttonStyle(.plain)
-        .accessibilityIdentifier(identifierPrefix + word.id)
+        .accessibilityIdentifier("search." + word.id)
+    }
+
+    private func canOpen(_ word: Word) -> Bool {
+        subscription.hasAccess || course?.isFree(wordID: word.id) == true
     }
 
     private func canOpen(_ family: WordFamily) -> Bool {
