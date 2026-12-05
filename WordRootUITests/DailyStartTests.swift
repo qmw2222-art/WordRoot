@@ -87,10 +87,46 @@ final class DailyStartTests: XCTestCase {
         XCTAssertTrue(app.buttons["course.start"].label.contains("drinkable"))
         tap("course.start")
         XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
+        // Restored progress has already seen this word, so review is direct.
+        XCTAssertTrue(app.staticTexts["course.meaning"].exists)
+        XCTAssertFalse(app.buttons["course.revealMeaning"].exists)
         tap("course.next")
         app.terminate()
         app.launch()
         XCTAssertTrue(app.buttons["course.start"].label.contains("drinking water"))
+    }
+
+    func testUnseenDrinkableMeaningIsHiddenUntilExplicitReveal() {
+        app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "drink-backup-v25"
+        app.launch()
+        XCTAssertTrue(app.buttons["course.start"].waitForExistence(timeout: 6))
+        tap("course.start")
+        XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
+        XCTAssertEqual(app.staticTexts["course.context.line"].label, "Is this water drinkable?")
+        XCTAssertFalse(app.staticTexts["course.meaning"].exists)
+        XCTAssertFalse(app.staticTexts["这水能喝吗？"].exists)
+        XCTAssertFalse(app.staticTexts["可饮用的"].exists)
+        XCTAssertTrue(app.buttons["course.revealMeaning"].exists)
+        tap("course.revealMeaning")
+        XCTAssertTrue(app.staticTexts["course.meaning"].waitForExistence(timeout: 3))
+        XCTAssertEqual(app.staticTexts["course.meaning"].label, "可饮用的")
+        XCTAssertTrue(app.staticTexts["course.context.line"].exists)
+        XCTAssertTrue(app.staticTexts["这水能喝吗？"].exists)
+        XCTAssertFalse(app.buttons["course.revealMeaning"].exists)
+    }
+
+    func testQuietUnseenDrinkableCanBeRevealedWithoutRecordingAnswer() {
+        app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "drink-backup-v25"
+        app.launch()
+        tap("course.start")
+        XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
+        XCTAssertFalse(app.staticTexts["course.meaning"].exists)
+        XCTAssertTrue(app.buttons["course.revealMeaning"].exists)
+        tap("course.revealMeaning")
+        XCTAssertEqual(app.staticTexts["course.meaning"].label, "可饮用的")
+        // Looking at the meaning must not consume the lesson or create an answer.
+        XCTAssertTrue(app.buttons["course.next"].exists)
+        XCTAssertFalse(app.staticTexts.matching(NSPredicate(format: "label CONTAINS '答对' OR label CONTAINS '首答'")).firstMatch.exists)
     }
 
     func testPointReadAndListenToBothWordsFromPort() {
