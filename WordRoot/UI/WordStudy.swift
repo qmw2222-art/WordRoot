@@ -43,12 +43,13 @@ struct StudyCard<Usage: View>: View {
     let prefix: String
     let soundID: String
     let showsExample: Bool
+    let inferenceRevealed: Bool?
     let usage: Usage
 
     init(word: Word, prefix: String, soundID: String, showsExample: Bool = true,
-         @ViewBuilder usage: () -> Usage = { EmptyView() }) {
+         inferenceRevealed: Bool? = nil, @ViewBuilder usage: () -> Usage = { EmptyView() }) {
         self.word = word; self.prefix = prefix; self.soundID = soundID
-        self.showsExample = showsExample; self.usage = usage()
+        self.showsExample = showsExample; self.usage = usage(); self.inferenceRevealed = inferenceRevealed
     }
 
     private var firstListen: Bool {
@@ -63,7 +64,8 @@ struct StudyCard<Usage: View>: View {
                     Button("看拼写和音标") { firstWord.show() }
                         .frame(minHeight: 44).accessibilityIdentifier(prefix + ".showSpelling")
                 }
-            } else { teaching }
+            } else if let inferenceRevealed { discovery(revealed: inferenceRevealed) }
+            else { teaching }
         }
         .onChange(of: firstListen, initial: true) { _, waiting in
             LessonPlaybackTrace.note("card \(soundID) \(word.id) " + (waiting ? "listening" : "visible"))
@@ -76,8 +78,45 @@ struct StudyCard<Usage: View>: View {
         }
         .task(id: soundID) {
             guard prefix == "course" || prefix == "family", autoGuide else { firstWord.show(); return }
-            if speaker.activeID != soundID { failed = !speaker.toggleGuide(id: soundID, lines: word.studyNarration) }
+            if speaker.activeID != soundID { failed = !speaker.toggleGuide(id: soundID, lines: inferenceRevealed == false ? word.clueNarration : word.studyNarration) }
             if failed { firstWord.show() }
+        }
+    }
+
+    private func discovery(revealed: Bool) -> some View {
+        let parts = word.parts ?? []
+        var spelling = AttributedString(word.word)
+        if let stem = parts.first, let range = spelling.range(of: stem.text) {
+            spelling.foregroundColor = MapStyle.pine
+            spelling[range.upperBound...].foregroundColor = Color(UIColor { traits in traits.userInterfaceStyle == .dark ? .systemYellow : UIColor(red: 0.52, green: 0.30, blue: 0.08, alpha: 1) })
+        }
+        return VStack(alignment: .leading, spacing: 16) {
+            Text(spelling).font(.system(.largeTitle, design: .serif, weight: .bold))
+                .accessibilityIdentifier(prefix + ".word")
+            WordPronunciationRow(word: word, prefix: prefix, audioID: soundID + ".word")
+            ForEach(parts.indices, id: \.self) { index in
+                let part = parts[index]
+                HStack {
+                    Text(part.text).font(.system(.title3, design: .serif, weight: .semibold))
+                    Text(part.meaning).font(.body)
+                    Spacer(minLength: 0)
+                    SpeechButton(id: soundID + ".part.\(index)", wordPart: (word.id, index),
+                                 label: "听 \(part.text) 的读音", identifier: prefix + ".partAudio.\(index)")
+                        .labelStyle(.iconOnly)
+                }
+                Divider().accessibilityHidden(true)
+            }
+            if revealed {
+                Text(word.meaning).font(.title2.bold()).accessibilityIdentifier(prefix + ".meaning")
+                if word.id == "drink.drinkable" {
+                    Image("DrinkableWater").resizable().scaledToFill()
+                        .frame(maxWidth: .infinity).frame(height: 125).clipped()
+                        .clipShape(RoundedRectangle(cornerRadius: 10)).accessibilityHidden(true)
+                }
+                usage
+            } else {
+                Text("合起来是什么意思？").font(.title3.weight(.medium))
+            }
         }
     }
 
@@ -147,6 +186,7 @@ struct WordOverviewGrid: View {
     let words: [Word]
     let prefix: String
     var learned: Set<String> = []
+    var concealNewDerivatives = false
     let select: (Word) -> Void
 
     private var columnCount: Int {
@@ -169,7 +209,8 @@ struct WordOverviewGrid: View {
                                 Image(systemName: "checkmark").font(.caption2).foregroundStyle(MapStyle.pine)
                             }
                         }
-                        let gloss = word.primaryMeaning
+                        let concealed = concealNewDerivatives && word.inferenceStemID != nil && !learned.contains(word.id)
+                        let gloss = concealed ? "拆词学" : word.primaryMeaning
                         Text(repeated.contains(word.word) ? "\(word.partOfSpeech) · \(gloss)" : gloss)
                             .font(.footnote).foregroundStyle(MapStyle.ink)
                     }
@@ -180,7 +221,7 @@ struct WordOverviewGrid: View {
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("\(word.word)，\(word.partOfSpeech)，\(word.meaning)")
+                .accessibilityLabel(concealNewDerivatives ? word.lessonLabel(credited: learned) : "\(word.word)，\(word.partOfSpeech)，\(word.meaning)")
                 .accessibilityValue(learned.contains(word.id) ? "已学" : "")
                 .accessibilityIdentifier(prefix + word.id)
             }

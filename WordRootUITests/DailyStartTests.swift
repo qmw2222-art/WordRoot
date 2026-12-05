@@ -46,6 +46,7 @@ final class DailyStartTests: XCTestCase {
         XCTAssertEqual(app.staticTexts["course.word"].label, "drink")
         XCTAssertEqual(app.staticTexts["course.context.line"].label, "I drink water.")
         for _ in ids {
+            if app.buttons["course.revealMeaning"].exists { tap("course.revealMeaning") }
             tap("course.next")
             if app.buttons["course.familyRecap.close"].exists { tap("course.familyRecap.close") }
         }
@@ -87,9 +88,8 @@ final class DailyStartTests: XCTestCase {
         XCTAssertTrue(app.buttons["course.start"].label.contains("drinkable"))
         tap("course.start")
         XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
-        // Restored progress has already seen this word, so review is direct.
-        XCTAssertTrue(app.staticTexts["course.meaning"].exists)
-        XCTAssertFalse(app.buttons["course.revealMeaning"].exists)
+        XCTAssertTrue(app.buttons["course.revealMeaning"].exists)
+        tap("course.revealMeaning")
         tap("course.next")
         app.terminate()
         app.launch()
@@ -102,17 +102,38 @@ final class DailyStartTests: XCTestCase {
         XCTAssertTrue(app.buttons["course.start"].waitForExistence(timeout: 6))
         tap("course.start")
         XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
-        XCTAssertEqual(app.staticTexts["course.context.line"].label, "Is this water drinkable?")
+        XCTAssertFalse(app.staticTexts["course.context.line"].exists)
         XCTAssertFalse(app.staticTexts["course.meaning"].exists)
         XCTAssertFalse(app.staticTexts["这水能喝吗？"].exists)
         XCTAssertFalse(app.staticTexts["可饮用的"].exists)
         XCTAssertTrue(app.buttons["course.revealMeaning"].exists)
+        let before = XCTAttachment(screenshot: app.screenshot())
+        before.name = "构词线索"; before.lifetime = .keepAlways; add(before)
         tap("course.revealMeaning")
         XCTAssertTrue(app.staticTexts["course.meaning"].waitForExistence(timeout: 3))
         XCTAssertEqual(app.staticTexts["course.meaning"].label, "可饮用的")
         XCTAssertTrue(app.staticTexts["course.context.line"].exists)
+        XCTAssertEqual(app.staticTexts["course.context.line"].label, "Is this water drinkable?")
         XCTAssertTrue(app.staticTexts["这水能喝吗？"].exists)
         XCTAssertFalse(app.buttons["course.revealMeaning"].exists)
+        let after = XCTAttachment(screenshot: app.screenshot())
+        after.name = "揭晓词义"; after.lifetime = .keepAlways; add(after)
+    }
+
+    func testDrinkableRemainsUnseenAfterRevealAndRelaunch() {
+        app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "drink-backup-v25"
+        app.launch()
+        tap("course.start")
+        XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
+        tap("course.revealMeaning")
+        XCTAssertEqual(app.staticTexts["course.meaning"].label, "可饮用的")
+        app.terminate()
+        app.launch()
+        XCTAssertTrue(app.buttons["course.start"].waitForExistence(timeout: 6))
+        tap("course.start")
+        XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
+        XCTAssertFalse(app.staticTexts["course.meaning"].exists)
+        XCTAssertTrue(app.buttons["course.revealMeaning"].exists)
     }
 
     func testQuietUnseenDrinkableCanBeRevealedWithoutRecordingAnswer() {

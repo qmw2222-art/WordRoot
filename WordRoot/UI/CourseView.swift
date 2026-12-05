@@ -130,7 +130,7 @@ struct CourseView: View {
                 if let group = day.studyGroup(at: max(1, teachingStep)) {
                     let covered = records.first { $0.day == day.recordID }?.credited(in: day) ?? []
                     let labels = group.filter { $0 >= teachingStep && ($0 == teachingStep || !covered.contains(day.teachingOrder[$0 - 1])) }
-                        .compactMap { lexicon.word(id: day.teachingOrder[$0 - 1])?.studyLabel }
+                        .compactMap { lexicon.word(id: day.teachingOrder[$0 - 1])?.lessonLabel(credited: covered) }
                     if !labels.isEmpty {
                         Text((step == 0 ? "先学 " : "这组接着学 ") + labels.joined(separator: "、") + "。")
                             .font(.subheadline).accessibilityIdentifier("course.focus")
@@ -221,7 +221,7 @@ struct CourseView: View {
     private func startTitle(day: CourseDay, words: [Word], step: Int) -> String {
         if !DailyCourse.freeDays.contains(day.id) && !subscription.hasAccess { return "开通后学第 \(day.id) 天" }
         if step == 0 { return day.id == 1 ? "跟我学第一课" : "跟我学第 \(day.id) 天" }
-        if step <= words.count { return "继续学 \(words[step - 1].studyLabel)" }
+        if step <= words.count { return "继续学 \(words[step - 1].lessonLabel(credited: records.first { $0.day == day.recordID }?.credited(in: day) ?? []))" }
         return "继续第 \(day.id) 天的小结"
     }
 

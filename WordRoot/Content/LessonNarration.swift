@@ -30,6 +30,27 @@ extension Word {
 
     var studyLabel: String { "\(word)（\(primaryMeaning)）" }
 
+    // These two literal, authored formations use a stem taught in the same lesson.
+    var inferenceStemID: String? {
+        switch id {
+        case "drink.drinkable": return "drink.drink"
+        case "help.helpful": return "help.help"
+        default: return nil
+        }
+    }
+
+    func lessonLabel(credited: Set<String>) -> String {
+        inferenceStemID != nil && !credited.contains(id) ? word : studyLabel
+    }
+
+    var clueNarration: [GuideSpeech] {
+        var lines: [GuideSpeech] = [.english(word, pronunciation: pronunciation)]
+        for (index, part) in (parts ?? []).enumerated() {
+            lines += [.wordPart(wordID: id, index: index), .mandarin(part.meaning + "。")]
+        }
+        return lines
+    }
+
     var studyNarration: [GuideSpeech] {
         var lines: [GuideSpeech] = [.english(word, pronunciation: pronunciation)]
         let cue = plainCue ?? memoryCue

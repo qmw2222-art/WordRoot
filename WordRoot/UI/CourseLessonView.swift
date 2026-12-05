@@ -7,6 +7,7 @@ struct CourseLessonView: View {
     @Query private var records: [CourseDayRecord]
     @AppStorage("wordroot.course.autoGuide") private var autoGuide = true
     @State private var step: Int?
+    @State private var revealedWordID: String?
     @State private var entered = false
     @State private var showingCards = false
     @State private var showingFamilyRecap = false
@@ -57,11 +58,16 @@ struct CourseLessonView: View {
     private var returnFromPracticeTitle: String {
         word.map { "继续学 \($0.studyLabel)" } ?? "回到本课小结"
     }
+    private var usesInference: Bool {
+        guard let word, let stem = word.inferenceStemID, word.parts?.count == 2 else { return false }
+        return learned.contains(stem) && !learned.contains(word.id)
+    }
+    private var awaitingMeaning: Bool { usesInference && revealedWordID != word?.id }
     private var sound: String { "course.\(day.id).\(position)" }
 
     var body: some View {
         VStack(spacing: 0) {
-            if word != nil { LessonRootReminder(family: family, prefix: "course", soundID: sound + ".reminder") }
+            if word != nil && !usesInference { LessonRootReminder(family: family, prefix: "course", soundID: sound + ".reminder") }
             ScrollView {
                 VStack(alignment: .leading, spacing: 15) {
                     if position == 0 { opening }
@@ -78,7 +84,8 @@ struct CourseLessonView: View {
                                 .font(.subheadline).foregroundStyle(MapStyle.secondary)
                                 .accessibilityIdentifier("course.group")
                         }
-                        if !showingFamilyRecap { StudyCard(word: word, prefix: "course", soundID: sound, showsExample: false) {
+                        if !showingFamilyRecap { StudyCard(word: word, prefix: "course", soundID: sound, showsExample: false,
+                                                         inferenceRevealed: usesInference ? !awaitingMeaning : nil) {
                             sentence(for: word)
                         }.id(word.id) }
                         if day.dailyStart == true, day.id > DailyCourse.freeDays.upperBound,
@@ -86,7 +93,7 @@ struct CourseLessonView: View {
                            focus.ids.first(where: { day.studyBasicIDs.contains($0) }) == word.id {
                             talkLink
                         }
-                        if lexicon.entry(id: word.id) != nil {
+                        if !awaitingMeaning, lexicon.entry(id: word.id) != nil {
                             Button { openWord(word.id) } label: {
                                 Label("沿 \(word.word) 看关联词", systemImage: "point.3.connected.trianglepath.dotted")
                                     .frame(minHeight: 44)
@@ -120,7 +127,7 @@ struct CourseLessonView: View {
             if records.isEmpty || fromBeginning { save(PendingSave(target: 0, add: nil, complete: false)) }
             if autoGuide && position == 0 { playGuide() }
         }
-        .onChange(of: position) { _, next in if entered && autoGuide && next == 0 { playGuide() } }
+        .onChange(of: position) { _, next in revealedWordID = nil; if entered && autoGuide && next == 0 { playGuide() } }
         .onDisappear { stopAudio() }
         .sheet(isPresented: $showingCards) { MemoryCardsSheet(words: studiedFamilyWords, lexicon: lexicon, family: family) }
         .sheet(isPresented: $showingFamilyRecap) {
@@ -178,7 +185,7 @@ struct CourseLessonView: View {
             .foregroundStyle(MapStyle.onAccent).padding(.horizontal, 12)
             .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 13))
             Text(day.firstBoundRoot ? WordFamily.firstIntroduction : family.rootIntro).font(.subheadline)
-            WordOverviewGrid(words: words, prefix: "course.branch.", learned: learned) { word in
+            WordOverviewGrid(words: words, prefix: "course.branch.", learned: learned, concealNewDerivatives: true) { word in
                 if let index = day.lessonIDs.firstIndex(of: word.id) { go(index + 1) }
             }
             VStack(alignment: .leading, spacing: 6) {
@@ -266,7 +273,7 @@ struct CourseLessonView: View {
                 Button { go(day.previousPosition(from: position)) } label: { Image(systemName: "chevron.left").frame(width: 44, height: 46) }
                     .accessibilityLabel("上一步").accessibilityIdentifier("course.previous")
             }
-            if canPauseAfterWord, let word {
+            if !awaitingMeaning, canPauseAfterWord, let word {
                 Button("先学到这里") {
                     stopAudio()
                     save(PendingSave(target: nextPosition, add: word.id, complete: false, returnHome: true))
@@ -276,13 +283,19 @@ struct CourseLessonView: View {
                 .accessibilityHint("保存进度，回到首页")
             }
             Button {
-                if position == day.lastStep && !missingFamilyIDs.isEmpty {
+                if awaitingMeaning, let word {
+                    stopAudio()
+                    revealedWordID = word.id
+                    if autoGuide {
+                        audioFailed = !speaker.toggleGuide(id: sound + ".meaning", lines: [.mandarin("意思是" + word.primaryMeaning + "。"), .english(word.example)])
+                    }
+                } else if position == day.lastStep && !missingFamilyIDs.isEmpty {
                     openRemainingFamily()
                 } else { advance() }
             } label: {
-                Text(controlsTitle).font(.headline).frame(maxWidth: .infinity, minHeight: 47)
+                Text(awaitingMeaning ? "看词义" : (usesInference ? "继续学习" : controlsTitle)).font(.headline).frame(maxWidth: .infinity, minHeight: 47)
                     .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 13)).foregroundStyle(MapStyle.onAccent)
-            }.accessibilityIdentifier(controlsID)
+            }.accessibilityIdentifier(awaitingMeaning ? "course.revealMeaning" : controlsID)
         }.buttonStyle(.plain).foregroundStyle(MapStyle.pine).padding(.horizontal, 20).padding(.vertical, 8).background(MapStyle.page)
     }
 
@@ -348,7 +361,7 @@ struct CourseLessonView: View {
         if next == day.lastStep { return "学完第 \(day.id) 天" }
         let upcoming = words[next - 1]
         let action = learned.contains(upcoming.id) ? "重温" : "学"
-        return "\(action) \(upcoming.studyLabel)"
+        return "\(action) \(upcoming.lessonLabel(credited: learned))"
     }
 
     private func advance() {
@@ -361,7 +374,7 @@ struct CourseLessonView: View {
     private func playGuide() {
         let lines: [GuideSpeech]
         if position == 0 { lines = family.openingSpeech(firstDay: day.firstBoundRoot, mnemonic: day.guide) }
-        else if let word { lines = word.studyNarration }
+        else if let word { lines = awaitingMeaning ? word.clueNarration : word.studyNarration }
         else { return }
         if speaker.activeID != sound { audioFailed = !speaker.toggleGuide(id: sound, lines: lines) }
     }
