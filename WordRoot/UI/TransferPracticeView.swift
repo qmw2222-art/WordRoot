@@ -26,6 +26,7 @@ struct TransferEntry: Codable {
 enum TransferJournal {
     static let storageKey = "wordroot.transfer.v1"
     static func key(_ unit: Int, later: Bool) -> String { "\(unit).\(later ? "later" : "lesson")" }
+    static func meaningKey(_ unit: Int) -> String { "\(unit).drinkable-meaning" }
     static func decode(_ data: Data) -> [String: TransferEntry] {
         (try? JSONDecoder().decode([String: TransferEntry].self, from: data)) ?? [:]
     }
@@ -34,6 +35,7 @@ enum TransferJournal {
 struct TransferPracticeView: View {
     let day: CourseDay
     let later: Bool
+    var drinkableMeaningCheck = false
     @Environment(SpeechPlayer.self) private var speaker
     @Environment(\.dismiss) private var dismiss
     @AppStorage(TransferJournal.storageKey) private var saved = Data()
@@ -46,20 +48,29 @@ struct TransferPracticeView: View {
     }
     @State private var reveal = false
     @FocusState private var editing: Bool
-    private var prompt: TransferPrompt { later ? day.nextTransfer : day.transfer }
-    private var key: String { TransferJournal.key(day.unitID, later: later) }
+    private var prompt: TransferPrompt {
+        if drinkableMeaningCheck {
+            return TransferPrompt(prompt: "The tap water here is drinkable.", answer: "这里的自来水可以喝。",
+                                  translation: "drinkable 在这句话里是「可以饮用的」。")
+        }
+        return later ? day.nextTransfer : day.transfer
+    }
+    private var key: String { drinkableMeaningCheck ? TransferJournal.meaningKey(day.unitID) : TransferJournal.key(day.unitID, later: later) }
     private var entry: TransferEntry { TransferJournal.decode(saved)[key] ?? TransferEntry() }
     private var sound: String { "transfer." + key }
-    private var typedEnglish: Bool { draft.unicodeScalars.contains { (65...90).contains($0.value) || (97...122).contains($0.value) } }
+    private var canSaveAnswer: Bool {
+        if drinkableMeaningCheck { return draft.rangeOfCharacter(from: .letters) != nil }
+        return draft.unicodeScalars.contains { (65...90).contains($0.value) || (97...122).contains($0.value) }
+    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 15) {
                 Text(prompt.prompt).font(.title2.bold()).foregroundStyle(MapStyle.pine)
                     .accessibilityIdentifier("transfer.prompt")
-                Text("先用英语想一句。可以直接说，也可以把自己的说法记下来。").foregroundStyle(MapStyle.secondary)
+                Text(drinkableMeaningCheck ? "这里的 drinkable 是什么意思？用自己的话解释一下。" : "先用英语想一句。可以直接说，也可以把自己的说法记下来。").foregroundStyle(MapStyle.secondary)
                 if let first = entry.firstAnswer {
-                    Text(entry.firstMode == "unaided" ? "你先想到的说法" : "听过示范后写下的说法").font(.headline)
+                    Text(entry.firstMode == "unaided" ? "你先想到的说法" : (drinkableMeaningCheck ? "看过示范后写下的解释" : "听过示范后写下的说法")).font(.headline)
                     Text(first).accessibilityIdentifier("transfer.saved")
                 }
                 if let after = entry.laterAnswer {
@@ -67,15 +78,15 @@ struct TransferPracticeView: View {
                     Text(after)
                 }
                 if let oralMode = entry.oralMode {
-                    Text(oralMode == "assisted" ? "已记下这次听过示范后的口头尝试" : "已记下这次独立的口头尝试")
+                    Text(oralMode == "assisted" ? (drinkableMeaningCheck ? "已记下看过示范后的口头尝试" : "已记下这次听过示范后的口头尝试") : "已记下这次独立的口头尝试")
                         .font(.subheadline).foregroundStyle(MapStyle.secondary)
                 }
-                TextField("写下自己的英语（可跳过）", text: editingDraft)
+                TextField(drinkableMeaningCheck ? "写下你理解的意思" : "写下自己的英语（可跳过）", text: editingDraft)
                     .textFieldStyle(.roundedBorder).focused($editing)
                     .textInputAutocapitalization(.sentences).submitLabel(.done)
                     .onSubmit(saveAnswer).accessibilityIdentifier("transfer.draft")
                 if !draft.isEmpty {
-                    Button("保存这句英语", action: saveAnswer).disabled(!typedEnglish)
+                    Button(drinkableMeaningCheck ? "保存我的解释" : "保存这句英语", action: saveAnswer).disabled(!canSaveAnswer)
                         .accessibilityIdentifier("transfer.save")
                 }
                 Button {
@@ -83,20 +94,20 @@ struct TransferPracticeView: View {
                     reveal.toggle()
                     if reveal {
                         // Preserve what the learner wrote before showing or playing the model.
-                        if typedEnglish { saveAnswer() }
+                        if canSaveAnswer { saveAnswer() }
                         update { $0.sawModel = true }
-                        _ = speaker.toggle(id: sound, text: prompt.answer)
+                        if !drinkableMeaningCheck { _ = speaker.toggle(id: sound, text: prompt.answer) }
                     } else { speaker.stop(id: sound) }
                 } label: {
-                    Label(reveal ? "收起示范" : "听一种说法", systemImage: "speaker.wave.2").frame(minHeight: 44)
+                    Label(reveal ? "收起示范" : (drinkableMeaningCheck ? "看看一种解释" : "听一种说法"), systemImage: drinkableMeaningCheck ? "text.bubble" : "speaker.wave.2").frame(minHeight: 44)
                 }.accessibilityIdentifier("transfer.reveal")
                 if reveal {
                     Text(prompt.answer).font(.system(.title3, design: .serif)).accessibilityIdentifier("transfer.model")
                     Text(prompt.translation).foregroundStyle(MapStyle.secondary)
                 }
-                if typedEnglish || entry.firstAnswer != nil {
+                if canSaveAnswer || entry.firstAnswer != nil {
                     Button("完成这次练习") {
-                        if typedEnglish { saveAnswer() }
+                        if canSaveAnswer { saveAnswer() }
                         update { $0.completed = true }
                         dismiss()
                     }.buttonStyle(.borderedProminent).accessibilityIdentifier("transfer.done")
@@ -113,13 +124,13 @@ struct TransferPracticeView: View {
                     .frame(minHeight: 44).accessibilityIdentifier("transfer.later")
             }.frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity).padding(20)
         }
-        .background(MapStyle.page.ignoresSafeArea()).navigationTitle(later ? "隔天换个条件" : "换个条件试一句")
+        .background(MapStyle.page.ignoresSafeArea()).navigationTitle(drinkableMeaningCheck ? "换一句试试" : (later ? "隔天换个条件" : "换个条件试一句"))
         .navigationBarTitleDisplayMode(.inline).toolbar(.visible, for: .navigationBar)
         .onDisappear { speaker.stop(id: sound) }
     }
 
     private func saveAnswer() {
-        guard typedEnglish else { return }
+        guard canSaveAnswer else { return }
         let answer = draft.trimmingCharacters(in: .whitespacesAndNewlines)
         update { row in
             row.draft = nil

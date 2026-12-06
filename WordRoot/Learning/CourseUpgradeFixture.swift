@@ -43,9 +43,9 @@ enum CourseUpgradeFixture {
             return
         }
 
-        if name == "talk-backup" {
+        if name == "talk-backup" || name == "meaning-backup" {
             guard let day = course[1] else { throw BackupError.invalidSnapshot }
-            let key = "wordroot.talk.\(day.unitID)"
+            let key = name == "meaning-backup" ? TransferJournal.storageKey : "wordroot.talk.\(day.unitID)"
             guard let before = defaults.data(forKey: key) else { throw BackupError.invalidSnapshot }
             let backup = try BackupService.export(from: context, defaults: defaults)
             defaults.removeObject(forKey: key)

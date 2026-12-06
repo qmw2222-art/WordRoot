@@ -136,6 +136,62 @@ final class DailyStartTests: XCTestCase {
         XCTAssertTrue(app.buttons["course.revealMeaning"].exists)
     }
 
+    func testClosedInferenceCardAcceptsIndependentMeaningAndKeepsFirstAnswer() {
+        app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "drink-backup-v25"
+        app.launch()
+        tap("course.start")
+        tap("course.revealMeaning")
+        tap("course.tryNewSentence")
+        XCTAssertEqual(app.staticTexts["transfer.prompt"].label, "The tap water here is drinkable.")
+        XCTAssertFalse(app.staticTexts["course.meaning"].exists)
+        XCTAssertFalse(app.staticTexts["transfer.model"].exists)
+        let draft = app.textFields["transfer.draft"]
+        draft.tap()
+        draft.typeText("safe to drink\n")
+        XCTAssertEqual(app.staticTexts["transfer.saved"].label, "safe to drink")
+        tap("transfer.reveal")
+        XCTAssertTrue(app.staticTexts["transfer.model"].exists)
+        XCTAssertTrue(app.staticTexts["你先想到的说法"].exists)
+        tap("transfer.done")
+        XCTAssertTrue(app.buttons["course.next"].waitForExistence(timeout: 5))
+        let practiceAgain = app.buttons["course.tryNewSentence"].firstMatch
+        XCTAssertTrue(practiceAgain.waitForExistence(timeout: 5))
+        let ready = NSPredicate(format: "hittable == true")
+        let reentered = XCTNSPredicateExpectation(predicate: ready, object: practiceAgain)
+        if XCTWaiter.wait(for: [reentered], timeout: 5) != .completed {
+            let screenshot = XCTAttachment(screenshot: app.screenshot())
+            screenshot.name = "Course after closing new sentence"
+            screenshot.lifetime = .keepAlways
+            add(screenshot)
+            XCTFail(app.debugDescription)
+            return
+        }
+        practiceAgain.tap()
+        XCTAssertEqual(app.staticTexts["transfer.saved"].label, "safe to drink")
+        app.terminate()
+        app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "meaning-backup"
+        app.launch()
+        tap("course.start")
+        tap("course.revealMeaning")
+        tap("course.tryNewSentence")
+        XCTAssertEqual(app.staticTexts["transfer.saved"].label, "safe to drink")
+        XCTAssertTrue(app.staticTexts["你先想到的说法"].exists)
+    }
+
+    func testSeeingModelMarksOnlyTheNewSentenceAnswerAsAssisted() {
+        app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "drink-backup-v25"
+        app.launch()
+        tap("course.start")
+        tap("course.revealMeaning")
+        tap("course.tryNewSentence")
+        tap("transfer.reveal")
+        app.textFields["transfer.draft"].tap()
+        app.textFields["transfer.draft"].typeText("safe to drink\n")
+        XCTAssertTrue(app.staticTexts["看过示范后写下的解释"].waitForExistence(timeout: 4))
+        XCTAssertEqual(app.staticTexts["transfer.saved"].label, "safe to drink")
+    }
+
     func testQuietUnseenDrinkableCanBeRevealedWithoutRecordingAnswer() {
         app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "drink-backup-v25"
         app.launch()

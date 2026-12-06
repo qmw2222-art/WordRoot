@@ -9,6 +9,7 @@ struct CourseLessonView: View {
     @State private var step: Int?
     @State private var revealedWordID: String?
     @State private var entered = false
+    @State private var checkingWordMeaning = false
     @State private var showingCards = false
     @State private var showingFamilyRecap = false
     @State private var failed = false
@@ -106,6 +107,13 @@ struct CourseLessonView: View {
                 .frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity)
             }
             .id(position)
+            if !awaitingMeaning, let word, word.id == "drink.drinkable", usesInference || learned.contains(word.id) {
+                Button { stopAudio(); checkingWordMeaning = true } label: {
+                    Text("合上词卡，换一句试试").font(.subheadline.weight(.semibold))
+                        .frame(maxWidth: .infinity, minHeight: 44).contentShape(Rectangle())
+                }.buttonStyle(.plain).foregroundStyle(MapStyle.pine)
+                    .accessibilityIdentifier("course.tryNewSentence")
+            }
             controls
         }
         .background(MapStyle.page.ignoresSafeArea()).foregroundStyle(MapStyle.ink)
@@ -129,6 +137,10 @@ struct CourseLessonView: View {
         }
         .onChange(of: position) { _, next in revealedWordID = nil; if entered && autoGuide && next == 0 { playGuide() } }
         .onDisappear { stopAudio() }
+        .accessibilityHidden(checkingWordMeaning)
+        .navigationDestination(isPresented: $checkingWordMeaning) {
+            TransferPracticeView(day: day, later: false, drinkableMeaningCheck: true)
+        }
         .sheet(isPresented: $showingCards) { MemoryCardsSheet(words: studiedFamilyWords, lexicon: lexicon, family: family) }
         .sheet(isPresented: $showingFamilyRecap) {
             NavigationStack {

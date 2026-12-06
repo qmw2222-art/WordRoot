@@ -83,6 +83,8 @@ struct StudyCard<Usage: View>: View {
         }
     }
 
+    @Environment(\.dynamicTypeSize) private var typeSize
+
     private func discovery(revealed: Bool) -> some View {
         let parts = word.parts ?? []
         var spelling = AttributedString(word.word)
@@ -94,18 +96,22 @@ struct StudyCard<Usage: View>: View {
             Text(spelling).font(.system(.largeTitle, design: .serif, weight: .bold))
                 .accessibilityIdentifier(prefix + ".word")
             WordPronunciationRow(word: word, prefix: prefix, audioID: soundID + ".word")
-            ForEach(parts.indices, id: \.self) { index in
-                let part = parts[index]
-                HStack {
-                    Text(part.text).font(.system(.title3, design: .serif, weight: .semibold))
-                    Text(part.meaning).font(.body)
-                    Spacer(minLength: 0)
-                    SpeechButton(id: soundID + ".part.\(index)", wordPart: (word.id, index),
-                                 label: "听 \(part.text) 的读音", identifier: prefix + ".partAudio.\(index)")
-                        .labelStyle(.iconOnly)
+            let layout = typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12)) : AnyLayout(HStackLayout(alignment: .top, spacing: 18))
+            layout {
+                ForEach(parts.indices, id: \.self) { index in
+                    let part = parts[index]
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack(spacing: 4) {
+                            Text(part.text).font(.system(.title3, design: .serif, weight: .semibold))
+                            SpeechButton(id: soundID + ".part.\(index)", wordPart: (word.id, index),
+                                         label: "听 \(part.text) 的读音", identifier: prefix + ".partAudio.\(index)")
+                                .labelStyle(.iconOnly)
+                        }
+                        Text(part.meaning).font(.body).fixedSize(horizontal: false, vertical: true)
+                    }.frame(maxWidth: .infinity, alignment: .leading)
                 }
-                Divider().accessibilityHidden(true)
             }
+            Divider().accessibilityHidden(true)
             if revealed {
                 Text(word.meaning).font(.title2.bold()).accessibilityIdentifier(prefix + ".meaning")
                 if word.id == "drink.drinkable" {

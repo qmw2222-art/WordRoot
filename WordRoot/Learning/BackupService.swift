@@ -174,7 +174,7 @@ enum BackupService {
                 if key == TransferJournal.storageKey {
                     guard let journal = try? JSONDecoder().decode([String: TransferEntry].self, from: value) else { return false }
                     return journal.keys.allSatisfy { key in
-                        CourseDay.dayRange.contains { TransferJournal.key($0, later: true) == key || TransferJournal.key($0, later: false) == key }
+                        CourseDay.dayRange.contains { TransferJournal.key($0, later: true) == key || TransferJournal.key($0, later: false) == key || TransferJournal.meaningKey($0) == key }
                     }
                 }
                 return (try? JSONDecoder().decode([String: String].self, from: value)) != nil
