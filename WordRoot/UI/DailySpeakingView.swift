@@ -49,13 +49,22 @@ struct DailySpeakingView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 13) {
-                Text(day.speakingMission.goal).font(.title2.bold()).foregroundStyle(MapStyle.pine).accessibilityIdentifier("talk.goal")
-                Text("第 \(index + 1) / \(day.speakingMission.turns.count) 句").font(.caption).foregroundStyle(MapStyle.secondary)
-                Text(turn.partner).font(.system(.title2, design: .serif))
-                SpeechButton(id: sound, text: turn.partner, label: "听对方说", identifier: "talk.listen")
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(day.speakingMission.goal).font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary).accessibilityIdentifier("talk.goal")
+                    Text("\(index + 1) / \(day.speakingMission.turns.count)").font(.caption.monospacedDigit()).foregroundStyle(MapStyle.secondary)
+                    Text(turn.partner).font(.system(.largeTitle, design: .serif, weight: .semibold))
+                        .fixedSize(horizontal: false, vertical: true)
+                    SpeechButton(id: sound, text: turn.partner, label: "听对方说", identifier: "talk.listen")
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.bottom, 14)
+                .overlay(alignment: .bottom) { Rectangle().fill(MapStyle.line).frame(height: 1) }
                 DisclosureGroup("看这句话的中文", isExpanded: $translation) { Text(turn.partnerZH).frame(maxWidth: .infinity, alignment: .leading) }
                 Divider()
-                Text("换你了，按自己的情况回一句。").font(.headline)
+                Text("轮到你说")
+                    .font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.pine)
+                Text("按自己的情况回答，可以开口说，也可以记下来。")
+                    .font(.body).foregroundStyle(MapStyle.secondary)
                 if let reply = replies[key], reply != legacySpoken {
                     Text(firstAnswerTitle).font(.headline)
                     Text(reply).foregroundStyle(MapStyle.pine).accessibilityIdentifier("talk.myReply")
@@ -83,16 +92,23 @@ struct DailySpeakingView: View {
                         rememberModel(for: [index])
                         _ = speaker.toggle(id: sound + ".model", text: turn.reply)
                     } else { speaker.stop(id: sound + ".model") }
-                }.frame(minHeight: 44).accessibilityIdentifier("talk.reveal")
+                }.font(.subheadline.weight(.semibold)).frame(minHeight: 44)
+                    .accessibilityIdentifier("talk.reveal")
                 if reveal {
-                    Text(turn.reply).font(.system(.title3, design: .serif)).accessibilityIdentifier("talk.model")
-                    Text(turn.replyZH).foregroundStyle(MapStyle.secondary)
+                    VStack(alignment: .leading, spacing: 7) {
+                        Text(turn.reply).font(.system(.title2, design: .serif, weight: .medium)).accessibilityIdentifier("talk.model")
+                        Text(turn.replyZH).foregroundStyle(MapStyle.secondary)
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.vertical, 12)
+                    .overlay(alignment: .top) { Rectangle().fill(MapStyle.line).frame(height: 1) }
                 }
                 if index == 0 {
-                    Button("听对方接着说") { setTurn(1) }.buttonStyle(.borderedProminent).accessibilityIdentifier("talk.follow")
+                    Button("听对方接着说") { setTurn(1) }.buttonStyle(.borderedProminent)
+                        .tint(MapStyle.accent).accessibilityIdentifier("talk.follow")
                 } else {
                     Button("回到第一句") { setTurn(0) }
-                    Button("回到学习") { dismiss() }.buttonStyle(.borderedProminent)
+                    Button("回到学习") { dismiss() }.buttonStyle(.borderedProminent).tint(MapStyle.accent)
                 }
                 DisclosureGroup("听这课的完整对话", isExpanded: $showingDialogue) {
                     VStack(alignment: .leading, spacing: 8) {

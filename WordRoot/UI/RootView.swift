@@ -86,16 +86,21 @@ private struct HistoryView: View {
                     Section("课程进度") {
                         ForEach(lessons) { record in
                             if let day = course.day(forRecord: record.day) {
-                                VStack(alignment: .leading, spacing: 5) {
-                                    Text("第 \(day.id) 天 · \(day.title)").font(.headline)
-                                    Text(record.isFinished(in: day) ? "已完成" : "学习中")
-                                        .font(.footnote).foregroundStyle(.secondary)
-                                }
+                                Label {
+                                    VStack(alignment: .leading, spacing: 4) {
+                                        Text("第 \(day.id) 天 · \(day.title)").font(.headline)
+                                        Text(record.isFinished(in: day) ? "已完成" : "学习中")
+                                            .font(.footnote).foregroundStyle(MapStyle.secondary)
+                                    }
+                                } icon: {
+                                    Image(systemName: record.isFinished(in: day) ? "checkmark.circle" : "book")
+                                        .foregroundStyle(MapStyle.accent)
+                                }.padding(.vertical, 4)
                             } else if CourseDay.dayRange.contains(record.day) {
                                 Text("旧版场景课 · 第 \(record.day) 天").foregroundStyle(.secondary)
                             }
                         }
-                    }
+                    }.listRowBackground(MapStyle.page)
                 }
                 if !records.isEmpty {
                     Section("词汇作答") {
@@ -104,7 +109,7 @@ private struct HistoryView: View {
                                 if let word = lexicon.word(id: record.senseID) {
                                     Text(record.abilityRawValue == LearningAbility.choiceRecognition.rawValue
                                          ? "\(word.word) · \(word.meaning)" : word.word)
-                                        .font(.headline).accessibilityIdentifier("history.word." + record.senseID)
+                                        .font(.system(.title3, design: .serif, weight: .semibold)).foregroundStyle(MapStyle.ink).accessibilityIdentifier("history.word." + record.senseID)
                                 }
                                 Text(answerDescription(record))
                                     .accessibilityIdentifier("history.result." + record.senseID)
@@ -112,9 +117,12 @@ private struct HistoryView: View {
                                     .font(.footnote).foregroundStyle(.secondary)
                             }
                         }
-                    }
+                    }.listRowBackground(MapStyle.page)
                 }
             }
+            .listStyle(.plain)
+            .scrollContentBackground(.hidden)
+            .background(MapStyle.page)
             .overlay {
                 if records.isEmpty && lessons.isEmpty {
                     ContentUnavailableView("还没有学习记录", systemImage: "chart.bar.xaxis")

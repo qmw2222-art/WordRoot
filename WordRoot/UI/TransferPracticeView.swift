@@ -66,9 +66,14 @@ struct TransferPracticeView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 15) {
-                Text(prompt.prompt).font(.title2.bold()).foregroundStyle(MapStyle.pine)
-                    .accessibilityIdentifier("transfer.prompt")
-                Text(drinkableMeaningCheck ? "这里的 drinkable 是什么意思？用自己的话解释一下。" : "先用英语想一句。可以直接说，也可以把自己的说法记下来。").foregroundStyle(MapStyle.secondary)
+                VStack(alignment: .leading, spacing: 10) {
+                    Text(drinkableMeaningCheck ? "换个语境" : (later ? "隔天再试" : "用自己的话表达"))
+                        .font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
+                    Text(prompt.prompt).font(.system(.largeTitle, design: .serif, weight: .semibold))
+                        .fixedSize(horizontal: false, vertical: true).accessibilityIdentifier("transfer.prompt")
+                    Text(drinkableMeaningCheck ? "这里的 drinkable 是什么意思？" : "先想一句适合这个情境的话。可以直接说，也可以记下来。")
+                        .font(.body).foregroundStyle(MapStyle.secondary)
+                }
                 if let first = entry.firstAnswer {
                     Text(entry.firstMode == "unaided" ? "你先想到的说法" : (drinkableMeaningCheck ? "看过示范后写下的解释" : "听过示范后写下的说法")).font(.headline)
                     Text(first).accessibilityIdentifier("transfer.saved")
@@ -81,8 +86,9 @@ struct TransferPracticeView: View {
                     Text(oralMode == "assisted" ? (drinkableMeaningCheck ? "已记下看过示范后的口头尝试" : "已记下这次听过示范后的口头尝试") : "已记下这次独立的口头尝试")
                         .font(.subheadline).foregroundStyle(MapStyle.secondary)
                 }
-                TextField(drinkableMeaningCheck ? "写下你理解的意思" : "写下自己的英语（可跳过）", text: editingDraft)
-                    .textFieldStyle(.roundedBorder).focused($editing)
+                TextField(drinkableMeaningCheck ? "写下你理解的意思" : "写下自己的英语（可跳过）", text: editingDraft, axis: .vertical)
+                    .lineLimit(2...5).padding(12).background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 12))
+                    .focused($editing)
                     .textInputAutocapitalization(.sentences).submitLabel(.done)
                     .onSubmit(saveAnswer).accessibilityIdentifier("transfer.draft")
                 if !draft.isEmpty {
@@ -110,7 +116,7 @@ struct TransferPracticeView: View {
                         if canSaveAnswer { saveAnswer() }
                         update { $0.completed = true }
                         dismiss()
-                    }.buttonStyle(.borderedProminent).accessibilityIdentifier("transfer.done")
+                }.buttonStyle(.borderedProminent).tint(MapStyle.accent).accessibilityIdentifier("transfer.done")
                 } else {
                     Button("我已口头回答，完成练习") {
                         update {
@@ -118,7 +124,7 @@ struct TransferPracticeView: View {
                             $0.completed = true
                         }
                         dismiss()
-                    }.buttonStyle(.borderedProminent).accessibilityIdentifier("transfer.oral")
+                    }.buttonStyle(.borderedProminent).tint(MapStyle.accent).accessibilityIdentifier("transfer.oral")
                 }
                 Button("稍后再练") { dismiss() }
                     .frame(minHeight: 44).accessibilityIdentifier("transfer.later")

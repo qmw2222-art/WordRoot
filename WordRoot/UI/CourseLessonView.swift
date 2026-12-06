@@ -68,7 +68,6 @@ struct CourseLessonView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            if word != nil && !usesInference { LessonRootReminder(family: family, prefix: "course", soundID: sound + ".reminder") }
             ScrollView {
                 VStack(alignment: .leading, spacing: 15) {
                     if position == 0 { opening }
@@ -78,14 +77,17 @@ struct CourseLessonView: View {
                                 Button(supplementTitle, action: openRemainingFamily)
                                     .accessibilityIdentifier("course.supplementFamily")
                             }
-                            Text("在句子里用这个词").font(.headline).foregroundStyle(MapStyle.pine)
+                            Text("今天学的词 · 日常表达").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
                         }
                         if let group = day.studyGroup(at: teachingPosition) {
-                            Text("这组 \(teachingPosition - group.lowerBound + 1) / \(group.count) · 本课 \(teachingPosition) / \(words.count)")
-                                .font(.subheadline).foregroundStyle(MapStyle.secondary)
-                                .accessibilityIdentifier("course.group")
+                            HStack(spacing: 8) {
+                                Text("\(family.root) 词族").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.pine)
+                                Text("·").foregroundStyle(MapStyle.secondary)
+                                Text("第 \(teachingPosition) / \(words.count) 个词").font(.subheadline).foregroundStyle(MapStyle.secondary)
+                            }
+                            .accessibilityIdentifier("course.group")
                         }
-                        if !showingFamilyRecap { StudyCard(word: word, prefix: "course", soundID: sound, showsExample: false,
+                        if !showingFamilyRecap { StudyCard(word: word, prefix: "course", soundID: sound,
                                                          inferenceRevealed: usesInference ? !awaitingMeaning : nil) {
                             sentence(for: word)
                         }.id(word.id) }

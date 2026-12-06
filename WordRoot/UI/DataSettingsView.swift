@@ -37,8 +37,15 @@ struct DataSettingsView: View {
     var body: some View {
         Form {
             Section("英语发音") {
-                Text("Heart · 美式女声").accessibilityIdentifier("settings.voice")
-                Text("单词、词根、例句和听音卡都由 Heart 朗读。点音标旁的喇叭，可以再听一遍。").font(.footnote)
+                Label {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Heart · 美式女声").font(.system(.title3, design: .serif, weight: .semibold))
+                            .accessibilityIdentifier("settings.voice")
+                        Text("用于单词、词根、例句和听音卡").font(.footnote).foregroundStyle(MapStyle.secondary)
+                    }
+                } icon: {
+                    Image(systemName: "waveform").foregroundStyle(MapStyle.accent)
+                }.padding(.vertical, 5)
                 NavigationLink("朗读声音") { WordAudioSources() }
                 SpeechButton(id: SpeechPlayer.auditionID,
                              text: "Hello. It’s nice to meet you. How are you today?",
@@ -47,14 +54,16 @@ struct DataSettingsView: View {
             Section("学习记录") {
                 Button("导出备份") { export() }
                 Button("从备份恢复") { importing = true }
-                Button("删除本机学习记录", role: .destructive) { confirmingDelete = true }
                 if let message { Text(message).foregroundStyle(.secondary) }
             }
             Section(subscription.isPersonalTest ? "课程权限" : "课程与购买") {
                 NavigationLink(subscription.isPersonalTest ? "个人测试 · 已永久解锁" : "开通完整课程与恢复购买") { SubscriptionView() }
                     .accessibilityIdentifier("settings.membership")
             }
+            Section { Button("删除本机学习记录", role: .destructive) { confirmingDelete = true } }
         }
+        .scrollContentBackground(.hidden)
+        .background(MapStyle.page)
         .navigationTitle("设置")
         .onDisappear { speaker.stop(id: SpeechPlayer.auditionID) }
         .fileExporter(isPresented: $exporting, document: document, contentType: .json, defaultFilename: "WordRoot-Backup") { result in

@@ -135,17 +135,12 @@ struct StudyCard<Usage: View>: View {
                     Text(word.meaning).font(.title2.weight(.semibold)).foregroundStyle(MapStyle.ink)
                         .accessibilityIdentifier(prefix + ".meaning")
                     Spacer(minLength: 4)
-                    SpeechButton(id: soundID + ".word", text: word.word, pronunciation: word.pronunciation,
-                                 label: "听发音", identifier: prefix + ".audio.word")
                 }
                 if !word.id.hasPrefix("basic.") || ["名词", "动词", "介词", "形容词", "副词"].contains(word.partOfSpeech) {
                     Text("词性 · \(word.partOfSpeech)").font(.subheadline).foregroundStyle(MapStyle.secondary)
                 }
             }
-            if WordReadingAid.lookup(word.word, ipa: word.pronunciation) != nil {
-                Text(verbatim: "/\(word.pronunciation ?? "")/").font(.system(.body, design: .serif))
-                    .foregroundStyle(MapStyle.secondary).accessibilityIdentifier(prefix + ".ipa")
-            }
+            WordPronunciationRow(word: word, prefix: prefix, audioID: soundID + ".word")
             if let parts = word.parts, let combined = word.combined {
                 WordPartsView(word: word, parts: parts, combined: combined, formation: word.formation, soundID: soundID, prefix: prefix)
             }

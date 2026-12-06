@@ -20,14 +20,11 @@ struct WordDetailView: View {
                 explanation
                 example
                 connections
-                Divider().overlay(MapStyle.line)
                 Button(action: practice) {
                     Label("用记忆卡练这个词", systemImage: "rectangle.stack")
-                        .font(.headline)
-                        .frame(maxWidth: .infinity, minHeight: 48)
+                        .font(.headline).frame(maxWidth: .infinity, minHeight: 50)
                 }
-                .buttonStyle(.borderedProminent)
-                .tint(MapStyle.accent)
+                .buttonStyle(.borderedProminent).tint(MapStyle.accent)
                 .accessibilityIdentifier("word.practice")
                 Button(action: returnToFamily) {
                     Label("回到 \(family.root) 词族地图", systemImage: "map")
@@ -60,19 +57,11 @@ struct WordDetailView: View {
         VStack(alignment: .leading, spacing: 9) {
             headword
             WordPronunciationRow(word: word, prefix: "word", audioID: wordAudioID)
-            Text(word.meaning)
-                .font(.title3.weight(.semibold)).foregroundStyle(MapStyle.ink)
+            Text(word.meaning).font(.title2.weight(.semibold)).foregroundStyle(MapStyle.ink)
                 .fixedSize(horizontal: false, vertical: true).accessibilityIdentifier("word.meaning")
-            Text("词性 · \(word.partOfSpeech)").font(.footnote).foregroundStyle(MapStyle.secondary)
-            Text(word.formation)
-                .font(.callout.weight(.semibold))
-                .foregroundStyle(MapStyle.pine)
-                .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, 12)
-                .padding(.vertical, 10)
-                .background(MapStyle.tintSurface, in: RoundedRectangle(cornerRadius: 12))
-                .accessibilityIdentifier("word.formation")
+            Text("词性 · \(word.partOfSpeech)").font(.subheadline).foregroundStyle(MapStyle.secondary)
+            Text(word.formation).font(.body.weight(.medium)).foregroundStyle(MapStyle.pine)
+                .fixedSize(horizontal: false, vertical: true).accessibilityIdentifier("word.formation")
         }
     }
 
@@ -80,7 +69,7 @@ struct WordDetailView: View {
         Text(word.word)
             .font(.system(size: titleSize, weight: .bold, design: .serif))
             .fixedSize(horizontal: false, vertical: true)
-            .foregroundStyle(MapStyle.pine)
+            .foregroundStyle(MapStyle.ink)
             .accessibilityAddTraits(.isHeader)
             .accessibilityIdentifier("word.headword")
     }

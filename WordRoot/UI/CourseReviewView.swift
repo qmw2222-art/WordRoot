@@ -74,7 +74,7 @@ struct HomeLearningProgress: View {
                     .accessibilityValue("共有\(due.count)个词到期")
             }
         }
-        Divider().overlay(MapStyle.onAccent.opacity(0.24))
+        Divider()
         Text("已完成 \(completedDayCount) / \(course.days.count) 天")
             .font(.footnote)
             .accessibilityIdentifier("course.completedCount")
@@ -82,7 +82,7 @@ struct HomeLearningProgress: View {
         Text("已学 \(items.count) / \(total) 个用法")
             .font(.footnote).accessibilityIdentifier("course.learnedSenses")
         ProgressView(value: Double(completedDayCount), total: Double(course.days.count))
-            .tint(MapStyle.onAccent)
+            .tint(MapStyle.accent)
             .accessibilityHidden(true)
     }
 }

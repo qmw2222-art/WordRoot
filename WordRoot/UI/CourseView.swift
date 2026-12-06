@@ -45,6 +45,7 @@ struct CourseView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 21) {
                     header
+                    today
                     if let practice = discoveryWord {
                         NavigationLink(value: Route.discovery) {
                             HStack(spacing: 14) {
@@ -60,7 +61,6 @@ struct CourseView: View {
                             .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 13))
                         }.buttonStyle(.plain).accessibilityIdentifier("course.discovery")
                     }
-                    today
                     VStack(alignment: .leading, spacing: 10) {
                         Text("课程路线").font(.headline).foregroundStyle(MapStyle.pine)
                             .accessibilityAddTraits(.isHeader)
@@ -69,7 +69,7 @@ struct CourseView: View {
                         }
                     }
                 }
-                .padding(.horizontal, 20)
+                .padding(.horizontal, 24)
                 .padding(.top, 14)
                 .padding(.bottom, 30)
                 .frame(maxWidth: 640)
@@ -127,15 +127,13 @@ struct CourseView: View {
     }
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 5) {
+        VStack(alignment: .leading, spacing: 12) {
             Text("100 天英语")
-                .font(.system(.largeTitle, design: .serif, weight: .bold))
-                .foregroundStyle(MapStyle.pine)
+                .font(.title2.weight(.semibold))
+                .foregroundStyle(MapStyle.ink)
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("course.title")
-            Text("先听一个完整的词，再看怎么记。学完整个词族，再听单词选中文意思。")
-                .font(.subheadline)
-                .foregroundStyle(MapStyle.secondary)
+            Divider()
         }
     }
 
@@ -144,13 +142,29 @@ struct CourseView: View {
             if let day = suggestedDay, let family = lexicon.family(id: day.familyID) {
                 let words = day.words(in: lexicon)
                 let step = records.first { $0.day == day.recordID }?.position(in: day) ?? 0
-                Text("第 \(day.id) 天")
-                    .font(.subheadline.weight(.semibold))
-                    .accessibilityIdentifier("course.suggestedDay")
-                Text("\(family.root) · \(family.meaning)")
-                    .font(.system(.title, design: .serif, weight: .bold))
-                    .accessibilityAddTraits(.isHeader)
-                Text(day.title).font(.headline)
+                let current = words.indices.contains(step - 1) ? words[step - 1] : nil
+                let finishedWords = step > words.count
+                let learned = records.first { $0.day == day.recordID }?.credited(in: day) ?? []
+                HStack(alignment: .firstTextBaseline) {
+                    Text("第 \(day.id) 天").accessibilityIdentifier("course.suggestedDay")
+                    Text(family.root + " 词族")
+                }.font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(finishedWords ? day.title : (current?.word ?? family.root))
+                        .font(.system(.largeTitle, design: .serif, weight: .bold))
+                        .foregroundStyle(MapStyle.ink)
+                        .accessibilityAddTraits(.isHeader)
+                        .accessibilityIdentifier("course.currentWord")
+                    if finishedWords {
+                        Text("本课小结").font(.title3)
+                    } else if let current {
+                        if current.inferenceStemID == nil || learned.contains(current.id) {
+                            Text(current.primaryMeaning).font(.title2)
+                        }
+                    } else {
+                        Text(family.meaning).font(.title2)
+                    }
+                }.padding(.vertical, 6)
                 let teachingStep = day.teachingPosition(for: step)
                 if let group = day.studyGroup(at: max(1, teachingStep)) {
                     let covered = records.first { $0.day == day.recordID }?.credited(in: day) ?? []
@@ -170,10 +184,10 @@ struct CourseView: View {
                         Image(systemName: "arrow.right").accessibilityHidden(true)
                     }
                     .font(.headline)
-                    .foregroundStyle(MapStyle.pine)
+                    .foregroundStyle(MapStyle.onAccent)
                     .padding(.horizontal, 15)
                     .frame(minHeight: 48)
-                    .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 13))
+                    .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 10))
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("course.start")
@@ -198,6 +212,7 @@ struct CourseView: View {
                     .font(.title2.weight(.bold))
                 Text("回到下面的课程路线，就能重温任何一组词。")
             }
+            Divider().padding(.top, 6)
             TimelineView(.everyMinute) { tick in
                 if let day = nextRecall(at: tick.date) {
                     NavigationLink { TransferPracticeView(day: day, later: true) } label: {
@@ -237,10 +252,8 @@ struct CourseView: View {
             }
 
         }
-        .foregroundStyle(MapStyle.onAccent)
+        .foregroundStyle(MapStyle.ink)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(19)
-        .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 23))
     }
 
     private func startTitle(day: CourseDay, words: [Word], step: Int) -> String {
