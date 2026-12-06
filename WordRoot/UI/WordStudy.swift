@@ -127,14 +127,24 @@ struct StudyCard<Usage: View>: View {
     }
 
     private var teaching: some View {
-        VStack(alignment: .leading, spacing: 11) {
-            Text(word.word).font(.system(.largeTitle, design: .serif, weight: .bold))
-                .foregroundStyle(MapStyle.pine).accessibilityIdentifier(prefix + ".word")
-            WordPronunciationRow(word: word, prefix: prefix, audioID: soundID + ".word")
-            Text(word.meaning).font(.title3.weight(.semibold)).foregroundStyle(MapStyle.pine)
-                .accessibilityIdentifier(prefix + ".meaning")
-            if !word.id.hasPrefix("basic.") || ["名词", "动词", "介词", "形容词", "副词"].contains(word.partOfSpeech) {
-                Text("词性 · \(word.partOfSpeech)").font(.footnote).foregroundStyle(MapStyle.secondary)
+        VStack(alignment: .leading, spacing: 18) {
+            VStack(alignment: .leading, spacing: 8) {
+                Text(word.word).font(.system(.largeTitle, design: .serif, weight: .bold))
+                    .foregroundStyle(MapStyle.ink).accessibilityIdentifier(prefix + ".word")
+                HStack(alignment: .center, spacing: 10) {
+                    Text(word.meaning).font(.title2.weight(.semibold)).foregroundStyle(MapStyle.ink)
+                        .accessibilityIdentifier(prefix + ".meaning")
+                    Spacer(minLength: 4)
+                    SpeechButton(id: soundID + ".word", text: word.word, pronunciation: word.pronunciation,
+                                 label: "听发音", identifier: prefix + ".audio.word")
+                }
+                if !word.id.hasPrefix("basic.") || ["名词", "动词", "介词", "形容词", "副词"].contains(word.partOfSpeech) {
+                    Text("词性 · \(word.partOfSpeech)").font(.subheadline).foregroundStyle(MapStyle.secondary)
+                }
+            }
+            if WordReadingAid.lookup(word.word, ipa: word.pronunciation) != nil {
+                Text(verbatim: "/\(word.pronunciation ?? "")/").font(.system(.body, design: .serif))
+                    .foregroundStyle(MapStyle.secondary).accessibilityIdentifier(prefix + ".ipa")
             }
             if let parts = word.parts, let combined = word.combined {
                 WordPartsView(word: word, parts: parts, combined: combined, formation: word.formation, soundID: soundID, prefix: prefix)
@@ -146,7 +156,6 @@ struct StudyCard<Usage: View>: View {
             if word.parts == nil {
                 Text(word.plainCue ?? word.memoryCue).accessibilityIdentifier(prefix + ".coach.word")
             }
-            usage
             Button {
                 failed = !speaker.toggleGuide(id: soundID, lines: word.studyNarration)
             } label: {
@@ -158,29 +167,24 @@ struct StudyCard<Usage: View>: View {
             .accessibilityIdentifier(prefix + ".demo")
             .accessibilityValue(speaker.activeID == soundID ? "带读中" : "可播放")
             if failed { Text("声音暂时无法播放，请再点一次。").font(.footnote) }
+            usage
             if showsExample {
-            VStack(alignment: .leading, spacing: 7) {
-                Button { expanded.toggle() } label: {
+                VStack(alignment: .leading, spacing: 12) {
                     HStack {
-                        Text("听听这句怎么说")
-                        Spacer()
-                        Image(systemName: expanded ? "chevron.up" : "chevron.down")
-                            .font(.caption).accessibilityHidden(true)
+                        Text("放进一句话").font(.headline).foregroundStyle(MapStyle.secondary)
+                        Spacer(minLength: 8)
+                        SpeechButton(id: soundID + ".example", text: word.example, label: "听例句",
+                                     identifier: prefix + ".audio.example")
                     }
-                    .frame(minHeight: 44).contentShape(Rectangle())
+                    Text(word.example).font(.system(.title3, design: .serif, weight: .medium))
+                        .foregroundStyle(MapStyle.ink).fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier(prefix + ".example")
+                    Text(word.translation).font(.body).foregroundStyle(MapStyle.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
-                .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
-                .accessibilityValue(expanded ? "已展开" : "已收起")
-                .accessibilityIdentifier(prefix + ".example.disclosure")
-                if expanded {
-                    Text(word.example).font(.system(.title3, design: .serif)).accessibilityIdentifier(prefix + ".example")
-                    Text(word.translation).foregroundStyle(MapStyle.secondary)
-                    SpeechButton(id: soundID + ".example", text: word.example, label: "听例句",
-                                 identifier: prefix + ".audio.example")
-                }
-            }
-            .padding(.horizontal, 13).padding(.vertical, 4)
-            .background(MapStyle.tintSurface, in: RoundedRectangle(cornerRadius: 13))
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.vertical, 13)
+                .overlay(alignment: .top) { Rectangle().fill(MapStyle.line).frame(height: 1) }
             }
         }
         .onDisappear { if let id = speaker.activeID, id.hasPrefix(soundID) { speaker.stop(id: id) } }

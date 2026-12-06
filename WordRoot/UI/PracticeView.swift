@@ -106,16 +106,27 @@ struct MemoryCardsView: View {
                 } else if let q = question, let word = lexicon.word(id: q.wordID) {
                     if let familyName { Text("\(familyName) 词族").font(.headline).accessibilityIdentifier("cards.family") }
                     Text("第 \(index + 1) 张 · 共 \(queue.count) 张").font(.subheadline).foregroundStyle(MapStyle.secondary)
-                    MapPanel {
-                        VStack(alignment: .leading, spacing: 4) {
-                            if q.retryDate != nil { Text("刚才那张，再想一次").font(.subheadline).foregroundStyle(MapStyle.secondary) }
-                            Text(mode == .spelling ? "听到的是哪个单词？" : "听到的词是什么意思？")
-                                .font(.title2.bold()).accessibilityIdentifier("cards.prompt")
-                            Button { play(q) } label: {
-                                Label("再听这个词", systemImage: "speaker.wave.2.circle.fill").font(.headline).frame(minHeight: 44)
-                            }.buttonStyle(.plain).foregroundStyle(MapStyle.pine).accessibilityIdentifier("cards.listen")
-                        }.frame(maxWidth: .infinity, alignment: .leading)
+                    VStack(alignment: .leading, spacing: 13) {
+                        if q.retryDate != nil { Text("刚才那张，再想一次").font(.subheadline).foregroundStyle(MapStyle.secondary) }
+                        Text(mode == .spelling ? "听到的是哪个单词？" : "听到的词是什么意思？")
+                            .font(.title2.bold()).accessibilityIdentifier("cards.prompt")
+                        Button { play(q) } label: {
+                            HStack(spacing: 12) {
+                                Image(systemName: "speaker.wave.2.fill").font(.title2)
+                                Text("再听这个词").font(.headline)
+                                Spacer()
+                                Image(systemName: "arrow.clockwise").foregroundStyle(MapStyle.secondary)
+                            }
+                            .frame(maxWidth: .infinity, minHeight: 66, alignment: .leading)
+                            .padding(.horizontal, 16)
+                            .background(MapStyle.tintSurface, in: RoundedRectangle(cornerRadius: 14))
+                        }
+                        .buttonStyle(.plain).foregroundStyle(MapStyle.pine).accessibilityIdentifier("cards.listen")
                     }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.vertical, 8)
+                    .accessibilityElement(children: .contain)
+                    .accessibilityIdentifier("cards.question")
                     if playbackFailed { Text("这次没播出声音，请点「再听这个词」。").font(.subheadline) }
                     if heard || nextDue != nil {
                         if nextDue == nil {
@@ -266,9 +277,9 @@ struct MemoryCardsView: View {
                 Spacer(minLength: 8)
                 Image(systemName: "circle").accessibilityHidden(true)
             }
-            .foregroundStyle(MapStyle.ink).padding(.horizontal, 14).frame(minHeight: 47)
-            .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 12))
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(MapStyle.line, lineWidth: 1))
+            .foregroundStyle(MapStyle.ink).padding(.horizontal, 15).frame(minHeight: 60)
+            .background(MapStyle.surface)
+            .overlay(alignment: .bottom) { Rectangle().fill(MapStyle.line).frame(height: 0.75) }
             .contentShape(Rectangle())
         }.buttonStyle(.plain)
             .accessibilityLabel(mode.label(option)).accessibilityIdentifier("cards.choice." + option.id)

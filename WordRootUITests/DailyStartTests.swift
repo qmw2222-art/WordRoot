@@ -34,6 +34,28 @@ final class DailyStartTests: XCTestCase {
         XCTAssertTrue(app.buttons["course.start"].label.contains("help"))
     }
 
+    func testHomeDiscoveryForReturningLearnerKeepsCoursePosition() {
+        app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "port-finished-v24"
+        app.launch()
+        let start = app.buttons["course.start"]
+        XCTAssertTrue(start.waitForExistence(timeout: 6))
+        let resume = start.label
+        let day = app.staticTexts["course.suggestedDay"].label
+        XCTAssertTrue(day.contains("2"))
+        tap("course.discovery")
+        XCTAssertTrue(app.staticTexts["discovery.word"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["discovery.meaning"].exists)
+        tap("discovery.reveal")
+        XCTAssertEqual(app.staticTexts["discovery.meaning"].label, "可饮用的")
+        tap("discovery.trySentence")
+        XCTAssertEqual(app.staticTexts["transfer.prompt"].label, "The tap water here is drinkable.")
+        tap("transfer.later")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        XCTAssertEqual(start.label, resume)
+        XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, day)
+    }
+
     func testNewDayFromGettingADrinkIntoAskingForHelp() {
         app.launch()
         XCTAssertTrue(app.staticTexts["course.focus"].waitForExistence(timeout: 8))

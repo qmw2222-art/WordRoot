@@ -26,6 +26,7 @@ struct CourseView: View {
     let openWord: (String) -> Void
 
     private enum Route: Hashable {
+        case discovery
         case phase(CoursePhase)
         case day(Int, fromBeginning: Bool = false)
     }
@@ -44,6 +45,21 @@ struct CourseView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 21) {
                     header
+                    if let practice = discoveryWord {
+                        NavigationLink(value: Route.discovery) {
+                            HStack(spacing: 14) {
+                                VStack(alignment: .leading, spacing: 3) {
+                                    Text("拆词猜义").font(.subheadline.weight(.semibold))
+                                    Text(practice.word.word).font(.system(.title2, design: .serif, weight: .bold))
+                                }
+                                Spacer()
+                                Image(systemName: "chevron.right").accessibilityHidden(true)
+                            }
+                            .foregroundStyle(MapStyle.pine)
+                            .padding(.horizontal, 16).padding(.vertical, 10)
+                            .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 13))
+                        }.buttonStyle(.plain).accessibilityIdentifier("course.discovery")
+                    }
                     today
                     VStack(alignment: .leading, spacing: 10) {
                         Text("课程路线").font(.headline).foregroundStyle(MapStyle.pine)
@@ -64,6 +80,8 @@ struct CourseView: View {
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Route.self) { route in
                 switch route {
+                case .discovery:
+                    if let practice = discoveryWord { HomeWordDiscovery(day: practice.day, word: practice.word) }
                 case .phase(let phase):
                     phaseDays(phase)
                 case let .day(number, fromBeginning):
@@ -94,6 +112,13 @@ struct CourseView: View {
             }
         }
         .sheet(item: $review) { MemoryCardsSheet(words: $0.words, lexicon: lexicon, family: $0.family, isHomeReview: $0.family == nil) }
+    }
+
+    private var discoveryWord: (day: CourseDay, word: Word)? {
+        guard let word = lexicon.word(id: "drink.drinkable"),
+              let day = course.days.first(where: { $0.lessonIDs.contains(word.id) })
+                    ?? (try? DailyCourse.bundled.get())?.days.first(where: { $0.lessonIDs.contains(word.id) }) else { return nil }
+        return (day, word)
     }
 
     private var pendingReview: FamilyPracticeProgress? {
@@ -293,5 +318,34 @@ extension DailyCourse {
             completed.insert(lesson.id)
         }
         return days.first { !completed.contains($0.id) }
+    }
+}
+
+private struct HomeWordDiscovery: View {
+    let day: CourseDay
+    let word: Word
+    @State private var revealed = false
+    @State private var practicing = false
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                StudyCard(word: word, prefix: "discovery", soundID: "discovery." + word.id, inferenceRevealed: revealed) {
+                    Text(word.example).font(.system(.title3, design: .serif))
+                    Text(word.translation).foregroundStyle(MapStyle.secondary)
+                    SpeechButton(id: "discovery.example", text: word.example, label: "听例句", identifier: "discovery.exampleAudio")
+                }
+                Button(revealed ? "合上词卡，换一句试试" : "看词义") {
+                    if revealed { practicing = true } else { revealed = true }
+                }
+                .buttonStyle(.borderedProminent).tint(MapStyle.pine)
+                .accessibilityIdentifier(revealed ? "discovery.trySentence" : "discovery.reveal")
+            }.padding(20).frame(maxWidth: 640, alignment: .leading).frame(maxWidth: .infinity)
+        }
+        .background(MapStyle.page.ignoresSafeArea())
+        .navigationTitle("拆词猜义").navigationBarTitleDisplayMode(.inline).toolbar(.visible, for: .navigationBar)
+        .navigationDestination(isPresented: $practicing) {
+            TransferPracticeView(day: day, later: false, drinkableMeaningCheck: true)
+        }
     }
 }

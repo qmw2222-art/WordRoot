@@ -188,13 +188,15 @@ struct FamilyMapView: View {
             familyPicker
             if canOpen(family) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("\(family.rootKind) \(family.root) · \(family.meaning)").font(.headline).foregroundStyle(MapStyle.pine)
-                        .accessibilityIdentifier("map.family.headline")
-                    WordOverviewGrid(words: family.words, prefix: "catalog.") { openWord($0) }
+                    HStack(alignment: .firstTextBaseline) {
+                        Text("\(family.rootKind) \(family.root) · \(family.meaning)")
+                            .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                        Spacer()
+                        NavigationLink(value: Route.familyStudy(family.id)) {
+                            Text("完整学词族").font(.subheadline.weight(.semibold))
+                        }.accessibilityIdentifier("map.family.all")
+                    }.accessibilityIdentifier("map.family.headline")
                 }
-                NavigationLink(value: Route.familyStudy(family.id)) {
-                    Label("从头到尾学 \(family.words.count) 个用法", systemImage: "book").frame(minHeight: 44)
-                }.accessibilityIdentifier("map.family.all")
                 FamilyDiagram(family: family, openWord: { openWord($0) })
             } else {
                 MapPanel {
@@ -208,15 +210,14 @@ struct FamilyMapView: View {
                 }
             }
 
-            MapPanel {
-                VStack(alignment: .leading, spacing: 9) {
-                    MapSectionTitle(title: family.rootKind + "讲解", symbol: "book")
-                    Text(family.explanation)
-                        .font(.callout)
-                        .foregroundStyle(MapStyle.ink)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
+            VStack(alignment: .leading, spacing: 8) {
+                MapSectionTitle(title: family.rootKind + "讲解", symbol: "book")
+                Text(family.explanation)
+                    .font(.callout)
+                    .foregroundStyle(MapStyle.ink)
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            .padding(.top, 8)
             if let word = lexicon.word(id: lastReadWord), canOpen(word) {
                 Button {
                     openWord(word)
@@ -249,10 +250,10 @@ struct FamilyMapView: View {
                                 Image(systemName: "lock.fill").font(.caption2).accessibilityHidden(true)
                             }
                         }
-                        .foregroundStyle(isCurrent ? MapStyle.onAccent : MapStyle.pine)
+                        .foregroundStyle(isCurrent ? MapStyle.pine : MapStyle.secondary)
                         .padding(.horizontal, 15)
                         .frame(minHeight: 44)
-                        .background(isCurrent ? MapStyle.accent : MapStyle.tintSurface, in: Capsule())
+                        .overlay(alignment: .bottom) { if isCurrent { Rectangle().fill(MapStyle.accent).frame(height: 2) } }
                     }
                     .buttonStyle(.plain)
                     .accessibilityAddTraits(isCurrent ? .isSelected : [])
@@ -336,117 +337,71 @@ private struct FamilyDiagram: View {
     let family: WordFamily
     let openWord: (Word) -> Void
 
-    private var leading: [Word] { Array(family.mapWords.prefix((family.mapWords.count + 1) / 2)) }
-    private var trailing: [Word] { Array(family.mapWords.dropFirst(leading.count)) }
-
     var body: some View {
-        if typeSize.isAccessibilitySize {
-            VStack(spacing: 10) {
-                rootNode
-                ForEach(family.mapWords) { word in branch(word) }
-            }
-        } else {
-            VStack(spacing: 0) {
-                row(leading)
-                ConnectorStem(count: leading.count, fromRoot: false)
-                rootNode
-                if !trailing.isEmpty {
-                    ConnectorStem(count: trailing.count, fromRoot: true)
-                    row(trailing)
-                }
+        VStack(alignment: .leading, spacing: 0) {
+            rootNode
+            Rectangle().fill(MapStyle.line).frame(width: 1, height: 25).padding(.leading, 18)
+            ForEach(family.mapWords) { word in
+                branch(word)
             }
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("map.diagram")
     }
 
     private var rootNode: some View {
-        VStack(spacing: 3) {
-            Text(family.root).font(.system(.largeTitle, design: .serif, weight: .bold))
-            Text(family.meaning).font(.subheadline.weight(.medium))
-            RootPronunciationRow(family: family, prefix: "map", soundID: "map.root." + family.id, ink: MapStyle.onAccent)
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
+            Text(family.root)
+                .font(.system(.largeTitle, design: .serif, weight: .bold))
+                .minimumScaleFactor(0.75)
+                .foregroundStyle(MapStyle.pine)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(family.meaning).font(.subheadline).foregroundStyle(MapStyle.secondary)
+                RootPronunciationRow(family: family, prefix: "map", soundID: "map.root." + family.id, ink: MapStyle.pine)
+            }
+            Spacer()
         }
-        .foregroundStyle(MapStyle.onAccent)
-        .multilineTextAlignment(.center)
-        .padding(.horizontal, 26)
-        .padding(.vertical, 12)
-        .frame(minWidth: 153)
-        .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 30))
-        .overlay { RoundedRectangle(cornerRadius: 30).strokeBorder(MapStyle.branch, lineWidth: 2) }
+        .frame(maxWidth: .infinity, minHeight: 78, alignment: .leading)
+        .padding(.horizontal, 16)
+        .background(MapStyle.surface)
+        .overlay(alignment: .leading) { Rectangle().fill(MapStyle.accent).frame(width: 3) }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("map.root")
     }
 
-    private func row(_ words: [Word]) -> some View {
-        HStack(alignment: .bottom, spacing: 13) {
-            ForEach(words) { word in branch(word) }
-        }
-    }
-
     private func branch(_ word: Word) -> some View {
-        Button {
-            openWord(word)
-        } label: {
-            VStack(alignment: .leading, spacing: 5) {
-                HStack(alignment: .firstTextBaseline, spacing: 5) {
-                    Text(word.word)
-                        .font(.system(.title3, design: .serif, weight: .bold))
-                        .foregroundStyle(MapStyle.pine)
-                        .lineLimit(typeSize.isAccessibilitySize ? nil : 1)
-                        .minimumScaleFactor(0.72)
-                    Spacer(minLength: 0)
-                    Image(systemName: "arrow.up.right").font(.caption2.weight(.semibold))
-                        .foregroundStyle(MapStyle.secondary)
-                        .accessibilityHidden(true)
+        Button { openWord(word) } label: {
+            HStack(alignment: .top, spacing: 15) {
+                Rectangle().fill(MapStyle.line).frame(width: 1)
+                    .overlay(alignment: .top) {
+                        Circle().fill(MapStyle.branch).frame(width: 7, height: 7).offset(x: 0)
+                    }
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(alignment: .firstTextBaseline, spacing: 8) {
+                        Text(word.word)
+                            .font(.system(.title3, design: .serif, weight: .semibold))
+                            .foregroundStyle(MapStyle.pine)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 4)
+                        Image(systemName: "arrow.up.right")
+                            .font(.caption).foregroundStyle(MapStyle.secondary)
+                            .accessibilityHidden(true)
+                    }
+                    Text(word.formation)
+                        .font(.footnote).foregroundStyle(MapStyle.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
-                Text(word.formation).font(.footnote)
-                    .foregroundStyle(MapStyle.ink)
-                    .fixedSize(horizontal: false, vertical: true)
+                .padding(.vertical, 13)
             }
-            .padding(.horizontal, 13)
-            .padding(.vertical, 12)
-            .frame(maxWidth: .infinity, minHeight: 77, alignment: .leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .frame(minHeight: max(65, typeSize.isAccessibilitySize ? 84 : 65))
             .contentShape(Rectangle())
-            .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 17))
-            .overlay { RoundedRectangle(cornerRadius: 17).strokeBorder(MapStyle.line) }
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("\(word.word)，\(word.formation)")
-        .accessibilityHint("查看读音、例句和关联词")
-        .accessibilityIdentifier("branch.\(word.id)")
-    }
-}
-
-private struct ConnectorStem: View {
-    let count: Int
-    let fromRoot: Bool
-
-    var body: some View {
-        GeometryReader { geometry in
-            let width = geometry.size.width
-            let height = geometry.size.height
-            let leaves: [CGFloat] = count == 2 ? [width * 0.25, width * 0.75] : [width * 0.5]
-            let spread: CGFloat = count == 2 ? min(44, width * 0.13) : 0
-
-            Path { path in
-                for leaf in leaves {
-                    let root = width * 0.5 + (leaf < width * 0.5 ? -spread : spread)
-                    let leafY = fromRoot ? height : 0
-                    let rootY = fromRoot ? 0 : height
-                    path.move(to: CGPoint(x: leaf, y: leafY))
-                    path.addCurve(to: CGPoint(x: root, y: rootY),
-                                  control1: CGPoint(x: leaf, y: height * 0.5),
-                                  control2: CGPoint(x: root, y: height * 0.5))
-                }
-            }
-            .stroke(MapStyle.branch, style: StrokeStyle(lineWidth: 2, lineCap: .round))
-            ForEach(leaves, id: \.self) { leaf in
-                Circle().fill(MapStyle.branch)
-                    .frame(width: 7, height: 7)
-                    .position(x: leaf, y: fromRoot ? height - 3 : 3)
-            }
-        }
-        .frame(height: 25)
-        .accessibilityHidden(true)
-        .allowsHitTesting(false)
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("map.word." + word.id)
+        .overlay(alignment: .bottom) { Rectangle().fill(MapStyle.line.opacity(0.7)).frame(height: 0.5).padding(.leading, 16) }
     }
 }
 
@@ -538,11 +493,11 @@ private struct MapListRow: View {
 }
 
 enum MapStyle {
-    static let page = adaptive(0xF6F3EA, 0x191F1A)
-    static let surface = adaptive(0xFFFCF3, 0x242A22)
+    static let page = adaptive(0xFBFAF6, 0x191F1A)
+    static let surface = adaptive(0xFFFFFF, 0x242A22)
     static let tintSurface = adaptive(0xE9ECD9, 0x2D3C2F)
     static let pine = adaptive(0x173C2C, 0xD6E6CE)
-    static let accent = adaptive(0x214B38, 0xA9C7A3)
+    static let accent = adaptive(0x28543D, 0xA9C7A3)
     static let onAccent = adaptive(0xFFFDF3, 0x18271B)
     static let ink = adaptive(0x222921, 0xF3F2E9)
     static let secondary = adaptive(0x505A4C, 0xCBD3C7)
