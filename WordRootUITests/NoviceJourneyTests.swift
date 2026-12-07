@@ -27,8 +27,8 @@ final class NoviceJourneyTests: XCTestCase {
     private func reachCards() {
         tap("course.start")
         tap("course.next")
-        for _ in port { tap("course.next") }
-        tap("course.familyRecap.cards")
+        for _ in port.dropLast() { tap("course.next") }
+        tap("course.practiceFamily")
     }
 
     func testStartFromChineseAndLearnTheOppositeDirection() {

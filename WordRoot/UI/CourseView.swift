@@ -93,7 +93,7 @@ struct CourseView: View {
                 case let .recentUsage(number, id):
                     if let day = course[number], let word = lexicon.word(id: id) {
                         MembershipGate(free: DailyCourse.freeDays.contains(number), context: "回看本课的词") {
-                            TransferPracticeView(day: day, later: false, meaningWord: word)
+                            TransferPracticeView(day: day, later: false, meaningWord: word, showSavedAnswersByDefault: true)
                         }
                     }
                 case .phase(let phase):
@@ -183,7 +183,8 @@ struct CourseView: View {
                 let learned = records.first { $0.day == day.recordID }?.credited(in: day) ?? []
                 HStack(alignment: .firstTextBaseline) {
                     Text("第 \(day.id) 天").accessibilityIdentifier("course.suggestedDay")
-                    Text(family.root + " 词族")
+                    Text(family.courseGroupLabel(for: current))
+                        .accessibilityIdentifier("course.currentGroupName")
                 }.font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(finishedWords ? day.title : (current?.word ?? family.root))
@@ -408,5 +409,12 @@ private struct HomeWordDiscovery: View {
         .navigationDestination(isPresented: $practicing) {
             TransferPracticeView(day: day, later: false, meaningWord: word)
         }
+    }
+}
+
+extension WordFamily {
+    func courseGroupLabel(for word: Word?) -> String {
+        if let word, !words.contains(where: { $0.id == word.id }) { return "日常表达" }
+        return root + " 词族"
     }
 }

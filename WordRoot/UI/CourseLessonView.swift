@@ -80,26 +80,9 @@ struct CourseLessonView: View {
                                 Button(supplementTitle, action: openRemainingFamily)
                                     .accessibilityIdentifier("course.supplementFamily")
                             }
-                            if !typeSize.isAccessibilitySize {
-                                Text("今天学的词 · 日常表达").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
-                            }
                         }
-                        if !typeSize.isAccessibilitySize, let group = day.studyGroup(at: teachingPosition) {
-                            HStack(spacing: 8) {
-                                Text("\(family.root) 词族").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.pine)
-                                Text("·").foregroundStyle(MapStyle.secondary)
-                                Text("第 \(teachingPosition) / \(words.count) 个词").font(.subheadline).foregroundStyle(MapStyle.secondary)
-                            }
-                                .accessibilityIdentifier("course.group")
-                        }
-                        if justLearnedFamily {
-                            Button {
-                                stopAudio()
-                                showingFamilyRecap = true
-                            } label: {
-                                Label("查看 \(family.root) 词表", systemImage: "list.bullet")
-                                    .font(.subheadline.weight(.semibold)).frame(minHeight: 44)
-                            }.accessibilityIdentifier("course.familyReview")
+                        if !typeSize.isAccessibilitySize, day.studyGroup(at: teachingPosition) != nil {
+                            courseWordHeader(word)
                         }
                         if !showingFamilyRecap { StudyCard(word: word, prefix: "course", soundID: sound,
                                                          inferenceRevealed: usesInference ? !awaitingMeaning : nil) {
@@ -111,18 +94,11 @@ struct CourseLessonView: View {
                             if !usesInference {
                                 LessonRootReminder(family: family, prefix: "course", soundID: sound + ".reminder")
                             }
-                            if let group = day.studyGroup(at: teachingPosition) {
-                                HStack(spacing: 8) {
-                                    Text("\(family.root) 词族").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.pine)
-                                    Text("·").foregroundStyle(MapStyle.secondary)
-                                    Text("第 \(teachingPosition) / \(words.count) 个词").font(.subheadline).foregroundStyle(MapStyle.secondary)
-                                }.accessibilityIdentifier("course.group")
-                            }
-                            if !family.words.contains(where: { $0.id == word.id }) {
-                                Text("今天学的词 · 日常表达").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
+                            if day.studyGroup(at: teachingPosition) != nil {
+                                courseWordHeader(word)
                             }
                         }
-                        if typeSize.isAccessibilitySize, !awaitingMeaning, !word.example.isEmpty {
+                        if (typeSize.isAccessibilitySize || justLearnedFamily), !awaitingMeaning, !word.example.isEmpty {
                             tryNewSentenceButton(for: word)
                         }
                         if day.dailyStart == true, day.id > DailyCourse.freeDays.upperBound,
@@ -143,7 +119,14 @@ struct CourseLessonView: View {
                 .frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity)
             }
             .id(position)
-            if !typeSize.isAccessibilitySize, !awaitingMeaning, let word, !word.example.isEmpty {
+            if justLearnedFamily && !awaitingMeaning {
+                Button { advance(practiceFamily: true) } label: {
+                    Label("先不看词表，练听音", systemImage: "ear")
+                        .font(.headline).frame(maxWidth: .infinity, minHeight: 44)
+                }
+                .foregroundStyle(MapStyle.pine)
+                .accessibilityIdentifier("course.practiceFamily")
+            } else if !typeSize.isAccessibilitySize, !awaitingMeaning, let word, !word.example.isEmpty {
                 tryNewSentenceButton(for: word)
             }
             controls
@@ -152,6 +135,13 @@ struct CourseLessonView: View {
         .toolbar(.visible, for: .navigationBar).toolbarBackground(MapStyle.page, for: .navigationBar)
         .navigationTitle("第 \(day.id) 天").navigationBarTitleDisplayMode(.inline)
         .toolbar {
+            if !studiedFamilyWords.isEmpty {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { stopAudio(); showingFamilyRecap = true } label: { Image(systemName: "list.bullet") }
+                        .accessibilityLabel("查看学过的 \(family.root) 词表")
+                        .accessibilityIdentifier("course.familyReview")
+                }
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 Button {
                     autoGuide.toggle()
@@ -364,7 +354,7 @@ struct CourseLessonView: View {
                     openRemainingFamily()
                 } else { advance() }
             } label: {
-                Text(awaitingMeaning ? "看词义" : (usesInference ? "继续学习" : controlsTitle)).font(.headline).frame(maxWidth: .infinity, minHeight: 47)
+                Text(awaitingMeaning ? "看词义" : controlsTitle).font(.headline).frame(maxWidth: .infinity, minHeight: 47)
                     .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 13)).foregroundStyle(MapStyle.onAccent)
             }.accessibilityIdentifier(awaitingMeaning ? "course.revealMeaning" : controlsID)
         }.buttonStyle(.plain).foregroundStyle(MapStyle.pine).padding(.horizontal, 20).padding(.vertical, 8).background(MapStyle.page)
@@ -422,8 +412,19 @@ struct CourseLessonView: View {
         return Set(day.taughtFamilyIDs).isSubset(of: learned.union([word.id]))
     }
 
+    private func courseWordHeader(_ word: Word) -> some View {
+        HStack(spacing: 8) {
+            Text(family.courseGroupLabel(for: word))
+                .font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.pine)
+                .accessibilityIdentifier("course.wordGroupName")
+            Text("·").foregroundStyle(MapStyle.secondary).accessibilityHidden(true)
+            Text("第 \(teachingPosition) / \(words.count) 个词")
+                .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                .accessibilityIdentifier("course.group")
+        }
+    }
+
     private var nextTitle: String {
-        if justLearnedFamily { return "先练听音卡" }
         if position == day.lastStep && finished {
             guard let nextFamily else { return "回到课程路线" }
             return "开始第 \(day.id + 1) 天 · \(nextFamily.root)（\(nextFamily.meaning)）"
@@ -432,14 +433,14 @@ struct CourseLessonView: View {
         if next == day.lastStep { return "学完第 \(day.id) 天" }
         let upcoming = words[next - 1]
         let action = learned.contains(upcoming.id) ? "重温" : "学"
-        return "\(action) \(upcoming.lessonLabel(credited: learned))"
+        return "\(action) \(upcoming.lessonLabel(credited: learned.union(word.map { [$0.id] } ?? [])))"
     }
 
-    private func advance() {
+    private func advance(practiceFamily: Bool = false) {
         if position == day.lastStep && finished { nextDay(); return }
         let next = nextPosition
         stopAudio()
-        save(PendingSave(target: next, add: word?.id, complete: next == day.lastStep))
+        save(PendingSave(target: next, add: word?.id, complete: next == day.lastStep, reviewFamily: practiceFamily && justLearnedFamily))
     }
 
     private func playGuide() {
@@ -472,7 +473,7 @@ struct CourseLessonView: View {
             }
             try context.save()
             step = pending.target
-            if pending.reviewFamily { stopAudio(); showingFamilyRecap = true }
+            if pending.reviewFamily { stopAudio(); showingCards = true }
             retry = nil
             if pending.returnHome { returnToCourse() }
         }

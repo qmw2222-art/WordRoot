@@ -94,6 +94,7 @@ final class ListeningCourseTests: XCTestCase {
             }
             tap("course.next")
         }
+        tap("course.familyReview")
         for (id, spelling, meaning) in family { assertRow("course.familyRecap", id, spelling, meaning) }
         assertVisibleWords(prefix: "course.familyRecap.word.", count: 8,
                            bottom: app.buttons["course.familyRecap.cards"].frame.minY)
@@ -144,6 +145,7 @@ final class ListeningCourseTests: XCTestCase {
             XCTAssertEqual(app.staticTexts["course.word"].label, item.1)
             tap("course.next")
         }
+        tap("course.familyReview")
         for (id, spelling, meaning) in family { assertRow("course.familyRecap", id, spelling, meaning) }
         tap("course.familyRecap.cards")
         XCTAssertTrue(app.staticTexts["第 1 张 · 共 8 张"].exists)
@@ -168,6 +170,7 @@ final class ListeningCourseTests: XCTestCase {
             }
             tap("course.next")
             if english == "portability" {
+                tap("course.familyReview")
                 for (id, spelling, meaning) in family { assertRow("course.familyRecap", id, spelling, meaning) }
                 tap("course.familyRecap.close")
             }

@@ -189,6 +189,8 @@ final class DailyStartTests: XCTestCase {
             return
         }
         practiceAgain.tap()
+        XCTAssertFalse(app.staticTexts["transfer.saved"].exists)
+        tap("transfer.savedAnswers.toggle")
         XCTAssertEqual(app.staticTexts["transfer.saved"].label, "safe to drink")
         app.terminate()
         app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "meaning-backup"
@@ -196,6 +198,8 @@ final class DailyStartTests: XCTestCase {
         tap("course.start")
         tap("course.revealMeaning")
         tap("course.tryNewSentence")
+        XCTAssertFalse(app.staticTexts["transfer.saved"].exists)
+        tap("transfer.savedAnswers.toggle")
         XCTAssertEqual(app.staticTexts["transfer.saved"].label, "safe to drink")
         XCTAssertTrue(app.staticTexts["你先想到的说法"].exists)
     }

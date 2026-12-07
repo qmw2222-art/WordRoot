@@ -102,6 +102,7 @@ struct TransferPracticeView: View {
     }
     private var key: String { meaningWord.map { TransferJournal.meaningKey(day.unitID, wordID: $0.id) } ?? TransferJournal.key(day.unitID, later: later) }
     private var entry: TransferEntry { TransferJournal.decode(saved)[key] ?? TransferEntry() }
+    private var hasSavedAnswers: Bool { entry.firstAnswer != nil || entry.laterAnswer != nil || entry.ownSentence != nil }
     private var sound: String { "transfer." + key }
     private var canSaveAnswer: Bool {
         if meaningCheck { return draft.rangeOfCharacter(from: .letters) != nil }
@@ -123,7 +124,7 @@ struct TransferPracticeView: View {
                     Text(meaningCheck ? "这里的 \(meaningWord?.word ?? "") 是什么意思？用自己的话解释一下。" : "先用英语想一句。可以直接说，也可以把自己的说法记下来。")
                         .font(.body).foregroundStyle(MapStyle.secondary)
                 }
-                if entry.firstAnswer != nil {
+                if meaningCheck && hasSavedAnswers {
                     Button {
                         showSavedAnswers.toggle()
                     } label: {
@@ -131,13 +132,15 @@ struct TransferPracticeView: View {
                               systemImage: showSavedAnswers ? "chevron.up" : "chevron.down")
                     }
                     .accessibilityIdentifier("transfer.savedAnswers.toggle")
-                    if showSavedAnswers, let first = entry.firstAnswer {
+                }
+                if !meaningCheck || showSavedAnswers {
+                    if let first = entry.firstAnswer {
                         Text(entry.firstMode == "unaided" ? "你先想到的说法" : (meaningCheck ? "看过示范后写下的解释" : "听过示范后写下的说法")).font(.headline)
                         Text(first).accessibilityIdentifier("transfer.saved")
-                        if let after = entry.laterAnswer {
-                            Text("后来补充的说法").font(.headline)
-                            Text(after)
-                        }
+                    }
+                    if let after = entry.laterAnswer {
+                        Text("后来补充的说法").font(.headline)
+                        Text(after)
                     }
                 }
                 if let oralMode = entry.oralMode {
@@ -191,7 +194,7 @@ struct TransferPracticeView: View {
                     Text("换成你自己的情况").font(.headline)
                     Text("想想你在什么时候会用到 " + word.word + "，再用英语说或写一句。")
                         .foregroundStyle(MapStyle.secondary)
-                    if let sentence = entry.ownSentence {
+                    if showSavedAnswers, let sentence = entry.ownSentence {
                         Text(sentence).accessibilityIdentifier("transfer.ownSentence")
                     }
                     TextField("写一句自己的英语（可跳过）", text: Binding(
@@ -201,7 +204,7 @@ struct TransferPracticeView: View {
                     if let sentence = entry.sentenceDraft?.trimmingCharacters(in: .whitespacesAndNewlines),
                        sentence.unicodeScalars.contains(where: { (65...90).contains($0.value) || (97...122).contains($0.value) }) {
                         Button("记下我的例句") {
-                            update { $0.ownSentence = sentence; $0.sentenceDraft = nil; $0.practicedAt = Date.now }
+                            if update({ $0.ownSentence = sentence; $0.sentenceDraft = nil; $0.practicedAt = Date.now }) { showSavedAnswers = true }
                         }.accessibilityIdentifier("transfer.saveUse")
                     }
                 }
@@ -209,7 +212,7 @@ struct TransferPracticeView: View {
                     .frame(minHeight: 44).accessibilityIdentifier("transfer.later")
             }.frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity).padding(20)
         }
-        .onAppear { showSavedAnswers = showSavedAnswersByDefault || entry.firstAnswer == nil }
+        .onAppear { showSavedAnswers = showSavedAnswersByDefault || !hasSavedAnswers }
         .background(MapStyle.page.ignoresSafeArea()).navigationTitle(meaningCheck ? "换一句试试" : (later ? "隔天换个条件" : "换个条件试一句"))
         .navigationBarTitleDisplayMode(.inline).toolbar(.visible, for: .navigationBar)
         .onDisappear { speaker.stop(id: sound); speaker.stop(id: sound + ".word") }
@@ -233,6 +236,7 @@ struct TransferPracticeView: View {
                 row.firstMode = PracticeAnswerMode(sawModel: row.sawModel).rawValue
             } else { row.laterAnswer = answer }
         }) else { return false }
+        showSavedAnswers = true
         editing = false
         return true
     }
