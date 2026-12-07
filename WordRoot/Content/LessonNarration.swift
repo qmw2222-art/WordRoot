@@ -30,13 +30,21 @@ extension Word {
 
     var studyLabel: String { "\(word)（\(primaryMeaning)）" }
 
-    // These two literal, authored formations use a stem taught in the same lesson.
+    // Only use a known free stem with an explicitly authored prefix or suffix in this sense.
     var inferenceStemID: String? {
-        switch id {
-        case "drink.drinkable": return "drink.drink"
-        case "help.helpful": return "help.help"
-        default: return nil
-        }
+        guard let parts, parts.count == 2, let combined, !combined.isEmpty,
+              let affix = parts.first(where: { $0.text.hasPrefix("-") || $0.text.hasSuffix("-") }),
+              let stem = parts.first(where: { $0.text != affix.text }),
+              !stem.text.contains("-"), word != stem.text,
+              let lexicon = try? Lexicon.bundled.get(), let family = lexicon.entry(id: id)?.family else { return nil }
+        // Resolve an actual word of this family. Bound roots and ambiguous homographs cannot be credited stems.
+        let stems = family.words.filter { $0.word.lowercased() == stem.text.lowercased() && $0.id != id }
+        return stems.count == 1 ? stems[0].id : nil
+    }
+
+    func canInferMeaning(credited: Set<String>) -> Bool {
+        guard let stem = inferenceStemID else { return false }
+        return credited.contains(stem) && !credited.contains(id)
     }
 
     func lessonLabel(credited: Set<String>) -> String {

@@ -54,6 +54,14 @@ enum CourseUpgradeFixture {
             return
         }
         guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
+        if name == "resume-please" {
+            guard let day = course[2], let index = day.lessonIDs.firstIndex(of: "basic.please") else { throw BackupError.invalidSnapshot }
+            let row = CourseDayRecord(day: day.recordID, step: day.storedStep(for: index + 1))
+            row.studiedIDs = Array(day.lessonIDs.prefix(index))
+            context.insert(row)
+            try context.save()
+            return
+        }
         if name == "alias-backup" {
             try exerciseMigration(context: context, course: course, defaults: defaults)
             return

@@ -3,6 +3,7 @@ import SwiftUI
 
 struct CourseLessonView: View {
     @Environment(\.modelContext) private var context
+    @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(SpeechPlayer.self) private var speaker
     @Query private var records: [CourseDayRecord]
     @AppStorage("wordroot.course.autoGuide") private var autoGuide = true
@@ -60,14 +61,16 @@ struct CourseLessonView: View {
         word.map { "继续学 \($0.studyLabel)" } ?? "回到本课小结"
     }
     private var usesInference: Bool {
-        guard let word, let stem = word.inferenceStemID, word.parts?.count == 2 else { return false }
-        return learned.contains(stem) && !learned.contains(word.id)
+        word?.canInferMeaning(credited: learned) == true
     }
     private var awaitingMeaning: Bool { usesInference && revealedWordID != word?.id }
     private var sound: String { "course.\(day.id).\(position)" }
 
     var body: some View {
         VStack(spacing: 0) {
+            if !typeSize.isAccessibilitySize, word != nil, !usesInference {
+                LessonRootReminder(family: family, prefix: "course", soundID: sound + ".reminder")
+            }
             ScrollView {
                 VStack(alignment: .leading, spacing: 15) {
                     if position == 0 { opening }
@@ -77,20 +80,51 @@ struct CourseLessonView: View {
                                 Button(supplementTitle, action: openRemainingFamily)
                                     .accessibilityIdentifier("course.supplementFamily")
                             }
-                            Text("今天学的词 · 日常表达").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
+                            if !typeSize.isAccessibilitySize {
+                                Text("今天学的词 · 日常表达").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
+                            }
                         }
-                        if let group = day.studyGroup(at: teachingPosition) {
+                        if !typeSize.isAccessibilitySize, let group = day.studyGroup(at: teachingPosition) {
                             HStack(spacing: 8) {
                                 Text("\(family.root) 词族").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.pine)
                                 Text("·").foregroundStyle(MapStyle.secondary)
                                 Text("第 \(teachingPosition) / \(words.count) 个词").font(.subheadline).foregroundStyle(MapStyle.secondary)
                             }
-                            .accessibilityIdentifier("course.group")
+                                .accessibilityIdentifier("course.group")
+                        }
+                        if justLearnedFamily {
+                            Button {
+                                stopAudio()
+                                showingFamilyRecap = true
+                            } label: {
+                                Label("查看 \(family.root) 词表", systemImage: "list.bullet")
+                                    .font(.subheadline.weight(.semibold)).frame(minHeight: 44)
+                            }.accessibilityIdentifier("course.familyReview")
                         }
                         if !showingFamilyRecap { StudyCard(word: word, prefix: "course", soundID: sound,
                                                          inferenceRevealed: usesInference ? !awaitingMeaning : nil) {
-                            sentence(for: word)
+                            if usesInference || hasDistinctCourseExample(for: word) {
+                                sentence(for: word)
+                            }
                         }.id(word.id) }
+                        if typeSize.isAccessibilitySize {
+                            if !usesInference {
+                                LessonRootReminder(family: family, prefix: "course", soundID: sound + ".reminder")
+                            }
+                            if let group = day.studyGroup(at: teachingPosition) {
+                                HStack(spacing: 8) {
+                                    Text("\(family.root) 词族").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.pine)
+                                    Text("·").foregroundStyle(MapStyle.secondary)
+                                    Text("第 \(teachingPosition) / \(words.count) 个词").font(.subheadline).foregroundStyle(MapStyle.secondary)
+                                }.accessibilityIdentifier("course.group")
+                            }
+                            if !family.words.contains(where: { $0.id == word.id }) {
+                                Text("今天学的词 · 日常表达").font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
+                            }
+                        }
+                        if typeSize.isAccessibilitySize, !awaitingMeaning, !word.example.isEmpty {
+                            tryNewSentenceButton(for: word)
+                        }
                         if day.dailyStart == true, day.id > DailyCourse.freeDays.upperBound,
                            let focus = day.starterExamples?.first,
                            focus.ids.first(where: { day.studyBasicIDs.contains($0) }) == word.id {
@@ -109,12 +143,8 @@ struct CourseLessonView: View {
                 .frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity)
             }
             .id(position)
-            if !awaitingMeaning, let word, word.id == "drink.drinkable", usesInference || learned.contains(word.id) {
-                Button { stopAudio(); checkingWordMeaning = true } label: {
-                    Text("合上词卡，换一句试试").font(.subheadline.weight(.semibold))
-                        .frame(maxWidth: .infinity, minHeight: 44).contentShape(Rectangle())
-                }.buttonStyle(.plain).foregroundStyle(MapStyle.pine)
-                    .accessibilityIdentifier("course.tryNewSentence")
+            if !typeSize.isAccessibilitySize, !awaitingMeaning, let word, !word.example.isEmpty {
+                tryNewSentenceButton(for: word)
             }
             controls
         }
@@ -141,7 +171,7 @@ struct CourseLessonView: View {
         .onDisappear { stopAudio() }
         .accessibilityHidden(checkingWordMeaning)
         .navigationDestination(isPresented: $checkingWordMeaning) {
-            TransferPracticeView(day: day, later: false, drinkableMeaningCheck: true)
+            if let word { TransferPracticeView(day: day, later: false, meaningWord: word) }
         }
         .sheet(isPresented: $showingCards) { MemoryCardsSheet(words: studiedFamilyWords, lexicon: lexicon, family: family) }
         .sheet(isPresented: $showingFamilyRecap) {
@@ -178,6 +208,15 @@ struct CourseLessonView: View {
             Label("学完整个 \(family.root) 词族 · \(family.words.count) 个用法", systemImage: "point.3.connected.trianglepath.dotted")
                 .frame(minHeight: 44)
         }.accessibilityIdentifier("course.family.all")
+    }
+
+    private func tryNewSentenceButton(for word: Word) -> some View {
+        Button { stopAudio(); checkingWordMeaning = true } label: {
+            Text(word.id == "drink.drinkable" ? "合上词卡，换一句试试" : "合上词卡，在句子里试试")
+                .font(.subheadline.weight(.semibold))
+                .frame(maxWidth: .infinity, minHeight: 44).contentShape(Rectangle())
+        }.buttonStyle(.plain).foregroundStyle(MapStyle.pine)
+            .accessibilityIdentifier("course.tryNewSentence")
     }
 
     private var talkLink: some View {
@@ -224,14 +263,32 @@ struct CourseLessonView: View {
     }
 
     /// An authored example is shared only by senses explicitly taught with that same sentence.
+    private func hasDistinctCourseExample(for word: Word) -> Bool {
+        if day.unitID == 1 && word.id == "sense.portable.easy-carry" {
+            return day.dialogue.contains { $0.text != word.example || $0.translation != word.translation }
+        }
+        if let example = day.starterExample(for: word.id) {
+            return example.text != word.example || example.translation != word.translation
+        }
+        if word.id == day.bridge.familyID {
+            return day.bridge.text != word.example || day.bridge.translation != word.translation
+        }
+        return false
+    }
+
+    /// An authored example is shared only by senses explicitly taught with that same sentence.
     @ViewBuilder private func sentence(for word: Word, overview: Bool = false) -> some View {
         let everyday = day.studyBasicIDs.compactMap { lexicon.word(id: $0) }
         if day.unitID == 1 && word.id == "sense.portable.easy-carry" {
             VStack(alignment: .leading, spacing: 5) {
-                SentenceInStudy(text: day.dialogue[0].text, translation: day.dialogue[0].translation,
-                    neighbors: [], current: word.id, soundID: sound + ".question", open: openContextWord)
-                SentenceInStudy(text: day.dialogue[1].text, translation: day.dialogue[1].translation,
-                    neighbors: everyday.filter { $0.id == "basic.bag" }, current: word.id, soundID: sound + ".reply", open: openContextWord)
+                ForEach(day.dialogue.indices.filter {
+                    day.dialogue[$0].text != word.example || day.dialogue[$0].translation != word.translation
+                }, id: \.self) { index in
+                    let line = day.dialogue[index]
+                    SentenceInStudy(text: line.text, translation: line.translation,
+                        neighbors: index == 0 ? [] : everyday.filter { $0.id == "basic.bag" },
+                        current: word.id, soundID: sound + (index == 0 ? ".question" : ".reply"), open: openContextWord)
+                }
             }
         } else if let example = day.starterExample(for: word.id) {
             SentenceInStudy(text: example.text, translation: example.translation,
@@ -366,7 +423,7 @@ struct CourseLessonView: View {
     }
 
     private var nextTitle: String {
-        if justLearnedFamily { return "看 \(family.root) 词表，练听音卡" }
+        if justLearnedFamily { return "先练听音卡" }
         if position == day.lastStep && finished {
             guard let nextFamily else { return "回到课程路线" }
             return "开始第 \(day.id + 1) 天 · \(nextFamily.root)（\(nextFamily.meaning)）"
@@ -382,7 +439,7 @@ struct CourseLessonView: View {
         if position == day.lastStep && finished { nextDay(); return }
         let next = nextPosition
         stopAudio()
-        save(PendingSave(target: next, add: word?.id, complete: next == day.lastStep, reviewFamily: justLearnedFamily))
+        save(PendingSave(target: next, add: word?.id, complete: next == day.lastStep))
     }
 
     private func playGuide() {
@@ -410,7 +467,9 @@ struct CourseLessonView: View {
         if pending.complete && covered.isSuperset(of: day.lessonIDs) { row.completedAt = row.completedAt ?? .now }
         else if !alreadyFinished { row.completedAt = nil }
         do {
-            if let id = pending.add { _ = try CourseReview.seed(id, in: context) }
+            if let id = pending.add, !usesInference || revealedWordID == id {
+                _ = try CourseReview.seed(id, in: context)
+            }
             try context.save()
             step = pending.target
             if pending.reviewFamily { stopAudio(); showingFamilyRecap = true }

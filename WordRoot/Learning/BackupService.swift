@@ -173,9 +173,8 @@ enum BackupService {
                 guard validPracticeKey(key) else { return false }
                 if key == TransferJournal.storageKey {
                     guard let journal = try? JSONDecoder().decode([String: TransferEntry].self, from: value) else { return false }
-                    return journal.keys.allSatisfy { key in
-                        CourseDay.dayRange.contains { TransferJournal.key($0, later: true) == key || TransferJournal.key($0, later: false) == key || TransferJournal.meaningKey($0) == key }
-                    }
+                    guard let lexicon = try? Lexicon.bundled.get() else { return false }
+                    return journal.keys.allSatisfy { TransferJournal.isValidKey($0, lexicon: lexicon) }
                 }
                 return (try? JSONDecoder().decode([String: String].self, from: value)) != nil
             }) else { throw BackupError.invalidSnapshot }

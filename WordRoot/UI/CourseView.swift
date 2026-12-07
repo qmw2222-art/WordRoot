@@ -7,6 +7,7 @@ struct CourseView: View {
     @Query(sort: \FamilyPracticeRecord.key) private var familyPractice: [FamilyPracticeRecord]
     @Environment(SubscriptionService.self) private var subscription
     @State private var path: [Route] = []
+    @ScaledMetric(relativeTo: .largeTitle) private var headlineSize: CGFloat = 48
     @State private var review: ReviewRound?
     @AppStorage(TransferJournal.storageKey) private var recallData = Data()
     private func nextRecall(at date: Date) -> CourseDay? {
@@ -27,6 +28,7 @@ struct CourseView: View {
 
     private enum Route: Hashable {
         case discovery
+        case recentUsage(Int, String)
         case phase(CoursePhase)
         case day(Int, fromBeginning: Bool = false)
     }
@@ -61,6 +63,12 @@ struct CourseView: View {
                             .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 13))
                         }.buttonStyle(.plain).accessibilityIdentifier("course.discovery")
                     }
+                    if let recent = recentWordAttempt {
+                        NavigationLink(value: Route.recentUsage(recent.day.id, recent.word.id)) {
+                            Label("回看 " + recent.word.word + " · " + recent.label, systemImage: "clock.arrow.circlepath")
+                                .frame(minHeight: 44)
+                        }.accessibilityIdentifier("course.recentWordAttempt")
+                    }
                     VStack(alignment: .leading, spacing: 10) {
                         Text("课程路线").font(.headline).foregroundStyle(MapStyle.pine)
                             .accessibilityAddTraits(.isHeader)
@@ -82,6 +90,12 @@ struct CourseView: View {
                 switch route {
                 case .discovery:
                     if let practice = discoveryWord { HomeWordDiscovery(day: practice.day, word: practice.word) }
+                case let .recentUsage(number, id):
+                    if let day = course[number], let word = lexicon.word(id: id) {
+                        MembershipGate(free: DailyCourse.freeDays.contains(number), context: "回看本课的词") {
+                            TransferPracticeView(day: day, later: false, meaningWord: word)
+                        }
+                    }
                 case .phase(let phase):
                     phaseDays(phase)
                 case let .day(number, fromBeginning):
@@ -114,7 +128,29 @@ struct CourseView: View {
         .sheet(item: $review) { MemoryCardsSheet(words: $0.words, lexicon: lexicon, family: $0.family, isHomeReview: $0.family == nil) }
     }
 
+    private var recentWordAttempt: (day: CourseDay, word: Word, label: String)? {
+        let rows = TransferJournal.decode(recallData).compactMap { key, value -> (Date, CourseDay, Word, String)? in
+            guard let date = value.practicedAt, let split = key.firstIndex(of: "."),
+                  let unit = Int(key[..<split]) else { return nil }
+            let id: String
+            if key == TransferJournal.meaningKey(unit) { id = "drink.drinkable" }
+            else if key.hasPrefix("\(unit).word.") { id = String(key.dropFirst("\(unit).word.".count)) }
+            else { return nil }
+            guard let word = lexicon.word(id: id),
+                  let day = course.days.first(where: { $0.unitID == unit && $0.lessonIDs.contains(id) }) else { return nil }
+            let label = value.ownSentence != nil ? "我写的例句" : (value.firstAnswer != nil ? "我的解释" : "口头尝试")
+            return (date, day, word, label)
+        }
+        return rows.max(by: { $0.0 < $1.0 }).map { ($0.1, $0.2, $0.3) }
+    }
+
     private var discoveryWord: (day: CourseDay, word: Word)? {
+        // When a learner already knows the stem, offer a word from the lesson they are taking.
+        if let day = suggestedDay, DailyCourse.freeDays.contains(day.id) || subscription.hasAccess,
+           let row = records.first(where: { $0.day == day.recordID }) {
+            let learned = row.credited(in: day)
+            if let next = day.words(in: lexicon).first(where: { $0.canInferMeaning(credited: learned) }) { return (day, next) }
+        }
         guard let word = lexicon.word(id: "drink.drinkable"),
               let day = course.days.first(where: { $0.lessonIDs.contains(word.id) })
                     ?? (try? DailyCourse.bundled.get())?.days.first(where: { $0.lessonIDs.contains(word.id) }) else { return nil }
@@ -151,14 +187,14 @@ struct CourseView: View {
                 }.font(.subheadline.weight(.semibold)).foregroundStyle(MapStyle.secondary)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(finishedWords ? day.title : (current?.word ?? family.root))
-                        .font(.system(.largeTitle, design: .serif, weight: .bold))
+                        .font(.system(size: headlineSize, weight: .bold, design: .serif))
                         .foregroundStyle(MapStyle.ink)
                         .accessibilityAddTraits(.isHeader)
                         .accessibilityIdentifier("course.currentWord")
                     if finishedWords {
                         Text("本课小结").font(.title3)
                     } else if let current {
-                        if current.inferenceStemID == nil || learned.contains(current.id) {
+                        if !current.canInferMeaning(credited: learned) {
                             Text(current.primaryMeaning).font(.title2)
                         }
                     } else {
@@ -191,22 +227,10 @@ struct CourseView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("course.start")
-                if step > 0 {
-                    NavigationLink(value: Route.day(day.id, fromBeginning: true)) {
-                        Label(day.id == 1 ? "从头跟学第一课" : "从头跟学这一天", systemImage: "arrow.counterclockwise")
-                            .font(.subheadline).frame(minHeight: 44)
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("course.restart")
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 16) { lessonOptions(day: day, step: step) }.fixedSize(horizontal: true, vertical: false)
+                    VStack(alignment: .leading, spacing: 2) { lessonOptions(day: day, step: step) }
                 }
-                Button { autoGuide.toggle() } label: {
-                    Label(autoGuide ? "自动带读已开启" : "自动带读已关闭",
-                          systemImage: autoGuide ? "speaker.wave.2" : "speaker.slash")
-                        .font(.subheadline).frame(minHeight: 44)
-                }
-                .buttonStyle(.plain)
-                .accessibilityHint(autoGuide ? "轻点后可安静地看文字" : "轻点后会在课里自动播放示范")
-                .accessibilityIdentifier("course.autoVoice")
             } else {
                 Label("100 天课程已完成", systemImage: "checkmark.seal.fill")
                     .font(.title2.weight(.bold))
@@ -259,13 +283,35 @@ struct CourseView: View {
     private func startTitle(day: CourseDay, words: [Word], step: Int) -> String {
         if !DailyCourse.freeDays.contains(day.id) && !subscription.hasAccess { return "开通后学第 \(day.id) 天" }
         if step == 0 { return day.id == 1 ? "跟我学第一课" : "跟我学第 \(day.id) 天" }
-        if step <= words.count { return "继续学 \(words[step - 1].lessonLabel(credited: records.first { $0.day == day.recordID }?.credited(in: day) ?? []))" }
+        if step <= words.count {
+            let word = words[step - 1], learned = records.first { $0.day == day.recordID }?.credited(in: day) ?? []
+            return "继续学 " + (word.canInferMeaning(credited: learned) ? word.word : word.studyLabel)
+        }
         return "继续第 \(day.id) 天的小结"
+    }
+
+    @ViewBuilder private func lessonOptions(day: CourseDay, step: Int) -> some View {
+        if step > 0 {
+            NavigationLink(value: Route.day(day.id, fromBeginning: true)) {
+                Label(day.id == 1 ? "从头跟学第一课" : "从头跟学这一天", systemImage: "arrow.counterclockwise")
+                    .font(.subheadline).frame(minHeight: 44)
+            }
+            .buttonStyle(.plain)
+            .accessibilityIdentifier("course.restart")
+        }
+        Button { autoGuide.toggle() } label: {
+            Label(autoGuide ? "自动带读已开启" : "自动带读已关闭",
+                  systemImage: autoGuide ? "speaker.wave.2" : "speaker.slash")
+                .font(.subheadline).frame(minHeight: 44)
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint(autoGuide ? "轻点后可安静地看文字" : "轻点后会在课里自动播放示范")
+        .accessibilityIdentifier("course.autoVoice")
     }
 
     private func phaseCard(_ phase: CoursePhase) -> some View {
         NavigationLink(value: Route.phase(phase)) {
-            MapPanel {
+            VStack(spacing: 0) {
                 HStack(spacing: 13) {
                     Image(systemName: phase.symbol)
                         .font(.title3.weight(.semibold))
@@ -283,7 +329,9 @@ struct CourseView: View {
                         .accessibilityHidden(true)
                 }
                 .foregroundStyle(MapStyle.pine)
-            }
+                .padding(.vertical, 9)
+                Divider()
+            }.contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .accessibilityIdentifier("course.phase.\(phase.rawValue)")
@@ -358,7 +406,7 @@ private struct HomeWordDiscovery: View {
         .background(MapStyle.page.ignoresSafeArea())
         .navigationTitle("拆词猜义").navigationBarTitleDisplayMode(.inline).toolbar(.visible, for: .navigationBar)
         .navigationDestination(isPresented: $practicing) {
-            TransferPracticeView(day: day, later: false, drinkableMeaningCheck: true)
+            TransferPracticeView(day: day, later: false, meaningWord: word)
         }
     }
 }

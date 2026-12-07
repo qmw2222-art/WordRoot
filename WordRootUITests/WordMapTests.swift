@@ -75,7 +75,7 @@ final class WordMapTests: XCTestCase {
     }
 
     func testSearchAndAnotherFamilyUseTheSameDetails() async throws {
-        try await usePurchasedCourse()
+        try await usePurchasedCourse(relaunch: app)
         selectFamily("form")
         tap("branch.form.transform")
         assertWord("transform")
@@ -107,7 +107,7 @@ final class WordMapTests: XCTestCase {
     }
 
     func testFullCatalogIsBrowsableWithFullAccess() async throws {
-        try await usePurchasedCourse()
+        try await usePurchasedCourse(relaunch: app)
         app.tabBars.buttons["地图"].tap()
         let search = app.textFields["map.search"]
         XCTAssertTrue(search.waitForExistence(timeout: 8))
@@ -247,7 +247,7 @@ final class WordMapTests: XCTestCase {
     }
 
     func testCourseStagesAndLinkToWordMap() async throws {
-        try await usePurchasedCourse()
+        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.travel")
         tap("course.day.42")
         XCTAssertEqual(app.staticTexts["course.root"].label, "port")
@@ -266,7 +266,7 @@ final class WordMapTests: XCTestCase {
     }
 
     func testLastDayReturnsToPlan() async throws {
-        try await usePurchasedCourse()
+        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.other")
         let lastDay = app.buttons["course.day.100"]
         for _ in 0..<16 where !lastDay.isHittable { app.swipeUp() }
@@ -322,6 +322,16 @@ final class WordMapTests: XCTestCase {
 
     private func tap(_ identifier: String, file: StaticString = #filePath, line: UInt = #line) {
         let button = app.buttons[identifier].firstMatch
+        if identifier.hasPrefix("course.related.") {
+            let lesson = app.scrollViews.firstMatch
+            XCTAssertTrue(button.waitForExistence(timeout: 6), identifier, file: file, line: line)
+            // This link belongs to the lesson scroll view above the pinned practice controls.
+            for _ in 0..<5 {
+                let point = CGPoint(x: button.frame.midX, y: button.frame.midY)
+                if lesson.frame.insetBy(dx: 0, dy: 8).contains(point) { break }
+                if point.y > lesson.frame.midY { lesson.swipeUp() } else { lesson.swipeDown() }
+            }
+        }
         for _ in 0..<12 where !button.isHittable {
             if button.exists && button.frame.midY < app.frame.midY {
                 app.swipeDown()
@@ -337,6 +347,10 @@ final class WordMapTests: XCTestCase {
         for _ in 0..<35 {
             if app.buttons["course.familyRecap.close"].exists { tap("course.familyRecap.close", file: file, line: line) }
             if app.staticTexts["course.done"].exists { return }
+            if app.buttons["course.revealMeaning"].exists {
+                XCTAssertFalse(app.buttons["course.next"].exists, "An unseen word must give the learner time to guess", file: file, line: line)
+                tap("course.revealMeaning", file: file, line: line)
+            }
             tap("course.next", file: file, line: line)
         }
         XCTFail("The lesson never reached its summary", file: file, line: line)

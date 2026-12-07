@@ -191,11 +191,12 @@ struct FamilyMapView: View {
                     HStack(alignment: .firstTextBaseline) {
                         Text("\(family.rootKind) \(family.root) · \(family.meaning)")
                             .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                            .accessibilityIdentifier("map.family.headline")
                         Spacer()
                         NavigationLink(value: Route.familyStudy(family.id)) {
                             Text("完整学词族").font(.subheadline.weight(.semibold))
                         }.accessibilityIdentifier("map.family.all")
-                    }.accessibilityIdentifier("map.family.headline")
+                    }
                 }
                 FamilyDiagram(family: family, openWord: { openWord($0) })
             } else {
@@ -340,10 +341,13 @@ private struct FamilyDiagram: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             rootNode
-            Rectangle().fill(MapStyle.line).frame(width: 1, height: 25).padding(.leading, 18)
+            WordOverviewGrid(words: family.words, prefix: "catalog.", select: openWord)
+                .padding(.vertical, 10)
+            Text("这些词怎样构成").font(.headline).foregroundStyle(MapStyle.pine)
+                .accessibilityAddTraits(.isHeader).padding(.top, 9).padding(.bottom, 12)
             ForEach(family.mapWords) { word in
                 branch(word)
-            }
+            }.padding(.leading, 4)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .contain)
@@ -351,7 +355,10 @@ private struct FamilyDiagram: View {
     }
 
     private var rootNode: some View {
-        HStack(alignment: .firstTextBaseline, spacing: 12) {
+        let layout = typeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 6))
+            : AnyLayout(HStackLayout(alignment: .firstTextBaseline, spacing: 12))
+        return layout {
             Text(family.root)
                 .font(.system(.largeTitle, design: .serif, weight: .bold))
                 .minimumScaleFactor(0.75)
@@ -360,8 +367,9 @@ private struct FamilyDiagram: View {
                 Text(family.meaning).font(.subheadline).foregroundStyle(MapStyle.secondary)
                 RootPronunciationRow(family: family, prefix: "map", soundID: "map.root." + family.id, ink: MapStyle.pine)
             }
-            Spacer()
+            if !typeSize.isAccessibilitySize { Spacer() }
         }
+        .padding(.vertical, 6)
         .frame(maxWidth: .infinity, minHeight: 78, alignment: .leading)
         .padding(.horizontal, 16)
         .background(MapStyle.surface)
@@ -399,8 +407,9 @@ private struct FamilyDiagram: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .accessibilityElement(children: .combine)
-        .accessibilityIdentifier("map.word." + word.id)
+        .accessibilityLabel("\(word.word)，\(word.formation)")
+        .accessibilityHint("查看读音、例句和关联词")
+        .accessibilityIdentifier("branch." + word.id)
         .overlay(alignment: .bottom) { Rectangle().fill(MapStyle.line.opacity(0.7)).frame(height: 0.5).padding(.leading, 16) }
     }
 }

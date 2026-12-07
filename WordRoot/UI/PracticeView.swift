@@ -86,7 +86,8 @@ struct MemoryCardsView: View {
     private var question: ListeningQuestion? { queue.indices.contains(index) ? queue[index] : nil }
 
     private var autoAdvanceID: UUID? {
-        guard let question, nextDue != nil, chosen == question.wordID, !reviewingAnswer,
+        guard let question, question.retryDate.map({ $0 > .now }) ?? true,
+              nextDue != nil, chosen == question.wordID, !reviewingAnswer,
               scenePhase == .active, !voiceOver, !switchControl, speaker.activeID == nil else { return nil }
         return question.id
     }
@@ -107,7 +108,10 @@ struct MemoryCardsView: View {
                     if let familyName { Text("\(familyName) 词族").font(.headline).accessibilityIdentifier("cards.family") }
                     Text("第 \(index + 1) 张 · 共 \(queue.count) 张").font(.subheadline).foregroundStyle(MapStyle.secondary)
                     VStack(alignment: .leading, spacing: 13) {
-                        if q.retryDate != nil { Text("刚才那张，再想一次").font(.subheadline).foregroundStyle(MapStyle.secondary) }
+                        if let retry = q.retryDate {
+                            Text(retry <= .now ? "上次没记住的词，再想一次" : "刚才那张，再想一次")
+                                .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                        }
                         Text(mode == .spelling ? "听到的是哪个单词？" : "听到的词是什么意思？")
                             .font(.title2.bold()).accessibilityIdentifier("cards.prompt")
                         Button { play(q) } label: {

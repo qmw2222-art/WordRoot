@@ -93,6 +93,8 @@ struct SubscriptionView: View {
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(MapStyle.page)
         .navigationTitle(subscription.isPersonalTest ? "个人测试权限" : subscription.hasAccess ? "课程与购买" : "开通完整课程")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar)

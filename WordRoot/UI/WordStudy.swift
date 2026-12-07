@@ -88,9 +88,19 @@ struct StudyCard<Usage: View>: View {
     private func discovery(revealed: Bool) -> some View {
         let parts = word.parts ?? []
         var spelling = AttributedString(word.word)
-        if let stem = parts.first, let range = spelling.range(of: stem.text) {
-            spelling.foregroundColor = MapStyle.pine
-            spelling[range.upperBound...].foregroundColor = Color(UIColor { traits in traits.userInterfaceStyle == .dark ? .systemYellow : UIColor(red: 0.52, green: 0.30, blue: 0.08, alpha: 1) })
+        spelling.foregroundColor = MapStyle.ink
+        let amber = Color(UIColor { traits in
+            traits.userInterfaceStyle == .dark ? .systemYellow : UIColor(red: 0.52, green: 0.30, blue: 0.08, alpha: 1)
+        })
+        if let stem = parts.first(where: { !$0.text.hasPrefix("-") && !$0.text.hasSuffix("-") }),
+           let range = spelling.range(of: stem.text) {
+            spelling[range].foregroundColor = MapStyle.pine
+            for affix in parts where affix.text.hasPrefix("-") || affix.text.hasSuffix("-") {
+                let letters = affix.text.trimmingCharacters(in: CharacterSet(charactersIn: "-"))
+                if let affixRange = spelling.range(of: letters), affixRange != range {
+                    spelling[affixRange].foregroundColor = amber
+                }
+            }
         }
         return VStack(alignment: .leading, spacing: 16) {
             Text(spelling).font(.system(.largeTitle, design: .serif, weight: .bold))
@@ -126,6 +136,19 @@ struct StudyCard<Usage: View>: View {
         }
     }
 
+    @ViewBuilder private var meaningPicture: some View {
+        let image: String? = switch word.id {
+        case "drink.drinkable": "DrinkableWater"
+        case "basic.water": "WordWater"
+        case "basic.train": "WordTrain"
+        default: nil
+        }
+        if let image {
+            Image(image).resizable().scaledToFit().frame(maxHeight: 125)
+                .clipShape(RoundedRectangle(cornerRadius: 10)).accessibilityHidden(true)
+        }
+    }
+
     private var teaching: some View {
         VStack(alignment: .leading, spacing: 18) {
             VStack(alignment: .leading, spacing: 8) {
@@ -141,6 +164,7 @@ struct StudyCard<Usage: View>: View {
                 }
             }
             WordPronunciationRow(word: word, prefix: prefix, audioID: soundID + ".word")
+            meaningPicture
             if let parts = word.parts, let combined = word.combined {
                 WordPartsView(word: word, parts: parts, combined: combined, formation: word.formation, soundID: soundID, prefix: prefix)
             }
@@ -264,10 +288,12 @@ struct StudiedWordsList: View {
 }
 
 struct FamilyStudyView: View {
+    @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(SpeechPlayer.self) private var speaker
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
     @AppStorage private var cursor: String
+    @State private var revealedID: String?
     @State private var cardsOpen = false
     @State private var saveFailed = false
     let family: WordFamily
@@ -283,6 +309,11 @@ struct FamilyStudyView: View {
     private var index: Int { family.words.firstIndex { $0.id == cursor } ?? 0 }
     private var word: Word { family.words[index] }
     private var soundID: String { "family.study." + word.id }
+    private var canInfer: Bool {
+        guard let stem = word.inferenceStemID else { return false }
+        return family.words.prefix(index).contains { $0.id == stem }
+    }
+    private var isHidden: Bool { canInfer && revealedID != word.id }
 
     var body: some View {
         ScrollView {
@@ -296,11 +327,25 @@ struct FamilyStudyView: View {
                 } else {
                     Text("第 \(index + 1) / \(family.words.count) 个用法").font(.headline)
                         .foregroundStyle(MapStyle.secondary).accessibilityIdentifier("family.position")
-                    StudyCard(word: word, prefix: "family", soundID: soundID)
+                    StudyCard(word: word, prefix: "family", soundID: soundID,
+                              inferenceRevealed: canInfer ? !isHidden : nil) {
+                        if canInfer {
+                            Text(word.example).font(.headline).accessibilityIdentifier("family.context.line")
+                            Text(word.translation).foregroundStyle(MapStyle.secondary)
+                        }
+                    }
+                    .id(word.id)
+                    if isHidden {
+                        Button("看词义") { revealedID = word.id }
+                            .frame(minHeight: 44).accessibilityIdentifier("family.revealMeaning")
+                    } else if typeSize.isAccessibilitySize {
+                        sentenceLink
+                    }
                 }
             }.frame(maxWidth: .infinity, alignment: .leading).padding(20)
         }
         .id(cursor)
+        .onChange(of: cursor) { _, _ in revealedID = nil }
         .safeAreaInset(edge: .top, spacing: 0) {
             if !done { LessonRootReminder(family: family, prefix: "family", soundID: soundID + ".reminder") }
         }
@@ -318,18 +363,21 @@ struct FamilyStudyView: View {
                     .padding(.horizontal).padding(.vertical, 5).background(MapStyle.page)
                     .accessibilityIdentifier("family.recapCards")
             } else {
-                HStack {
-                    if index > 0 { Button("上一词") { cursor = family.words[index - 1].id } }
-                    Button(index + 1 < family.words.count ? "下一词 · \(family.words[index + 1].word)" : "学完整组") {
-                        do {
-                            _ = try CourseReview.seed(word.id, in: context)
-                            try context.save()
-                            cursor = index + 1 < family.words.count ? family.words[index + 1].id : "finished"
-                        } catch {
-                            context.rollback()
-                            saveFailed = true
-                        }
-                    }.buttonStyle(.borderedProminent).accessibilityIdentifier("family.next")
+                VStack(spacing: 0) {
+                    if !typeSize.isAccessibilitySize, !isHidden { sentenceLink }
+                    HStack {
+                        if index > 0 { Button("上一词") { cursor = family.words[index - 1].id } }
+                        Button(index + 1 < family.words.count ? "下一词 · \(family.words[index + 1].word)" : "学完整组") {
+                            do {
+                                if !isHidden { _ = try CourseReview.seed(word.id, in: context) }
+                                try context.save()
+                                cursor = index + 1 < family.words.count ? family.words[index + 1].id : "finished"
+                            } catch {
+                                context.rollback()
+                                saveFailed = true
+                            }
+                        }.buttonStyle(.borderedProminent).accessibilityIdentifier("family.next")
+                    }
                 }.frame(maxWidth: .infinity).padding(8).background(MapStyle.page)
             }
         }
@@ -338,6 +386,19 @@ struct FamilyStudyView: View {
             Button("知道了", role: .cancel) {}
         }
         .onDisappear { stopFamilyAudio() }
+    }
+
+    @ViewBuilder private var sentenceLink: some View {
+        if let course = try? DailyCourse.bundled.get(),
+           let number = course.firstDayBySense[word.id], let day = course[number] {
+            NavigationLink { TransferPracticeView(day: day, later: false, meaningWord: word) } label: {
+                Label("合上词卡，在句子里试试", systemImage: "text.bubble")
+                    .font(.subheadline.weight(.semibold))
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .contentShape(Rectangle())
+            }.buttonStyle(.plain).foregroundStyle(MapStyle.pine)
+                .accessibilityIdentifier("family.trySentence")
+        }
     }
 
     private func stopFamilyAudio() {

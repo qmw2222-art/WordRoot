@@ -32,6 +32,33 @@ final class UnifiedUpgradeTests: XCTestCase {
         app.navigationBars.buttons.element(boundBy: 0).tap()
     }
 
+    func testCurrentWordLetsMeWriteMyOwnExampleAndRevisitMyActualAttempt() {
+        app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "port-backup-v24"
+        app.launch()
+        tap("course.start")
+        if app.buttons["course.revealMeaning"].exists { tap("course.revealMeaning") }
+        tap("course.tryNewSentence")
+        tap("transfer.wordAudio")
+        XCTAssertFalse(app.alerts["暂时无法发音"].exists)
+        XCTAssertFalse(app.staticTexts["transfer.model"].exists)
+        XCTAssertFalse(app.staticTexts["transfer.saved"].exists)
+        tap("transfer.reveal")
+        XCTAssertFalse(app.staticTexts["transfer.saved"].exists)
+        let use = app.textFields["transfer.useDraft"]
+        for _ in 0..<4 where !use.isHittable { app.swipeUp() }
+        use.tap()
+        use.typeText("My charger is portable.")
+        tap("transfer.saveUse")
+        XCTAssertEqual(app.staticTexts["transfer.ownSentence"].label, "My charger is portable.")
+        app.terminate()
+        app.launch()
+        tap("course.recentWordAttempt")
+        XCTAssertTrue(app.staticTexts["transfer.prompt"].label.contains("portable"))
+        XCTAssertFalse(app.staticTexts["transfer.model"].exists)
+        XCTAssertEqual(app.staticTexts["transfer.ownSentence"].label, "My charger is portable.")
+        XCTAssertFalse(app.staticTexts["transfer.saved"].exists)
+    }
+
     func testAnInterruptedTransferIsAnEditableDraftBeforeAndAfterAHint() {
         open("yesterday-1")
         tap("home.transfer")

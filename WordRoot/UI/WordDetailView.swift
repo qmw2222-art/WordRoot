@@ -26,6 +26,14 @@ struct WordDetailView: View {
                 }
                 .buttonStyle(.borderedProminent).tint(MapStyle.accent)
                 .accessibilityIdentifier("word.practice")
+                if let course = try? DailyCourse.bundled.get(),
+                   let unit = course.firstDayBySense[word.id], let day = course[unit] {
+                    NavigationLink {
+                        TransferPracticeView(day: day, later: false, meaningWord: word)
+                    } label: {
+                        Label("在句子里试试这个词", systemImage: "text.bubble").frame(minHeight: 44)
+                    }.accessibilityIdentifier("word.contextPractice")
+                }
                 Button(action: returnToFamily) {
                     Label("回到 \(family.root) 词族地图", systemImage: "map")
                         .frame(maxWidth: .infinity, minHeight: 44)
