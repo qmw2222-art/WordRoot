@@ -2,11 +2,13 @@ import SwiftUI
 import UIKit
 
 struct FamilyMapView: View {
+    static let currentFamilyKey = "wordroot.currentFamily"
+    static let lastReadWordKey = "wordroot.lastReadWord"
     @Environment(SubscriptionService.self) private var subscription
-    @AppStorage("wordroot.currentFamily") private var familyID = ""
-    @AppStorage("wordroot.lastReadWord") private var lastReadWord = ""
+    @AppStorage(FamilyMapView.currentFamilyKey) private var familyID = ""
+    @AppStorage(FamilyMapView.lastReadWordKey) private var lastReadWord = ""
     @FocusState private var searchFocused: Bool
-    @State private var path: [Route] = []
+    @Binding var path: [Route]
     @State private var query = ""
     @State private var showingDirectory = false
     let lexicon: Lexicon
@@ -14,7 +16,7 @@ struct FamilyMapView: View {
     let suggestedFamilyID: String?
     @Binding var requestedWord: String?
 
-    private enum Route: Hashable {
+    enum Route: Hashable {
         case word(String)
         case practice(String)
         case familyStudy(String)
@@ -61,7 +63,10 @@ struct FamilyMapView: View {
                 case .word(let id):
                     MembershipGate(free: course?.isFree(wordID: id) == true, context: "学习这个词和它的用法") {
                         if let word = lexicon.word(id: id) {
-                            wordDetail(word).onAppear { lastReadWord = word.id }
+                            wordDetail(word).onAppear {
+                                guard path.last == route else { return }
+                                lastReadWord = word.id
+                            }
                         }
                     }
                 case .practice(let id):

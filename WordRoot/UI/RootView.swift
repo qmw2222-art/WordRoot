@@ -9,6 +9,9 @@ struct RootView: View {
     @State private var migrationFailed = false
     @State private var tab: Tab = .course
     @State private var requestedWord: String?
+    @State private var learningSession = UUID()
+    @State private var coursePath: [CourseView.Route] = []
+    @State private var mapPath: [FamilyMapView.Route] = []
     @Query(sort: \CourseDayRecord.updatedAt, order: .reverse) private var courseRecords: [CourseDayRecord]
 
     let studyDefaults: UserDefaults
@@ -34,7 +37,7 @@ struct RootView: View {
             TabView(selection: $tab) {
                 Group {
                     if let course {
-                        CourseView(course: course, lexicon: lexicon, studyDefaults: studyDefaults) { id in
+                        CourseView(path: $coursePath, course: course, lexicon: lexicon, studyDefaults: studyDefaults) { id in
                             requestedWord = id
                             tab = .map
                         }
@@ -43,16 +46,25 @@ struct RootView: View {
                                                description: Text("应用内的课程文件缺失或损坏。"))
                     }
                 }
+                .id(learningSession)
                 .tabItem { Label("课程", systemImage: "book") }
                 .tag(Tab.course)
-                FamilyMapView(lexicon: lexicon, course: course,
+                FamilyMapView(path: $mapPath, lexicon: lexicon, course: course,
                               suggestedFamilyID: course?.nextStudyDay(in: courseRecords)?.familyID, requestedWord: $requestedWord)
+                    .id(learningSession)
                     .tabItem { Label("地图", systemImage: "map") }
                     .tag(Tab.map)
                 HistoryView(lexicon: lexicon, course: course)
                     .tabItem { Label("记录", systemImage: "chart.bar.xaxis") }
                     .tag(Tab.history)
-                NavigationStack { DataSettingsView(studyDefaults: studyDefaults) }
+                NavigationStack {
+                    DataSettingsView(studyDefaults: studyDefaults) {
+                        requestedWord = nil
+                        coursePath.removeAll()
+                        mapPath.removeAll()
+                        learningSession = UUID()
+                    }
+                }
                     .tabItem { Label("设置", systemImage: "gearshape") }
                     .tag(Tab.settings)
             }

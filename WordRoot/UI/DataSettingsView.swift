@@ -25,6 +25,7 @@ struct DataSettingsView: View {
     @Environment(SubscriptionService.self) private var subscription
     @Environment(SpeechPlayer.self) private var speaker
     let studyDefaults: UserDefaults
+    let onLearningDataChanged: () -> Void
     @State private var document: SnapshotDocument?
     @State private var exporting = false
     @State private var importing = false
@@ -99,7 +100,7 @@ struct DataSettingsView: View {
             Button("先导出备份") { export() }
             Button("取消", role: .cancel) {}
         } message: {
-            Text("将删除课程进度、作答和复习卡片。已购买的课程权益由 Apple 账户保存。")
+            Text("清除课程和地图进度、作答、练习草稿和复习卡片。再次打开课程会从第 1 天开始。课程权益和朗读设置会保留。")
         }
     }
 
@@ -122,11 +123,19 @@ struct DataSettingsView: View {
             )
             try before.write(to: directory.appendingPathComponent("WordRoot-BeforeRestore.json"), options: .atomic)
             try BackupService.restore(pendingRestore, into: context, defaults: studyDefaults)
+            clearPreviousNavigation()
             message = "已恢复学习记录。"
             Task { await subscription.refresh() }
         } catch {
             message = "恢复未完成。请检查备份版本与内容。"
         }
+    }
+
+    // Map bookmarks describe the outgoing progress and are not part of a learning backup.
+    private func clearPreviousNavigation() {
+        studyDefaults.removeObject(forKey: FamilyMapView.currentFamilyKey)
+        studyDefaults.removeObject(forKey: FamilyMapView.lastReadWordKey)
+        onLearningDataChanged()
     }
 
     private func deleteHistory() {
@@ -135,7 +144,8 @@ struct DataSettingsView: View {
             try context.save()
             BackupService.replaceFamilyCursors(with: [:], defaults: studyDefaults)
             BackupService.replacePractice(with: [:], defaults: studyDefaults)
-            message = "已删除本机学习记录。"
+            clearPreviousNavigation()
+            message = "学习进度已重置，可以从第 1 天开始。"
             Task { await subscription.refresh() }
         } catch {
             context.rollback()

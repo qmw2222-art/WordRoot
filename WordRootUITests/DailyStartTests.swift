@@ -66,7 +66,7 @@ final class DailyStartTests: XCTestCase {
         XCTAssertTrue(ids.contains { $0.identifier == "course.branch.basic.i" })
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.word"].label, "drink")
-        XCTAssertEqual(app.staticTexts["course.context.line"].label, "I drink water.")
+        XCTAssertEqual(app.staticTexts["course.example"].label, "I drink water.")
         for _ in ids {
             if app.buttons["course.revealMeaning"].exists { tap("course.revealMeaning") }
             tap("course.next")

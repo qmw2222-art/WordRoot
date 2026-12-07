@@ -6,7 +6,7 @@ struct CourseView: View {
     private var records: [CourseDayRecord] { storedLessons.filter { course.day(forRecord: $0.day) != nil } }
     @Query(sort: \FamilyPracticeRecord.key) private var familyPractice: [FamilyPracticeRecord]
     @Environment(SubscriptionService.self) private var subscription
-    @State private var path: [Route] = []
+    @Binding var path: [Route]
     @ScaledMetric(relativeTo: .largeTitle) private var headlineSize: CGFloat = 48
     @State private var review: ReviewRound?
     @AppStorage(TransferJournal.storageKey) private var recallData = Data()
@@ -26,7 +26,7 @@ struct CourseView: View {
     let studyDefaults: UserDefaults
     let openWord: (String) -> Void
 
-    private enum Route: Hashable {
+    enum Route: Hashable {
         case discovery
         case recentUsage(Int, String)
         case phase(CoursePhase)
@@ -102,7 +102,7 @@ struct CourseView: View {
                     if let day = course[number], let family = lexicon.family(id: day.familyID) {
                         MembershipGate(free: DailyCourse.freeDays.contains(number), context: "接着学第 \(number) 天 · \(family.root)") {
                             CourseLessonView(
-                                day: day, fromBeginning: fromBeginning,
+                                day: day, fromBeginning: fromBeginning, isCurrentLesson: { path.last == route },
                                 nextFamily: course[number + 1].flatMap { lexicon.family(id: $0.familyID) },
                                 family: family, lexicon: lexicon,
                                 openWord: openWord, returnToCourse: { path.removeAll() },

@@ -18,6 +18,7 @@ struct CourseLessonView: View {
     @State private var retry: PendingSave?
     let day: CourseDay
     let fromBeginning: Bool
+    let isCurrentLesson: () -> Bool
     let nextFamily: WordFamily?
     let family: WordFamily
     let lexicon: Lexicon
@@ -33,10 +34,11 @@ struct CourseLessonView: View {
         var returnHome = false
     }
 
-    init(day: CourseDay, fromBeginning: Bool, nextFamily: WordFamily?, family: WordFamily,
+    init(day: CourseDay, fromBeginning: Bool, isCurrentLesson: @escaping () -> Bool, nextFamily: WordFamily?, family: WordFamily,
          lexicon: Lexicon, openWord: @escaping (String) -> Void,
          returnToCourse: @escaping () -> Void, nextDay: @escaping () -> Void) {
         self.day = day; self.fromBeginning = fromBeginning; self.nextFamily = nextFamily
+        self.isCurrentLesson = isCurrentLesson
         self.family = family; self.lexicon = lexicon
         self.openWord = openWord; self.returnToCourse = returnToCourse; self.nextDay = nextDay
         let id = day.recordID
@@ -152,7 +154,7 @@ struct CourseLessonView: View {
             }
         }
         .onAppear {
-            guard !entered else { return }
+            guard !entered, isCurrentLesson() else { return }
             entered = true
             if records.isEmpty || fromBeginning { save(PendingSave(target: 0, add: nil, complete: false)) }
             if autoGuide && position == 0 { playGuide() }
@@ -215,6 +217,12 @@ struct CourseLessonView: View {
         }.accessibilityIdentifier("course.talk")
     }
 
+    private func overviewGrid(_ entries: [Word]) -> some View {
+        WordOverviewGrid(words: entries, prefix: "course.branch.", learned: learned, concealNewDerivatives: true) { word in
+            if let index = day.lessonIDs.firstIndex(of: word.id) { go(index + 1) }
+        }
+    }
+
     private var opening: some View {
         VStack(alignment: .leading, spacing: words.count > 18 ? 6 : 10) {
             Text(day.title).font(.headline).foregroundStyle(MapStyle.pine)
@@ -227,9 +235,22 @@ struct CourseLessonView: View {
             }
             .foregroundStyle(MapStyle.onAccent).padding(.horizontal, 12)
             .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 13))
-            Text(day.firstBoundRoot ? WordFamily.firstIntroduction : family.rootIntro).font(.subheadline)
-            WordOverviewGrid(words: words, prefix: "course.branch.", learned: learned, concealNewDerivatives: true) { word in
-                if let index = day.lessonIDs.firstIndex(of: word.id) { go(index + 1) }
+            let familyIDs = Set(family.words.map(\.id))
+            let related = words.filter { familyIDs.contains($0.id) }
+            let other = words.filter { !familyIDs.contains($0.id) }
+            if other.isEmpty {
+                Text(day.firstBoundRoot ? WordFamily.firstIntroduction : family.rootIntro).font(.subheadline)
+                overviewGrid(words)
+            } else {
+                if day.firstBoundRoot { Text(WordFamily.firstIntroduction).font(.subheadline) }
+                if !related.isEmpty {
+                    Text("\(family.root) 词族").font(.headline)
+                        .accessibilityIdentifier("course.overview.family")
+                    overviewGrid(related)
+                }
+                Text("本课还会用到").font(.headline)
+                    .accessibilityIdentifier("course.overview.other")
+                overviewGrid(other)
             }
             VStack(alignment: .leading, spacing: 6) {
                 Text(day.guide).accessibilityIdentifier("course.guide")

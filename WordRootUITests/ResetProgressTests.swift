@@ -13,6 +13,28 @@ final class ResetProgressTests: XCTestCase {
         app.launch()
     }
 
+    func testResetClosesMapWordAndRemovesResumeBookmark() {
+        app.tabBars.buttons["地图"].tap()
+        let search = app.textFields["map.search"]
+        search.tap()
+        search.typeText("bag")
+        app.buttons["search.basic.bag"].tap()
+        XCTAssertEqual(app.staticTexts["word.word"].label, "bag")
+        app.tabBars.buttons["设置"].tap()
+        app.buttons["删除本机学习记录"].tap()
+        app.alerts.buttons["删除"].tap()
+        app.tabBars.buttons["地图"].tap()
+        XCTAssertTrue(app.staticTexts["map.title"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["map.resume"].exists)
+        XCTAssertFalse(app.staticTexts["word.word"].exists)
+        app.terminate()
+        app.launchEnvironment.removeValue(forKey: "WORDROOT_TEST_LEGACY_DAY")
+        app.launch()
+        app.tabBars.buttons["地图"].tap()
+        XCTAssertTrue(app.staticTexts["map.title"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["map.resume"].exists)
+    }
+
     func testCancelThenConfirmDeletionReturnsToDayOneAfterRelaunch() {
         let start = app.buttons["course.start"]
         XCTAssertTrue(start.waitForExistence(timeout: 8))
