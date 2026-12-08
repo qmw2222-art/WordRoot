@@ -24,6 +24,9 @@ struct TransferEntry: Codable {
     var ownSentence: String?
     var sentenceDraft: String?
     var practicedAt: Date?
+    var meaningOutcome: String?
+    var communicationOutcome: String?
+    var targetWordUsed: Bool?
 }
 
 enum TransferJournal {
@@ -80,23 +83,8 @@ struct TransferPracticeView: View {
     @FocusState private var editing: Bool
     private var prompt: TransferPrompt {
         if let word = meaningWord {
-            if word.id != "drink.drinkable" {
-                let line: String
-                let translation: String
-                switch word.id {
-                case "sense.portable.easy-carry": (line, translation) = ("Is this charger portable?", "这个充电器方便携带吗？")
-                case "help.helpful": (line, translation) = ("Your directions were helpful.", "你指的路很有帮助。")
-                case "help.helper": (line, translation) = ("We need a helper at the front desk.", "前台需要一个帮手。")
-                default:
-                    if let scene = day.starterExample(for: word.id) { (line, translation) = (scene.text, scene.translation) }
-                    else if day.bridge.familyID == word.id || day.bridge.basicID == word.id {
-                        (line, translation) = (day.bridge.text, day.bridge.translation)
-                    } else { (line, translation) = (word.example, word.translation) }
-                }
-                return TransferPrompt(prompt: line, answer: word.primaryMeaning, translation: translation)
-            }
-            return TransferPrompt(prompt: "The tap water here is drinkable.", answer: "这里的自来水可以喝。",
-                                  translation: "drinkable 在这句话里是「可以饮用的」。")
+            return TransferExamples47.prompts[word.id] ??
+                TransferPrompt(prompt: word.example, answer: word.primaryMeaning, translation: word.translation)
         }
         return later ? day.nextTransfer : day.transfer
     }
@@ -143,6 +131,17 @@ struct TransferPracticeView: View {
                         Text(after)
                     }
                 }
+                if entry.firstAnswer != nil || entry.oralMode != nil {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("这次你做到了什么？（自我记录）").font(.headline)
+                        Button("我理解了这个词") { update { $0.meaningOutcome = "self_reported_understood" } }
+                            .accessibilityIdentifier("transfer.outcome.meaning")
+                        if !meaningCheck {
+                            Button("我完成了沟通") { update { $0.communicationOutcome = "self_reported_completed" } }
+                            Button("我主动用了这个词") { update { $0.targetWordUsed = true } }
+                        }
+                    }
+                }
                 if let oralMode = entry.oralMode {
                     Text(oralMode == "assisted" ? (meaningCheck ? "已记下看过示范后的口头尝试" : "已记下这次听过示范后的口头尝试") : "已记下这次独立的口头尝试")
                         .font(.subheadline).foregroundStyle(MapStyle.secondary)
@@ -184,6 +183,7 @@ struct TransferPracticeView: View {
                         guard update({
                             $0.practicedAt = Date.now
                             $0.oralMode = PracticeAnswerMode.first($0.oralMode, sawModel: $0.sawModel)
+                            $0.meaningOutcome = "self_reported"
                             $0.completed = true
                         }) else { return }
                         dismiss()

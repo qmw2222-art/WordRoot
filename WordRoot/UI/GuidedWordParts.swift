@@ -87,14 +87,16 @@ struct SentenceInStudy: View {
     var body: some View {
         MapPanel {
             VStack(alignment: .leading, spacing: 6) {
-                HStack(alignment: .firstTextBaseline) {
-                    Text(text).font(.system(.title3, design: .serif, weight: .medium))
-                        .accessibilityIdentifier("course.context.line")
-                    Spacer(minLength: 2)
-                    SpeechButton(id: soundID, text: text, label: "听这句话", identifier: "course.context.audio")
-                        .labelStyle(.iconOnly)
+                IllustratedSentence(text: text, imageID: "course.context.scene") {
+                    HStack(alignment: .firstTextBaseline) {
+                        Text(text).font(.system(.title3, design: .serif, weight: .medium))
+                            .accessibilityIdentifier("course.context.line")
+                        Spacer(minLength: 2)
+                        SpeechButton(id: soundID, text: text, label: "听这句话", identifier: "course.context.audio")
+                            .labelStyle(.iconOnly)
+                    }
+                    Text(translation).font(.subheadline).foregroundStyle(MapStyle.secondary)
                 }
-                Text(translation).font(.subheadline).foregroundStyle(MapStyle.secondary)
                 if !pieces.isEmpty {
                     Button { showingPieces.toggle() } label: {
                         Label("逐段看意思", systemImage: showingPieces ? "chevron.up" : "chevron.down")

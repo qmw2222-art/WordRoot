@@ -87,6 +87,7 @@ struct CourseLessonView: View {
                             courseWordHeader(word)
                         }
                         if !showingFamilyRecap { StudyCard(word: word, prefix: "course", soundID: sound,
+                                                         showsExample: !repeatsCourseSentence(for: word),
                                                          inferenceRevealed: usesInference ? !awaitingMeaning : nil) {
                             if usesInference || hasDistinctCourseExample(for: word) {
                                 sentence(for: word)
@@ -271,6 +272,12 @@ struct CourseLessonView: View {
                 sentence(for: first, overview: true)
             }
         }
+    }
+
+    // Keep the course translation and its interactive phrases when only the translation differs.
+    private func repeatsCourseSentence(for word: Word) -> Bool {
+        guard let example = day.starterExample(for: word.id) else { return false }
+        return example.text == word.example && example.translation != word.translation
     }
 
     /// An authored example is shared only by senses explicitly taught with that same sentence.

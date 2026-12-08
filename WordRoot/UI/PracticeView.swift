@@ -22,6 +22,10 @@ struct MemoryCardsView: View {
     @State private var chosen: String?
     @State private var nextDue: Date?
     @State private var heard = false
+    @State private var recallAnswer = ""
+    @State private var showChoices = false
+    @State private var usedHint = false
+    @State private var unsure = false
     @State private var playbackFailed = false
     @State private var missed: Set<String> = []
     @State private var saveFailed = false
@@ -30,6 +34,7 @@ struct MemoryCardsView: View {
     private let practiceKey: String?
     private let lexicon: Lexicon
     private var originalQuestions: [ListeningQuestion] { queue.filter { $0.retryDate == nil } }
+    private var usesFreeRecall: Bool { mode == .meaning && (familyName != nil || practiceKey == FamilyPracticeProgress.homeReviewKey) }
     private let familyName: String?
 
     private let finishTitle: String
@@ -84,6 +89,11 @@ struct MemoryCardsView: View {
     }
 
     private var question: ListeningQuestion? { queue.indices.contains(index) ? queue[index] : nil }
+    private var feedbackPrefix: String {
+        if unsure { return "这次先看解释。 " }
+        if chosen == question?.wordID { return "记得很清楚。 " }
+        return "再记一下。 "
+    }
 
     private var autoAdvanceID: UUID? {
         guard let question, question.retryDate.map({ $0 > .now }) ?? true,
@@ -134,13 +144,35 @@ struct MemoryCardsView: View {
                     if playbackFailed { Text("这次没播出声音，请点「再听这个词」。").font(.subheadline) }
                     if heard || nextDue != nil {
                         if nextDue == nil {
-                            HStack(spacing: 10) { answerModes }
-                            ForEach(q.options.compactMap { lexicon.word(id: $0) }) { option in
-                                choice(option, for: q, mode: mode)
+                            if usesFreeRecall {
+                                TextField("先想想它是什么意思", text: $recallAnswer)
+                                    .textFieldStyle(.roundedBorder)
+                                    .accessibilityIdentifier("cards.recallAnswer")
+                                Button("检查我的回答") { submitRecall(recallAnswer, for: q) }
+                                    .disabled(recallAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                                    .accessibilityIdentifier("cards.recallSubmit")
+                                Button(unsure ? "收起选项" : "给我选项") {
+                                    unsure.toggle()
+                                    showChoices = unsure
+                                    usedHint = true
+                                }.accessibilityIdentifier("cards.showChoices")
+                                if unsure {
+                                    Button("我不确定") { submitUncertain(for: q) }
+                                        .accessibilityIdentifier("cards.uncertain")
+                                } else {
+                                    Button("我想不起来") { submitUnknown(for: q) }
+                                        .accessibilityIdentifier("cards.skip")
+                                }
+                            }
+                            if !usesFreeRecall || showChoices {
+                                HStack(spacing: 10) { answerModes }
+                                ForEach(q.options.compactMap { lexicon.word(id: $0) }) { option in
+                                    choice(option, for: q, mode: mode)
+                                }
                             }
                         } else {
                             HStack {
-                                Text((chosen == q.wordID ? "选对了。 " : "再记一下。 ") + word.word + " · " + word.meaning)
+                                Text(feedbackPrefix + word.word + " · " + word.meaning)
                                     .font(.headline).accessibilityIdentifier("cards.feedback")
                                 Spacer()
                                 if answeredID != nil {
@@ -182,7 +214,7 @@ struct MemoryCardsView: View {
                             }
                             Text("下次复习 · " + nextRecallDescription(date)).font(.subheadline)
                                 .foregroundStyle(MapStyle.secondary).accessibilityIdentifier("cards.nextDate")
-                        } else {
+                        } else if !usesFreeRecall {
                             Button("想不起来") { submit(nil, for: q) }.frame(minHeight: 44)
                                 .accessibilityIdentifier("cards.unknown")
                         }
@@ -329,15 +361,45 @@ struct MemoryCardsView: View {
         guard heard, nextDue == nil, question?.id == q.id else { return }
         let correct = option?.id == q.wordID
         let answer = option.map { mode.label($0) } ?? "想不起来"
+        persistAnswer(correct: correct, answer: answer, q: q, independent: false)
+    }
+
+    private func submitRecall(_ rawAnswer: String, for q: ListeningQuestion) {
+        guard heard, nextDue == nil, question?.id == q.id,
+              let word = lexicon.word(id: q.wordID) else { return }
+        let answer = rawAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
+        let acceptable = [word.meaning] + word.acceptedAnswers + (word.otherMeanings ?? [])
+        let normalized = answer.lowercased().filter { $0.isLetter || $0.isNumber }
+        let correct = acceptable.contains {
+            $0.lowercased().filter { $0.isLetter || $0.isNumber } == normalized
+        }
+        persistAnswer(correct: correct, answer: answer, q: q, independent: !usedHint)
+    }
+
+    private func submitUnknown(for q: ListeningQuestion) {
+        persistAnswer(correct: false, answer: "想不起来", q: q, independent: false)
+    }
+
+    private func submitUncertain(for q: ListeningQuestion) {
+        unsure = true
+        // Keep this as an ungraded self-report. Showing the answer is feedback, not a wrong response.
+        chosen = nil
+        nextDue = q.retryDate ?? .now
+    }
+
+    private func persistAnswer(correct: Bool, answer: String, q: ListeningQuestion, independent: Bool) {
         do {
             let date: Date
             if let original = q.retryDate { date = original }
-            else { date = try CourseReview.grade(q.wordID, as: correct ? .good : .again, attemptID: q.id, in: context) }
+            else { date = try CourseReview.grade(q.wordID, as: correct && independent ? .good : .again, attemptID: q.id, in: context) }
             let assisted = q.retryDate != nil
+            let assistedAnswer = usedHint || assisted
             let result = AnswerEvaluation(outcome: correct ? .correct : .incorrect, normalizedAnswer: answer,
-                                          usedAssistance: assisted, isIndependentEvidence: false)
-            context.insert(LearningAttemptRecord(reviewAttemptID: q.id, senseID: q.wordID, ability: .choiceRecognition,
-                                                firstAnswer: answer, evaluation: result, wasShownAnswer: assisted))
+                                          usedAssistance: assistedAnswer,
+                                          isIndependentEvidence: independent && !assistedAnswer)
+            let ability: LearningAbility = independent ? .meaningRecall : .choiceRecognition
+            context.insert(LearningAttemptRecord(reviewAttemptID: q.id, senseID: q.wordID, ability: ability,
+                                                firstAnswer: answer, evaluation: result, wasShownAnswer: assistedAnswer))
             var updatedQueue = queue
             var updatedMissed = missed
             if !correct && !assisted {
@@ -354,6 +416,7 @@ struct MemoryCardsView: View {
             reviewingAnswer = false
             chosen = option?.id
             nextDue = date
+            recallAnswer = ""
         } catch {
             context.rollback()
             saveFailed = true
@@ -365,6 +428,7 @@ struct MemoryCardsView: View {
         stop()
         reviewingAnswer = false
         heard = false; playbackFailed = false; chosen = nil; nextDue = nil; saveFailed = false
+        recallAnswer = ""; showChoices = false; usedHint = false
         index += 1
     }
 

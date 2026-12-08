@@ -1,6 +1,14 @@
 import SwiftData
 import SwiftUI
 
+struct DelayedRecallRound: Identifiable {
+    let id = UUID()
+    let day: CourseDay
+    let words: [Word]
+    let completedAt: Date
+    let stage: Int
+}
+
 struct CourseView: View {
     @Query(sort: \CourseDayRecord.updatedAt, order: .reverse) private var storedLessons: [CourseDayRecord]
     private var records: [CourseDayRecord] { storedLessons.filter { course.day(forRecord: $0.day) != nil } }
@@ -9,6 +17,8 @@ struct CourseView: View {
     @Binding var path: [Route]
     @ScaledMetric(relativeTo: .largeTitle) private var headlineSize: CGFloat = 48
     @State private var review: ReviewRound?
+    @State private var delayedReview: DelayedRecallRound?
+    @AppStorage(DelayedRecallJournal.storageKey) private var delayedRecallData = Data()
     @AppStorage(TransferJournal.storageKey) private var recallData = Data()
     private func nextRecall(at date: Date) -> CourseDay? {
         let journal = TransferJournal.decode(recallData)
@@ -48,6 +58,14 @@ struct CourseView: View {
                 VStack(alignment: .leading, spacing: 21) {
                     header
                     today
+                    if let delayed = dueDelayedRecall {
+                        Button { delayedReview = delayed } label: {
+                            Label("开始第 \(delayed.stage) 天回访 · \(delayed.words.count) 个旧词", systemImage: "calendar.badge.clock")
+                                .frame(maxWidth: .infinity, minHeight: 48)
+                        }
+                        .buttonStyle(.borderedProminent).tint(MapStyle.pine)
+                        .accessibilityIdentifier("course.delayedRecall")
+                    }
                     if let practice = discoveryWord {
                         NavigationLink(value: Route.discovery) {
                             HStack(spacing: 14) {
@@ -126,6 +144,34 @@ struct CourseView: View {
             }
         }
         .sheet(item: $review) { MemoryCardsSheet(words: $0.words, lexicon: lexicon, family: $0.family, isHomeReview: $0.family == nil) }
+        .sheet(item: $delayedReview) { round in
+            NavigationStack {
+                DelayedRecallView(day: round.day, words: round.words, completedAt: round.completedAt, stage: round.stage)
+            }
+        }
+    }
+
+    private var dueDelayedRecall: DelayedRecallRound? {
+        let journal = DelayedRecallJournal.decode(delayedRecallData)
+        for dayNumber in 1...2 {
+            guard let day = course[dayNumber],
+                  let record = records.first(where: { $0.day == day.recordID }),
+                  let completedAt = record.completedAt,
+                  record.isFinished(in: day) else { continue }
+            let words = DelayedRecallSchedule.eligibleWords(day: day, lexicon: lexicon,
+                                                           credited: record.credited(in: day))
+            guard !words.isEmpty, let stage = DelayedRecallJournal.dueStage(completedAt: completedAt, now: .now) else { continue }
+            let priorStage = stage == 30 ? 7 : nil
+            if let priorStage,
+               DelayedRecallSchedule.completedCount(day: day, stage: priorStage, words: words, journal: journal) < words.count {
+                continue
+            }
+            let done = DelayedRecallSchedule.completedCount(day: day, stage: stage, words: words, journal: journal)
+            if done < words.count {
+                return DelayedRecallRound(day: day, words: words, completedAt: completedAt, stage: stage)
+            }
+        }
+        return nil
     }
 
     private var recentWordAttempt: (day: CourseDay, word: Word, label: String)? {

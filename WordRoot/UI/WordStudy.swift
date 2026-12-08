@@ -139,7 +139,6 @@ struct StudyCard<Usage: View>: View {
     @ViewBuilder private var meaningPicture: some View {
         let image: String? = switch word.id {
         case "drink.drinkable": "DrinkableWater"
-        case "basic.water": "WordWater"
         case "basic.train": "WordTrain"
         default: nil
         }
@@ -203,23 +202,7 @@ struct StudyCard<Usage: View>: View {
                         SpeechButton(id: soundID + ".example", text: word.example, label: "听例句",
                                      identifier: prefix + ".audio.example")
                     }
-                    if word.id == "drink.drink" {
-                        let layout = typeSize.isAccessibilitySize
-                            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12))
-                            : AnyLayout(HStackLayout(alignment: .center, spacing: 12))
-                        layout {
-                            VStack(alignment: .leading, spacing: 8) { exampleText }
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                            Image("DrinkingAction")
-                                .resizable().aspectRatio(contentMode: .fit)
-                                .frame(width: typeSize.isAccessibilitySize ? 160 : 112)
-                                .clipShape(RoundedRectangle(cornerRadius: 10))
-                                .accessibilityLabel("一个人举起玻璃杯，正在喝水")
-                                .accessibilityIdentifier(prefix + ".exampleScene")
-                        }
-                    } else {
-                        exampleText
-                    }
+                    IllustratedSentence(text: word.example, imageID: prefix + ".exampleScene") { exampleText }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.vertical, 13)
