@@ -168,6 +168,9 @@ struct MemoryCardsView: View {
                                 TextField("先想想它是什么意思", text: $recallAnswer)
                                     .textFieldStyle(.roundedBorder)
                                     .accessibilityIdentifier("cards.recallAnswer")
+                                    .onChange(of: recallAnswer) { _, _ in
+                                        if pendingRecall && nextDue == nil { pendingRecall = false }
+                                    }
                                 if pendingRecall {
                                     Text("这个说法和标准释义不完全一致；请判断它是否表达了同一个意思。")
                                         .font(.subheadline).foregroundStyle(MapStyle.secondary)
@@ -488,7 +491,7 @@ struct MemoryCardsView: View {
         guard heard, nextDue == nil, question?.id == q.id else { return }
         do {
             // Self-report is not recorded as a wrong answer, but it schedules a short-term revisit.
-            let due = try CourseReview.markUncertain(q.wordID, attemptID: q.id, in: context)
+            let due = try q.retryDate ?? CourseReview.revisitWithoutGrade(q.wordID, attemptID: q.id, in: context)
             let helpKind: String
             switch (usedStructureHint, usedChoiceHint) {
             case (true, true): helpKind = "structure+choices"
@@ -501,9 +504,9 @@ struct MemoryCardsView: View {
                 firstAnswer: answer,
                 evaluation: AnswerEvaluation(outcome: .needsReview,
                                              normalizedAnswer: answer.lowercased().filter { $0.isLetter || $0.isNumber },
-                                             usedAssistance: usedHint,
+                                             usedAssistance: usedHint || q.retryDate != nil,
                                              isIndependentEvidence: false),
-                wasShownAnswer: false, assistanceKindRawValue: helpKind
+                wasShownAnswer: q.retryDate != nil, assistanceKindRawValue: q.retryDate != nil && helpKind == "none" ? "retry" : helpKind
             ))
             nextDue = due
             unsure = true
@@ -529,7 +532,8 @@ struct MemoryCardsView: View {
         do {
             let date: Date
             if let original = q.retryDate { date = original }
-            else { date = try CourseReview.grade(q.wordID, as: correct && independent ? .good : .again, attemptID: q.id, in: context) }
+            else if correct && !independent { date = try CourseReview.revisitWithoutGrade(q.wordID, attemptID: q.id, in: context) }
+            else { date = try CourseReview.grade(q.wordID, as: correct ? .good : .again, attemptID: q.id, in: context) }
             let assisted = q.retryDate != nil
             let assistedAnswer = usedHint || assisted
             let assistedFeedbackResult = usedHint || assisted

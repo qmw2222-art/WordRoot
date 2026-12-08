@@ -55,6 +55,19 @@ final class Recall47Tests: XCTestCase {
         XCTAssertFalse(app.textFields["cards.recallAnswer"].exists)
     }
 
+    func testEditingAnUnmatchedRecallCanBeCheckedAgain() {
+        openDueListeningCard()
+        let field = app.textFields["cards.recallAnswer"]
+        field.tap()
+        field.typeText("x")
+        app.buttons["cards.recallSubmit"].tap()
+        XCTAssertTrue(app.buttons["cards.recallWrong"].waitForExistence(timeout: 4))
+        field.tap()
+        field.typeText("y")
+        XCTAssertTrue(app.buttons["cards.recallSubmit"].waitForExistence(timeout: 4))
+        XCTAssertFalse(app.buttons["cards.recallWrong"].exists)
+    }
+
     func testUncertainSelfReportShowsAnswerWithoutGradingWrong() {
         openDueListeningCard()
         app.buttons["cards.uncertain"].tap()

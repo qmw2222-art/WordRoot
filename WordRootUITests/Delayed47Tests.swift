@@ -143,6 +143,11 @@ final class DelayedRecallHomeUITests: XCTestCase {
         XCTAssertFalse(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "washable = 可洗的")).firstMatch.exists)
         app.buttons.matching(NSPredicate(format: "label == %@", "看解释")).firstMatch.tap()
         XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "washable = 可洗的")).firstMatch.waitForExistence(timeout: 5))
+        app.terminate()
+        app.launch()
+        openDelayed(stage: "7")
+        XCTAssertTrue(app.staticTexts["你的解释：可清洗的"].waitForExistence(timeout: 6))
+        XCTAssertFalse(app.textFields["delayed.migration.answer"].exists)
         app.buttons["能根据构词解释"].tap()
         XCTAssertFalse(app.buttons["course.delayedRecall"].exists)
     }

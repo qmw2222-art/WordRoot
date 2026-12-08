@@ -58,13 +58,14 @@ enum CourseReview {
     }
 
     @discardableResult
-    static func markUncertain(_ senseID: String, attemptID: UUID,
+    static func revisitWithoutGrade(_ senseID: String, attemptID: UUID,
                               in context: ModelContext, now: Date = .now) throws -> Date {
         let card = try seed(senseID, in: context, now: now)
         let before = try JSONDecoder().decode(ReviewScheduleState.self, from: card.stateData)
         if before.lastAttemptID == attemptID { return before.card.due }
         var state = before
-        state.card.due = min(state.card.due, now.addingTimeInterval(10 * 60))
+        let revisit = now.addingTimeInterval(10 * 60)
+        state.card.due = state.card.due > now ? min(state.card.due, revisit) : revisit
         state.lastAttemptID = attemptID
         card.stateData = try JSONEncoder().encode(state)
         card.updatedAt = now

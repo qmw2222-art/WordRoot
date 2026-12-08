@@ -36,7 +36,7 @@ struct DelayedRecallJournal: Codable {
 
     static func migrationEligible(day: Int, credited: Set<String>, journal: Self) -> Bool {
         (credited.contains("wash.wash") || credited.contains("basic.wash"))
-            && journal.morphology?[migrationKey] == nil
+            && (journal.morphology?[migrationKey] == nil || journal.morphology?[migrationKey]?.result == "viewed")
     }
 
     static func baselineMarks(_ data: Data) -> [String: Bool] {
@@ -153,6 +153,13 @@ struct DelayedRecallView: View {
         .onAppear {
             index = words.firstIndex { journal.entries[DelayedRecallSchedule.key(day: day, stage: stage, wordID: $0.id)]?.completedAt == nil } ?? (words.count - 1)
             restoreQuestion()
+            if stage == 7, DelayedRecallJournal.migrationEligible(day: day.id, credited: credited, journal: journal),
+               let partial = journal.morphology?[DelayedRecallJournal.migrationKey], partial.result == "viewed" {
+                migrationSeen = partial.previouslySeen
+                migrationBaseKnown = partial.baseKnown
+                migrationAnswer = partial.answer ?? ""
+                migrationRevealed = true
+            }
         }
     }
 
