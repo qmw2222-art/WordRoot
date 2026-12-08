@@ -1,6 +1,12 @@
 import Foundation
 
 enum TransferExamples47 {
+    static let expanded: [String: TransferPrompt] = {
+        guard let url = Bundle.main.url(forResource: "transfer-examples-50", withExtension: "json"),
+              let bytes = try? Data(contentsOf: url),
+              let rows = try? JSONDecoder().decode([String: TransferPrompt].self, from: bytes) else { return [:] }
+        return rows
+    }()
     static let prompts: [String: TransferPrompt] = [
         "drink.drink": .init(prompt: "I drink tea with breakfast.", answer: "喝", translation: "我早餐时喝茶。"),
         "drink.drinking-water": .init(prompt: "Please bring drinking water.", answer: "饮用水", translation: "请带些饮用水来。"),

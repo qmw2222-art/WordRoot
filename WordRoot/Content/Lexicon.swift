@@ -27,6 +27,15 @@ struct Lexicon {
         var id: String { word.id }
     }
 
+    func needsMeaningContext(_ word: Word) -> Bool {
+        (word.otherMeanings?.isEmpty == false) || (word.pronunciation.flatMap { soundGroups[$0] }?.count ?? 0) > 1
+    }
+    func recognizesOtherSense(_ answer: String, of word: Word) -> Bool {
+        word.hasAlternateMeaning(answer) || word.pronunciation.flatMap { soundGroups[$0] }?.contains {
+            $0.id != word.id && ($0.acceptsMeaning(answer) || $0.hasAlternateMeaning(answer))
+        } == true
+    }
+    private let soundGroups: [String: [Word]]
     func family(id: String) -> WordFamily? { familiesByID[id] }
     func entry(id: String) -> Entry? { entriesByID[WordSense.canonical(id)] }
 
@@ -97,10 +106,12 @@ struct Lexicon {
               Set(basic.map { $0.word.lowercased() }).count == basic.count else {
             throw CocoaError(.fileReadCorruptFile)
         }
+        let bySound = Dictionary(grouping: Array(entriesByID.values.map(\.word)) + basic.filter { entriesByID[WordSense.canonical($0.id)] == nil },
+                                 by: { $0.pronunciation ?? $0.word })
         return Self(
             families: families, unavailableFamilyCount: unavailableFamilyCount,
             basicWords: Dictionary(uniqueKeysWithValues: basic.map { (WordSense.canonical($0.id), entriesByID[WordSense.canonical($0.id)]?.word ?? $0) }),
-            familiesByID: familiesByID, entriesByID: entriesByID
+            familiesByID: familiesByID, entriesByID: entriesByID, soundGroups: bySound
         )
     }
 }
@@ -178,6 +189,30 @@ struct Word: Decodable, Identifiable {
     let acceptedAnswers: [String]
     let otherMeanings: [String]?
 
+    // Shared by listening, contextual explanations and delayed recall.
+    var meaningAliases: [String] {
+        let phrases = [meaning] + acceptedAnswers + (Self.commonParaphrases[id] ?? [])
+        return phrases.flatMap { $0.components(separatedBy: CharacterSet(charactersIn: "；，、/;,")) }
+    }
+    static func normalizeMeaning(_ answer: String) -> String {
+        answer.lowercased().filter { $0.isLetter || $0.isNumber }
+    }
+    func hasAlternateMeaning(_ answer: String) -> Bool {
+        let key = Self.normalizeMeaning(answer)
+        return !key.isEmpty && (otherMeanings ?? []).contains { Self.normalizeMeaning($0) == key }
+    }
+    func acceptsMeaning(_ answer: String) -> Bool {
+        let candidate = Self.normalizeMeaning(answer)
+        return !candidate.isEmpty && meaningAliases.contains { Self.normalizeMeaning($0) == candidate }
+    }
+    private static let commonParaphrases: [String: [String]] = [
+        "drink.drinkable": ["能喝的", "可以喝的", "能喝", "可以喝", "可以饮用的", "可饮用"],
+        "help.helpful": ["有帮助", "帮得上忙的", "有用的"], "help.help-desk": ["服务柜台", "咨询台"],
+        "drink.drinking-water": ["喝的水", "供饮用的水"], "sense.portable.easy-carry": ["便携", "便携的", "方便携带的"],
+        "book.book": ["订", "预定"], "basic.book": ["书本", "书籍"], "cook.cook": ["烹饪", "做菜"], "basic.cook": ["厨子"],
+        "basic.bottle": ["瓶", "瓶子"], "pay.prepay": ["提前付款", "预先支付"], "shop.shop": ["买东西"],
+        "vis.visible.2": ["能看见的", "看得见"], "help.helpless": ["无能为力的"]
+    ]
     fileprivate var isValid: Bool {
         ![id, word, partOfSpeech, meaning, formation, explanation, example, translation].contains(where: \.isBlank)
             && !memoryCue.isBlank && pronunciation?.isBlank == false

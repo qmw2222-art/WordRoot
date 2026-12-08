@@ -21,14 +21,23 @@ final class WeeklyTransfer47Tests: XCTestCase {
         tap("home.weeklyTransfer")
         XCTAssertEqual(app.staticTexts["transfer.prompt"].label, "Is the milk still drinkable?")
         tap("transfer.oral")
-        tap("home.weeklyTransfer")
-        XCTAssertTrue(app.staticTexts["transfer.prompt"].label.contains("营地"))
-        tap("transfer.reveal")
-        tap("意思说到了，用了别的说法")
-        XCTAssertFalse(app.buttons["home.weeklyTransfer"].exists)
+        XCTAssertFalse(app.buttons["home.weeklyTransfer"].exists, "同词的表达题今天不再提示")
         app.terminate()
         app.launch()
         XCTAssertTrue(app.buttons["course.start"].waitForExistence(timeout: 8))
+        XCTAssertFalse(app.buttons["home.weeklyTransfer"].exists)
+    }
+
+    func testOnALaterDayExpressionReturnsWithoutShowingTheTarget() {
+        continueAfterFailure = false
+        app.launchEnvironment["WORDROOT_UI_TEST_RUN"] = UUID().uuidString
+        app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "weekly-expression50"
+        app.launch()
+        tap("home.weeklyTransfer")
+        XCTAssertTrue(app.staticTexts["transfer.prompt"].label.contains("营地"))
+        XCTAssertFalse(app.staticTexts["transfer.prompt"].label.contains("drinkable"))
+        tap("transfer.reveal")
+        tap("意思说到了，用了别的说法")
         XCTAssertFalse(app.buttons["home.weeklyTransfer"].exists)
     }
 }

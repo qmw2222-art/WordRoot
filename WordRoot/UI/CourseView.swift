@@ -166,7 +166,8 @@ struct CourseView: View {
         }.sorted { $0.2 < $1.2 }
         for (day, record, completedAt) in completed {
             let credited = record.credited(in: day)
-            var words = Array(DelayedRecallSchedule.eligibleWords(day: day, lexicon: lexicon, credited: credited, baseline: baseline).prefix(3))
+            let candidates = DelayedRecallSchedule.eligibleWords(day: day, lexicon: lexicon, credited: credited, baseline: baseline)
+            var words = Array(candidates.prefix(3))
             guard !words.isEmpty, let ageStage = DelayedRecallJournal.dueStage(completedAt: completedAt, now: .now) else { continue }
             let weekIncomplete = DelayedRecallSchedule.completedCount(day: day, stage: 7, words: words, journal: journal) < words.count
                 || DelayedRecallSchedule.hasUnansweredMigration(day: day, credited: credited, journal: journal)
@@ -175,7 +176,7 @@ struct CourseView: View {
             }
             let stage = ageStage == 30 && hasWeekAttempt && weekIncomplete ? 7 : ageStage
             if stage == 30 {
-                words = DelayedRecallSchedule.monthEligibleWords(day: day, words: words, journal: journal,
+                words = DelayedRecallSchedule.monthSample(day: day, candidates: candidates, journal: journal,
                                                                 completedAt: completedAt, now: .now)
                 guard !words.isEmpty else { continue }
             }

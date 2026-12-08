@@ -7,6 +7,8 @@ struct DelayedRecallEntry: Codable, Equatable {
     var firstExposedAt: Date? = nil
     var answerRevealedAt: Date? = nil
     var selfReportedCorrect: Bool? = nil
+    var revisitID: UUID? = nil
+    var heardContext: Bool? = nil
 }
 
 struct MorphologyTransferEntry: Codable, Equatable {
@@ -15,6 +17,30 @@ struct MorphologyTransferEntry: Codable, Equatable {
     var answer: String?
     var result: String?
     var completedAt: Date?
+}
+
+struct MorphologyPrompt {
+    let baseID: String
+    let base: String
+    let baseMeaning: String
+    let derivative: String
+    let sentence: String
+    let explanation: String
+    var key: String { derivative == "washable" ? DelayedRecallJournal.migrationKey : "morph50." + derivative }
+    static let prompts = [
+        Self(baseID: "wash.wash", base: "wash", baseMeaning: "洗", derivative: "washable", sentence: "This bag is washable.", explanation: "washable = 可洗的、可清洗的。wash（洗）+ -able（可以……的）。"),
+        Self(baseID: "cook.cook", base: "cook", baseMeaning: "烹饪", derivative: "precook", sentence: "We precook the rice at home.", explanation: "precook 是预先烹饪。pre- 表示提前，cook 是做饭。"),
+        Self(baseID: "basic.heat", base: "heat", baseMeaning: "加热", derivative: "reheat", sentence: "Can I reheat the soup?", explanation: "reheat 是重新加热。re- 表示再一次，heat 在这里是加热。"),
+        Self(baseID: "basic.open", base: "open", baseMeaning: "打开", derivative: "reopen", sentence: "They will reopen the shop tomorrow.", explanation: "reopen 在这里指重新开门营业。re- 是再一次，open 是开门。"),
+        Self(baseID: "basic.print", base: "print", baseMeaning: "打印", derivative: "printable", sentence: "Is this map printable?", explanation: "printable 是可以打印的。print（打印）加 -able（可以……的）。")
+    ]
+    static func forLesson(_ credited: Set<String>, journal: DelayedRecallJournal) -> Self? {
+        let known = Set(credited.map(WordSense.canonical))
+        let options = prompts.filter { known.contains($0.baseID) }
+        // Two bases may occur in one lesson. Resume an open item, then offer an unseen one.
+        return options.first { journal.morphology?[$0.key]?.result == "viewed" }
+            ?? options.first { journal.morphology?[$0.key] == nil }
+    }
 }
 
 struct DelayedRecallJournal: Codable {
@@ -35,8 +61,7 @@ struct DelayedRecallJournal: Codable {
     }
 
     static func migrationEligible(day: Int, credited: Set<String>, journal: Self) -> Bool {
-        (credited.contains("wash.wash") || credited.contains("basic.wash"))
-            && (journal.morphology?[migrationKey] == nil || journal.morphology?[migrationKey]?.result == "viewed")
+        MorphologyPrompt.forLesson(credited, journal: journal) != nil
     }
 
     static func baselineMarks(_ data: Data) -> [String: Bool] {
@@ -60,6 +85,7 @@ struct DelayedRecallView: View {
     let credited: Set<String>
     let baseline: [String: Bool]
     @AppStorage(DelayedRecallJournal.storageKey) private var data = Data()
+    @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
     @State private var index = 0
     @State private var answer = ""
@@ -69,6 +95,9 @@ struct DelayedRecallView: View {
     @State private var migrationAnswer = ""
     @State private var migrationRevealed = false
     @State private var reopenedAfterExposure = false
+    @State private var revisitNotice = false
+    @State private var saveError = false
+    private var morphologyPrompt: MorphologyPrompt? { MorphologyPrompt.forLesson(credited, journal: journal) }
 
     private var journal: DelayedRecallJournal { .decode(data) }
     private var item: Word { words[min(index, words.count - 1)] }
@@ -89,6 +118,16 @@ struct DelayedRecallView: View {
                 SpeechButton(id: "delayed.\(entryKey)", text: item.word,
                              pronunciation: item.pronunciation, label: "听单词发音",
                              identifier: "delayed.audio")
+                if !revealed, let lexicon = try? Lexicon.bundled.get(), lexicon.needsMeaningContext(item) {
+                    SpeechButton(id: "delayed.context." + entryKey, text: item.example,
+                                 label: "听例句，分清这里的意思", identifier: "delayed.context", onPlay: {
+                            var updated = journal
+                            var row = updated.entries[entryKey] ?? DelayedRecallEntry()
+                            row.heardContext = true
+                            updated.entries[entryKey] = row
+                            data = updated.encoded()
+                        })
+                }
                 if !revealed {
                     TextField("写下你想到的意思（可以跳过）", text: $answer, axis: .vertical)
                         .textFieldStyle(.roundedBorder).accessibilityIdentifier("delayed.answer")
@@ -120,7 +159,10 @@ struct DelayedRecallView: View {
                 if journal.entries[entryKey]?.completedAt != nil, index == words.count - 1, stage == 7, migrationRevealed || DelayedRecallJournal.migrationEligible(
                     day: day.id, credited: credited, journal: journal
                 ) {
-                    migrationExercise
+                    if let prompt = morphologyPrompt { migrationExercise(prompt) }
+                }
+                if revisitNotice {
+                    Text("刚才没想起来的用法已安排近期再练。").font(.footnote).accessibilityIdentifier("delayed.revisitStatus")
                 }
                 let results = words.compactMap { word -> (Word, String)? in
                     guard let result = journal.entries[DelayedRecallSchedule.key(day: day, stage: stage, wordID: word.id)]?.result else { return nil }
@@ -148,13 +190,14 @@ struct DelayedRecallView: View {
             .padding(22)
         }
         .background(MapStyle.page.ignoresSafeArea())
+        .alert("这次回访没有保存", isPresented: $saveError) { Button("知道了", role: .cancel) {} }
         .navigationTitle("第 \(stage) 天回访")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
             index = words.firstIndex { journal.entries[DelayedRecallSchedule.key(day: day, stage: stage, wordID: $0.id)]?.completedAt == nil } ?? (words.count - 1)
             restoreQuestion()
             if stage == 7, DelayedRecallJournal.migrationEligible(day: day.id, credited: credited, journal: journal),
-               let partial = journal.morphology?[DelayedRecallJournal.migrationKey], partial.result == "viewed" {
+               let prompt = morphologyPrompt, let partial = journal.morphology?[prompt.key], partial.result == "viewed" {
                 migrationSeen = partial.previouslySeen
                 migrationBaseKnown = partial.baseKnown
                 migrationAnswer = partial.answer ?? ""
@@ -173,6 +216,7 @@ struct DelayedRecallView: View {
     private func revealAnswer() {
         var updated = journal
         var entry = updated.entries[entryKey] ?? DelayedRecallEntry(completedAt: nil, result: nil, answer: nil)
+        if entry.revisitID == nil { entry.revisitID = UUID() }
         entry.answer = answer.isEmpty ? nil : answer
         if entry.answerRevealedAt == nil { entry.answerRevealedAt = .now }
         updated.entries[entryKey] = entry
@@ -180,37 +224,37 @@ struct DelayedRecallView: View {
         revealed = true
     }
 
-    private var migrationExercise: some View {
+    private func migrationExercise(_ prompt: MorphologyPrompt) -> some View {
         VStack(alignment: .leading, spacing: 12) {
             Divider()
             Text("新构词迁移 · 不计入旧词回忆")
                 .font(.headline).foregroundStyle(MapStyle.pine)
             if migrationBaseKnown == nil {
-                Text("你本来就认识 wash 吗？")
+                Text("你本来就认识 \(prompt.base) 吗？")
                 Button("认识") { migrationBaseKnown = true }
-                Button("不确定，请先教我 wash") { migrationBaseKnown = false }
+                Button("不确定，请先教我 \(prompt.base)") { migrationBaseKnown = false }
             } else if migrationSeen == nil {
-                Text("你以前见过 washable 这个词吗？")
+                Text("你以前见过 \(prompt.derivative) 这个词吗？")
                 Button("见过") { migrationSeen = true }
                 Button("没见过") { migrationSeen = false }
                 Button("不确定") { saveMigration("uncertain") }
             } else if !migrationRevealed {
-                if migrationBaseKnown == false { Text("wash = 洗。") }
+                if migrationBaseKnown == false { Text("\(prompt.base) = \(prompt.baseMeaning)。") }
                 Text("先试着理解这句，不显示词义：")
-                Text("This bag is washable.").font(.title3.weight(.semibold))
-                TextField("用自己的话猜猜 washable 的意思", text: $migrationAnswer, axis: .vertical)
+                Text(prompt.sentence).font(.title3.weight(.semibold))
+                TextField("用自己的话猜猜 \(prompt.derivative) 的意思", text: $migrationAnswer, axis: .vertical)
                     .textFieldStyle(.roundedBorder).accessibilityIdentifier("delayed.migration.answer")
                 Button("看解释") {
                     var updated = journal
                     var rows = updated.morphology ?? [:]
-                    rows[DelayedRecallJournal.migrationKey] = MorphologyTransferEntry(baseKnown: migrationBaseKnown, previouslySeen: migrationSeen, answer: migrationAnswer, result: "viewed", completedAt: .now)
+                    rows[prompt.key] = MorphologyTransferEntry(baseKnown: migrationBaseKnown, previouslySeen: migrationSeen, answer: migrationAnswer, result: "viewed", completedAt: .now)
                     updated.morphology = rows
                     data = updated.encoded()
                     migrationRevealed = true
                 }
                     .accessibilityIdentifier("delayed.migration.reveal")
             } else {
-                Text("washable = 可洗的、可清洗的。wash（洗）+ -able（可以……的）。")
+                Text(prompt.explanation)
                 if !migrationAnswer.isEmpty { Text("你的解释：\(migrationAnswer)") }
                 Text("你在看到解释前觉得自己的解释答对了吗？")
                 Button("能根据构词解释") { saveMigration("inferred") }
@@ -225,9 +269,10 @@ struct DelayedRecallView: View {
     private func saveMigration(_ result: String) {
         var updated = journal
         var migration = updated.morphology ?? [:]
-        migration[DelayedRecallJournal.migrationKey] = MorphologyTransferEntry(
+        guard let prompt = morphologyPrompt else { return }
+        migration[prompt.key] = MorphologyTransferEntry(
             baseKnown: migrationBaseKnown, previouslySeen: migrationSeen, answer: migrationAnswer.isEmpty ? nil : migrationAnswer,
-            result: result, completedAt: .now
+            result: result == "inferred" && (migrationBaseKnown != true || migrationSeen != false) ? "familiar_or_taught" : result, completedAt: .now
         )
         updated.morphology = migration
         data = updated.encoded()
@@ -236,12 +281,22 @@ struct DelayedRecallView: View {
 
     private func save(_ result: String, selfReportedCorrect: Bool? = nil) {
         var updated = journal
-        let recordedResult = reopenedAfterExposure && result != "skipped" ? "assisted" : result
+        guard updated.entries[entryKey]?.completedAt == nil else { return }
+        let revisitID = updated.entries[entryKey]?.revisitID ?? UUID()
+        if result == "not_recalled" {
+            do {
+                _ = try CourseReview.revisitWithoutGrade(item.id, attemptID: revisitID, in: context)
+                try context.save()
+                revisitNotice = true
+            } catch { context.rollback(); saveError = true; return }
+        }
+        let recordedResult = (reopenedAfterExposure || updated.entries[entryKey]?.heardContext == true) && !["skipped", "not_recalled"].contains(result) ? "assisted" : result
         updated.entries[entryKey] = DelayedRecallEntry(completedAt: .now, result: recordedResult,
                                                         answer: answer.isEmpty ? nil : answer,
                                                         firstExposedAt: updated.entries[entryKey]?.firstExposedAt ?? .now,
                                                         answerRevealedAt: updated.entries[entryKey]?.answerRevealedAt,
-                                                        selfReportedCorrect: selfReportedCorrect)
+                                                        selfReportedCorrect: selfReportedCorrect, revisitID: revisitID,
+                                                        heardContext: updated.entries[entryKey]?.heardContext)
         data = updated.encoded()
         if let next = words.indices.first(where: { $0 > index && updated.entries[DelayedRecallSchedule.key(day: day, stage: stage, wordID: words[$0].id)]?.completedAt == nil }) {
             index = next
@@ -287,13 +342,24 @@ enum DelayedRecallSchedule {
         }
     }
 
+    static func monthSample(day: CourseDay, candidates: [Word], journal: DelayedRecallJournal,
+                            completedAt: Date, now: Date, calendar: Calendar = .current) -> [Word] {
+        let weeklyDates = candidates.compactMap { journal.entries[key(day: day, stage: 7, wordID: $0.id)]?.completedAt }
+        if let latest = weeklyDates.max(), calendar.dateComponents([.day], from: calendar.startOfDay(for: latest),
+            to: calendar.startOfDay(for: now)).day ?? 0 < 7 { return [] }
+        let ready = monthEligibleWords(day: day, words: candidates, journal: journal, completedAt: completedAt, now: now, calendar: calendar)
+        let started = ready.filter { journal.entries[key(day: day, stage: 30, wordID: $0.id)] != nil }
+        let remaining = ready.filter { w in !started.contains { $0.id == w.id } }
+        let unseen = remaining.filter { journal.entries[key(day: day, stage: 7, wordID: $0.id)] == nil }
+        let repeated = remaining.filter { journal.entries[key(day: day, stage: 7, wordID: $0.id)] != nil }
+        // A started untested word already occupies one of the two untested slots.
+        let startedUnseen = started.filter { journal.entries[key(day: day, stage: 7, wordID: $0.id)] == nil }.count
+        let slots = max(0, 2 - startedUnseen)
+        return Array((started + Array(unseen.prefix(slots)) + repeated + Array(unseen.dropFirst(slots))).prefix(3))
+    }
+
     static func isExactAcceptedAnswer(_ answer: String, for word: Word) -> Bool {
-        func normalized(_ value: String) -> String {
-            value.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-                .split(whereSeparator: \.isWhitespace).joined(separator: " ")
-        }
-        let candidate = normalized(answer)
-        return !candidate.isEmpty && word.acceptedAnswers.contains { normalized($0) == candidate }
+        word.acceptsMeaning(answer)
     }
 
     static func hasUnansweredMigration(day: CourseDay, credited: Set<String>, journal: DelayedRecallJournal) -> Bool {

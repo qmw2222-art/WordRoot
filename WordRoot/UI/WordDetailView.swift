@@ -208,10 +208,13 @@ struct SpeechButton: View {
     let identifier: String
     var ink = MapStyle.pine
 
+    var onPlay: (() -> Void)? = nil
+
     private var playing: Bool { speaker.activeID == id }
 
     var body: some View {
         Button {
+            let wasPlaying = playing
             if let wordPart {
                 unavailable = !speaker.togglePart(id: id, wordID: wordPart.wordID, index: wordPart.index)
             } else if let dialogue {
@@ -219,6 +222,7 @@ struct SpeechButton: View {
             } else {
                 unavailable = !speaker.toggle(id: id, text: text, pronunciation: pronunciation)
             }
+            if !wasPlaying && !unavailable { onPlay?() }
         } label: {
             Label(playing ? "停止" : label, systemImage: playing ? "stop.circle.fill" : "speaker.wave.2.circle.fill")
                 .font(.subheadline.weight(.semibold))

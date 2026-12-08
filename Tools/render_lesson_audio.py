@@ -72,6 +72,14 @@ def collect_texts(content, words_only):
                     for turn in mission.get("turns", []):
                         add_example(turn["partner"], turn.get("partnerReading"))
                         add_example(turn["reply"], turn.get("replyReading"))
+        transfer = content / "transfer-examples-50.json"
+        if transfer.is_file():
+            for prompt in json.loads(transfer.read_text()).values():
+                add_example(prompt["prompt"])
+        reserved = content / "transfer-recordings.json"
+        if reserved.is_file():
+            for sentence in json.loads(reserved.read_text()):
+                add_example(sentence)
         path = content / "learning-path.json"
         if path.is_file():
             for day in json.loads(path.read_text()):

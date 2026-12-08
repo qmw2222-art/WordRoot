@@ -19,6 +19,7 @@ struct TransferEntry: Codable {
     var firstMode: String?
     var laterAnswer: String?
     var completed = false
+    var completedAt: Date?
     var draft: String?
     var oralMode: String?
     var ownSentence: String?
@@ -44,10 +45,11 @@ enum TransferJournal {
         let prefix = "\(unit).word."
         guard key.hasPrefix(prefix) else { return nil }
         let storedID = String(key.dropFirst(prefix.count))
-        let isNewPrompt = storedID.hasSuffix(".v47")
+        let suffix = [".v47", ".v50"].first(where: { storedID.hasSuffix($0) }) ?? ""
+        let isNewPrompt = !suffix.isEmpty
         let id = isNewPrompt ? String(storedID.dropLast(4)) : storedID
         guard !id.isEmpty,
-              key == meaningKey(unit, wordID: id) + (isNewPrompt ? ".v47" : "") else { return nil }
+              key == meaningKey(unit, wordID: id) + suffix else { return nil }
         return id
     }
 
@@ -55,13 +57,14 @@ enum TransferJournal {
         guard let separator = key.firstIndex(of: "."), let unit = Int(key[..<separator]),
               CourseDay.dayRange.contains(unit) else { return false }
         if key == Self.key(unit, later: true) || key == Self.key(unit, later: false) || key == meaningKey(unit) { return true }
-        if [4, 8].contains(unit) && (key == "\(unit).week47.meaning" || key == "\(unit).week47.expression") { return true }
+        if WeeklyPracticeCatalog.units.contains(unit) && (key == "\(unit).week47.meaning" || key == "\(unit).week47.expression") { return true }
         let prefix = "\(unit).word."
         guard key.hasPrefix(prefix) else { return false }
         let storedID = String(key.dropFirst(prefix.count))
-        let isNewPrompt = storedID.hasSuffix(".v47")
+        let suffix = [".v47", ".v50"].first(where: { storedID.hasSuffix($0) }) ?? ""
+        let isNewPrompt = !suffix.isEmpty
         let id = isNewPrompt ? String(storedID.dropLast(4)) : storedID
-        guard !id.isEmpty, lexicon.word(id: id) != nil, key == meaningKey(unit, wordID: id) + (isNewPrompt ? ".v47" : "") else { return false }
+        guard !id.isEmpty, lexicon.word(id: id) != nil, key == meaningKey(unit, wordID: id) + suffix else { return false }
         return true
     }
 
@@ -69,6 +72,7 @@ enum TransferJournal {
         var rows = data.isEmpty ? [:] : try JSONDecoder().decode([String: TransferEntry].self, from: data)
         var entry = rows[key] ?? TransferEntry()
         change(&entry)
+        if entry.completed, entry.completedAt == nil { entry.completedAt = .now }
         rows[key] = entry
         return try JSONEncoder().encode(rows)
     }
@@ -112,6 +116,7 @@ struct TransferPracticeView: View {
             if legacyMeaningPrompt {
                 return TransferPrompt(prompt: word.example, answer: word.primaryMeaning, translation: word.translation)
             }
+            if key.hasSuffix(".v50"), let expanded = TransferExamples47.expanded[word.id] { return expanded }
             if let authored = TransferExamples47.prompts[word.id] { return authored }
             if let reviewed = TransferExamples47.reviewPrompt(for: word, currentDay: day) { return reviewed }
             return TransferPrompt(prompt: word.example, answer: word.primaryMeaning, translation: word.translation)
@@ -122,7 +127,7 @@ struct TransferPracticeView: View {
         if promptOverride != nil { return "换个语境" }
         guard let word = meaningWord else { return "换个语境" }
         if legacyMeaningPrompt { return "复习原句" }
-        if TransferExamples47.prompts[word.id] != nil { return "换个语境" }
+        if key.hasSuffix(".v50") || TransferExamples47.prompts[word.id] != nil { return "换个语境" }
         return TransferExamples47.reviewPrompt(for: word, currentDay: day) == nil ? "复习原句" : "换个语境"
     }
     private var key: String {
@@ -130,7 +135,7 @@ struct TransferPracticeView: View {
         guard let word = meaningWord else { return TransferJournal.key(day.unitID, later: later) }
         let base = TransferJournal.meaningKey(day.unitID, wordID: word.id)
         if word.id == "drink.drinkable" { return base }
-        return base + ".v47"
+        return base + (TransferExamples47.expanded[word.id] == nil ? ".v47" : ".v50")
     }
     private var entry: TransferEntry { TransferJournal.decode(saved)[key] ?? TransferEntry() }
     private var hasSavedAnswers: Bool { entry.firstAnswer != nil || entry.laterAnswer != nil || entry.ownSentence != nil }
@@ -138,6 +143,10 @@ struct TransferPracticeView: View {
     private var canSaveAnswer: Bool {
         if meaningCheck { return draft.rangeOfCharacter(from: .letters) != nil }
         return draft.unicodeScalars.contains { (65...90).contains($0.value) || (97...122).contains($0.value) }
+    }
+    private func checkMeaning(_ answer: String) -> String? {
+        if meaningWord?.acceptsMeaning(answer) == true { return "verified_correct" }
+        return TransferAnswerEvaluation.outcome(answer: answer, expected: prompt.answer)
     }
     private func containsTarget(_ sentence: String, word: Word) -> Bool {
         let target = word.word.lowercased().components(separatedBy: CharacterSet.alphanumerics.inverted).filter { !$0.isEmpty }
@@ -200,7 +209,7 @@ struct TransferPracticeView: View {
                     }
                 }
                 if let firstAnswer = entry.firstAnswer {
-                    let checked = TransferAnswerEvaluation.outcome(answer: firstAnswer, expected: prompt.answer)
+                    let checked = checkMeaning(firstAnswer)
                     VStack(alignment: .leading, spacing: 8) {
                         Text(checked == "verified_correct" ? "上次回答：标准答案匹配" : "上次回答：已记录，尚未自动判定")
                             .font(.subheadline).accessibilityIdentifier("transfer.answerStatus")
@@ -359,7 +368,7 @@ struct TransferPracticeView: View {
             if row.firstAnswer == nil {
                 row.firstAnswer = answer
                 row.firstMode = PracticeAnswerMode(sawModel: row.sawModel).rawValue
-                if meaningCheck { row.meaningOutcome = TransferAnswerEvaluation.outcome(answer: answer, expected: prompt.answer) }
+                if meaningCheck { row.meaningOutcome = checkMeaning(answer) }
                 if let expressionTarget {
                     row.targetWordOutcome = containsTarget(answer, word: expressionTarget) ? "verified_used" : "not_detected"
                 }

@@ -31,6 +31,8 @@ struct FamilyPracticeProgress: Codable {
     var feedbackVisible: Bool?
     var recordedAnswer: String?
     var feedbackDate: Date?
+    var firstSubmitted: String?
+    var feedbackKind: String?
     var pendingRecall: Bool?
     var recallDraft: String?
     var showStructureHint: Bool?

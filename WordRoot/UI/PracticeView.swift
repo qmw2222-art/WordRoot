@@ -28,6 +28,8 @@ struct MemoryCardsView: View {
     @State private var unsure = false
     @State private var feedbackVisible = false
     @State private var recordedAnswer: String?
+    @State private var firstSubmitted: String?
+    @State private var feedbackKind: String?
     @State private var pendingRecall = false
     @State private var showStructureHint = false
     @State private var usedStructureHint = false
@@ -95,17 +97,18 @@ struct MemoryCardsView: View {
     }
 
     private static func aliases(_ word: Word) -> Set<String> {
-        Set(meaningAnswers(word).map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }.filter { !$0.isEmpty })
+        Set((meaningAnswers(word) + (word.otherMeanings ?? [])).map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }.filter { !$0.isEmpty })
     }
 
     private static func meaningAnswers(_ word: Word) -> [String] {
-        ([word.meaning] + word.acceptedAnswers + (word.otherMeanings ?? [])).flatMap {
-            $0.components(separatedBy: CharacterSet(charactersIn: "；，、/;,"))
-        }
+        word.meaningAliases
     }
 
     private var question: ListeningQuestion? { queue.indices.contains(index) ? queue[index] : nil }
     private var feedbackPrefix: String {
+        if feedbackKind == "otherSense" { return "你听出了另一个意思。下面的例句用的是本卡的意思。 " }
+        if feedbackKind == "selfMatched" { return "已记录你自评意思相同，稍后再练。 " }
+        if feedbackKind == "revised" { return "订正后答对了，已安排近期再练。 " }
         if unsure { return "你这次选择了不确定，已安排近期复习。 " }
         guard let answerCorrect else { return "" }
         if !answerCorrect { return "这次没答对，再记一下。 " }
@@ -164,6 +167,14 @@ struct MemoryCardsView: View {
                     if heard || nextDue != nil {
                         if nextDue == nil {
                             HStack(spacing: 10) { answerModes }
+                            if usesFreeRecall && lexicon.needsMeaningContext(word) {
+                                SpeechButton(id: "cards.context." + q.wordID, text: word.example,
+                                             label: "听一句话，分清这个词在这里的意思", identifier: "cards.meaningContext",
+                                             onPlay: {
+                                                 usedHint = true
+                                                 persistCurrentProgress()
+                                             })
+                            }
                             if usesFreeRecall {
                                 TextField("先想想它是什么意思", text: $recallAnswer)
                                     .textFieldStyle(.roundedBorder)
@@ -174,6 +185,9 @@ struct MemoryCardsView: View {
                                 if pendingRecall {
                                     Text("这个说法和标准释义不完全一致；请判断它是否表达了同一个意思。")
                                         .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                                    Button("我认为意思相同，记为自评") {
+                                        submitUncertain(for: q, answer: recallAnswer, kind: "selfMatched")
+                                    }.accessibilityIdentifier("cards.selfMatched")
                                     Button("不确定，安排近期再复习") {
                                         pendingRecall = false
                                         submitUncertain(for: q, answer: recallAnswer)
@@ -247,7 +261,7 @@ struct MemoryCardsView: View {
                                     .accessibilityIdentifier("cards.wordParts")
                             }
                             Text(word.combined ?? word.plainCue ?? word.memoryCue).accessibilityIdentifier("cards.clue")
-                            if chosen != q.wordID, (word.parts?.count ?? 0) < 2 {
+                            if feedbackKind == "otherSense" || (chosen != q.wordID && (word.parts?.count ?? 0) < 2) {
                                 VStack(alignment: .leading, spacing: 3) {
                                     HStack {
                                         Text(word.example).font(.body).accessibilityIdentifier("cards.example")
@@ -399,6 +413,8 @@ struct MemoryCardsView: View {
                 unsure = progress.unsure ?? false
                 feedbackVisible = progress.feedbackVisible ?? false
                 recordedAnswer = progress.recordedAnswer
+                feedbackKind = progress.feedbackKind
+                firstSubmitted = progress.firstSubmitted ?? (progress.pendingRecall == true ? progress.recallDraft : nil)
                 pendingRecall = progress.pendingRecall ?? false
                 recallAnswer = progress.recallDraft ?? ""
                 showStructureHint = progress.showStructureHint ?? false
@@ -440,6 +456,8 @@ struct MemoryCardsView: View {
             progress.feedbackVisible = feedbackVisible
             progress.recordedAnswer = recordedAnswer
             progress.feedbackDate = nextDue
+            progress.firstSubmitted = firstSubmitted
+            progress.feedbackKind = feedbackKind
             progress.pendingRecall = pendingRecall
             progress.recallDraft = recallAnswer
             progress.showStructureHint = showStructureHint
@@ -470,14 +488,12 @@ struct MemoryCardsView: View {
         guard heard, nextDue == nil, question?.id == q.id,
               let word = lexicon.word(id: q.wordID) else { return }
         let answer = rawAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
-        let acceptable = Self.meaningAnswers(word)
-        let normalized = answer.lowercased().filter { $0.isLetter || $0.isNumber }
-        let correct = acceptable.contains {
-            $0.lowercased().filter { $0.isLetter || $0.isNumber } == normalized
-        }
-        if correct {
-            persistAnswer(correct: true, answer: answer, q: q, independent: !usedHint, chosenID: nil)
+        if word.acceptsMeaning(answer) {
+            persistAnswer(correct: true, answer: answer, q: q, independent: !usedHint && firstSubmitted == nil, chosenID: nil)
+        } else if lexicon.recognizesOtherSense(answer, of: word) {
+            submitUncertain(for: q, answer: answer, kind: "otherSense")
         } else {
+            if firstSubmitted == nil { firstSubmitted = answer }
             pendingRecall = true
             persistCurrentProgress()
         }
@@ -487,7 +503,7 @@ struct MemoryCardsView: View {
         persistAnswer(correct: false, answer: answer, q: q, independent: false, chosenID: nil)
     }
 
-    private func submitUncertain(for q: ListeningQuestion, answer: String = "不确定") {
+    private func submitUncertain(for q: ListeningQuestion, answer: String = "不确定", kind: String? = nil) {
         guard heard, nextDue == nil, question?.id == q.id else { return }
         do {
             // Self-report is not recorded as a wrong answer, but it schedules a short-term revisit.
@@ -497,18 +513,20 @@ struct MemoryCardsView: View {
             case (true, true): helpKind = "structure+choices"
             case (true, false): helpKind = "structure"
             case (false, true): helpKind = "choices"
-            case (false, false): helpKind = "none"
+            case (false, false): helpKind = usedHint ? "context" : "none"
             }
             context.insert(LearningAttemptRecord(
                 reviewAttemptID: q.id, senseID: q.wordID, ability: .meaningRecall,
-                firstAnswer: answer,
+                firstAnswer: firstSubmitted ?? answer,
                 evaluation: AnswerEvaluation(outcome: .needsReview,
                                              normalizedAnswer: answer.lowercased().filter { $0.isLetter || $0.isNumber },
                                              usedAssistance: usedHint || q.retryDate != nil,
                                              isIndependentEvidence: false),
-                wasShownAnswer: q.retryDate != nil, assistanceKindRawValue: q.retryDate != nil && helpKind == "none" ? "retry" : helpKind
+                wasShownAnswer: q.retryDate != nil, assistanceKindRawValue: kind ?? (q.retryDate != nil && helpKind == "none" ? "retry" : helpKind)
             ))
             nextDue = due
+            feedbackKind = kind
+            pendingRecall = false
             unsure = true
             chosen = nil
             feedbackVisible = true
@@ -535,7 +553,8 @@ struct MemoryCardsView: View {
             else if correct && !independent { date = try CourseReview.revisitWithoutGrade(q.wordID, attemptID: q.id, in: context) }
             else { date = try CourseReview.grade(q.wordID, as: correct ? .good : .again, attemptID: q.id, in: context) }
             let assisted = q.retryDate != nil
-            let assistedAnswer = usedHint || assisted
+            let revised = firstSubmitted != nil && correct
+            let assistedAnswer = usedHint || assisted || revised
             let assistedFeedbackResult = usedHint || assisted
             let choiceFeedbackResult = chosenID != nil || mode == .spelling
             let result = AnswerEvaluation(outcome: correct ? .correct : .incorrect, normalizedAnswer: answer,
@@ -543,12 +562,14 @@ struct MemoryCardsView: View {
                                           isIndependentEvidence: independent && !assistedAnswer)
             let ability: LearningAbility = choiceFeedbackResult ? .choiceRecognition : .meaningRecall
             let helpKind: String
-            if usedChoiceHint && usedStructureHint { helpKind = "structure+choices" }
+            if revised { helpKind = "revised" }
+            else if usedChoiceHint && usedStructureHint { helpKind = "structure+choices" }
             else if usedChoiceHint || choiceFeedbackResult { helpKind = "choices" }
             else if usedStructureHint { helpKind = "structure" }
+            else if usedHint { helpKind = "context" }
             else { helpKind = assisted ? "retry" : "none" }
             context.insert(LearningAttemptRecord(reviewAttemptID: q.id, senseID: q.wordID, ability: ability,
-                                                firstAnswer: answer, evaluation: result, wasShownAnswer: assisted,
+                                                firstAnswer: firstSubmitted ?? answer, evaluation: result, wasShownAnswer: assisted,
                                                 assistanceKindRawValue: helpKind))
             var updatedQueue = queue
             var updatedMissed = missed
@@ -566,6 +587,7 @@ struct MemoryCardsView: View {
             reviewingAnswer = false
             chosen = chosenID
             answerCorrect = correct
+            feedbackKind = revised ? "revised" : nil
             assistedFeedback = assistedFeedbackResult
             choiceFeedback = choiceFeedbackResult
             feedbackVisible = false
@@ -590,6 +612,7 @@ struct MemoryCardsView: View {
         answerCorrect = nil; assistedFeedback = false
         choiceFeedback = false
         recallAnswer = ""; showChoices = false; usedHint = false
+        firstSubmitted = nil; feedbackKind = nil
         pendingRecall = false
         showStructureHint = false
         usedStructureHint = false; usedChoiceHint = false
@@ -618,12 +641,18 @@ private struct ListeningRoundSummary: View {
         let first = Dictionary(attempts.map { ($0.reviewAttemptID, $0) }, uniquingKeysWith: { older, _ in older }).values
         let correct = first.filter { $0.outcomeRawValue == AnswerOutcome.correct.rawValue }
         let independent = correct.filter { $0.independentEvidence && !$0.usedAssistance && !$0.wasShownAnswer }.count
-        let unsure = first.filter { $0.outcomeRawValue == AnswerOutcome.needsReview.rawValue }.count
+        let selfMatched = first.filter { $0.assistanceKindRawValue == "selfMatched" }.count
+        let otherSense = first.filter { $0.assistanceKindRawValue == "otherSense" }.count
+        let revised = correct.filter { $0.assistanceKindRawValue == "revised" }.count
+        let unsure = first.filter { $0.assistanceKindRawValue != "selfMatched" && $0.assistanceKindRawValue != "otherSense" && $0.outcomeRawValue == AnswerOutcome.needsReview.rawValue }.count
         let missed = first.filter { $0.outcomeRawValue == AnswerOutcome.incorrect.rawValue }.count
         VStack(alignment: .leading, spacing: 4) {
             Text("共练了 \(questions.count) 个用法，首次独立想起 \(independent) 个。")
                 .accessibilityIdentifier("cards.round.independent")
-            if correct.count > independent { Text("看过提示或选项后答对 \(correct.count - independent) 个。") }
+            if correct.count > independent + revised { Text("看过提示或选项后答对 \(correct.count - independent - revised) 个。") }
+            if revised > 0 { Text("订正后答对 \(revised) 个。").accessibilityIdentifier("cards.round.revised") }
+            if selfMatched > 0 { Text("自评意思相同 \(selfMatched) 个。") }
+            if otherSense > 0 { Text("听出另一词义 \(otherSense) 个，目标用法待复习。") }
             if unsure > 0 { Text("不确定 \(unsure) 个，已安排再练。").accessibilityIdentifier("cards.round.unsure") }
             if missed > 0 { Text("首次没答对 \(missed) 个。").accessibilityIdentifier("cards.round.missed") }
             if questions.count > first.count { Text("有 \(questions.count - first.count) 个用法缺少首次作答记录。") }

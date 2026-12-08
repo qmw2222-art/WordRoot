@@ -8,6 +8,16 @@ enum CourseUpgradeFixture {
     static func prepare(_ name: String, container: ModelContainer, defaults: UserDefaults) throws {
         let context = ModelContext(container)
         let course = try DailyCourse.bundled.get()
+        if name == "weekly-expression50" {
+            guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
+            try prepare("aged7", container: container, defaults: defaults)
+            let previous = Calendar.current.date(byAdding: .day, value: -1, to: .now)!
+            var entry = TransferEntry()
+            entry.completed = true
+            entry.practicedAt = previous
+            defaults.set(try JSONEncoder().encode(["4.week47.meaning": entry]), forKey: TransferJournal.storageKey)
+            return
+        }
         if ["aged7", "aged30", "missed7"].contains(name) {
             guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0,
                   let day = course[1] else { return }
