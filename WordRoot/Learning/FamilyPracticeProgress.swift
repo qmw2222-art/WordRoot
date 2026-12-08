@@ -25,6 +25,17 @@ struct FamilyPracticeProgress: Codable {
     let nextIndex: Int
     let missed: Set<String>
     let spelling: Bool
+    var showChoices: Bool?
+    var usedHint: Bool?
+    var unsure: Bool?
+    var feedbackVisible: Bool?
+    var recordedAnswer: String?
+    var feedbackDate: Date?
+    var pendingRecall: Bool?
+    var recallDraft: String?
+    var showStructureHint: Bool?
+    var usedStructureHint: Bool?
+    var usedChoiceHint: Bool?
 
     var targetIDs: [String] {
         questions.filter { $0.retryDate == nil }.map(\.wordID)
@@ -47,7 +58,7 @@ struct FamilyPracticeProgress: Codable {
             allowed = Set(family.words.map(\.id))
         }
         let repeated = questions.filter { $0.retryDate != nil }.map(\.wordID)
-        return (1..<max(1, questions.count)).contains(nextIndex)
+        return (0..<questions.count).contains(nextIndex)
             && Set(targets).count == targets.count && Set(targets).isSubset(of: allowed)
             && Set(repeated) == missed && repeated.count == missed.count && missed.isSubset(of: targets)
             && Set(questions.map(\.id)).count == questions.count

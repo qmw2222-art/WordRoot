@@ -26,6 +26,15 @@ struct MemoryCardsView: View {
     @State private var showChoices = false
     @State private var usedHint = false
     @State private var unsure = false
+    @State private var feedbackVisible = false
+    @State private var recordedAnswer: String?
+    @State private var pendingRecall = false
+    @State private var showStructureHint = false
+    @State private var usedStructureHint = false
+    @State private var usedChoiceHint = false
+    @State private var answerCorrect: Bool?
+    @State private var assistedFeedback = false
+    @State private var choiceFeedback = false
     @State private var playbackFailed = false
     @State private var missed: Set<String> = []
     @State private var saveFailed = false
@@ -34,7 +43,9 @@ struct MemoryCardsView: View {
     private let practiceKey: String?
     private let lexicon: Lexicon
     private var originalQuestions: [ListeningQuestion] { queue.filter { $0.retryDate == nil } }
-    private var usesFreeRecall: Bool { mode == .meaning && (familyName != nil || practiceKey == FamilyPracticeProgress.homeReviewKey) }
+    private var usesFreeRecall: Bool {
+        mode == .meaning
+    }
     private let familyName: String?
 
     private let finishTitle: String
@@ -84,15 +95,23 @@ struct MemoryCardsView: View {
     }
 
     private static func aliases(_ word: Word) -> Set<String> {
-        let parts = ([word.meaning] + word.acceptedAnswers + (word.otherMeanings ?? [])).flatMap { $0.components(separatedBy: CharacterSet(charactersIn: "；，、/;,")) }
-        return Set(parts.map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }.filter { !$0.isEmpty })
+        Set(meaningAnswers(word).map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }.filter { !$0.isEmpty })
+    }
+
+    private static func meaningAnswers(_ word: Word) -> [String] {
+        ([word.meaning] + word.acceptedAnswers + (word.otherMeanings ?? [])).flatMap {
+            $0.components(separatedBy: CharacterSet(charactersIn: "；，、/;,"))
+        }
     }
 
     private var question: ListeningQuestion? { queue.indices.contains(index) ? queue[index] : nil }
     private var feedbackPrefix: String {
-        if unsure { return "这次先看解释。 " }
-        if chosen == question?.wordID { return "记得很清楚。 " }
-        return "再记一下。 "
+        if unsure { return "你这次选择了不确定，已安排近期复习。 " }
+        guard let answerCorrect else { return "" }
+        if !answerCorrect { return "这次没答对，再记一下。 " }
+        if assistedFeedback { return "提示后想起来了。 " }
+        if choiceFeedback { return "选项辨认正确。 " }
+        return "独立回忆正确。 "
     }
 
     private var autoAdvanceID: UUID? {
@@ -144,28 +163,62 @@ struct MemoryCardsView: View {
                     if playbackFailed { Text("这次没播出声音，请点「再听这个词」。").font(.subheadline) }
                     if heard || nextDue != nil {
                         if nextDue == nil {
+                            HStack(spacing: 10) { answerModes }
                             if usesFreeRecall {
                                 TextField("先想想它是什么意思", text: $recallAnswer)
                                     .textFieldStyle(.roundedBorder)
                                     .accessibilityIdentifier("cards.recallAnswer")
-                                Button("检查我的回答") { submitRecall(recallAnswer, for: q) }
-                                    .disabled(recallAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                                    .accessibilityIdentifier("cards.recallSubmit")
-                                Button(unsure ? "收起选项" : "给我选项") {
-                                    unsure.toggle()
-                                    showChoices = unsure
+                                if pendingRecall {
+                                    Text("这个说法和标准释义不完全一致；请判断它是否表达了同一个意思。")
+                                        .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                                    Button("不确定，安排近期再复习") {
+                                        pendingRecall = false
+                                        submitUncertain(for: q, answer: recallAnswer)
+                                    }.accessibilityIdentifier("cards.recallUnsure")
+                                    Button("我答错了") {
+                                        pendingRecall = false
+                                        submitUnknown(for: q, answer: recallAnswer)
+                                    }.accessibilityIdentifier("cards.recallWrong")
+                                    Button("给我选项提示") {
+                                        pendingRecall = false
+                                        showChoices = true
+                                        usedHint = true
+                                        usedChoiceHint = true
+                                        persistCurrentProgress()
+                                    }.accessibilityIdentifier("cards.recallHint")
+                                } else {
+                                    Button("检查我的回答") { submitRecall(recallAnswer, for: q) }
+                                        .disabled(recallAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                                        .accessibilityIdentifier("cards.recallSubmit")
+                                }
+                                Button(showChoices ? "收起选项" : "给我选项") {
+                                    showChoices.toggle()
                                     usedHint = true
+                                    usedChoiceHint = true
+                                    persistCurrentProgress()
                                 }.accessibilityIdentifier("cards.showChoices")
-                                if unsure {
+                                Button(showStructureHint ? "收起拼写提示" : "看拼写 / 构词提示") {
+                                    showStructureHint.toggle()
+                                    usedHint = true
+                                    usedStructureHint = true
+                                    persistCurrentProgress()
+                                }.accessibilityIdentifier("cards.structureHint")
+                                if showStructureHint {
+                                    Text(word.word).font(.title3.bold()).accessibilityIdentifier("cards.spellingHint")
+                                    if let parts = word.parts, !parts.isEmpty {
+                                        Text(parts.map { "\($0.text)（\($0.meaning)）" }.joined(separator: " + "))
+                                            .font(.headline).foregroundStyle(MapStyle.pine)
+                                            .accessibilityIdentifier("cards.structureHint.parts")
+                                    }
+                                }
+                                if !pendingRecall {
                                     Button("我不确定") { submitUncertain(for: q) }
                                         .accessibilityIdentifier("cards.uncertain")
-                                } else {
                                     Button("我想不起来") { submitUnknown(for: q) }
                                         .accessibilityIdentifier("cards.skip")
                                 }
                             }
                             if !usesFreeRecall || showChoices {
-                                HStack(spacing: 10) { answerModes }
                                 ForEach(q.options.compactMap { lexicon.word(id: $0) }) { option in
                                     choice(option, for: q, mode: mode)
                                 }
@@ -271,12 +324,18 @@ struct MemoryCardsView: View {
             advance(from: answeredID)
         }
         .onChange(of: scenePhase) { _, phase in
-            if phase != .active, nextDue != nil { reviewingAnswer = true }
+            if phase != .active {
+                if nextDue != nil { reviewingAnswer = true }
+                else if ready, question != nil { persistCurrentProgress() }
+            }
         }
         .onChange(of: speaker.lastCompletedID) { _, id in
             if let id, id == question?.audioID { heard = true }
         }
-        .onDisappear { stop() }
+        .onDisappear {
+            if ready, question != nil, nextDue == nil { persistCurrentProgress() }
+            stop()
+        }
     }
 
     private func footerButton(_ title: String, id: String, action: @escaping () -> Void) -> some View {
@@ -295,8 +354,11 @@ struct MemoryCardsView: View {
             Button {
                 guard mode != option else { return }
                 mode = option
+                usedHint = true
+                usedChoiceHint = true
+                persistCurrentProgress()
             } label: {
-                Label(option == .meaning ? "选中文意思" : "选英文单词",
+                Label(option == .meaning ? "回想词义" : "选英文单词",
                       systemImage: mode == option ? "checkmark.circle.fill" : "circle")
                     .font(.subheadline).frame(minHeight: 44)
             }
@@ -329,6 +391,17 @@ struct MemoryCardsView: View {
                 index = progress.nextIndex
                 missed = progress.missed
                 mode = progress.spelling ? .spelling : .meaning
+                showChoices = progress.showChoices ?? false
+                usedHint = progress.usedHint ?? false
+                unsure = progress.unsure ?? false
+                feedbackVisible = progress.feedbackVisible ?? false
+                recordedAnswer = progress.recordedAnswer
+                pendingRecall = progress.pendingRecall ?? false
+                recallAnswer = progress.recallDraft ?? ""
+                showStructureHint = progress.showStructureHint ?? false
+                usedStructureHint = progress.usedStructureHint ?? false
+                usedChoiceHint = progress.usedChoiceHint ?? false
+                if feedbackVisible { nextDue = progress.feedbackDate ?? .now; heard = true }
             }
             loadFailed = false
             ready = true
@@ -336,14 +409,40 @@ struct MemoryCardsView: View {
     }
 
     private func saveProgress(questions: [ListeningQuestion], missed: Set<String>) throws {
+        try saveProgress(questions: questions, missed: missed, nextIndex: index + 1)
+    }
+
+    private func persistCurrentProgress() {
+        do {
+            try saveProgress(questions: queue, missed: missed, nextIndex: index)
+            try context.save()
+        } catch {
+            saveFailed = true
+        }
+    }
+
+    private func saveProgress(questions: [ListeningQuestion], missed: Set<String>, nextIndex: Int) throws {
         guard let practiceKey else { return }
         let saved = try FamilyPracticeRecord.fetch(practiceKey, in: context)
-        guard index + 1 < questions.count else {
+        guard nextIndex < questions.count else {
             if let saved { context.delete(saved) }
             return
         }
-        let progress = FamilyPracticeProgress(questions: questions, nextIndex: index + 1,
+        var progress = FamilyPracticeProgress(questions: questions, nextIndex: nextIndex,
                                               missed: missed, spelling: mode == .spelling)
+        if nextIndex == index {
+            progress.showChoices = showChoices
+            progress.usedHint = usedHint
+            progress.unsure = unsure
+            progress.feedbackVisible = feedbackVisible
+            progress.recordedAnswer = recordedAnswer
+            progress.feedbackDate = nextDue
+            progress.pendingRecall = pendingRecall
+            progress.recallDraft = recallAnswer
+            progress.showStructureHint = showStructureHint
+            progress.usedStructureHint = usedStructureHint
+            progress.usedChoiceHint = usedChoiceHint
+        }
         let payload = try JSONEncoder().encode(progress)
         if let saved { saved.payload = payload }
         else { context.insert(FamilyPracticeRecord(key: practiceKey, payload: payload)) }
@@ -361,45 +460,92 @@ struct MemoryCardsView: View {
         guard heard, nextDue == nil, question?.id == q.id else { return }
         let correct = option?.id == q.wordID
         let answer = option.map { mode.label($0) } ?? "想不起来"
-        persistAnswer(correct: correct, answer: answer, q: q, independent: false)
+        persistAnswer(correct: correct, answer: answer, q: q, independent: false, chosenID: option?.id)
     }
 
     private func submitRecall(_ rawAnswer: String, for q: ListeningQuestion) {
         guard heard, nextDue == nil, question?.id == q.id,
               let word = lexicon.word(id: q.wordID) else { return }
         let answer = rawAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
-        let acceptable = [word.meaning] + word.acceptedAnswers + (word.otherMeanings ?? [])
+        let acceptable = Self.meaningAnswers(word)
         let normalized = answer.lowercased().filter { $0.isLetter || $0.isNumber }
         let correct = acceptable.contains {
             $0.lowercased().filter { $0.isLetter || $0.isNumber } == normalized
         }
-        persistAnswer(correct: correct, answer: answer, q: q, independent: !usedHint)
+        if correct {
+            persistAnswer(correct: true, answer: answer, q: q, independent: !usedHint, chosenID: nil)
+        } else {
+            pendingRecall = true
+            persistCurrentProgress()
+        }
     }
 
-    private func submitUnknown(for q: ListeningQuestion) {
-        persistAnswer(correct: false, answer: "想不起来", q: q, independent: false)
+    private func submitUnknown(for q: ListeningQuestion, answer: String = "想不起来") {
+        persistAnswer(correct: false, answer: answer, q: q, independent: false, chosenID: nil)
     }
 
-    private func submitUncertain(for q: ListeningQuestion) {
-        unsure = true
-        // Keep this as an ungraded self-report. Showing the answer is feedback, not a wrong response.
-        chosen = nil
-        nextDue = q.retryDate ?? .now
+    private func submitUncertain(for q: ListeningQuestion, answer: String = "不确定") {
+        guard heard, nextDue == nil, question?.id == q.id else { return }
+        do {
+            // Self-report is not recorded as a wrong answer, but it schedules a short-term revisit.
+            let due = try CourseReview.markUncertain(q.wordID, attemptID: q.id, in: context)
+            let helpKind: String
+            switch (usedStructureHint, usedChoiceHint) {
+            case (true, true): helpKind = "structure+choices"
+            case (true, false): helpKind = "structure"
+            case (false, true): helpKind = "choices"
+            case (false, false): helpKind = "none"
+            }
+            context.insert(LearningAttemptRecord(
+                reviewAttemptID: q.id, senseID: q.wordID, ability: .meaningRecall,
+                firstAnswer: answer,
+                evaluation: AnswerEvaluation(outcome: .needsReview,
+                                             normalizedAnswer: answer.lowercased().filter { $0.isLetter || $0.isNumber },
+                                             usedAssistance: usedHint,
+                                             isIndependentEvidence: false),
+                wasShownAnswer: false, assistanceKindRawValue: helpKind
+            ))
+            nextDue = due
+            unsure = true
+            chosen = nil
+            feedbackVisible = true
+            recordedAnswer = answer
+            try saveProgress(questions: queue, missed: missed, nextIndex: index)
+            try context.save()
+        } catch {
+            context.rollback()
+            nextDue = nil
+            unsure = false
+            feedbackVisible = false
+            recordedAnswer = nil
+            saveFailed = true
+            return
+        }
+        saveFailed = false
     }
 
-    private func persistAnswer(correct: Bool, answer: String, q: ListeningQuestion, independent: Bool) {
+    private func persistAnswer(correct: Bool, answer: String, q: ListeningQuestion, independent: Bool, chosenID: String?) {
+        guard heard, nextDue == nil, question?.id == q.id else { return }
         do {
             let date: Date
             if let original = q.retryDate { date = original }
             else { date = try CourseReview.grade(q.wordID, as: correct && independent ? .good : .again, attemptID: q.id, in: context) }
             let assisted = q.retryDate != nil
             let assistedAnswer = usedHint || assisted
+            let assistedFeedbackResult = usedHint || assisted
+            let choiceFeedbackResult = chosenID != nil || mode == .spelling
             let result = AnswerEvaluation(outcome: correct ? .correct : .incorrect, normalizedAnswer: answer,
                                           usedAssistance: assistedAnswer,
                                           isIndependentEvidence: independent && !assistedAnswer)
-            let ability: LearningAbility = independent ? .meaningRecall : .choiceRecognition
+            let ability: LearningAbility = choiceFeedbackResult ? .choiceRecognition : .meaningRecall
+            let helpKind: String
+            if usedChoiceHint && usedStructureHint { helpKind = "structure+choices" }
+            else if usedChoiceHint || choiceFeedbackResult { helpKind = "choices" }
+            else if usedStructureHint { helpKind = "structure" }
+            else { helpKind = assisted ? "retry" : "none" }
             context.insert(LearningAttemptRecord(reviewAttemptID: q.id, senseID: q.wordID, ability: ability,
-                                                firstAnswer: answer, evaluation: result, wasShownAnswer: assistedAnswer))
+                                                firstAnswer: answer, evaluation: result, wasShownAnswer: assisted,
+                                                assistanceKindRawValue: helpKind))
             var updatedQueue = queue
             var updatedMissed = missed
             if !correct && !assisted {
@@ -414,22 +560,37 @@ struct MemoryCardsView: View {
             missed = updatedMissed
             saveFailed = false
             reviewingAnswer = false
-            chosen = option?.id
+            chosen = chosenID
+            answerCorrect = correct
+            assistedFeedback = assistedFeedbackResult
+            choiceFeedback = choiceFeedbackResult
+            feedbackVisible = false
+            recordedAnswer = nil
             nextDue = date
             recallAnswer = ""
         } catch {
             context.rollback()
+            nextDue = nil
+            answerCorrect = nil
             saveFailed = true
         }
     }
 
     private func advance(from id: UUID) {
         guard question?.id == id, nextDue != nil else { return }
+        let persistSelfReport = unsure
         stop()
         reviewingAnswer = false
         heard = false; playbackFailed = false; chosen = nil; nextDue = nil; saveFailed = false
+        unsure = false; feedbackVisible = false; recordedAnswer = nil
+        answerCorrect = nil; assistedFeedback = false
+        choiceFeedback = false
         recallAnswer = ""; showChoices = false; usedHint = false
+        pendingRecall = false
+        showStructureHint = false
+        usedStructureHint = false; usedChoiceHint = false
         index += 1
+        if persistSelfReport { persistCurrentProgress() }
     }
 
     private func stop() {

@@ -34,3 +34,39 @@ enum TransferExamples47 {
         "basic.help": .init(prompt: "I need help with this bag.", answer: "帮助", translation: "我需要有人帮我拿这个包。")
     ]
 }
+
+
+enum TransferAnswerEvaluation {
+    static func outcome(answer: String, expected: String) -> String? {
+        let accepted = expected
+            .components(separatedBy: CharacterSet(charactersIn: "；;，,、/"))
+            .map(normalize)
+            .filter { !$0.isEmpty }
+        let submitted = normalize(answer)
+        guard !submitted.isEmpty else { return nil }
+        if accepted.contains(submitted) { return "verified_correct" }
+        return nil
+    }
+
+    private static func normalize(_ value: String) -> String {
+        value.trimmingCharacters(in: .whitespacesAndNewlines)
+            .lowercased()
+            .filter { !$0.isWhitespace && !$0.isPunctuation }
+    }
+}
+
+
+extension TransferExamples47 {
+    static func reviewPrompt(for word: Word, currentDay: CourseDay) -> TransferPrompt? {
+        guard let days = try? DailyCourse.bundled.get().days else { return nil }
+        let alreadyShown = Set(currentDay.starterExamples?.map(\.text) ?? [])
+            .union([word.example, currentDay.bridge.text, currentDay.transfer.prompt, currentDay.nextTransfer.prompt])
+            .union(currentDay.dialogue.map(\.text))
+        for otherDay in days where otherDay.unitID != currentDay.unitID {
+            guard let phrase = otherDay.starterExample(for: word.id),
+                  !alreadyShown.contains(phrase.text) else { continue }
+            return TransferPrompt(prompt: phrase.text, answer: word.primaryMeaning, translation: phrase.translation)
+        }
+        return nil
+    }
+}

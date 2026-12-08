@@ -8,31 +8,60 @@ final class Recall47Tests: XCTestCase {
         super.setUp()
         continueAfterFailure = false
         app.launchEnvironment["WORDROOT_UI_TEST_RUN"] = UUID().uuidString
+        app.launchEnvironment["WORDROOT_TEST_COURSE30"] = "expired-retry"
         app.launchArguments = ["-wordroot.course.autoGuide", "NO"]
     }
 
-    func testFamilyMeaningPracticeStartsWithUnaidedRecallAndOffersChoicesOnRequest() {
+    private func openDueListeningCard() {
         app.launch()
-        app.tabBars.buttons["地图"].tap()
-        app.buttons["map.family.headline"].tap()
-        let practice = app.buttons["word.practice"]
-        XCTAssertTrue(practice.waitForExistence(timeout: 8))
-        practice.tap()
-        XCTAssertTrue(app.textFields["cards.recallAnswer"].waitForExistence(timeout: 8))
-        XCTAssertTrue(app.buttons["cards.recallSubmit"].exists)
-        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.exists)
-        app.buttons["cards.showChoices"].tap()
-        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.waitForExistence(timeout: 5))
+        let due = app.buttons["home.due"]
+        XCTAssertTrue(due.waitForExistence(timeout: 8))
+        due.tap()
+        XCTAssertTrue(app.buttons["cards.listen"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.textFields["cards.recallAnswer"].waitForExistence(timeout: 12))
     }
 
-    func testSpellingModeKeepsExistingChoiceFlow() {
-        app.launch()
-        app.tabBars.buttons["地图"].tap()
-        app.buttons["map.family.headline"].tap()
-        app.buttons["word.practice"].tap()
-        XCTAssertTrue(app.buttons["cards.mode.spelling"].waitForExistence(timeout: 8))
-        app.buttons["cards.mode.spelling"].tap()
+    func testDueListeningBeginsWithFreeRecallAndOffersChoiceHint() {
+        openDueListeningCard()
+        XCTAssertTrue(app.buttons["cards.recallSubmit"].exists)
+        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.exists)
+
+        app.buttons["cards.showChoices"].tap()
         XCTAssertTrue(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.textFields["cards.recallAnswer"].exists)
+    }
+
+    func testHintStateAndMeaningOrSpellingEntrySurviveRelaunch() {
+        openDueListeningCard()
+        app.buttons["cards.structureHint"].tap()
+        XCTAssertTrue(app.staticTexts["cards.spellingHint"].waitForExistence(timeout: 3))
+        app.buttons["cards.showChoices"].tap()
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.waitForExistence(timeout: 5))
+
+        app.terminate()
+        app.launch()
+        let due = app.buttons["home.due"]
+        XCTAssertTrue(due.waitForExistence(timeout: 8))
+        due.tap()
+        let prompt = app.staticTexts["cards.prompt"]
+        XCTAssertTrue(prompt.waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["cards.spellingHint"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.waitForExistence(timeout: 12))
+
+        let spellingMode = app.buttons["cards.mode.spelling"]
+        XCTAssertTrue(spellingMode.exists)
+        spellingMode.tap()
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.exists)
         XCTAssertFalse(app.textFields["cards.recallAnswer"].exists)
+    }
+
+    func testUncertainSelfReportShowsAnswerWithoutGradingWrong() {
+        openDueListeningCard()
+        app.buttons["cards.uncertain"].tap()
+        XCTAssertTrue(app.staticTexts["cards.feedback"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("你这次选择了不确定"))
+        XCTAssertTrue(app.buttons["cards.next"].exists)
+        XCTAssertTrue(app.staticTexts["cards.nextDate"].label.contains("下次复习"))
+        XCTAssertFalse(app.staticTexts["cards.feedback"].label.contains("答错"))
     }
 }

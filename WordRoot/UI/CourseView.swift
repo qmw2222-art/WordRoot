@@ -7,6 +7,8 @@ struct DelayedRecallRound: Identifiable {
     let words: [Word]
     let completedAt: Date
     let stage: Int
+    let credited: Set<String>
+    let baseline: [String: Bool]
 }
 
 struct CourseView: View {
@@ -19,6 +21,7 @@ struct CourseView: View {
     @State private var review: ReviewRound?
     @State private var delayedReview: DelayedRecallRound?
     @AppStorage(DelayedRecallJournal.storageKey) private var delayedRecallData = Data()
+    @AppStorage(DelayedRecallJournal.baselineKey) private var baselineData = Data()
     @AppStorage(TransferJournal.storageKey) private var recallData = Data()
     private func nextRecall(at date: Date) -> CourseDay? {
         let journal = TransferJournal.decode(recallData)
@@ -38,7 +41,7 @@ struct CourseView: View {
 
     enum Route: Hashable {
         case discovery
-        case recentUsage(Int, String)
+        case recentUsage(Int, String, String)
         case phase(CoursePhase)
         case day(Int, fromBeginning: Bool = false)
     }
@@ -82,7 +85,7 @@ struct CourseView: View {
                         }.buttonStyle(.plain).accessibilityIdentifier("course.discovery")
                     }
                     if let recent = recentWordAttempt {
-                        NavigationLink(value: Route.recentUsage(recent.day.id, recent.word.id)) {
+                        NavigationLink(value: Route.recentUsage(recent.day.id, recent.word.id, recent.key)) {
                             Label("回看 " + recent.word.word + " · " + recent.label, systemImage: "clock.arrow.circlepath")
                                 .frame(minHeight: 44)
                         }.accessibilityIdentifier("course.recentWordAttempt")
@@ -108,10 +111,11 @@ struct CourseView: View {
                 switch route {
                 case .discovery:
                     if let practice = discoveryWord { HomeWordDiscovery(day: practice.day, word: practice.word) }
-                case let .recentUsage(number, id):
+                case let .recentUsage(number, id, journalKey):
                     if let day = course[number], let word = lexicon.word(id: id) {
                         MembershipGate(free: DailyCourse.freeDays.contains(number), context: "回看本课的词") {
-                            TransferPracticeView(day: day, later: false, meaningWord: word, showSavedAnswersByDefault: true)
+                            TransferPracticeView(day: day, later: false, meaningWord: word,
+                                                showSavedAnswersByDefault: true, journalKeyOverride: journalKey)
                         }
                     }
                 case .phase(let phase):
@@ -146,48 +150,56 @@ struct CourseView: View {
         .sheet(item: $review) { MemoryCardsSheet(words: $0.words, lexicon: lexicon, family: $0.family, isHomeReview: $0.family == nil) }
         .sheet(item: $delayedReview) { round in
             NavigationStack {
-                DelayedRecallView(day: round.day, words: round.words, completedAt: round.completedAt, stage: round.stage)
+                DelayedRecallView(day: round.day, words: round.words, completedAt: round.completedAt, stage: round.stage,
+                                  credited: round.credited, baseline: round.baseline)
             }
         }
     }
 
     private var dueDelayedRecall: DelayedRecallRound? {
         let journal = DelayedRecallJournal.decode(delayedRecallData)
-        for dayNumber in 1...2 {
-            guard let day = course[dayNumber],
-                  let record = records.first(where: { $0.day == day.recordID }),
-                  let completedAt = record.completedAt,
-                  record.isFinished(in: day) else { continue }
-            let words = DelayedRecallSchedule.eligibleWords(day: day, lexicon: lexicon,
-                                                           credited: record.credited(in: day))
-            guard !words.isEmpty, let stage = DelayedRecallJournal.dueStage(completedAt: completedAt, now: .now) else { continue }
-            let priorStage = stage == 30 ? 7 : nil
-            if let priorStage,
-               DelayedRecallSchedule.completedCount(day: day, stage: priorStage, words: words, journal: journal) < words.count {
-                continue
+        let baseline = DelayedRecallJournal.baselineMarks(baselineData)
+        let completed = records.compactMap { record -> (CourseDay, CourseDayRecord, Date)? in
+            guard let day = course.day(forRecord: record.day), let finished = record.completedAt,
+                  record.isFinished(in: day) else { return nil }
+            return (day, record, finished)
+        }.sorted { $0.2 < $1.2 }
+        for (day, record, completedAt) in completed {
+            let credited = record.credited(in: day)
+            var words = Array(DelayedRecallSchedule.eligibleWords(day: day, lexicon: lexicon, credited: credited, baseline: baseline).prefix(3))
+            guard !words.isEmpty, let ageStage = DelayedRecallJournal.dueStage(completedAt: completedAt, now: .now) else { continue }
+            let weekIncomplete = DelayedRecallSchedule.completedCount(day: day, stage: 7, words: words, journal: journal) < words.count
+                || DelayedRecallSchedule.hasUnansweredMigration(day: day, credited: credited, journal: journal)
+            let hasWeekAttempt = words.contains {
+                journal.entries[DelayedRecallSchedule.key(day: day, stage: 7, wordID: $0.id)]?.completedAt != nil
+            }
+            let stage = ageStage == 30 && hasWeekAttempt && weekIncomplete ? 7 : ageStage
+            if stage == 30 {
+                words = DelayedRecallSchedule.monthEligibleWords(day: day, words: words, journal: journal,
+                                                                completedAt: completedAt, now: .now)
+                guard !words.isEmpty else { continue }
             }
             let done = DelayedRecallSchedule.completedCount(day: day, stage: stage, words: words, journal: journal)
-            if done < words.count {
-                return DelayedRecallRound(day: day, words: words, completedAt: completedAt, stage: stage)
+            let migrationDue = stage == 7 && DelayedRecallSchedule.hasUnansweredMigration(day: day, credited: credited, journal: journal)
+            if done < words.count || migrationDue {
+                return DelayedRecallRound(day: day, words: words, completedAt: completedAt, stage: stage,
+                                          credited: credited, baseline: baseline)
             }
         }
         return nil
     }
 
-    private var recentWordAttempt: (day: CourseDay, word: Word, label: String)? {
-        let rows = TransferJournal.decode(recallData).compactMap { key, value -> (Date, CourseDay, Word, String)? in
+    private var recentWordAttempt: (day: CourseDay, word: Word, label: String, key: String)? {
+        let rows = TransferJournal.decode(recallData).compactMap { key, value -> (Date, CourseDay, Word, String, String)? in
             guard let date = value.practicedAt, let split = key.firstIndex(of: "."),
                   let unit = Int(key[..<split]) else { return nil }
-            let id: String
-            if key == TransferJournal.meaningKey(unit) { id = "drink.drinkable" }
-            else if key.hasPrefix("\(unit).word.") { id = String(key.dropFirst("\(unit).word.".count)) }
-            else { return nil }
+            guard let id = TransferJournal.meaningWordID(for: key, unit: unit) else { return nil }
             guard let word = lexicon.word(id: id),
                   let day = course.days.first(where: { $0.unitID == unit && $0.lessonIDs.contains(id) }) else { return nil }
             let label = value.ownSentence != nil ? "我写的例句" : (value.firstAnswer != nil ? "我的解释" : "口头尝试")
-            return (date, day, word, label)
+            return (date, day, word, label, key)
         }
-        return rows.max(by: { $0.0 < $1.0 }).map { ($0.1, $0.2, $0.3) }
+        return rows.max(by: { $0.0 < $1.0 }).map { ($0.1, $0.2, $0.3, $0.4) }
     }
 
     private var discoveryWord: (day: CourseDay, word: Word)? {

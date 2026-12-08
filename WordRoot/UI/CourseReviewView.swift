@@ -9,6 +9,8 @@ struct ReviewRound: Identifiable {
 
 struct HomeLearningProgress: View {
     @Query private var cards: [ReviewCardRecord]
+    @Query(sort: \LearningAttemptRecord.answeredAt, order: .reverse) private var attempts: [LearningAttemptRecord]
+    @State private var expression: ReviewRound?
     let lexicon: Lexicon
     let course: DailyCourse
     let lessons: [CourseDayRecord]
@@ -50,6 +52,29 @@ struct HomeLearningProgress: View {
         }
     }
 
+    // Move a word from understanding to expression on a later day. A new listening
+    // difficulty takes precedence, and an unfinished expression returns the next day.
+    private func expressionWord(on date: Date) -> Word? {
+        let startOfDay = Calendar.current.startOfDay(for: date)
+        var latest: [String: LearningAttemptRecord] = [:]
+        var expressionResults: [String: LearningAttemptRecord] = [:]
+        for row in attempts {
+            let id = WordSense.canonical(row.senseID)
+            if row.abilityRawValue == LearningAbility.contextCuedProduction.rawValue {
+                if expressionResults[id] == nil { expressionResults[id] = row }
+            } else if latest[id] == nil && [LearningAbility.meaningRecall.rawValue, LearningAbility.choiceRecognition.rawValue].contains(row.abilityRawValue) {
+                latest[id] = row
+            }
+        }
+        return latest.values.filter { row in
+            guard row.independentEvidence, !row.usedAssistance, row.outcomeRawValue == AnswerOutcome.correct.rawValue,
+                  row.answeredAt < startOfDay else { return false }
+            guard let last = expressionResults[WordSense.canonical(row.senseID)], last.answeredAt >= row.answeredAt else { return true }
+            return last.outcomeRawValue == AnswerOutcome.needsReview.rawValue && last.answeredAt < startOfDay
+        }.sorted { ($0.answeredAt, $0.senseID) < ($1.answeredAt, $1.senseID) }
+            .compactMap { lexicon.word(id: $0.senseID) }.first
+    }
+
     var body: some View {
         let items = scheduledWords
         let now = Date.now
@@ -74,6 +99,14 @@ struct HomeLearningProgress: View {
                     .accessibilityValue("共有\(due.count)个词到期")
             }
         }
+        WeeklyTransferLink(lessons: lessons, course: course, lexicon: lexicon)
+        if let word = expressionWord(on: now) {
+            Button {
+                expression = ReviewRound(words: [word])
+            } label: {
+                Label("用学过的词说一句", systemImage: "bubble.left").frame(minHeight: 44)
+            }.accessibilityIdentifier("home.expression")
+        }
         Divider()
         Text("已完成 \(completedDayCount) / \(course.days.count) 天")
             .font(.footnote)
@@ -84,6 +117,9 @@ struct HomeLearningProgress: View {
         ProgressView(value: Double(completedDayCount), total: Double(course.days.count))
             .tint(MapStyle.accent)
             .accessibilityHidden(true)
+            .sheet(item: $expression) { round in
+                if let word = round.words.first { ContextExpressionSheet(word: word) }
+            }
     }
 }
 

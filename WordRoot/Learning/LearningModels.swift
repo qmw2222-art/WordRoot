@@ -90,6 +90,7 @@ final class LearningAttemptRecord {
     var wasShownAnswer: Bool
     var answeredAt: Date
     var timeZoneIdentifier: String
+    var assistanceKindRawValue: String?
 
     init(
         reviewAttemptID: UUID,
@@ -98,6 +99,7 @@ final class LearningAttemptRecord {
         firstAnswer: String,
         evaluation: AnswerEvaluation,
         wasShownAnswer: Bool,
+        assistanceKindRawValue: String? = nil,
         answeredAt: Date = .now
     ) {
         self.id = UUID()
@@ -112,6 +114,7 @@ final class LearningAttemptRecord {
         self.wasShownAnswer = wasShownAnswer
         self.answeredAt = answeredAt
         self.timeZoneIdentifier = TimeZone.current.identifier
+        self.assistanceKindRawValue = assistanceKindRawValue
     }
 
     init(snapshot: AttemptSnapshot) {
@@ -127,5 +130,6 @@ final class LearningAttemptRecord {
         wasShownAnswer = snapshot.wasShownAnswer
         answeredAt = snapshot.answeredAt
         timeZoneIdentifier = snapshot.timeZoneIdentifier
+        assistanceKindRawValue = snapshot.assistanceKindRawValue
     }
 }

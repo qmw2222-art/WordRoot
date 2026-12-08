@@ -298,6 +298,7 @@ struct FamilyStudyView: View {
     @AppStorage private var cursor: String
     @State private var revealedID: String?
     @State private var cardsOpen = false
+    @State private var earlierRound: ReviewRound?
     @State private var saveFailed = false
     let family: WordFamily
     let lexicon: Lexicon
@@ -338,6 +339,14 @@ struct FamilyStudyView: View {
                         }
                     }
                     .id(word.id)
+                    if !isHidden, index >= 2, (index + 1).isMultiple(of: 3) {
+                        Button {
+                            stopFamilyAudio()
+                            earlierRound = ReviewRound(words: Array(family.words.prefix(index - 1).suffix(2)))
+                        } label: {
+                            Label("回想前面学过的词", systemImage: "ear").frame(minHeight: 44)
+                        }.accessibilityIdentifier("family.recallEarlier")
+                    }
                     if isHidden {
                         Button("看词义") { revealedID = word.id }
                             .frame(minHeight: 44).accessibilityIdentifier("family.revealMeaning")
@@ -384,6 +393,7 @@ struct FamilyStudyView: View {
                 }.frame(maxWidth: .infinity).padding(8).background(MapStyle.page)
             }
         }
+        .sheet(item: $earlierRound) { MemoryCardsSheet(words: $0.words, lexicon: lexicon) }
         .sheet(isPresented: $cardsOpen) { MemoryCardsSheet(words: family.words, lexicon: lexicon, family: family) }
         .alert("这个词的学习记录还没保存", isPresented: $saveFailed) {
             Button("知道了", role: .cancel) {}

@@ -8,6 +8,50 @@ enum CourseUpgradeFixture {
     static func prepare(_ name: String, container: ModelContainer, defaults: UserDefaults) throws {
         let context = ModelContext(container)
         let course = try DailyCourse.bundled.get()
+        if ["aged7", "aged30", "missed7"].contains(name) {
+            guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0,
+                  let day = course[1] else { return }
+            let age = name == "aged7" ? -7 : -30
+            let completed = Calendar.current.date(byAdding: .day, value: age, to: .now)!
+            let row = CourseDayRecord(day: day.recordID, step: day.storedStep(for: day.lastStep),
+                                      updatedAt: completed, completedAt: completed)
+            row.studiedIDs = day.lessonIDs
+            context.insert(row)
+            if name == "aged7" {
+                defaults.set(try JSONEncoder().encode(["\(day.unitID).drink.drinkable": false]), forKey: DelayedRecallJournal.baselineKey)
+            }
+            if name == "missed7", let first = day.lessonIDs.first {
+                var journal = DelayedRecallJournal()
+                journal.entries[DelayedRecallSchedule.key(day: day, stage: 7, wordID: first)] =
+                    DelayedRecallEntry(completedAt: .now, result: "skipped", answer: nil)
+                defaults.set(journal.encoded(), forKey: DelayedRecallJournal.storageKey)
+            }
+            try context.save()
+            return
+        }
+        if name == "nextday-expression" || name == "washable7" {
+            guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
+            let dayNumber = name == "nextday-expression" ? 1 : 7
+            guard let day = course[dayNumber] else { throw BackupError.invalidSnapshot }
+            let age = name == "nextday-expression" ? -1 : -7
+            let completed = Calendar.current.date(byAdding: .day, value: age, to: .now)!
+            let row = CourseDayRecord(day: day.recordID, step: day.storedStep(for: day.lastStep),
+                                      updatedAt: completed, completedAt: completed)
+            row.studiedIDs = day.lessonIDs
+            context.insert(row)
+            if name == "nextday-expression" {
+                let target = day.lessonIDs.first(where: { $0 == "drink.drinkable" }) ?? day.lessonIDs[0]
+                context.insert(LearningAttemptRecord(
+                    reviewAttemptID: UUID(), senseID: target, ability: .meaningRecall,
+                    firstAnswer: "可饮用的",
+                    evaluation: AnswerEvaluation(outcome: .correct, normalizedAnswer: "可饮用的",
+                                                 usedAssistance: false, isIndependentEvidence: true),
+                    wasShownAnswer: false, answeredAt: completed
+                ))
+            }
+            try context.save()
+            return
+        }
         if name == "reset-from-v7" {
             let data = try BackupService.export(from: context, defaults: defaults)
             let current = try BackupService.validate(data)

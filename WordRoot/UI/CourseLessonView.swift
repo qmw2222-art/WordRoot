@@ -12,6 +12,8 @@ struct CourseLessonView: View {
     @State private var entered = false
     @State private var checkingWordMeaning = false
     @State private var showingCards = false
+    @State private var earlierRound: ReviewRound?
+    @State private var showBaseline = false
     @State private var showingFamilyRecap = false
     @State private var failed = false
     @State private var audioFailed = false
@@ -101,6 +103,14 @@ struct CourseLessonView: View {
                                 courseWordHeader(word)
                             }
                         }
+                        if !awaitingMeaning, !earlierWords.isEmpty {
+                            Button {
+                                stopAudio()
+                                earlierRound = ReviewRound(words: earlierWords)
+                            } label: {
+                                Label("回想前面学过的词", systemImage: "ear").frame(minHeight: 44)
+                            }.accessibilityIdentifier("course.recallEarlier")
+                        }
                         if (typeSize.isAccessibilitySize || justLearnedFamily), !awaitingMeaning, !word.example.isEmpty {
                             tryNewSentenceButton(for: word)
                         }
@@ -166,6 +176,8 @@ struct CourseLessonView: View {
         .navigationDestination(isPresented: $checkingWordMeaning) {
             if let word { TransferPracticeView(day: day, later: false, meaningWord: word) }
         }
+        .sheet(isPresented: $showBaseline) { UnfamiliarWordPicker(day: day, words: words) }
+        .sheet(item: $earlierRound) { MemoryCardsSheet(words: $0.words, lexicon: lexicon) }
         .sheet(isPresented: $showingCards) { MemoryCardsSheet(words: studiedFamilyWords, lexicon: lexicon, family: family) }
         .sheet(isPresented: $showingFamilyRecap) {
             NavigationStack {
@@ -227,6 +239,12 @@ struct CourseLessonView: View {
     private var opening: some View {
         VStack(alignment: .leading, spacing: words.count > 18 ? 6 : 10) {
             Text(day.title).font(.headline).foregroundStyle(MapStyle.pine)
+            if learned.isEmpty && !finished {
+                Button("标记我原本不熟的词") {
+                    stopAudio()
+                    showBaseline = true
+                }.accessibilityIdentifier("course.baseline")
+            }
             HStack(spacing: 8) {
                 Text(family.root).font(.system(.title, design: .serif, weight: .bold))
                     .accessibilityIdentifier("course.root")
@@ -348,6 +366,14 @@ struct CourseLessonView: View {
             Button("今天先到这里", action: returnToCourse).buttonStyle(.bordered).accessibilityIdentifier("course.rest")
             familyLink
         }
+    }
+
+    private var earlierWords: [Word] {
+        guard teachingPosition >= 3, let group = day.studyGroup(at: teachingPosition),
+              teachingPosition == group.upperBound else { return [] }
+        // Exclude the current and immediately preceding word.
+        return day.teachingOrder.prefix(teachingPosition - 2).reversed()
+            .filter { learned.contains($0) }.prefix(2).compactMap { lexicon.word(id: $0) }
     }
 
     private var canPauseAfterWord: Bool {
@@ -506,5 +532,46 @@ struct CourseLessonView: View {
             if pending.returnHome { returnToCourse() }
         }
         catch { context.rollback(); retry = pending; failed = true }
+    }
+}
+
+private struct UnfamiliarWordPicker: View {
+    let day: CourseDay
+    let words: [Word]
+    @AppStorage("wordroot.baseline.v47") private var data = Data()
+    @Environment(\.dismiss) private var dismiss
+    @State private var saveError = false
+
+    private var flags: [String: Bool] {
+        (try? JSONDecoder().decode([String: Bool].self, from: data)) ?? [:]
+    }
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section("点选你原本不熟的词，隔几天会优先抽查。") {
+                    ForEach(words) { word in
+                        let key = "\(day.unitID).\(word.id)"
+                        let selected = flags[key] == false
+                        Button {
+                            do {
+                                var next = data.isEmpty ? [:] : try JSONDecoder().decode([String: Bool].self, from: data)
+                                next[key] = selected ? nil : false
+                                data = try JSONEncoder().encode(next)
+                            } catch { saveError = true }
+                        } label: {
+                            HStack {
+                                Text(word.word)
+                                Spacer()
+                                Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+                            }
+                        }.accessibilityValue(selected ? "已标记" : "未标记")
+                    }
+                }
+            }
+            .navigationTitle("我原本不熟的词").navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("完成") { dismiss() } } }
+            .alert("暂时无法保存标记", isPresented: $saveError) { Button("知道了") {} }
+        }
     }
 }

@@ -55,6 +55,7 @@ struct AttemptSnapshot: Codable {
     let wasShownAnswer: Bool
     let answeredAt: Date
     let timeZoneIdentifier: String
+    var assistanceKindRawValue: String? = nil
 }
 
 enum BackupError: Error {
@@ -90,7 +91,8 @@ enum BackupService {
                 independentEvidence: $0.independentEvidence,
                 wasShownAnswer: $0.wasShownAnswer,
                 answeredAt: $0.answeredAt,
-                timeZoneIdentifier: $0.timeZoneIdentifier
+                timeZoneIdentifier: $0.timeZoneIdentifier,
+                assistanceKindRawValue: $0.assistanceKindRawValue
             )
         }
         let courseDays = try context.fetch(FetchDescriptor<CourseDayRecord>()).map {
@@ -125,6 +127,7 @@ enum BackupService {
         guard Set(snapshot.reviewCards.map(\.id)).count == snapshot.reviewCards.count,
               Set(snapshot.attempts.map(\.id)).count == snapshot.attempts.count,
               snapshot.reviewCards.allSatisfy({
+                  !$0.senseID.isEmpty && $0.id == $0.senseID + ":" + $0.abilityRawValue &&
                   LearningAbility(rawValue: $0.abilityRawValue) != nil &&
                   (try? JSONDecoder().decode(ReviewScheduleState.self, from: $0.stateData)) != nil
               }),
@@ -176,6 +179,12 @@ enum BackupService {
                     guard let lexicon = try? Lexicon.bundled.get() else { return false }
                     return journal.keys.allSatisfy { TransferJournal.isValidKey($0, lexicon: lexicon) }
                 }
+                if key == DelayedRecallJournal.storageKey {
+                    return (try? JSONDecoder().decode(DelayedRecallJournal.self, from: value)) != nil
+                }
+                if key == DelayedRecallJournal.baselineKey {
+                    return (try? JSONDecoder().decode([String: Bool].self, from: value)) != nil
+                }
                 return (try? JSONDecoder().decode([String: String].self, from: value)) != nil
             }) else { throw BackupError.invalidSnapshot }
         }
@@ -198,6 +207,8 @@ enum BackupService {
 
     private static func validPracticeKey(_ key: String) -> Bool {
         if key == TransferJournal.storageKey { return true }
+        if key == DelayedRecallJournal.storageKey { return true }
+        if key == DelayedRecallJournal.baselineKey { return true }
         let prefix = "wordroot.talk."
         guard key.hasPrefix(prefix), let unit = Int(key.dropFirst(prefix.count)) else { return false }
         return CourseDay.dayRange.contains(unit) && key == prefix + String(unit)
