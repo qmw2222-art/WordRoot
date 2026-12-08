@@ -51,6 +51,7 @@ final class FirstStepsTests: XCTestCase {
         tap("course.start"); tap("course.next"); tap("course.next")
         app.navigationBars.buttons.element(boundBy:0).tap()
         tap("home.due")
+        tap("cards.showChoices")
         let right="cards.choice.sense.import.goods"
         XCTAssertTrue(app.buttons[right].waitForExistence(timeout: 8))
         XCTAssertFalse(app.staticTexts["cards.comparison"].exists)

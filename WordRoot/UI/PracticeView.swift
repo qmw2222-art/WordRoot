@@ -280,7 +280,7 @@ struct MemoryCardsView: View {
                     Image(systemName: "rectangle.stack.badge.checkmark").font(.largeTitle).foregroundStyle(MapStyle.pine)
                     Text("这一轮练完了").font(.title.bold()).accessibilityIdentifier("cards.done")
                     let originals = originalQuestions
-                    Text("共练了 \(originals.count) 个用法，第一次就选对了 \(originals.count - missed.count) 个。")
+                    ListeningRoundSummary(questions: originals)
                     if !missed.isEmpty {
                         Text("这次再记一下").font(.headline).accessibilityAddTraits(.isHeader)
                         ForEach(originals.filter { missed.contains($0.wordID) }) { item in
@@ -599,6 +599,35 @@ struct MemoryCardsView: View {
 
     private func stop() {
         if let id = speaker.activeID, id.hasPrefix("cards.") { speaker.stop(id: id) }
+    }
+}
+
+/// Read the original submissions only. Retries have separate IDs and cannot inflate the result.
+private struct ListeningRoundSummary: View {
+    let questions: [ListeningQuestion]
+    @Query private var attempts: [LearningAttemptRecord]
+
+    init(questions: [ListeningQuestion]) {
+        self.questions = questions
+        let ids = questions.map(\.id)
+        _attempts = Query(filter: #Predicate<LearningAttemptRecord> { ids.contains($0.reviewAttemptID) },
+                          sort: \LearningAttemptRecord.answeredAt)
+    }
+
+    var body: some View {
+        let first = Dictionary(attempts.map { ($0.reviewAttemptID, $0) }, uniquingKeysWith: { older, _ in older }).values
+        let correct = first.filter { $0.outcomeRawValue == AnswerOutcome.correct.rawValue }
+        let independent = correct.filter { $0.independentEvidence && !$0.usedAssistance && !$0.wasShownAnswer }.count
+        let unsure = first.filter { $0.outcomeRawValue == AnswerOutcome.needsReview.rawValue }.count
+        let missed = first.filter { $0.outcomeRawValue == AnswerOutcome.incorrect.rawValue }.count
+        VStack(alignment: .leading, spacing: 4) {
+            Text("共练了 \(questions.count) 个用法，首次独立想起 \(independent) 个。")
+                .accessibilityIdentifier("cards.round.independent")
+            if correct.count > independent { Text("看过提示或选项后答对 \(correct.count - independent) 个。") }
+            if unsure > 0 { Text("不确定 \(unsure) 个，已安排再练。").accessibilityIdentifier("cards.round.unsure") }
+            if missed > 0 { Text("首次没答对 \(missed) 个。").accessibilityIdentifier("cards.round.missed") }
+            if questions.count > first.count { Text("有 \(questions.count - first.count) 个用法缺少首次作答记录。") }
+        }.font(.subheadline)
     }
 }
 

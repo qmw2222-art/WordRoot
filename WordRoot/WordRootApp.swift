@@ -107,7 +107,7 @@ private struct TestRun {
         }
         container = isolated
         if let container, let due = ProcessInfo.processInfo.environment["WORDROOT_TEST_DUE_WORD"],
-           ["basic.new", "basic.now", "basic.present", "basic.like"].contains(due) {
+           ["basic.new", "basic.now", "basic.present", "basic.like", "book.book", "drink.drinkable"].contains(due) {
             let context = ModelContext(container)
             _ = try? CourseReview.seed(due, in: context)
             try? context.save()

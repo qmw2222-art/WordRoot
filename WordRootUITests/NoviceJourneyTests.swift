@@ -17,6 +17,8 @@ final class NoviceJourneyTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
+        if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 6), id, file: file, line: line)
         for _ in 0..<6 where !button.isHittable { app.swipeUp() }

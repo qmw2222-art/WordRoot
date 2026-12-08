@@ -12,6 +12,8 @@ final class JourneyReviewTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
+        if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 6), id, file: file, line: line)
         for _ in 0..<4 where !button.isHittable { app.swipeUp() }
@@ -23,6 +25,7 @@ final class JourneyReviewTests: XCTestCase {
         app.launchEnvironment["WORDROOT_TEST_DUE_WORD"] = id
         app.launch()
         tap("home.due")
+        tap("cards.showChoices")
         XCTAssertTrue(app.buttons["cards.choice." + id].waitForExistence(timeout: 8))
     }
 

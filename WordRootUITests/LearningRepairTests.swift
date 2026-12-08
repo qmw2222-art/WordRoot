@@ -16,6 +16,7 @@ final class LearningRepairTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 8), id, file: file, line: line)
         for _ in 0..<7 where !button.isHittable { app.swipeUp() }
@@ -56,7 +57,7 @@ final class LearningRepairTests: XCTestCase {
             tap("cards.choice." + id)
             XCTAssertTrue(app.staticTexts["第 \(i + 2) 张 · 共 8 张"].waitForExistence(timeout: 5))
         }
-        tap("cards.unknown")
+        tap("cards.skip")
         XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("transport"))
         let retryDate = app.staticTexts["cards.nextDate"].label
         tap("cards.dismiss") // Leave after answering, before tapping Next.
@@ -74,7 +75,8 @@ final class LearningRepairTests: XCTestCase {
             if id == port[2] { XCTAssertEqual(app.staticTexts["cards.nextDate"].label, retryDate) }
         }
         XCTAssertTrue(app.staticTexts["这一轮练完了"].waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["共练了 8 个用法，第一次就选对了 7 个。"].exists)
+        XCTAssertTrue(app.staticTexts["看过提示或选项后答对 7 个。"].exists)
+        XCTAssertEqual(app.staticTexts["cards.round.missed"].label, "首次没答对 1 个。")
         tap("cards.close")
         tap("family.recapCards")
         XCTAssertTrue(app.staticTexts["第 1 张 · 共 8 张"].waitForExistence(timeout: 5))

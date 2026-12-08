@@ -27,6 +27,7 @@ final class ResearchLearningTests: XCTestCase {
         search.typeText(id == "drink.drink" ? "drink" : "portable")
         tap("search." + id)
         tap("word.practice")
+        tap("cards.showChoices")
         XCTAssertTrue(app.buttons["cards.choice." + id].waitForExistence(timeout: 8))
         XCTAssertFalse(app.staticTexts["cards.wordParts"].exists)
         XCTAssertFalse(app.staticTexts["cards.example"].exists)
@@ -73,13 +74,14 @@ final class ResearchLearningTests: XCTestCase {
         XCTAssertFalse(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch.exists)
         XCTAssertTrue(app.buttons["cards.answer.audio.word"].isHittable)
         tap("cards.next")
+        tap("cards.showChoices")
         XCTAssertTrue(app.buttons["cards.choice.sense.portable.easy-carry"].waitForExistence(timeout: 8))
         XCTAssertFalse(app.staticTexts["cards.wordParts"].exists)
     }
 
     func testWholeWordCorrectionUsesAnExampleAfterTheAnswer() {
         listen(to: "drink.drink")
-        tap("cards.unknown")
+        tap("cards.skip")
         XCTAssertFalse(app.staticTexts["cards.wordParts"].exists)
         XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("喝"))
         XCTAssertEqual(app.staticTexts["cards.example"].label, "I drink water.")
@@ -87,6 +89,7 @@ final class ResearchLearningTests: XCTestCase {
         tap("cards.exampleAudio")
         XCTAssertTrue(app.staticTexts["cards.feedback"].exists)
         tap("cards.next")
+        tap("cards.showChoices")
         XCTAssertTrue(app.buttons["cards.choice.drink.drink"].waitForExistence(timeout: 8))
         XCTAssertFalse(app.staticTexts["cards.example"].exists)
     }

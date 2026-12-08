@@ -68,6 +68,22 @@ final class Recall47Tests: XCTestCase {
         XCTAssertFalse(app.buttons["cards.recallWrong"].exists)
     }
 
+    func testUncertainFirstAnswerRemainsUncertainInRoundSummaryAfterRelaunch() {
+        app.launchEnvironment.removeValue(forKey: "WORDROOT_TEST_COURSE30")
+        app.launchEnvironment["WORDROOT_TEST_DUE_WORD"] = "basic.new"
+        openDueListeningCard()
+        app.buttons["cards.uncertain"].tap()
+        XCTAssertTrue(app.staticTexts["cards.feedback"].waitForExistence(timeout: 5))
+        app.terminate()
+        app.launch()
+        app.buttons["home.due"].tap()
+        XCTAssertTrue(app.buttons["cards.next"].waitForExistence(timeout: 6))
+        app.buttons["cards.next"].tap()
+        XCTAssertTrue(app.staticTexts["cards.round.unsure"].waitForExistence(timeout: 6))
+        XCTAssertEqual(app.staticTexts["cards.round.unsure"].label, "不确定 1 个，已安排再练。")
+        XCTAssertEqual(app.staticTexts["cards.round.independent"].label, "共练了 1 个用法，首次独立想起 0 个。")
+    }
+
     func testUncertainSelfReportShowsAnswerWithoutGradingWrong() {
         openDueListeningCard()
         app.buttons["cards.uncertain"].tap()

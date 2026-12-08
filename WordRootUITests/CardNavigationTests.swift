@@ -37,6 +37,7 @@ final class CardNavigationTests: XCTestCase {
             tap("cards.choice." + id)
             XCTAssertTrue(app.staticTexts["第 \(index + 2) 张 · 共 8 张"].waitForExistence(timeout: 5))
         }
+        tap("cards.showChoices")
         let answer = app.buttons["cards.choice.sense.transport.carry"]
         XCTAssertTrue(answer.waitForExistence(timeout: 5))
         app.buttons["cards.listen"].tap()
@@ -48,6 +49,7 @@ final class CardNavigationTests: XCTestCase {
         app.launchEnvironment["WORDROOT_TEST_DUE_WORD"] = "basic.like"
         app.launch()
         tap("home.due")
+        tap("cards.showChoices")
         XCTAssertTrue(app.buttons["cards.choice.basic.like"].waitForExistence(timeout: 8))
         let others = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.' AND identifier != 'cards.choice.basic.like'"))
         others.firstMatch.tap()
@@ -65,12 +67,14 @@ final class CardNavigationTests: XCTestCase {
         XCTAssertTrue(retry.waitForExistence(timeout: 4))
         tap("cards.choice.basic.like")
         XCTAssertTrue(app.staticTexts["cards.done"].waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["共练了 1 个用法，第一次就选对了 0 个。"].exists)
+        XCTAssertEqual(app.staticTexts["cards.round.missed"].label, "首次没答对 1 个。")
+        XCTAssertEqual(app.staticTexts["cards.round.independent"].label, "共练了 1 个用法，首次独立想起 0 个。")
         tap("cards.close")
         XCTAssertFalse(app.buttons["home.due"].exists)
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 8), id, file: file, line: line)
         for _ in 0..<5 where !button.isHittable { app.swipeUp() }
