@@ -1,0 +1,6923 @@
+[
+ {
+  "day": 1,
+  "pattern": "I have …",
+  "meaning": "我有……",
+  "explain": "想说自己有什么，就用 I have，后面直接接东西。把 water 换成 ice 或者 a glass，就是一句新的话。",
+  "examples": [
+   {
+    "text": "I have water.",
+    "translation": "我有水。"
+   },
+   {
+    "text": "I have some water.",
+    "translation": "我有一些水。"
+   },
+   {
+    "text": "I have ice.",
+    "translation": "我有冰。"
+   },
+   {
+    "text": "I have a glass.",
+    "translation": "我有一个杯子。"
+   },
+   {
+    "text": "I have a bottle.",
+    "translation": "我有一个瓶子。"
+   },
+   {
+    "text": "I have a glass of water.",
+    "translation": "我有一杯水。"
+   },
+   {
+    "text": "I have cold water.",
+    "translation": "我有凉水。"
+   },
+   {
+    "text": "I have no ice.",
+    "translation": "我没有冰。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我有一瓶水。",
+    "answer": "I have a bottle of water.",
+    "accept": []
+   },
+   {
+    "prompt": "我有一些冰。",
+    "answer": "I have some ice.",
+    "accept": []
+   },
+   {
+    "prompt": "我没有水。",
+    "answer": "I have no water.",
+    "accept": [
+     "I don't have water.",
+     "I don't have any water.",
+     "I do not have water.",
+     "I do not have any water."
+    ]
+   },
+   {
+    "prompt": "我有一杯冰水。",
+    "answer": "I have a glass of cold water.",
+    "accept": [
+     "I have a glass of ice water."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 2,
+  "pattern": "I need …",
+  "meaning": "我需要……",
+  "explain": "需要什么东西，就说 I need，后面接东西。需要做一件事，就说 I need to，后面接动作，比如 I need to go。",
+  "examples": [
+   {
+    "text": "I need help.",
+    "translation": "我需要帮忙。"
+   },
+   {
+    "text": "I need water.",
+    "translation": "我需要水。"
+   },
+   {
+    "text": "I need a box.",
+    "translation": "我需要一个箱子。"
+   },
+   {
+    "text": "I need some ice.",
+    "translation": "我需要一些冰。"
+   },
+   {
+    "text": "I need a little help.",
+    "translation": "我需要一点帮助。"
+   },
+   {
+    "text": "I need a glass of water.",
+    "translation": "我需要一杯水。"
+   },
+   {
+    "text": "I need it.",
+    "translation": "我需要它。"
+   },
+   {
+    "text": "I need to go.",
+    "translation": "我得走了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我需要一个瓶子。",
+    "answer": "I need a bottle.",
+    "accept": []
+   },
+   {
+    "prompt": "我需要一点水。",
+    "answer": "I need a little water.",
+    "accept": [
+     "I need some water."
+    ]
+   },
+   {
+    "prompt": "我需要一些帮助。",
+    "answer": "I need some help.",
+    "accept": []
+   },
+   {
+    "prompt": "我需要喝点水。",
+    "answer": "I need to drink some water.",
+    "accept": [
+     "I need to drink a little water.",
+     "I need to have some water."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "pattern": "It's …",
+  "meaning": "它是……",
+  "explain": "It's 就是 it is，用来说一样东西怎么样，或者是谁的。前面加 not 就是否定，比如 It's not good。",
+  "examples": [
+   {
+    "text": "It's good.",
+    "translation": "挺好的。"
+   },
+   {
+    "text": "It's cold.",
+    "translation": "它是凉的。"
+   },
+   {
+    "text": "It's here.",
+    "translation": "它在这儿。"
+   },
+   {
+    "text": "It's my soup.",
+    "translation": "这是我的汤。"
+   },
+   {
+    "text": "It's your rice.",
+    "translation": "这是你的米饭。"
+   },
+   {
+    "text": "It's not good.",
+    "translation": "这个不好。"
+   },
+   {
+    "text": "It's not my food.",
+    "translation": "这不是我的吃的。"
+   },
+   {
+    "text": "It's fish soup.",
+    "translation": "这是鱼汤。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "它是你的汤。",
+    "answer": "It's your soup.",
+    "accept": [
+     "It is your soup."
+    ]
+   },
+   {
+    "prompt": "它不在这儿。",
+    "answer": "It's not here.",
+    "accept": [
+     "It is not here.",
+     "It isn't here."
+    ]
+   },
+   {
+    "prompt": "它是我的水。",
+    "answer": "It's my water.",
+    "accept": [
+     "It is my water."
+    ]
+   },
+   {
+    "prompt": "它不凉。",
+    "answer": "It's not cold.",
+    "accept": [
+     "It is not cold.",
+     "It isn't cold."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "pattern": "This is …",
+  "meaning": "这是……",
+  "explain": "指着眼前的东西介绍它，就用 This is。后面可以接东西，也可以接 cheap、good 这样的词。",
+  "examples": [
+   {
+    "text": "This is my bag.",
+    "translation": "这是我的包。"
+   },
+   {
+    "text": "This is an apple.",
+    "translation": "这是一个苹果。"
+   },
+   {
+    "text": "This is a good store.",
+    "translation": "这家店不错。"
+   },
+   {
+    "text": "This is cheap.",
+    "translation": "这个便宜。"
+   },
+   {
+    "text": "This is your basket.",
+    "translation": "这是你的篮子。"
+   },
+   {
+    "text": "This is the price.",
+    "translation": "这是价格。"
+   },
+   {
+    "text": "This is not my bag.",
+    "translation": "这不是我的包。"
+   },
+   {
+    "text": "This is a good price.",
+    "translation": "这个价钱很划算。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这是一个橙子。",
+    "answer": "This is an orange.",
+    "accept": []
+   },
+   {
+    "prompt": "这是我的篮子。",
+    "answer": "This is my basket.",
+    "accept": []
+   },
+   {
+    "prompt": "这不是你的包。",
+    "answer": "This is not your bag.",
+    "accept": [
+     "This isn't your bag."
+    ]
+   },
+   {
+    "prompt": "这是一家便宜的店。",
+    "answer": "This is a cheap store.",
+    "accept": [
+     "This is a cheap shop."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 5,
+  "pattern": "I want …",
+  "meaning": "我想要……",
+  "explain": "想要一样东西，就说 I want，后面接东西。想做一件事，就说 I want to，后面接动作，比如 I want to pay。",
+  "examples": [
+   {
+    "text": "I want an apple.",
+    "translation": "我想要一个苹果。"
+   },
+   {
+    "text": "I want some rice.",
+    "translation": "我想要一些米饭。"
+   },
+   {
+    "text": "I want this bag.",
+    "translation": "我想要这个包。"
+   },
+   {
+    "text": "I want a receipt.",
+    "translation": "我要小票。"
+   },
+   {
+    "text": "I want to pay.",
+    "translation": "我想结账。"
+   },
+   {
+    "text": "I want to eat.",
+    "translation": "我想吃东西。"
+   },
+   {
+    "text": "I want to go.",
+    "translation": "我想走了。"
+   },
+   {
+    "text": "I want to pay by card.",
+    "translation": "我想刷卡。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我想要一些水。",
+    "answer": "I want some water.",
+    "accept": []
+   },
+   {
+    "prompt": "我想要这个橙子。",
+    "answer": "I want this orange.",
+    "accept": []
+   },
+   {
+    "prompt": "我想喝水。",
+    "answer": "I want to drink water.",
+    "accept": [
+     "I want to drink some water."
+    ]
+   },
+   {
+    "prompt": "我想留着小票。",
+    "answer": "I want to keep the receipt.",
+    "accept": [
+     "I want to keep my receipt."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "pattern": "Can I have …?",
+  "meaning": "可以给我……吗？",
+  "explain": "想跟别人要东西，用 Can I have 开头，后面接想要的东西。句尾加上 please 会更客气。",
+  "examples": [
+   {
+    "text": "Can I have an egg?",
+    "translation": "可以给我一个鸡蛋吗？"
+   },
+   {
+    "text": "Can I have some bread?",
+    "translation": "可以给我一些面包吗？"
+   },
+   {
+    "text": "Can I have some water, please?",
+    "translation": "请给我一些水，好吗？"
+   },
+   {
+    "text": "Can I have a glass of water?",
+    "translation": "可以给我一杯水吗？"
+   },
+   {
+    "text": "Can I have the cookbook?",
+    "translation": "能把食谱给我吗？"
+   },
+   {
+    "text": "Can I have some soup?",
+    "translation": "可以给我来点汤吗？"
+   },
+   {
+    "text": "Can I have a receipt?",
+    "translation": "可以给我小票吗？"
+   },
+   {
+    "text": "Can I have this pot?",
+    "translation": "这口锅可以给我用吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "可以给我一些米饭吗？",
+    "answer": "Can I have some rice?",
+    "accept": [
+     "May I have some rice?"
+    ]
+   },
+   {
+    "prompt": "可以给我一个苹果吗？",
+    "answer": "Can I have an apple?",
+    "accept": [
+     "May I have an apple?"
+    ]
+   },
+   {
+    "prompt": "可以给我一个袋子吗？",
+    "answer": "Can I have a bag?",
+    "accept": [
+     "May I have a bag?"
+    ]
+   },
+   {
+    "prompt": "请给我一些冰，好吗？",
+    "answer": "Can I have some ice, please?",
+    "accept": [
+     "May I have some ice, please?",
+     "Can I have some ice?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 7,
+  "pattern": "I'm …",
+  "meaning": "我……",
+  "explain": "I'm 就是 I am，用来说自己怎么样、在哪儿、是什么人。前面的句子换一个词就行，比如 I'm cold，I'm here。否定说 I'm not。",
+  "examples": [
+   {
+    "text": "I'm sorry.",
+    "translation": "对不起。"
+   },
+   {
+    "text": "I'm okay.",
+    "translation": "我没事。"
+   },
+   {
+    "text": "I'm cold.",
+    "translation": "我冷。"
+   },
+   {
+    "text": "I'm wet.",
+    "translation": "我身上湿了。"
+   },
+   {
+    "text": "I'm here.",
+    "translation": "我在这儿。"
+   },
+   {
+    "text": "I'm not okay.",
+    "translation": "我不太好。"
+   },
+   {
+    "text": "I'm in the store.",
+    "translation": "我在店里。"
+   },
+   {
+    "text": "I'm a good cook.",
+    "translation": "我做饭挺好的。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我身上是干的。",
+    "answer": "I'm dry.",
+    "accept": [
+     "I am dry."
+    ]
+   },
+   {
+    "prompt": "我不冷。",
+    "answer": "I'm not cold.",
+    "accept": [
+     "I am not cold."
+    ]
+   },
+   {
+    "prompt": "我在市场里。",
+    "answer": "I'm in the market.",
+    "accept": [
+     "I am in the market.",
+     "I'm at the market.",
+     "I am at the market."
+    ]
+   },
+   {
+    "prompt": "我挺好的。",
+    "answer": "I'm good.",
+    "accept": [
+     "I am good."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 8,
+  "pattern": "Is this …?",
+  "meaning": "这是……吗？",
+  "explain": "把 This is 里的 is 放到最前面，就变成问句。回答可以说 Yes it is，或者 No it's not。",
+  "examples": [
+   {
+    "text": "Is this your book?",
+    "translation": "这是你的书吗？"
+   },
+   {
+    "text": "Is this the library?",
+    "translation": "这是图书馆吗？"
+   },
+   {
+    "text": "Is this page two?",
+    "translation": "这是第二页吗？"
+   },
+   {
+    "text": "Is this the end?",
+    "translation": "这是结尾吗？"
+   },
+   {
+    "text": "Is this a good book?",
+    "translation": "这本书好看吗？"
+   },
+   {
+    "text": "Is this my glass?",
+    "translation": "这是我的杯子吗？"
+   },
+   {
+    "text": "Is this cheap?",
+    "translation": "这个便宜吗？"
+   },
+   {
+    "text": "Is this drinking water?",
+    "translation": "这是饮用水吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这是你的包吗？",
+    "answer": "Is this your bag?",
+    "accept": []
+   },
+   {
+    "prompt": "这是我的书吗？",
+    "answer": "Is this my book?",
+    "accept": []
+   },
+   {
+    "prompt": "这是第三页吗？",
+    "answer": "Is this page three?",
+    "accept": []
+   },
+   {
+    "prompt": "这是一家好店吗？",
+    "answer": "Is this a good store?",
+    "accept": [
+     "Is this a good shop?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "pattern": "We are … / They are …",
+  "meaning": "我们……／他们……",
+  "explain": "说两个人以上，用 are。我们是 We are，常说成 We're。他们是 They are，常说成 They're。否定在后面加 not。",
+  "examples": [
+   {
+    "text": "We're together.",
+    "translation": "我们是一起的。"
+   },
+   {
+    "text": "We're here.",
+    "translation": "我们到了。"
+   },
+   {
+    "text": "We're okay.",
+    "translation": "我们没事。"
+   },
+   {
+    "text": "We're not together.",
+    "translation": "我们不是一起的。"
+   },
+   {
+    "text": "They're good players.",
+    "translation": "他们是很好的球员。"
+   },
+   {
+    "text": "They're in the library.",
+    "translation": "他们在图书馆。"
+   },
+   {
+    "text": "They're not here.",
+    "translation": "他们不在这儿。"
+   },
+   {
+    "text": "They're so slow.",
+    "translation": "他们太慢了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我们在店里。",
+    "answer": "We're in the store.",
+    "accept": [
+     "We are in the store.",
+     "We're at the store.",
+     "We're in the shop.",
+     "We are at the store.",
+     "We are in the shop."
+    ]
+   },
+   {
+    "prompt": "他们是一起的。",
+    "answer": "They're together.",
+    "accept": [
+     "They are together."
+    ]
+   },
+   {
+    "prompt": "他们没事。",
+    "answer": "They're okay.",
+    "accept": [
+     "They are okay."
+    ]
+   },
+   {
+    "prompt": "我们不慢。",
+    "answer": "We're not slow.",
+    "accept": [
+     "We are not slow.",
+     "We aren't slow."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 10,
+  "pattern": "Are you …?",
+  "meaning": "你……吗？",
+  "explain": "问对方怎么样、在哪儿，把 are 放在 you 前面。回答可以说 Yes I am，或者 No I'm not。",
+  "examples": [
+   {
+    "text": "Are you okay?",
+    "translation": "你还好吗？"
+   },
+   {
+    "text": "Are you cold?",
+    "translation": "你冷吗？"
+   },
+   {
+    "text": "Are you here?",
+    "translation": "你到了吗？"
+   },
+   {
+    "text": "Are you together?",
+    "translation": "你们是一起的吗？"
+   },
+   {
+    "text": "Are you in the store?",
+    "translation": "你在店里吗？"
+   },
+   {
+    "text": "Are you a good cook?",
+    "translation": "你做饭好吗？"
+   },
+   {
+    "text": "Are you wet?",
+    "translation": "你淋湿了吗？"
+   },
+   {
+    "text": "Are you near the market?",
+    "translation": "你在市场附近吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你在图书馆吗？",
+    "answer": "Are you in the library?",
+    "accept": [
+     "Are you at the library?"
+    ]
+   },
+   {
+    "prompt": "你是个好球员吗？",
+    "answer": "Are you a good player?",
+    "accept": []
+   },
+   {
+    "prompt": "你在商店附近吗？",
+    "answer": "Are you near the store?",
+    "accept": [
+     "Are you near the shop?"
+    ]
+   },
+   {
+    "prompt": "你是厨师吗？",
+    "answer": "Are you a cook?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 11,
+  "pattern": "What's …?",
+  "meaning": "……是什么？",
+  "explain": "What's 就是 What is，用来问一样东西是什么。问名字、号码、价格都可以用，比如 What's your name。",
+  "examples": [
+   {
+    "text": "What's your name?",
+    "translation": "你叫什么名字？"
+   },
+   {
+    "text": "What's your number?",
+    "translation": "你的号码是多少？"
+   },
+   {
+    "text": "What's this?",
+    "translation": "这是什么？"
+   },
+   {
+    "text": "What's your first name?",
+    "translation": "你的名字是什么？"
+   },
+   {
+    "text": "What's the price?",
+    "translation": "价格是多少？"
+   },
+   {
+    "text": "What's in the bag?",
+    "translation": "包里是什么？"
+   },
+   {
+    "text": "What's in this soup?",
+    "translation": "这汤里有什么？"
+   },
+   {
+    "text": "What's the page number?",
+    "translation": "是第几页？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "盒子里是什么？",
+    "answer": "What's in the box?",
+    "accept": [
+     "What is in the box?"
+    ]
+   },
+   {
+    "prompt": "这个的价格是多少？",
+    "answer": "What's the price of this?",
+    "accept": [
+     "What is the price of this?",
+     "What's the price for this?",
+     "What is the price for this?"
+    ]
+   },
+   {
+    "prompt": "锅里是什么？",
+    "answer": "What's in the pot?",
+    "accept": [
+     "What is in the pot?"
+    ]
+   },
+   {
+    "prompt": "这本书叫什么名字？",
+    "answer": "What's the name of this book?",
+    "accept": [
+     "What is the name of this book?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 12,
+  "pattern": "These are … / Those are …",
+  "meaning": "这些是……／那些是……",
+  "explain": "说近处的好几样东西用 These are，说远处的用 Those are。它们就是 This is 的复数说法。",
+  "examples": [
+   {
+    "text": "These are my pencils.",
+    "translation": "这些是我的铅笔。"
+   },
+   {
+    "text": "These are the same.",
+    "translation": "这些是一样的。"
+   },
+   {
+    "text": "These are wrong.",
+    "translation": "这些错了。"
+   },
+   {
+    "text": "These are the forms.",
+    "translation": "这些就是表格。"
+   },
+   {
+    "text": "These are not my pens.",
+    "translation": "这些不是我的钢笔。"
+   },
+   {
+    "text": "Those are your letters.",
+    "translation": "那些是你的信。"
+   },
+   {
+    "text": "Those are good books.",
+    "translation": "那些是好书。"
+   },
+   {
+    "text": "Those are cheap.",
+    "translation": "那些便宜。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这些是我的书。",
+    "answer": "These are my books.",
+    "accept": []
+   },
+   {
+    "prompt": "那些是一样的。",
+    "answer": "Those are the same.",
+    "accept": []
+   },
+   {
+    "prompt": "那些不是我的信。",
+    "answer": "Those are not my letters.",
+    "accept": [
+     "Those aren't my letters."
+    ]
+   },
+   {
+    "prompt": "这些是好苹果。",
+    "answer": "These are good apples.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 13,
+  "pattern": "She is …",
+  "meaning": "她是……／她在……",
+  "explain": "说一个女的用 She is，常说成 She's。说一个男的把 she 换成 he。也可以直接用人来开头，比如 My brother is at home。",
+  "examples": [
+   {
+    "text": "She's my sister.",
+    "translation": "她是我姐姐。"
+   },
+   {
+    "text": "She's my mother.",
+    "translation": "她是我妈妈。"
+   },
+   {
+    "text": "She's at home.",
+    "translation": "她在家。"
+   },
+   {
+    "text": "She's a good cook.",
+    "translation": "她做饭很好。"
+   },
+   {
+    "text": "She's not here.",
+    "translation": "她不在这儿。"
+   },
+   {
+    "text": "She's seven.",
+    "translation": "她七岁。"
+   },
+   {
+    "text": "My brother is at home.",
+    "translation": "我哥哥在家。"
+   },
+   {
+    "text": "My father is a writer.",
+    "translation": "我爸爸是作家。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "她在图书馆。",
+    "answer": "She's in the library.",
+    "accept": [
+     "She is in the library.",
+     "She's at the library.",
+     "She is at the library."
+    ]
+   },
+   {
+    "prompt": "我妈妈在家。",
+    "answer": "My mother is at home.",
+    "accept": [
+     "My mother's at home.",
+     "My mother is home."
+    ]
+   },
+   {
+    "prompt": "她不是我姐姐。",
+    "answer": "She's not my sister.",
+    "accept": [
+     "She is not my sister.",
+     "She isn't my sister."
+    ]
+   },
+   {
+    "prompt": "她六岁。",
+    "answer": "She's six.",
+    "accept": [
+     "She is six."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 14,
+  "pattern": "Where is …?",
+  "meaning": "……在哪儿？",
+  "explain": "找地方、找东西、找人，都可以用 Where is 开头，常说成 Where's。后面接要找的东西。",
+  "examples": [
+   {
+    "text": "Where's the bathroom?",
+    "translation": "洗手间在哪儿？"
+   },
+   {
+    "text": "Where's my room?",
+    "translation": "我的房间在哪儿？"
+   },
+   {
+    "text": "Where's the bedroom?",
+    "translation": "卧室在哪儿？"
+   },
+   {
+    "text": "Where is my bag?",
+    "translation": "我的包在哪儿？"
+   },
+   {
+    "text": "Where's your sister?",
+    "translation": "你姐姐在哪儿？"
+   },
+   {
+    "text": "Where's the library?",
+    "translation": "图书馆在哪儿？"
+   },
+   {
+    "text": "Where is room eight?",
+    "translation": "八号房间在哪儿？"
+   },
+   {
+    "text": "Where's the dog?",
+    "translation": "狗在哪儿？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你的房间在哪儿？",
+    "answer": "Where's your room?",
+    "accept": [
+     "Where is your room?"
+    ]
+   },
+   {
+    "prompt": "我的书在哪儿？",
+    "answer": "Where's my book?",
+    "accept": [
+     "Where is my book?"
+    ]
+   },
+   {
+    "prompt": "市场在哪儿？",
+    "answer": "Where's the market?",
+    "accept": [
+     "Where is the market?"
+    ]
+   },
+   {
+    "prompt": "九号房间在哪儿？",
+    "answer": "Where is room nine?",
+    "accept": [
+     "Where's room nine?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 15,
+  "pattern": "Can you …?",
+  "meaning": "你能……吗？",
+  "explain": "请别人帮忙做一件事，用 Can you 开头，后面接动作。比如 Can you help me。",
+  "examples": [
+   {
+    "text": "Can you help me?",
+    "translation": "你能帮帮我吗？"
+   },
+   {
+    "text": "Can you clean the floor?",
+    "translation": "你能擦一下地板吗？"
+   },
+   {
+    "text": "Can you wash the pot?",
+    "translation": "你能把锅洗一下吗？"
+   },
+   {
+    "text": "Can you give me the cloth?",
+    "translation": "能把抹布递给我吗？"
+   },
+   {
+    "text": "Can you see the bucket?",
+    "translation": "你看见水桶了吗？"
+   },
+   {
+    "text": "Can you take this box?",
+    "translation": "你能拿一下这个箱子吗？"
+   },
+   {
+    "text": "Can you read this?",
+    "translation": "你能念一下这个吗？"
+   },
+   {
+    "text": "Can you clean the bathroom?",
+    "translation": "你能打扫一下洗手间吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你能洗一下这个杯子吗？",
+    "answer": "Can you wash this glass?",
+    "accept": [
+     "Could you wash this glass?"
+    ]
+   },
+   {
+    "prompt": "你能给我一块海绵吗？",
+    "answer": "Can you give me a sponge?",
+    "accept": [
+     "Could you give me a sponge?"
+    ]
+   },
+   {
+    "prompt": "你能打扫一下卧室吗？",
+    "answer": "Can you clean the bedroom?",
+    "accept": [
+     "Could you clean the bedroom?"
+    ]
+   },
+   {
+    "prompt": "你能帮帮我妈妈吗？",
+    "answer": "Can you help my mother?",
+    "accept": [
+     "Could you help my mother?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 16,
+  "pattern": "When …?",
+  "meaning": "什么时候……？",
+  "explain": "问时间用 When 开头。问一件事是哪天，说 When is。问什么时候可以做，说 When can，比如 When can we eat。",
+  "examples": [
+   {
+    "text": "When is your birthday?",
+    "translation": "你生日是哪天？"
+   },
+   {
+    "text": "When is payday?",
+    "translation": "哪天发工资？"
+   },
+   {
+    "text": "When is it?",
+    "translation": "那是什么时候？"
+   },
+   {
+    "text": "When is good for you?",
+    "translation": "你什么时候方便？"
+   },
+   {
+    "text": "When are you at home?",
+    "translation": "你什么时候在家？"
+   },
+   {
+    "text": "When can we eat?",
+    "translation": "我们什么时候能吃饭？"
+   },
+   {
+    "text": "When can you help me?",
+    "translation": "你什么时候能帮我？"
+   },
+   {
+    "text": "When can I see you?",
+    "translation": "我什么时候能见你？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你妈妈的生日是哪天？",
+    "answer": "When is your mother's birthday?",
+    "accept": [
+     "When's your mother's birthday?"
+    ]
+   },
+   {
+    "prompt": "我什么时候可以付钱？",
+    "answer": "When can I pay?",
+    "accept": []
+   },
+   {
+    "prompt": "她什么时候在家？",
+    "answer": "When is she at home?",
+    "accept": [
+     "When is she home?"
+    ]
+   },
+   {
+    "prompt": "我们什么时候可以走？",
+    "answer": "When can we go?",
+    "accept": [
+     "When can we leave?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 17,
+  "pattern": "I … at …",
+  "meaning": "我……点做……",
+  "explain": "说自己平时几点做什么，先说 I 加动作，再说 at 加几点。before 是在什么之前，in the morning 是在早上。",
+  "examples": [
+   {
+    "text": "I get up at six.",
+    "translation": "我六点起床。"
+   },
+   {
+    "text": "I eat at seven.",
+    "translation": "我七点吃饭。"
+   },
+   {
+    "text": "I go to bed at ten.",
+    "translation": "我十点上床睡觉。"
+   },
+   {
+    "text": "I swim at eight.",
+    "translation": "我八点游泳。"
+   },
+   {
+    "text": "I get home at five.",
+    "translation": "我五点到家。"
+   },
+   {
+    "text": "I read before bed.",
+    "translation": "我睡前看书。"
+   },
+   {
+    "text": "I run in the morning.",
+    "translation": "我早上跑步。"
+   },
+   {
+    "text": "I cook at six every day.",
+    "translation": "我每天六点做饭。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我七点起床。",
+    "answer": "I get up at seven.",
+    "accept": []
+   },
+   {
+    "prompt": "我九点上床睡觉。",
+    "answer": "I go to bed at nine.",
+    "accept": []
+   },
+   {
+    "prompt": "我六点跑步。",
+    "answer": "I run at six.",
+    "accept": [
+     "I go running at six."
+    ]
+   },
+   {
+    "prompt": "我四点到家。",
+    "answer": "I get home at four.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 18,
+  "pattern": "How much is …?",
+  "meaning": "……多少钱？",
+  "explain": "问价钱用 How much is，后面接要问的东西。问好几样东西，把 is 换成 are，比如 How much are these。",
+  "examples": [
+   {
+    "text": "How much is the coffee?",
+    "translation": "咖啡多少钱？"
+   },
+   {
+    "text": "How much is this?",
+    "translation": "这个多少钱？"
+   },
+   {
+    "text": "How much is the tea?",
+    "translation": "茶多少钱？"
+   },
+   {
+    "text": "How much is this phone?",
+    "translation": "这部手机多少钱？"
+   },
+   {
+    "text": "How much is it?",
+    "translation": "多少钱？"
+   },
+   {
+    "text": "How much is the bread?",
+    "translation": "面包多少钱？"
+   },
+   {
+    "text": "How much is one apple?",
+    "translation": "一个苹果多少钱？"
+   },
+   {
+    "text": "How much are these?",
+    "translation": "这些多少钱？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这本书多少钱？",
+    "answer": "How much is this book?",
+    "accept": []
+   },
+   {
+    "prompt": "鱼多少钱？",
+    "answer": "How much is the fish?",
+    "accept": []
+   },
+   {
+    "prompt": "那些多少钱？",
+    "answer": "How much are those?",
+    "accept": []
+   },
+   {
+    "prompt": "一瓶水多少钱？",
+    "answer": "How much is a bottle of water?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 19,
+  "pattern": "How many …?",
+  "meaning": "有多少……？",
+  "explain": "问数量用 How many，后面接可以一个一个数的东西，记得加 s。可以只说半句，比如 How many people。",
+  "examples": [
+   {
+    "text": "How many people?",
+    "translation": "几位？"
+   },
+   {
+    "text": "How many apples?",
+    "translation": "要几个苹果？"
+   },
+   {
+    "text": "How many days?",
+    "translation": "几天？"
+   },
+   {
+    "text": "How many hours?",
+    "translation": "几个小时？"
+   },
+   {
+    "text": "How many people are here?",
+    "translation": "这儿有多少人？"
+   },
+   {
+    "text": "How many rooms are in the house?",
+    "translation": "房子里有几个房间？"
+   },
+   {
+    "text": "How many people are in your family?",
+    "translation": "你家有几口人？"
+   },
+   {
+    "text": "How many can I take?",
+    "translation": "我能拿几个？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "多少本书？",
+    "answer": "How many books?",
+    "accept": []
+   },
+   {
+    "prompt": "几分钟？",
+    "answer": "How many minutes?",
+    "accept": []
+   },
+   {
+    "prompt": "图书馆里有多少人？",
+    "answer": "How many people are in the library?",
+    "accept": []
+   },
+   {
+    "prompt": "一周有几天？",
+    "answer": "How many days are in a week?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 20,
+  "pattern": "I don't …",
+  "meaning": "我不……",
+  "explain": "说自己不做什么、没有什么，在动作前面加 don't。比如 I know 变成 I don't know。",
+  "examples": [
+   {
+    "text": "I don't know.",
+    "translation": "我不知道。"
+   },
+   {
+    "text": "I don't need this box.",
+    "translation": "我不需要这个盒子。"
+   },
+   {
+    "text": "I don't need the other one.",
+    "translation": "另一个我不需要。"
+   },
+   {
+    "text": "I don't use this phone.",
+    "translation": "我不用这部手机。"
+   },
+   {
+    "text": "I don't drink coffee.",
+    "translation": "我不喝咖啡。"
+   },
+   {
+    "text": "I don't eat meat.",
+    "translation": "我不吃肉。"
+   },
+   {
+    "text": "I don't have time.",
+    "translation": "我没时间。"
+   },
+   {
+    "text": "I don't think so.",
+    "translation": "我不这么认为。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我不喝茶。",
+    "answer": "I don't drink tea.",
+    "accept": [
+     "I do not drink tea."
+    ]
+   },
+   {
+    "prompt": "我不需要袋子。",
+    "answer": "I don't need a bag.",
+    "accept": [
+     "I do not need a bag."
+    ]
+   },
+   {
+    "prompt": "我没有钱。",
+    "answer": "I don't have money.",
+    "accept": [
+     "I do not have money.",
+     "I don't have any money.",
+     "I have no money.",
+     "I do not have any money."
+    ]
+   },
+   {
+    "prompt": "我不想要这些东西。",
+    "answer": "I don't want these things.",
+    "accept": [
+     "I do not want these things."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 21,
+  "pattern": "It's too …",
+  "meaning": "太……了",
+  "explain": "觉得什么东西过头了，就在 It's 后面加 too，再加 hot、dark 这样的词。也可以把 It 换成具体的东西。",
+  "examples": [
+   {
+    "text": "It's too dark.",
+    "translation": "太暗了。"
+   },
+   {
+    "text": "The light is too bright.",
+    "translation": "灯太亮了。"
+   },
+   {
+    "text": "It's too hot.",
+    "translation": "太热了。"
+   },
+   {
+    "text": "It's too late.",
+    "translation": "太晚了。"
+   },
+   {
+    "text": "It's too early.",
+    "translation": "太早了。"
+   },
+   {
+    "text": "It's too much.",
+    "translation": "太多了。"
+   },
+   {
+    "text": "It's too hot in the car.",
+    "translation": "车里太热了。"
+   },
+   {
+    "text": "This room is too small.",
+    "translation": "这个房间太小了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "太大了。",
+    "answer": "It's too big.",
+    "accept": [
+     "It is too big."
+    ]
+   },
+   {
+    "prompt": "太脏了。",
+    "answer": "It's too dirty.",
+    "accept": [
+     "It is too dirty."
+    ]
+   },
+   {
+    "prompt": "太安静了。",
+    "answer": "It's too quiet.",
+    "accept": [
+     "It is too quiet."
+    ]
+   },
+   {
+    "prompt": "这里面太亮了。",
+    "answer": "It's too bright in here.",
+    "accept": [
+     "It is too bright in here."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 22,
+  "pattern": "Please … / Don't …",
+  "meaning": "请……／别……",
+  "explain": "让别人做一件事，直接用动作开头，加上 please 更客气。让别人别做，就在前面加 Don't。",
+  "examples": [
+   {
+    "text": "Push the door.",
+    "translation": "推门。"
+   },
+   {
+    "text": "Pull the door, please.",
+    "translation": "请拉门。"
+   },
+   {
+    "text": "Press this button.",
+    "translation": "按这个按钮。"
+   },
+   {
+    "text": "Please help me.",
+    "translation": "请帮帮我。"
+   },
+   {
+    "text": "Don't push.",
+    "translation": "别推。"
+   },
+   {
+    "text": "Don't press it.",
+    "translation": "别按它。"
+   },
+   {
+    "text": "Don't be late.",
+    "translation": "别迟到。"
+   },
+   {
+    "text": "Don't use this door.",
+    "translation": "别走这个门。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "别拉门。",
+    "answer": "Don't pull the door.",
+    "accept": [
+     "Do not pull the door."
+    ]
+   },
+   {
+    "prompt": "按一下按钮。",
+    "answer": "Press the button.",
+    "accept": [
+     "Push the button."
+    ]
+   },
+   {
+    "prompt": "别用这部手机。",
+    "answer": "Don't use this phone.",
+    "accept": [
+     "Do not use this phone."
+    ]
+   },
+   {
+    "prompt": "请推一下这个箱子。",
+    "answer": "Please push this box.",
+    "accept": [
+     "Push this box, please."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 23,
+  "pattern": "Do you …?",
+  "meaning": "你……吗？",
+  "explain": "问对方有没有、要不要、做不做，用 Do you 开头，后面接动作。回答说 Yes I do，或者 No I don't。",
+  "examples": [
+   {
+    "text": "Do you have a pen?",
+    "translation": "你有笔吗？"
+   },
+   {
+    "text": "Do you want breakfast?",
+    "translation": "你要吃早饭吗？"
+   },
+   {
+    "text": "Do you need help?",
+    "translation": "你需要帮忙吗？"
+   },
+   {
+    "text": "Do you know this restaurant?",
+    "translation": "你知道这家餐厅吗？"
+   },
+   {
+    "text": "Do you have a brother?",
+    "translation": "你有兄弟吗？"
+   },
+   {
+    "text": "Do you drink coffee?",
+    "translation": "你喝咖啡吗？"
+   },
+   {
+    "text": "Do you eat breakfast every day?",
+    "translation": "你每天都吃早饭吗？"
+   },
+   {
+    "text": "Do you see my gloves?",
+    "translation": "你看见我的手套了吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你有手机吗？",
+    "answer": "Do you have a phone?",
+    "accept": []
+   },
+   {
+    "prompt": "你喝茶吗？",
+    "answer": "Do you drink tea?",
+    "accept": []
+   },
+   {
+    "prompt": "你需要袋子吗？",
+    "answer": "Do you need a bag?",
+    "accept": []
+   },
+   {
+    "prompt": "你认识我姐姐吗？",
+    "answer": "Do you know my sister?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 24,
+  "pattern": "She works …",
+  "meaning": "她……（动词加 s）",
+  "explain": "说另一个人平时做什么，动作后面要加 s，比如 work 变成 works。have 比较特别，要变成 has，go 变成 goes。",
+  "examples": [
+   {
+    "text": "She works in an office.",
+    "translation": "她在办公室上班。"
+   },
+   {
+    "text": "She works at a hotel.",
+    "translation": "她在酒店工作。"
+   },
+   {
+    "text": "She gets up at six.",
+    "translation": "她六点起床。"
+   },
+   {
+    "text": "She eats lunch at work.",
+    "translation": "她在单位吃午饭。"
+   },
+   {
+    "text": "She has a big office.",
+    "translation": "她的办公室很大。"
+   },
+   {
+    "text": "She goes to work by bus.",
+    "translation": "她坐公交上班。"
+   },
+   {
+    "text": "My father works every day.",
+    "translation": "我爸爸每天都上班。"
+   },
+   {
+    "text": "My brother cooks dinner.",
+    "translation": "我哥哥做晚饭。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "她在餐厅工作。",
+    "answer": "She works at a restaurant.",
+    "accept": [
+     "She works in a restaurant."
+    ]
+   },
+   {
+    "prompt": "我妈妈在图书馆工作。",
+    "answer": "My mother works at the library.",
+    "accept": [
+     "My mother works in the library.",
+     "My mother works at a library.",
+     "My mother works in a library."
+    ]
+   },
+   {
+    "prompt": "她七点起床。",
+    "answer": "She gets up at seven.",
+    "accept": []
+   },
+   {
+    "prompt": "我姐姐做早饭。",
+    "answer": "My sister makes breakfast.",
+    "accept": [
+     "My sister cooks breakfast."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 25,
+  "pattern": "What do you …?",
+  "meaning": "你……什么？",
+  "explain": "在 do you 前面加上 What，就可以问对方想要什么、需要什么、怎么想。What do you do 是问对方做什么工作。",
+  "examples": [
+   {
+    "text": "What do you want?",
+    "translation": "你想要什么？"
+   },
+   {
+    "text": "What do you need?",
+    "translation": "你需要什么？"
+   },
+   {
+    "text": "What do you think?",
+    "translation": "你觉得呢？"
+   },
+   {
+    "text": "What do you do?",
+    "translation": "你是做什么工作的？"
+   },
+   {
+    "text": "What do you have for lunch?",
+    "translation": "你午饭吃什么？"
+   },
+   {
+    "text": "What do you want to eat?",
+    "translation": "你想吃什么？"
+   },
+   {
+    "text": "What do you need now?",
+    "translation": "你现在需要什么？"
+   },
+   {
+    "text": "What do you want to start with?",
+    "translation": "你想先从哪个开始？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你想喝什么？",
+    "answer": "What do you want to drink?",
+    "accept": []
+   },
+   {
+    "prompt": "你早饭吃什么？",
+    "answer": "What do you have for breakfast?",
+    "accept": [
+     "What do you eat for breakfast?"
+    ]
+   },
+   {
+    "prompt": "你想买什么？",
+    "answer": "What do you want to buy?",
+    "accept": []
+   },
+   {
+    "prompt": "你知道些什么？",
+    "answer": "What do you know?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 26,
+  "pattern": "That's …",
+  "meaning": "那是……",
+  "explain": "指着远一点的东西，或者评价刚才说的事，用 That's，也就是 That is。比如 That's good，That's my passport。",
+  "examples": [
+   {
+    "text": "That's my passport.",
+    "translation": "那是我的护照。"
+   },
+   {
+    "text": "That's the bill.",
+    "translation": "那是账单。"
+   },
+   {
+    "text": "That's a red light.",
+    "translation": "那是红灯。"
+   },
+   {
+    "text": "That's good.",
+    "translation": "挺好。"
+   },
+   {
+    "text": "That's too much.",
+    "translation": "太贵了。"
+   },
+   {
+    "text": "That's wrong.",
+    "translation": "不对。"
+   },
+   {
+    "text": "That's not my bag.",
+    "translation": "那不是我的包。"
+   },
+   {
+    "text": "That's my father in the car.",
+    "translation": "车里那位是我爸爸。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "那是我的车。",
+    "answer": "That's my car.",
+    "accept": [
+     "That is my car."
+    ]
+   },
+   {
+    "prompt": "那是绿灯。",
+    "answer": "That's a green light.",
+    "accept": [
+     "That is a green light."
+    ]
+   },
+   {
+    "prompt": "那不是我的账单。",
+    "answer": "That's not my bill.",
+    "accept": [
+     "That is not my bill.",
+     "That isn't my bill."
+    ]
+   },
+   {
+    "prompt": "那太晚了。",
+    "answer": "That's too late.",
+    "accept": [
+     "That is too late."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 27,
+  "pattern": "How do I get to …?",
+  "meaning": "去……怎么走？",
+  "explain": "问路最常用的一句。How do I get to 后面接想去的地方，比如 the airport，the bus stop。",
+  "examples": [
+   {
+    "text": "How do I get to the bus stop?",
+    "translation": "去公交站怎么走？"
+   },
+   {
+    "text": "How do I get to the airport?",
+    "translation": "去机场怎么走？"
+   },
+   {
+    "text": "How do I get to the hotel?",
+    "translation": "去酒店怎么走？"
+   },
+   {
+    "text": "How do I get to the library?",
+    "translation": "去图书馆怎么走？"
+   },
+   {
+    "text": "How do I get to the market?",
+    "translation": "去市场怎么走？"
+   },
+   {
+    "text": "How do I get to your house?",
+    "translation": "去你家怎么走？"
+   },
+   {
+    "text": "How do I get to town?",
+    "translation": "去镇上怎么走？"
+   },
+   {
+    "text": "How do I get to this street?",
+    "translation": "这条街怎么走？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "去餐厅怎么走？",
+    "answer": "How do I get to the restaurant?",
+    "accept": [
+     "How can I get to the restaurant?"
+    ]
+   },
+   {
+    "prompt": "去你办公室怎么走？",
+    "answer": "How do I get to your office?",
+    "accept": [
+     "How can I get to your office?"
+    ]
+   },
+   {
+    "prompt": "去这家店怎么走？",
+    "answer": "How do I get to this store?",
+    "accept": [
+     "How do I get to this shop?",
+     "How can I get to this store?"
+    ]
+   },
+   {
+    "prompt": "去洗手间怎么走？",
+    "answer": "How do I get to the bathroom?",
+    "accept": [
+     "How do I get to the toilet?",
+     "How can I get to the bathroom?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 28,
+  "pattern": "It's near … / opposite … / between …",
+  "meaning": "它在……附近／对面／中间",
+  "explain": "告诉别人一个地方在哪儿，先说 It's，再说位置。near 是附近，opposite 是对面，between 是两个地方中间，on the left 是在左边。",
+  "examples": [
+   {
+    "text": "It's near the bridge.",
+    "translation": "它在桥附近。"
+   },
+   {
+    "text": "It's opposite the church.",
+    "translation": "它在教堂对面。"
+   },
+   {
+    "text": "It's between the hotel and the market.",
+    "translation": "它在酒店和市场中间。"
+   },
+   {
+    "text": "It's on the left.",
+    "translation": "它在左边。"
+   },
+   {
+    "text": "It's on the right.",
+    "translation": "它在右边。"
+   },
+   {
+    "text": "It's across the street.",
+    "translation": "它在街对面。"
+   },
+   {
+    "text": "It's by the bus stop.",
+    "translation": "它就在公交站旁边。"
+   },
+   {
+    "text": "It's in this building.",
+    "translation": "它在这栋楼里。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "它在桥对面。",
+    "answer": "It's opposite the bridge.",
+    "accept": [
+     "It is opposite the bridge.",
+     "It's across from the bridge.",
+     "It is across from the bridge."
+    ]
+   },
+   {
+    "prompt": "它在图书馆和餐厅中间。",
+    "answer": "It's between the library and the restaurant.",
+    "accept": [
+     "It is between the library and the restaurant."
+    ]
+   },
+   {
+    "prompt": "它在酒店附近。",
+    "answer": "It's near the hotel.",
+    "accept": [
+     "It is near the hotel.",
+     "It's by the hotel.",
+     "It is by the hotel."
+    ]
+   },
+   {
+    "prompt": "它在马路对面。",
+    "answer": "It's across the road.",
+    "accept": [
+     "It is across the road.",
+     "It's across the street.",
+     "It is across the street."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 29,
+  "pattern": "There is … / There are …",
+  "meaning": "有……",
+  "explain": "说某个地方有什么，用 There is，常说成 There's。有两个以上就用 There are。没有可以说 There's no。",
+  "examples": [
+   {
+    "text": "There's a bus stop near here.",
+    "translation": "这附近有个公交站。"
+   },
+   {
+    "text": "There's a call for you.",
+    "translation": "有你的电话。"
+   },
+   {
+    "text": "There's a restaurant across the street.",
+    "translation": "街对面有家餐厅。"
+   },
+   {
+    "text": "There's a taxi at the door.",
+    "translation": "门口有辆出租车。"
+   },
+   {
+    "text": "There's no bus today.",
+    "translation": "今天没有公交车。"
+   },
+   {
+    "text": "There are two rooms.",
+    "translation": "有两个房间。"
+   },
+   {
+    "text": "There are many people here.",
+    "translation": "这儿人很多。"
+   },
+   {
+    "text": "There are three eggs in the box.",
+    "translation": "盒子里有三个鸡蛋。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这附近有一家酒店。",
+    "answer": "There's a hotel near here.",
+    "accept": [
+     "There is a hotel near here."
+    ]
+   },
+   {
+    "prompt": "包里有一本书。",
+    "answer": "There's a book in the bag.",
+    "accept": [
+     "There is a book in the bag."
+    ]
+   },
+   {
+    "prompt": "有四个人。",
+    "answer": "There are four people.",
+    "accept": []
+   },
+   {
+    "prompt": "这条街上有很多商店。",
+    "answer": "There are many stores on this street.",
+    "accept": [
+     "There are many shops on this street."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30,
+  "pattern": "I like …",
+  "meaning": "我喜欢……",
+  "explain": "说自己喜欢什么，用 I like，后面接东西。不喜欢就说 I don't like。",
+  "examples": [
+   {
+    "text": "I like tea.",
+    "translation": "我喜欢喝茶。"
+   },
+   {
+    "text": "I like cake.",
+    "translation": "我喜欢吃蛋糕。"
+   },
+   {
+    "text": "I like this restaurant.",
+    "translation": "我喜欢这家餐厅。"
+   },
+   {
+    "text": "I like your handbag.",
+    "translation": "我喜欢你的手提包。"
+   },
+   {
+    "text": "I like hot coffee.",
+    "translation": "我喜欢热咖啡。"
+   },
+   {
+    "text": "I like dogs.",
+    "translation": "我喜欢狗。"
+   },
+   {
+    "text": "I like it.",
+    "translation": "我喜欢。"
+   },
+   {
+    "text": "I don't like sugar in my tea.",
+    "translation": "我喝茶不喜欢加糖。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我喜欢猫。",
+    "answer": "I like cats.",
+    "accept": []
+   },
+   {
+    "prompt": "我喜欢这家酒店。",
+    "answer": "I like this hotel.",
+    "accept": []
+   },
+   {
+    "prompt": "我喜欢音乐。",
+    "answer": "I like music.",
+    "accept": []
+   },
+   {
+    "prompt": "我不喜欢冷咖啡。",
+    "answer": "I don't like cold coffee.",
+    "accept": [
+     "I do not like cold coffee."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 31,
+  "pattern": "Does … …?",
+  "meaning": "他、她、它……吗？",
+  "explain": "问别人或者一样东西的情况，用 Does 开头，后面的动作不加 s。比如 Does she like cheese。回答说 Yes she does，或者 No she doesn't。",
+  "examples": [
+   {
+    "text": "Does she like cheese?",
+    "translation": "她喜欢奶酪吗？"
+   },
+   {
+    "text": "Does this shop have milk?",
+    "translation": "这家店有牛奶吗？"
+   },
+   {
+    "text": "Does it have sugar in it?",
+    "translation": "这里面有糖吗？"
+   },
+   {
+    "text": "Does this bus go to the airport?",
+    "translation": "这辆公交去机场吗？"
+   },
+   {
+    "text": "Does your mother like fruit?",
+    "translation": "你妈妈喜欢水果吗？"
+   },
+   {
+    "text": "Does she work here?",
+    "translation": "她在这儿工作吗？"
+   },
+   {
+    "text": "Does the bus stop here?",
+    "translation": "公交车在这儿停吗？"
+   },
+   {
+    "text": "Does the farm have a shop?",
+    "translation": "农场有商店吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "她喜欢牛奶吗？",
+    "answer": "Does she like milk?",
+    "accept": []
+   },
+   {
+    "prompt": "这辆公交去酒店吗？",
+    "answer": "Does this bus go to the hotel?",
+    "accept": []
+   },
+   {
+    "prompt": "你爸爸喝咖啡吗？",
+    "answer": "Does your father drink coffee?",
+    "accept": []
+   },
+   {
+    "prompt": "这家店有水果吗？",
+    "answer": "Does this store have fruit?",
+    "accept": [
+     "Does this shop have fruit?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 32,
+  "pattern": "When does … …?",
+  "meaning": "……什么时候……？",
+  "explain": "问一件事平时什么时候发生。问车、问别人用 When does，问对方或者我们用 When do。常和 leave、arrive 一起用。",
+  "examples": [
+   {
+    "text": "When does the bus leave?",
+    "translation": "公交车什么时候开？"
+   },
+   {
+    "text": "When does the taxi arrive?",
+    "translation": "出租车什么时候到？"
+   },
+   {
+    "text": "When does she get home?",
+    "translation": "她什么时候到家？"
+   },
+   {
+    "text": "When do you start work?",
+    "translation": "你几点上班？"
+   },
+   {
+    "text": "When do you leave?",
+    "translation": "你什么时候走？"
+   },
+   {
+    "text": "When do you get up?",
+    "translation": "你几点起床？"
+   },
+   {
+    "text": "When do we arrive?",
+    "translation": "我们什么时候到？"
+   },
+   {
+    "text": "When do you eat dinner?",
+    "translation": "你几点吃晚饭？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你什么时候到？",
+    "answer": "When do you arrive?",
+    "accept": []
+   },
+   {
+    "prompt": "公交车什么时候到？",
+    "answer": "When does the bus arrive?",
+    "accept": []
+   },
+   {
+    "prompt": "她什么时候走？",
+    "answer": "When does she leave?",
+    "accept": []
+   },
+   {
+    "prompt": "你几点吃早饭？",
+    "answer": "When do you eat breakfast?",
+    "accept": [
+     "When do you have breakfast?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 33,
+  "pattern": "I'm …ing",
+  "meaning": "我正在……",
+  "explain": "说自己这会儿正在做什么，用 I'm，后面的动作加 ing。比如 cook 变成 cooking，sit 变成 sitting。",
+  "examples": [
+   {
+    "text": "I'm cooking dinner.",
+    "translation": "我在做晚饭。"
+   },
+   {
+    "text": "I'm reading a book.",
+    "translation": "我在看书。"
+   },
+   {
+    "text": "I'm waiting for the bus.",
+    "translation": "我在等公交车。"
+   },
+   {
+    "text": "I'm sitting by the window.",
+    "translation": "我坐在窗边。"
+   },
+   {
+    "text": "I'm taking a photograph.",
+    "translation": "我在拍照。"
+   },
+   {
+    "text": "I'm walking to work.",
+    "translation": "我正走路去上班。"
+   },
+   {
+    "text": "I'm working now.",
+    "translation": "我现在在工作。"
+   },
+   {
+    "text": "I'm buying a hat.",
+    "translation": "我在买帽子。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我在做早饭。",
+    "answer": "I'm making breakfast.",
+    "accept": [
+     "I am making breakfast.",
+     "I'm cooking breakfast.",
+     "I am cooking breakfast."
+    ]
+   },
+   {
+    "prompt": "我在等出租车。",
+    "answer": "I'm waiting for a taxi.",
+    "accept": [
+     "I am waiting for a taxi.",
+     "I'm waiting for the taxi.",
+     "I am waiting for the taxi."
+    ]
+   },
+   {
+    "prompt": "我在喝茶。",
+    "answer": "I'm drinking tea.",
+    "accept": [
+     "I am drinking tea."
+    ]
+   },
+   {
+    "prompt": "我在洗手。",
+    "answer": "I'm washing my hands.",
+    "accept": [
+     "I am washing my hands."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 34,
+  "pattern": "Who is …?",
+  "meaning": "……是谁？",
+  "explain": "问一个人是谁，用 Who is，常说成 Who's。后面可以接人，也可以接地方，比如 Who's at the door。",
+  "examples": [
+   {
+    "text": "Who is he?",
+    "translation": "他是谁？"
+   },
+   {
+    "text": "Who's that man?",
+    "translation": "那个男的是谁？"
+   },
+   {
+    "text": "Who's at the door?",
+    "translation": "谁在门口？"
+   },
+   {
+    "text": "Who is your manager?",
+    "translation": "你的经理是哪位？"
+   },
+   {
+    "text": "Who's speaking?",
+    "translation": "请问是哪位？"
+   },
+   {
+    "text": "Who is that girl?",
+    "translation": "那个女孩是谁？"
+   },
+   {
+    "text": "Who's in the car?",
+    "translation": "车里是谁？"
+   },
+   {
+    "text": "Who is the writer of this story?",
+    "translation": "这个故事是谁写的？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "她是谁？",
+    "answer": "Who is she?",
+    "accept": [
+     "Who's she?"
+    ]
+   },
+   {
+    "prompt": "那个女的是谁？",
+    "answer": "Who's that woman?",
+    "accept": [
+     "Who is that woman?"
+    ]
+   },
+   {
+    "prompt": "谁在办公室里？",
+    "answer": "Who's in the office?",
+    "accept": [
+     "Who is in the office?"
+    ]
+   },
+   {
+    "prompt": "你爸爸是哪位？",
+    "answer": "Who is your father?",
+    "accept": [
+     "Who's your father?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 35,
+  "pattern": "She doesn't …",
+  "meaning": "她不……／他不……",
+  "explain": "说别人不做什么、没有什么，用 doesn't，后面的动作不加 s。比如 She doesn't live here。",
+  "examples": [
+   {
+    "text": "She doesn't live in this building.",
+    "translation": "她不住这栋楼。"
+   },
+   {
+    "text": "She doesn't work today.",
+    "translation": "她今天不上班。"
+   },
+   {
+    "text": "He doesn't know the answer.",
+    "translation": "他不知道答案。"
+   },
+   {
+    "text": "He doesn't eat meat.",
+    "translation": "他不吃肉。"
+   },
+   {
+    "text": "He doesn't have a car.",
+    "translation": "他没有车。"
+   },
+   {
+    "text": "He doesn't answer the phone.",
+    "translation": "他不接电话。"
+   },
+   {
+    "text": "It doesn't work.",
+    "translation": "这个不好使。"
+   },
+   {
+    "text": "My mother doesn't drink coffee.",
+    "translation": "我妈妈不喝咖啡。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "他不住在这条街上。",
+    "answer": "He doesn't live on this street.",
+    "accept": [
+     "He does not live on this street."
+    ]
+   },
+   {
+    "prompt": "她不喝茶。",
+    "answer": "She doesn't drink tea.",
+    "accept": [
+     "She does not drink tea."
+    ]
+   },
+   {
+    "prompt": "我哥哥没有手机。",
+    "answer": "My brother doesn't have a phone.",
+    "accept": [
+     "My brother does not have a phone."
+    ]
+   },
+   {
+    "prompt": "她不知道我的名字。",
+    "answer": "She doesn't know my name.",
+    "accept": [
+     "She does not know my name."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 36,
+  "pattern": "What does … mean?",
+  "meaning": "……是什么意思？",
+  "explain": "看不懂一个标志，听不懂一个词，就用这句来问。把不懂的东西放在 does 和 mean 中间。",
+  "examples": [
+   {
+    "text": "What does this sign mean?",
+    "translation": "这个标志是什么意思？"
+   },
+   {
+    "text": "What does it mean?",
+    "translation": "这是什么意思？"
+   },
+   {
+    "text": "What does that mean?",
+    "translation": "那是什么意思？"
+   },
+   {
+    "text": "What does the red light mean?",
+    "translation": "红灯是什么意思？"
+   },
+   {
+    "text": "What does this button mean?",
+    "translation": "这个按钮是什么意思？"
+   },
+   {
+    "text": "What does this mark mean?",
+    "translation": "这个记号是什么意思？"
+   },
+   {
+    "text": "What does \"nonstop\" mean?",
+    "translation": "nonstop 是什么意思？"
+   },
+   {
+    "text": "What does \"payday\" mean?",
+    "translation": "payday 是什么意思？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这个数字是什么意思？",
+    "answer": "What does this number mean?",
+    "accept": []
+   },
+   {
+    "prompt": "绿灯是什么意思？",
+    "answer": "What does the green light mean?",
+    "accept": []
+   },
+   {
+    "prompt": "homemade 是什么意思？",
+    "answer": "What does \"homemade\" mean?",
+    "accept": [
+     "What does homemade mean?"
+    ]
+   },
+   {
+    "prompt": "这个问题是什么意思？",
+    "answer": "What does this question mean?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 37,
+  "pattern": "I like …ing",
+  "meaning": "我喜欢做……",
+  "explain": "说自己喜欢做什么事，在 I like 后面接加了 ing 的动作。比如 I like cooking，I like listening to music。",
+  "examples": [
+   {
+    "text": "I like listening to music.",
+    "translation": "我喜欢听音乐。"
+   },
+   {
+    "text": "I like learning languages.",
+    "translation": "我喜欢学语言。"
+   },
+   {
+    "text": "I like cooking.",
+    "translation": "我喜欢做饭。"
+   },
+   {
+    "text": "I like reading in bed.",
+    "translation": "我喜欢躺在床上看书。"
+   },
+   {
+    "text": "I like walking to work.",
+    "translation": "我喜欢走路上班。"
+   },
+   {
+    "text": "I like swimming in the morning.",
+    "translation": "我喜欢早上游泳。"
+   },
+   {
+    "text": "I like eating out.",
+    "translation": "我喜欢出去吃。"
+   },
+   {
+    "text": "I don't like waiting.",
+    "translation": "我不喜欢等。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我喜欢跑步。",
+    "answer": "I like running.",
+    "accept": [
+     "I like to run."
+    ]
+   },
+   {
+    "prompt": "我喜欢听故事。",
+    "answer": "I like listening to stories.",
+    "accept": [
+     "I like to listen to stories."
+    ]
+   },
+   {
+    "prompt": "我喜欢买东西。",
+    "answer": "I like shopping.",
+    "accept": [
+     "I like to shop.",
+     "I like to go shopping."
+    ]
+   },
+   {
+    "prompt": "我不喜欢早起。",
+    "answer": "I don't like getting up early.",
+    "accept": [
+     "I do not like getting up early.",
+     "I don't like to get up early.",
+     "I do not like to get up early."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 38,
+  "pattern": "Are you …ing?",
+  "meaning": "你在……吗？",
+  "explain": "问对方是不是正在做一件事，把 are 放到 you 前面。问别人用 Is he，Is she。前面加 What 就是问在做什么。",
+  "examples": [
+   {
+    "text": "Are you listening?",
+    "translation": "你在听吗？"
+   },
+   {
+    "text": "Are you working now?",
+    "translation": "你现在在工作吗？"
+   },
+   {
+    "text": "Are you waiting for me?",
+    "translation": "你在等我吗？"
+   },
+   {
+    "text": "Are you reading this book?",
+    "translation": "你在看这本书吗？"
+   },
+   {
+    "text": "Is she sleeping?",
+    "translation": "她在睡觉吗？"
+   },
+   {
+    "text": "Is he running?",
+    "translation": "他在跑步吗？"
+   },
+   {
+    "text": "What are you doing?",
+    "translation": "你在干什么？"
+   },
+   {
+    "text": "What are you eating?",
+    "translation": "你在吃什么？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你在做饭吗？",
+    "answer": "Are you cooking?",
+    "accept": []
+   },
+   {
+    "prompt": "你在等公交车吗？",
+    "answer": "Are you waiting for the bus?",
+    "accept": [
+     "Are you waiting for a bus?"
+    ]
+   },
+   {
+    "prompt": "她在工作吗？",
+    "answer": "Is she working?",
+    "accept": []
+   },
+   {
+    "prompt": "你在喝什么？",
+    "answer": "What are you drinking?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 39,
+  "pattern": "You should …",
+  "meaning": "你应该……",
+  "explain": "给别人建议，用 You should，后面接动作。拿不准自己该不该做，就问 Should I。",
+  "examples": [
+   {
+    "text": "You should pack a hat.",
+    "translation": "你应该带顶帽子。"
+   },
+   {
+    "text": "You should rest.",
+    "translation": "你应该休息一下。"
+   },
+   {
+    "text": "You should take a taxi.",
+    "translation": "你应该打车。"
+   },
+   {
+    "text": "You should ask him.",
+    "translation": "你应该问问他。"
+   },
+   {
+    "text": "You should call her.",
+    "translation": "你应该给她打个电话。"
+   },
+   {
+    "text": "We should leave now.",
+    "translation": "我们该走了。"
+   },
+   {
+    "text": "Should I pack this?",
+    "translation": "我该把这个装进去吗？"
+   },
+   {
+    "text": "Should I bring my camera?",
+    "translation": "我该带相机吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你应该带一个背包。",
+    "answer": "You should bring a backpack.",
+    "accept": [
+     "You should take a backpack."
+    ]
+   },
+   {
+    "prompt": "你应该早点起床。",
+    "answer": "You should get up early.",
+    "accept": []
+   },
+   {
+    "prompt": "我该给他打电话吗？",
+    "answer": "Should I call him?",
+    "accept": []
+   },
+   {
+    "prompt": "我们应该等她。",
+    "answer": "We should wait for her.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 40,
+  "pattern": "Let's …",
+  "meaning": "我们……吧",
+  "explain": "提议大家一起做一件事，用 Let's，后面接动作。提议不要做，就说 Let's not。",
+  "examples": [
+   {
+    "text": "Let's go.",
+    "translation": "我们走吧。"
+   },
+   {
+    "text": "Let's eat out today.",
+    "translation": "今天出去吃吧。"
+   },
+   {
+    "text": "Let's take an umbrella.",
+    "translation": "我们带把伞吧。"
+   },
+   {
+    "text": "Let's go to the farm.",
+    "translation": "我们去农场吧。"
+   },
+   {
+    "text": "Let's meet at seven.",
+    "translation": "我们七点见吧。"
+   },
+   {
+    "text": "Let's make a plan.",
+    "translation": "我们定个计划吧。"
+   },
+   {
+    "text": "Let's ask him.",
+    "translation": "我们问问他吧。"
+   },
+   {
+    "text": "Let's not be late.",
+    "translation": "我们别迟到。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我们打车吧。",
+    "answer": "Let's take a taxi.",
+    "accept": []
+   },
+   {
+    "prompt": "我们八点见吧。",
+    "answer": "Let's meet at eight.",
+    "accept": []
+   },
+   {
+    "prompt": "我们走路去吧。",
+    "answer": "Let's walk.",
+    "accept": [
+     "Let's walk there.",
+     "Let's go on foot."
+    ]
+   },
+   {
+    "prompt": "我们做晚饭吧。",
+    "answer": "Let's cook dinner.",
+    "accept": [
+     "Let's make dinner."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 41,
+  "pattern": "I'd like …",
+  "meaning": "我想要……",
+  "explain": "I'd like 是 I want 的客气说法，订房、点餐、买东西都用它。后面接想要的东西。",
+  "examples": [
+   {
+    "text": "I'd like a room for two nights.",
+    "translation": "我想要一间房，住两晚。"
+   },
+   {
+    "text": "I'd like a quiet room.",
+    "translation": "我想要一间安静的房间。"
+   },
+   {
+    "text": "I'd like a room with a bath.",
+    "translation": "我想要带浴缸的房间。"
+   },
+   {
+    "text": "I'd like a coffee, please.",
+    "translation": "请给我一杯咖啡。"
+   },
+   {
+    "text": "I'd like the menu, please.",
+    "translation": "请给我菜单。"
+   },
+   {
+    "text": "I'd like a taxi to the airport.",
+    "translation": "我想叫一辆去机场的出租车。"
+   },
+   {
+    "text": "I'd like some hot water.",
+    "translation": "我想要一些热水。"
+   },
+   {
+    "text": "I'd like two rooms for one night.",
+    "translation": "我想要两间房，住一晚。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我想要一间房，住三晚。",
+    "answer": "I'd like a room for three nights.",
+    "accept": [
+     "I would like a room for three nights."
+    ]
+   },
+   {
+    "prompt": "我想要一些茶。",
+    "answer": "I'd like some tea.",
+    "accept": [
+     "I would like some tea.",
+     "I'd like a tea.",
+     "I'd like a cup of tea.",
+     "I would like a tea.",
+     "I would like a cup of tea."
+    ]
+   },
+   {
+    "prompt": "我想要一个大房间。",
+    "answer": "I'd like a big room.",
+    "accept": [
+     "I would like a big room."
+    ]
+   },
+   {
+    "prompt": "请给我账单。",
+    "answer": "I'd like the bill, please.",
+    "accept": [
+     "I would like the bill, please.",
+     "I'd like the check, please.",
+     "I'd like the bill.",
+     "I would like the check, please.",
+     "I would like the bill."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 42,
+  "pattern": "Is there …?",
+  "meaning": "有……吗？",
+  "explain": "问一个地方有没有什么，把 There is 倒过来说成 Is there。问好几个东西用 Are there any。",
+  "examples": [
+   {
+    "text": "Is there a bus to the station?",
+    "translation": "有去车站的公交车吗？"
+   },
+   {
+    "text": "Is there a train to the airport?",
+    "translation": "有去机场的火车吗？"
+   },
+   {
+    "text": "Is there a hotel near here?",
+    "translation": "这附近有酒店吗？"
+   },
+   {
+    "text": "Is there a toilet on the train?",
+    "translation": "火车上有厕所吗？"
+   },
+   {
+    "text": "Is there a restaurant in the hotel?",
+    "translation": "酒店里有餐厅吗？"
+   },
+   {
+    "text": "Is there any hot water?",
+    "translation": "有热水吗？"
+   },
+   {
+    "text": "Are there any taxis?",
+    "translation": "有出租车吗？"
+   },
+   {
+    "text": "Are there any free rooms?",
+    "translation": "有空房间吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "有去镇上的火车吗？",
+    "answer": "Is there a train to town?",
+    "accept": [
+     "Is there a train to the town?"
+    ]
+   },
+   {
+    "prompt": "这附近有餐厅吗？",
+    "answer": "Is there a restaurant near here?",
+    "accept": []
+   },
+   {
+    "prompt": "车站里有商店吗？",
+    "answer": "Is there a store in the station?",
+    "accept": [
+     "Is there a shop in the station?"
+    ]
+   },
+   {
+    "prompt": "还有牛奶吗？",
+    "answer": "Is there any milk?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 43,
+  "pattern": "I feel …",
+  "meaning": "我觉得……",
+  "explain": "说身体或者心情怎么样，用 I feel，后面接 tired、ill 这样的词。不舒服可以说 I don't feel well。",
+  "examples": [
+   {
+    "text": "I feel ill.",
+    "translation": "我觉得不舒服。"
+   },
+   {
+    "text": "I feel tired.",
+    "translation": "我觉得累。"
+   },
+   {
+    "text": "I feel cold.",
+    "translation": "我觉得冷。"
+   },
+   {
+    "text": "I feel hot.",
+    "translation": "我觉得热。"
+   },
+   {
+    "text": "I feel good today.",
+    "translation": "我今天感觉不错。"
+   },
+   {
+    "text": "I don't feel well.",
+    "translation": "我不太舒服。"
+   },
+   {
+    "text": "I feel a pain in my chest.",
+    "translation": "我胸口疼。"
+   },
+   {
+    "text": "My brother feels ill.",
+    "translation": "我哥哥不舒服。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我觉得好多了。",
+    "answer": "I feel better.",
+    "accept": [
+     "I feel much better."
+    ]
+   },
+   {
+    "prompt": "我胃疼。",
+    "answer": "I feel a pain in my stomach.",
+    "accept": [
+     "I have a pain in my stomach."
+    ]
+   },
+   {
+    "prompt": "我今天感觉不太好。",
+    "answer": "I don't feel good today.",
+    "accept": [
+     "I do not feel good today.",
+     "I don't feel well today.",
+     "I do not feel well today."
+    ]
+   },
+   {
+    "prompt": "我觉得很暖和。",
+    "answer": "I feel warm.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 44,
+  "pattern": "Which …?",
+  "meaning": "哪一个……？",
+  "explain": "有几个东西要选一个，用 Which 开头，后面接东西。比如 Which bag，Which bus。Which way 是问哪个方向。",
+  "examples": [
+   {
+    "text": "Which bag is yours?",
+    "translation": "哪个包是你的？"
+   },
+   {
+    "text": "Which shirt do you like?",
+    "translation": "你喜欢哪件衬衫？"
+   },
+   {
+    "text": "Which train goes to the airport?",
+    "translation": "哪趟火车去机场？"
+   },
+   {
+    "text": "Which bus do I take?",
+    "translation": "我该坐哪路公交？"
+   },
+   {
+    "text": "Which way is the station?",
+    "translation": "车站在哪个方向？"
+   },
+   {
+    "text": "Which one do you want?",
+    "translation": "你想要哪一个？"
+   },
+   {
+    "text": "Which cart can I use?",
+    "translation": "我可以用哪辆推车？"
+   },
+   {
+    "text": "Which hotel are you staying at?",
+    "translation": "你住在哪家酒店？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "哪件衬衫是你的？",
+    "answer": "Which shirt is yours?",
+    "accept": []
+   },
+   {
+    "prompt": "哪路公交去酒店？",
+    "answer": "Which bus goes to the hotel?",
+    "accept": []
+   },
+   {
+    "prompt": "你喜欢哪个颜色？",
+    "answer": "Which color do you like?",
+    "accept": []
+   },
+   {
+    "prompt": "医院在哪个方向？",
+    "answer": "Which way is the hospital?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 45,
+  "pattern": "Could you …?",
+  "meaning": "您能……吗？",
+  "explain": "Could you 比 Can you 更客气，请不认识的人帮忙时用它。后面接动作，句尾可以加 please。",
+  "examples": [
+   {
+    "text": "Could you help me with my bags?",
+    "translation": "您能帮我拿一下包吗？"
+   },
+   {
+    "text": "Could you tell me the gate number?",
+    "translation": "您能告诉我登机口号码吗？"
+   },
+   {
+    "text": "Could you open the window?",
+    "translation": "您能开一下窗户吗？"
+   },
+   {
+    "text": "Could you shut the door?",
+    "translation": "您能关一下门吗？"
+   },
+   {
+    "text": "Could you show me the way?",
+    "translation": "您能给我指一下路吗？"
+   },
+   {
+    "text": "Could you speak slowly?",
+    "translation": "您能说慢一点吗？"
+   },
+   {
+    "text": "Could you say that again?",
+    "translation": "您能再说一遍吗？"
+   },
+   {
+    "text": "Could you wait here, please?",
+    "translation": "请您在这儿等一下，好吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "您能开一下门吗？",
+    "answer": "Could you open the door?",
+    "accept": [
+     "Can you open the door?"
+    ]
+   },
+   {
+    "prompt": "您能帮我叫辆出租车吗？",
+    "answer": "Could you call a taxi for me?",
+    "accept": [
+     "Could you call me a taxi?",
+     "Can you call a taxi for me?"
+    ]
+   },
+   {
+    "prompt": "您能告诉我您的名字吗？",
+    "answer": "Could you tell me your name?",
+    "accept": [
+     "Can you tell me your name?"
+    ]
+   },
+   {
+    "prompt": "您能给我看一下菜单吗？",
+    "answer": "Could you show me the menu?",
+    "accept": [
+     "Can you show me the menu?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 46,
+  "pattern": "May I …?",
+  "meaning": "我可以……吗？",
+  "explain": "想做一件事，先客气地问一下行不行，用 May I，后面接动作。工作人员对你说 May I see your passport，是想看你的护照。",
+  "examples": [
+   {
+    "text": "May I see your passport?",
+    "translation": "我可以看一下您的护照吗？"
+   },
+   {
+    "text": "May I sit here?",
+    "translation": "我可以坐这儿吗？"
+   },
+   {
+    "text": "May I board now?",
+    "translation": "我现在可以登机吗？"
+   },
+   {
+    "text": "May I use your pen?",
+    "translation": "我可以用一下你的笔吗？"
+   },
+   {
+    "text": "May I ask a question?",
+    "translation": "我可以问个问题吗？"
+   },
+   {
+    "text": "May I open the window?",
+    "translation": "我可以开窗吗？"
+   },
+   {
+    "text": "May I come in?",
+    "translation": "我可以进来吗？"
+   },
+   {
+    "text": "May I have your name?",
+    "translation": "请问您贵姓？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我可以用一下你的手机吗？",
+    "answer": "May I use your phone?",
+    "accept": [
+     "Can I use your phone?",
+     "Could I use your phone?"
+    ]
+   },
+   {
+    "prompt": "我可以看一下菜单吗？",
+    "answer": "May I see the menu?",
+    "accept": [
+     "Can I see the menu?",
+     "Could I see the menu?"
+    ]
+   },
+   {
+    "prompt": "我可以把包放在这儿吗？",
+    "answer": "May I put my bag here?",
+    "accept": [
+     "Can I put my bag here?",
+     "Could I put my bag here?"
+    ]
+   },
+   {
+    "prompt": "我可以现在走吗？",
+    "answer": "May I leave now?",
+    "accept": [
+     "May I go now?",
+     "Can I leave now?",
+     "Can I go now?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 47,
+  "pattern": "I'd like to …",
+  "meaning": "我想……",
+  "explain": "客气地说自己想做一件事，用 I'd like to，后面接动作。订票、订房、付钱的时候都用得上。",
+  "examples": [
+   {
+    "text": "I'd like to book a flight.",
+    "translation": "我想订一张机票。"
+   },
+   {
+    "text": "I'd like to fly on Monday.",
+    "translation": "我想周一飞。"
+   },
+   {
+    "text": "I'd like to sit by the window.",
+    "translation": "我想坐靠窗的位置。"
+   },
+   {
+    "text": "I'd like to pay by card.",
+    "translation": "我想刷卡。"
+   },
+   {
+    "text": "I'd like to book a room.",
+    "translation": "我想订一间房。"
+   },
+   {
+    "text": "I'd like to go to the airport.",
+    "translation": "我想去机场。"
+   },
+   {
+    "text": "I'd like to ask a question.",
+    "translation": "我想问个问题。"
+   },
+   {
+    "text": "I'd like to rebook my flight.",
+    "translation": "我想改签我的航班。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我想坐在前面。",
+    "answer": "I'd like to sit in the front.",
+    "accept": [
+     "I would like to sit in the front.",
+     "I'd like to sit at the front.",
+     "I'd like to sit in front.",
+     "I would like to sit at the front.",
+     "I would like to sit in front."
+    ]
+   },
+   {
+    "prompt": "我想付现金。",
+    "answer": "I'd like to pay in cash.",
+    "accept": [
+     "I would like to pay in cash.",
+     "I'd like to pay cash.",
+     "I'd like to pay with cash.",
+     "I'd like to pay by cash.",
+     "I would like to pay cash.",
+     "I would like to pay with cash.",
+     "I would like to pay by cash."
+    ]
+   },
+   {
+    "prompt": "我想周一走。",
+    "answer": "I'd like to leave on Monday.",
+    "accept": [
+     "I would like to leave on Monday.",
+     "I'd like to go on Monday.",
+     "I would like to go on Monday."
+    ]
+   },
+   {
+    "prompt": "我想喝点茶。",
+    "answer": "I'd like to drink some tea.",
+    "accept": [
+     "I would like to drink some tea.",
+     "I'd like to have some tea.",
+     "I would like to have some tea."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 48,
+  "pattern": "Would you like …?",
+  "meaning": "您想要……吗？",
+  "explain": "客气地问对方要不要一样东西，用 Would you like，后面接东西。问对方想不想做一件事，后面接 to 加动作。",
+  "examples": [
+   {
+    "text": "Would you like some water?",
+    "translation": "您要喝点水吗？"
+   },
+   {
+    "text": "Would you like tea or coffee?",
+    "translation": "您要茶还是咖啡？"
+   },
+   {
+    "text": "Would you like some help?",
+    "translation": "需要帮忙吗？"
+   },
+   {
+    "text": "Would you like a hot drink?",
+    "translation": "您要来杯热饮吗？"
+   },
+   {
+    "text": "Would you like to sit by the window?",
+    "translation": "您想坐靠窗的位置吗？"
+   },
+   {
+    "text": "Would you like to sit down?",
+    "translation": "您要坐下吗？"
+   },
+   {
+    "text": "Would you like to see the island?",
+    "translation": "您想看看那个岛吗？"
+   },
+   {
+    "text": "Would you like to come with us?",
+    "translation": "您想跟我们一起来吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "您要加点冰吗？",
+    "answer": "Would you like some ice?",
+    "accept": []
+   },
+   {
+    "prompt": "您要喝点咖啡吗？",
+    "answer": "Would you like some coffee?",
+    "accept": [
+     "Would you like a coffee?"
+    ]
+   },
+   {
+    "prompt": "您想休息一下吗？",
+    "answer": "Would you like to rest?",
+    "accept": [
+     "Would you like to take a rest?"
+    ]
+   },
+   {
+    "prompt": "您想去海边走走吗？",
+    "answer": "Would you like to walk by the sea?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 49,
+  "pattern": "on Friday / in the morning / at nine",
+  "meaning": "在星期五／在上午／在九点",
+  "explain": "说时间要选对小词。星期几前面用 on，上午下午晚上前面用 in，几点钟前面用 at，at night 是在夜里。",
+  "examples": [
+   {
+    "text": "I check out on Friday.",
+    "translation": "我周五退房。"
+   },
+   {
+    "text": "I arrive on Sunday.",
+    "translation": "我周日到。"
+   },
+   {
+    "text": "We leave on Saturday morning.",
+    "translation": "我们周六早上走。"
+   },
+   {
+    "text": "I work in the morning.",
+    "translation": "我上午上班。"
+   },
+   {
+    "text": "The flight is in the afternoon.",
+    "translation": "航班在下午。"
+   },
+   {
+    "text": "I'm free in the evening.",
+    "translation": "我晚上有空。"
+   },
+   {
+    "text": "The train leaves at nine.",
+    "translation": "火车九点开。"
+   },
+   {
+    "text": "I don't work at night.",
+    "translation": "我夜里不上班。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我周六退房。",
+    "answer": "I check out on Saturday.",
+    "accept": [
+     "I'm checking out on Saturday.",
+     "I am checking out on Saturday."
+    ]
+   },
+   {
+    "prompt": "我周一到。",
+    "answer": "I arrive on Monday.",
+    "accept": [
+     "I'm arriving on Monday.",
+     "I am arriving on Monday."
+    ]
+   },
+   {
+    "prompt": "我们下午走。",
+    "answer": "We leave in the afternoon.",
+    "accept": [
+     "We're leaving in the afternoon.",
+     "We are leaving in the afternoon."
+    ]
+   },
+   {
+    "prompt": "航班八点起飞。",
+    "answer": "The flight leaves at eight.",
+    "accept": [
+     "The flight is at eight.",
+     "The plane leaves at eight."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 50,
+  "pattern": "It's mine.",
+  "meaning": "是我的。",
+  "explain": "不想把东西的名字再说一遍，就用 mine、yours、his、hers、ours、theirs。比如 This key is mine，意思是这把钥匙是我的。",
+  "examples": [
+   {
+    "text": "This key is mine.",
+    "translation": "这把钥匙是我的。"
+   },
+   {
+    "text": "Is this bag yours?",
+    "translation": "这个包是你的吗？"
+   },
+   {
+    "text": "That room is ours.",
+    "translation": "那间房是我们的。"
+   },
+   {
+    "text": "The car is his.",
+    "translation": "车是他的。"
+   },
+   {
+    "text": "The red umbrella is hers.",
+    "translation": "红色的伞是她的。"
+   },
+   {
+    "text": "Those bags are theirs.",
+    "translation": "那些包是他们的。"
+   },
+   {
+    "text": "It's not mine.",
+    "translation": "这不是我的。"
+   },
+   {
+    "text": "Is this table ours?",
+    "translation": "这张桌子是我们的吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这部手机是我的。",
+    "answer": "This phone is mine.",
+    "accept": []
+   },
+   {
+    "prompt": "这把钥匙是你的吗？",
+    "answer": "Is this key yours?",
+    "accept": []
+   },
+   {
+    "prompt": "那辆车是我们的。",
+    "answer": "That car is ours.",
+    "accept": []
+   },
+   {
+    "prompt": "这个包不是她的。",
+    "answer": "This bag is not hers.",
+    "accept": [
+     "This bag isn't hers."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 51,
+  "pattern": "Could I have …?",
+  "meaning": "能给我……吗？",
+  "explain": "在餐厅要东西，Could I have 比 Can I have 更客气。后面接想要的东西，句尾可以加 please。",
+  "examples": [
+   {
+    "text": "Could I have a fork, please?",
+    "translation": "能给我一把叉子吗？"
+   },
+   {
+    "text": "Could I have a cup of tea?",
+    "translation": "能给我一杯茶吗？"
+   },
+   {
+    "text": "Could I have some butter?",
+    "translation": "能给我一些黄油吗？"
+   },
+   {
+    "text": "Could I have the menu?",
+    "translation": "能给我菜单吗？"
+   },
+   {
+    "text": "Could I have a glass of wine?",
+    "translation": "能给我一杯葡萄酒吗？"
+   },
+   {
+    "text": "Could I have some more bread?",
+    "translation": "能再给我一些面包吗？"
+   },
+   {
+    "text": "Could I have the bill, please?",
+    "translation": "麻烦结一下账，好吗？"
+   },
+   {
+    "text": "Could I have a knife and fork?",
+    "translation": "能给我一副刀叉吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "能给我一个盘子吗？",
+    "answer": "Could I have a plate, please?",
+    "accept": [
+     "Could I have a plate?",
+     "Can I have a plate, please?",
+     "Can I have a plate?"
+    ]
+   },
+   {
+    "prompt": "能给我一杯咖啡吗？",
+    "answer": "Could I have a cup of coffee?",
+    "accept": [
+     "Could I have a coffee?",
+     "Can I have a cup of coffee?"
+    ]
+   },
+   {
+    "prompt": "能给我一把勺子吗？",
+    "answer": "Could I have a spoon?",
+    "accept": [
+     "Could I have a spoon, please?",
+     "Can I have a spoon?"
+    ]
+   },
+   {
+    "prompt": "能给我一点盐吗？",
+    "answer": "Could I have some salt?",
+    "accept": [
+     "Could I have some salt, please?",
+     "Can I have some salt?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 52,
+  "pattern": "I have to …",
+  "meaning": "我得……",
+  "explain": "有一件事不做不行，就说 I have to，后面接动作。说别人用 has to，问自己要不要做用 Do I have to。",
+  "examples": [
+   {
+    "text": "I have to pay now.",
+    "translation": "我得现在付钱。"
+   },
+   {
+    "text": "I have to go.",
+    "translation": "我得走了。"
+   },
+   {
+    "text": "I have to work tomorrow.",
+    "translation": "我明天得上班。"
+   },
+   {
+    "text": "I have to get up early.",
+    "translation": "我得早起。"
+   },
+   {
+    "text": "I have to call my wife.",
+    "translation": "我得给我太太打个电话。"
+   },
+   {
+    "text": "We have to wait.",
+    "translation": "我们得等一等。"
+   },
+   {
+    "text": "Do I have to pay tax?",
+    "translation": "我要交税吗？"
+   },
+   {
+    "text": "She has to work on Saturday.",
+    "translation": "她周六得上班。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我得给我妈妈打电话。",
+    "answer": "I have to call my mother.",
+    "accept": []
+   },
+   {
+    "prompt": "我明天得早点走。",
+    "answer": "I have to leave early tomorrow.",
+    "accept": []
+   },
+   {
+    "prompt": "我们得付现金。",
+    "answer": "We have to pay in cash.",
+    "accept": [
+     "We have to pay cash.",
+     "We have to pay with cash."
+    ]
+   },
+   {
+    "prompt": "我得现在退房吗？",
+    "answer": "Do I have to check out now?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 53,
+  "pattern": "the … one",
+  "meaning": "……的那个",
+  "explain": "东西的名字刚才说过了，就用 one 代替它。比如 the blue one 是蓝色的那个，this one 是这一个。",
+  "examples": [
+   {
+    "text": "I want the blue one.",
+    "translation": "我想要蓝色的那个。"
+   },
+   {
+    "text": "I like the yellow one.",
+    "translation": "我喜欢黄色的那个。"
+   },
+   {
+    "text": "The big one is mine.",
+    "translation": "大的那个是我的。"
+   },
+   {
+    "text": "I'll take this one.",
+    "translation": "我就要这个。"
+   },
+   {
+    "text": "Which one is yours?",
+    "translation": "哪一个是你的？"
+   },
+   {
+    "text": "Is it the one by the door?",
+    "translation": "是门旁边的那个吗？"
+   },
+   {
+    "text": "The red one is too small.",
+    "translation": "红色的那个太小了。"
+   },
+   {
+    "text": "Do you have a small one?",
+    "translation": "你们有小一点的吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我想要红色的那个。",
+    "answer": "I want the red one.",
+    "accept": [
+     "I'd like the red one.",
+     "I would like the red one."
+    ]
+   },
+   {
+    "prompt": "我喜欢小的那个。",
+    "answer": "I like the small one.",
+    "accept": []
+   },
+   {
+    "prompt": "蓝色的那个是我的。",
+    "answer": "The blue one is mine.",
+    "accept": []
+   },
+   {
+    "prompt": "是窗户旁边的那个吗？",
+    "answer": "Is it the one by the window?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 54,
+  "pattern": "Where can I …?",
+  "meaning": "我在哪儿可以……？",
+  "explain": "想做一件事又不知道去哪儿，用 Where can I，后面接动作。比如 Where can I buy a map。",
+  "examples": [
+   {
+    "text": "Where can I find a bank?",
+    "translation": "哪儿有银行？"
+   },
+   {
+    "text": "Where can I buy a map?",
+    "translation": "我在哪儿可以买到地图？"
+   },
+   {
+    "text": "Where can I get a taxi?",
+    "translation": "我在哪儿可以打到车？"
+   },
+   {
+    "text": "Where can I pay?",
+    "translation": "我在哪儿付钱？"
+   },
+   {
+    "text": "Where can I wash my hands?",
+    "translation": "我在哪儿可以洗手？"
+   },
+   {
+    "text": "Where can I put my bags?",
+    "translation": "我的包可以放哪儿？"
+   },
+   {
+    "text": "Where can I find a supermarket?",
+    "translation": "哪儿有超市？"
+   },
+   {
+    "text": "Where can I sit?",
+    "translation": "我可以坐哪儿？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我在哪儿可以买到水？",
+    "answer": "Where can I buy water?",
+    "accept": [
+     "Where can I buy some water?",
+     "Where can I get water?"
+    ]
+   },
+   {
+    "prompt": "我可以在哪儿等？",
+    "answer": "Where can I wait?",
+    "accept": []
+   },
+   {
+    "prompt": "哪儿有洗手间？",
+    "answer": "Where can I find a bathroom?",
+    "accept": [
+     "Where can I find the bathroom?",
+     "Where can I find a toilet?"
+    ]
+   },
+   {
+    "prompt": "我在哪儿可以拿到地图？",
+    "answer": "Where can I get a map?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 55,
+  "pattern": "I need to …",
+  "meaning": "我需要……",
+  "explain": "说自己需要做一件事，用 I need to，后面接动作。它比 I have to 语气轻一点，办事的时候很常用。",
+  "examples": [
+   {
+    "text": "I need to exchange some money.",
+    "translation": "我需要换点钱。"
+   },
+   {
+    "text": "I need to use the internet.",
+    "translation": "我需要上一下网。"
+   },
+   {
+    "text": "I need to check my email.",
+    "translation": "我需要查一下邮件。"
+   },
+   {
+    "text": "I need to buy a stamp.",
+    "translation": "我需要买一张邮票。"
+   },
+   {
+    "text": "I need to leave a message.",
+    "translation": "我需要留个言。"
+   },
+   {
+    "text": "I need to call the bank.",
+    "translation": "我需要给银行打个电话。"
+   },
+   {
+    "text": "I need to use a computer.",
+    "translation": "我需要用一下电脑。"
+   },
+   {
+    "text": "I need to find a bank.",
+    "translation": "我需要找一家银行。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我需要换一百美元。",
+    "answer": "I need to exchange a hundred dollars.",
+    "accept": [
+     "I need to exchange one hundred dollars.",
+     "I need to exchange 100 dollars."
+    ]
+   },
+   {
+    "prompt": "我需要给我丈夫打个电话。",
+    "answer": "I need to call my husband.",
+    "accept": []
+   },
+   {
+    "prompt": "我需要用一下你的电脑。",
+    "answer": "I need to use your computer.",
+    "accept": []
+   },
+   {
+    "prompt": "我需要去一趟银行。",
+    "answer": "I need to go to the bank.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 56,
+  "pattern": "You don't have to …",
+  "meaning": "你不用……",
+  "explain": "告诉别人一件事不是非做不可，用 You don't have to，后面接动作。说别人用 doesn't have to。",
+  "examples": [
+   {
+    "text": "You don't have to pay.",
+    "translation": "你不用付钱。"
+   },
+   {
+    "text": "You don't have to wait.",
+    "translation": "你不用等。"
+   },
+   {
+    "text": "You don't have to come early.",
+    "translation": "你不用早来。"
+   },
+   {
+    "text": "You don't have to bring your passport.",
+    "translation": "你不用带护照。"
+   },
+   {
+    "text": "Children don't have to pay.",
+    "translation": "小孩不用付钱。"
+   },
+   {
+    "text": "I don't have to work today.",
+    "translation": "我今天不用上班。"
+   },
+   {
+    "text": "We don't have to book.",
+    "translation": "我们不用预订。"
+   },
+   {
+    "text": "She doesn't have to pay for the baby.",
+    "translation": "宝宝不用她付钱。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你不用现在付钱。",
+    "answer": "You don't have to pay now.",
+    "accept": [
+     "You do not have to pay now."
+    ]
+   },
+   {
+    "prompt": "你不用等我。",
+    "answer": "You don't have to wait for me.",
+    "accept": [
+     "You do not have to wait for me."
+    ]
+   },
+   {
+    "prompt": "我明天不用上班。",
+    "answer": "I don't have to work tomorrow.",
+    "accept": [
+     "I do not have to work tomorrow."
+    ]
+   },
+   {
+    "prompt": "我们不用早起。",
+    "answer": "We don't have to get up early.",
+    "accept": [
+     "We do not have to get up early."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 57,
+  "pattern": "I can't …",
+  "meaning": "我……不了",
+  "explain": "说自己做不到一件事，用 I can't，后面接动作。找不到、打不开、听不见、来不了，都可以用它。",
+  "examples": [
+   {
+    "text": "I can't find my pass.",
+    "translation": "我找不到我的通行证了。"
+   },
+   {
+    "text": "I can't remember my password.",
+    "translation": "我想不起密码了。"
+   },
+   {
+    "text": "I can't open the door.",
+    "translation": "我打不开门。"
+   },
+   {
+    "text": "I can't hear you.",
+    "translation": "我听不见你说话。"
+   },
+   {
+    "text": "I can't come tomorrow.",
+    "translation": "我明天来不了。"
+   },
+   {
+    "text": "I can't see the sign.",
+    "translation": "我看不见那个牌子。"
+   },
+   {
+    "text": "I can't use my card.",
+    "translation": "我的卡用不了。"
+   },
+   {
+    "text": "I can't find the address.",
+    "translation": "我找不到那个地址。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我找不到我的钥匙了。",
+    "answer": "I can't find my key.",
+    "accept": [
+     "I cannot find my key.",
+     "I can't find my keys.",
+     "I cannot find my keys."
+    ]
+   },
+   {
+    "prompt": "我想不起他的名字了。",
+    "answer": "I can't remember his name.",
+    "accept": [
+     "I cannot remember his name."
+    ]
+   },
+   {
+    "prompt": "我打不开这个瓶子。",
+    "answer": "I can't open this bottle.",
+    "accept": [
+     "I cannot open this bottle."
+    ]
+   },
+   {
+    "prompt": "我今晚来不了。",
+    "answer": "I can't come tonight.",
+    "accept": [
+     "I cannot come tonight."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 58,
+  "pattern": "I was …",
+  "meaning": "我当时……",
+  "explain": "说过去的情况，把 am 和 is 换成 was，把 are 换成 were。比如 I was late，We were at home。",
+  "examples": [
+   {
+    "text": "I was at the show yesterday.",
+    "translation": "我昨天在看演出。"
+   },
+   {
+    "text": "I was late.",
+    "translation": "我迟到了。"
+   },
+   {
+    "text": "I was so tired.",
+    "translation": "我当时特别累。"
+   },
+   {
+    "text": "My seat was near the stage.",
+    "translation": "我的座位离舞台很近。"
+   },
+   {
+    "text": "The show was good.",
+    "translation": "演出很好看。"
+   },
+   {
+    "text": "The tickets were cheap.",
+    "translation": "票很便宜。"
+   },
+   {
+    "text": "We were in the front.",
+    "translation": "我们坐在前面。"
+   },
+   {
+    "text": "It was a good night.",
+    "translation": "那是个愉快的晚上。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我昨天在家。",
+    "answer": "I was at home yesterday.",
+    "accept": [
+     "I was home yesterday."
+    ]
+   },
+   {
+    "prompt": "那家餐厅很好。",
+    "answer": "The restaurant was good.",
+    "accept": [
+     "That restaurant was good."
+    ]
+   },
+   {
+    "prompt": "我们迟到了。",
+    "answer": "We were late.",
+    "accept": []
+   },
+   {
+    "prompt": "我的座位在窗边。",
+    "answer": "My seat was by the window.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 59,
+  "pattern": "It wasn't …",
+  "meaning": "当时不……",
+  "explain": "过去的情况要说不是，用 wasn't，也就是 was not。主语是 we、you、they 的时候用 weren't。",
+  "examples": [
+   {
+    "text": "It wasn't cold.",
+    "translation": "当时不冷。"
+   },
+   {
+    "text": "It wasn't my bag.",
+    "translation": "那不是我的包。"
+   },
+   {
+    "text": "I wasn't hungry.",
+    "translation": "我当时不饿。"
+   },
+   {
+    "text": "I wasn't at home.",
+    "translation": "我当时不在家。"
+   },
+   {
+    "text": "The weather wasn't bad.",
+    "translation": "天气还不错。"
+   },
+   {
+    "text": "The wind wasn't strong.",
+    "translation": "风不大。"
+   },
+   {
+    "text": "We weren't late.",
+    "translation": "我们没迟到。"
+   },
+   {
+    "text": "They weren't there.",
+    "translation": "他们当时不在那儿。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我当时不渴。",
+    "answer": "I wasn't thirsty.",
+    "accept": [
+     "I was not thirsty."
+    ]
+   },
+   {
+    "prompt": "昨天不热。",
+    "answer": "It wasn't hot yesterday.",
+    "accept": [
+     "It was not hot yesterday."
+    ]
+   },
+   {
+    "prompt": "他们不在酒店。",
+    "answer": "They weren't at the hotel.",
+    "accept": [
+     "They were not at the hotel.",
+     "They weren't in the hotel.",
+     "They were not in the hotel."
+    ]
+   },
+   {
+    "prompt": "那场演出不好看。",
+    "answer": "The show wasn't good.",
+    "accept": [
+     "The show was not good."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 60,
+  "pattern": "Were you …?",
+  "meaning": "你当时……吗？",
+  "explain": "问过去的情况，把 were 或者 was 放到最前面。问对方用 Were you，问别人或者东西用 Was。",
+  "examples": [
+   {
+    "text": "Were you at the meeting?",
+    "translation": "你去开会了吗？"
+   },
+   {
+    "text": "Were you late?",
+    "translation": "你迟到了吗？"
+   },
+   {
+    "text": "Were you at home yesterday?",
+    "translation": "你昨天在家吗？"
+   },
+   {
+    "text": "Was it cold?",
+    "translation": "当时冷吗？"
+   },
+   {
+    "text": "Was the meeting in this room?",
+    "translation": "会是在这个房间开的吗？"
+   },
+   {
+    "text": "Was she there?",
+    "translation": "她当时在吗？"
+   },
+   {
+    "text": "Was the hotel good?",
+    "translation": "酒店好吗？"
+   },
+   {
+    "text": "Where were you yesterday?",
+    "translation": "你昨天在哪儿？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你昨天在上班吗？",
+    "answer": "Were you at work yesterday?",
+    "accept": []
+   },
+   {
+    "prompt": "火车晚点了吗？",
+    "answer": "Was the train late?",
+    "accept": []
+   },
+   {
+    "prompt": "他在会上吗？",
+    "answer": "Was he at the meeting?",
+    "accept": [
+     "Was he in the meeting?"
+    ]
+   },
+   {
+    "prompt": "你们当时饿吗？",
+    "answer": "Were you hungry?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 61,
+  "pattern": "Why is …?",
+  "meaning": "为什么……？",
+  "explain": "想知道原因，用 Why 开头，后面接 is 或者 are。so 加在形容词前面是这么的意思，比如 Why is it so expensive。",
+  "examples": [
+   {
+    "text": "Why is the train late?",
+    "translation": "火车为什么晚点了？"
+   },
+   {
+    "text": "Why is it so expensive?",
+    "translation": "为什么这么贵？"
+   },
+   {
+    "text": "Why are you so busy?",
+    "translation": "你怎么这么忙？"
+   },
+   {
+    "text": "Why is the door open?",
+    "translation": "门怎么开着？"
+   },
+   {
+    "text": "Why is the store closed?",
+    "translation": "商店为什么关门了？"
+   },
+   {
+    "text": "Why are we waiting?",
+    "translation": "我们为什么要等？"
+   },
+   {
+    "text": "Why are you here so early?",
+    "translation": "你怎么这么早就来了？"
+   },
+   {
+    "text": "Why is there no train today?",
+    "translation": "今天为什么没有火车？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "公交车为什么晚点了？",
+    "answer": "Why is the bus late?",
+    "accept": []
+   },
+   {
+    "prompt": "你怎么这么累？",
+    "answer": "Why are you so tired?",
+    "accept": []
+   },
+   {
+    "prompt": "为什么这么难？",
+    "answer": "Why is it so difficult?",
+    "accept": [
+     "Why is it so hard?"
+    ]
+   },
+   {
+    "prompt": "窗户怎么开着？",
+    "answer": "Why is the window open?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 62,
+  "pattern": "I …ed",
+  "meaning": "我……了",
+  "explain": "说过去做过的事，大多数动作后面加 ed 就行。比如 check 变成 checked，call 变成 called。",
+  "examples": [
+   {
+    "text": "I checked the oil.",
+    "translation": "我检查了机油。"
+   },
+   {
+    "text": "I called you yesterday.",
+    "translation": "我昨天给你打电话了。"
+   },
+   {
+    "text": "I walked to the station.",
+    "translation": "我走到了车站。"
+   },
+   {
+    "text": "I booked a room.",
+    "translation": "我订了一间房。"
+   },
+   {
+    "text": "I waited for an hour.",
+    "translation": "我等了一个小时。"
+   },
+   {
+    "text": "I worked late yesterday.",
+    "translation": "我昨天加班到很晚。"
+   },
+   {
+    "text": "I moved the car.",
+    "translation": "我把车挪了。"
+   },
+   {
+    "text": "We stayed at a hotel.",
+    "translation": "我们住的酒店。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我检查了发动机。",
+    "answer": "I checked the engine.",
+    "accept": []
+   },
+   {
+    "prompt": "我昨天打扫了房间。",
+    "answer": "I cleaned the room yesterday.",
+    "accept": [
+     "I cleaned my room yesterday."
+    ]
+   },
+   {
+    "prompt": "我等了十分钟。",
+    "answer": "I waited for ten minutes.",
+    "accept": [
+     "I waited ten minutes."
+    ]
+   },
+   {
+    "prompt": "我们走到了酒店。",
+    "answer": "We walked to the hotel.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 63,
+  "pattern": "I went …",
+  "meaning": "我去了……",
+  "explain": "有些常用的动作，过去的说法不加 ed，要单独记。go 变成 went，see 变成 saw，take 变成 took，buy 变成 bought，have 变成 had。",
+  "examples": [
+   {
+    "text": "I went to the bank.",
+    "translation": "我去了银行。"
+   },
+   {
+    "text": "I went back to the hotel.",
+    "translation": "我回了酒店。"
+   },
+   {
+    "text": "I saw him yesterday.",
+    "translation": "我昨天见到他了。"
+   },
+   {
+    "text": "I got up late.",
+    "translation": "我起晚了。"
+   },
+   {
+    "text": "I took a taxi.",
+    "translation": "我打了个车。"
+   },
+   {
+    "text": "I bought a map.",
+    "translation": "我买了一张地图。"
+   },
+   {
+    "text": "I had a nice dinner.",
+    "translation": "我吃了一顿不错的晚饭。"
+   },
+   {
+    "text": "We came back on Sunday.",
+    "translation": "我们是周日回来的。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我去了超市。",
+    "answer": "I went to the supermarket.",
+    "accept": []
+   },
+   {
+    "prompt": "我坐了火车。",
+    "answer": "I took the train.",
+    "accept": [
+     "I took a train."
+    ]
+   },
+   {
+    "prompt": "我买了两张票。",
+    "answer": "I bought two tickets.",
+    "accept": []
+   },
+   {
+    "prompt": "我昨天见到你哥哥了。",
+    "answer": "I saw your brother yesterday.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 64,
+  "pattern": "I usually …",
+  "meaning": "我通常……",
+  "explain": "说一件事做得多不多，在动作前面加一个词。always 是总是，usually 是通常，often 是经常，sometimes 是有时候，never 是从来不。",
+  "examples": [
+   {
+    "text": "I usually get up at seven.",
+    "translation": "我通常七点起床。"
+   },
+   {
+    "text": "I always drink coffee in the morning.",
+    "translation": "我早上总是喝咖啡。"
+   },
+   {
+    "text": "I often walk to work.",
+    "translation": "我经常走路上班。"
+   },
+   {
+    "text": "I sometimes eat out.",
+    "translation": "我有时候出去吃。"
+   },
+   {
+    "text": "I never drink wine.",
+    "translation": "我从来不喝葡萄酒。"
+   },
+   {
+    "text": "She's always late.",
+    "translation": "她老是迟到。"
+   },
+   {
+    "text": "He never eats breakfast.",
+    "translation": "他从来不吃早饭。"
+   },
+   {
+    "text": "We usually stay at home on Sunday.",
+    "translation": "我们周日通常待在家里。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我通常坐公交上班。",
+    "answer": "I usually take the bus to work.",
+    "accept": [
+     "I usually go to work by bus."
+    ]
+   },
+   {
+    "prompt": "我从来不喝咖啡。",
+    "answer": "I never drink coffee.",
+    "accept": []
+   },
+   {
+    "prompt": "我有时候走路回家。",
+    "answer": "I sometimes walk home.",
+    "accept": [
+     "Sometimes I walk home."
+    ]
+   },
+   {
+    "prompt": "她总是很忙。",
+    "answer": "She's always busy.",
+    "accept": [
+     "She is always busy."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 65,
+  "pattern": "Did you …?",
+  "meaning": "你……了吗？",
+  "explain": "问对方过去有没有做一件事，用 Did you 开头，后面的动作用原来的样子，不加 ed。回答说 Yes I did，或者 No I didn't。",
+  "examples": [
+   {
+    "text": "Did you pack this bag?",
+    "translation": "这个包是你自己装的吗？"
+   },
+   {
+    "text": "Did you see the sign?",
+    "translation": "你看见那个牌子了吗？"
+   },
+   {
+    "text": "Did you call the hotel?",
+    "translation": "你给酒店打电话了吗？"
+   },
+   {
+    "text": "Did you lock the door?",
+    "translation": "你锁门了吗？"
+   },
+   {
+    "text": "Did you sleep well?",
+    "translation": "你睡得好吗？"
+   },
+   {
+    "text": "Did you have breakfast?",
+    "translation": "你吃早饭了吗？"
+   },
+   {
+    "text": "Did you buy insurance?",
+    "translation": "你买保险了吗？"
+   },
+   {
+    "text": "Did you find your passport?",
+    "translation": "你找到护照了吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你给银行打电话了吗？",
+    "answer": "Did you call the bank?",
+    "accept": []
+   },
+   {
+    "prompt": "你看见我的钥匙了吗？",
+    "answer": "Did you see my keys?",
+    "accept": [
+     "Did you see my key?"
+    ]
+   },
+   {
+    "prompt": "你吃午饭了吗？",
+    "answer": "Did you have lunch?",
+    "accept": [
+     "Did you eat lunch?"
+    ]
+   },
+   {
+    "prompt": "你买票了吗？",
+    "answer": "Did you buy a ticket?",
+    "accept": [
+     "Did you buy the ticket?",
+     "Did you buy tickets?",
+     "Did you buy the tickets?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 66,
+  "pattern": "I didn't …",
+  "meaning": "我没……",
+  "explain": "说过去没做一件事，用 I didn't，后面的动作用原来的样子。比如 I saw 的否定是 I didn't see。",
+  "examples": [
+   {
+    "text": "I didn't see the sign.",
+    "translation": "我没看见那个牌子。"
+   },
+   {
+    "text": "I didn't know.",
+    "translation": "我当时不知道。"
+   },
+   {
+    "text": "I didn't sleep well.",
+    "translation": "我没睡好。"
+   },
+   {
+    "text": "I didn't have breakfast.",
+    "translation": "我没吃早饭。"
+   },
+   {
+    "text": "I didn't hear you.",
+    "translation": "我没听见你说话。"
+   },
+   {
+    "text": "I didn't bring my umbrella.",
+    "translation": "我没带伞。"
+   },
+   {
+    "text": "We didn't go outside.",
+    "translation": "我们没出去。"
+   },
+   {
+    "text": "She didn't call me.",
+    "translation": "她没给我打电话。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我没看见那个洞。",
+    "answer": "I didn't see the hole.",
+    "accept": [
+     "I did not see the hole.",
+     "I didn't see that hole.",
+     "I did not see that hole."
+    ]
+   },
+   {
+    "prompt": "我没带护照。",
+    "answer": "I didn't bring my passport.",
+    "accept": [
+     "I did not bring my passport."
+    ]
+   },
+   {
+    "prompt": "我没吃午饭。",
+    "answer": "I didn't have lunch.",
+    "accept": [
+     "I did not have lunch.",
+     "I didn't eat lunch.",
+     "I did not eat lunch."
+    ]
+   },
+   {
+    "prompt": "他没告诉我。",
+    "answer": "He didn't tell me.",
+    "accept": [
+     "He did not tell me."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 67,
+  "pattern": "What did you …?",
+  "meaning": "你……了什么？",
+  "explain": "问过去的事，在 did you 前面加上 What 或者 Where。后面的动作还是用原来的样子。",
+  "examples": [
+   {
+    "text": "What did you buy?",
+    "translation": "你买了什么？"
+   },
+   {
+    "text": "What did you say?",
+    "translation": "你说什么？"
+   },
+   {
+    "text": "What did you see?",
+    "translation": "你看见了什么？"
+   },
+   {
+    "text": "What did you have for lunch?",
+    "translation": "你午饭吃的什么？"
+   },
+   {
+    "text": "What did you do yesterday?",
+    "translation": "你昨天干什么了？"
+   },
+   {
+    "text": "Where did you go?",
+    "translation": "你去哪儿了？"
+   },
+   {
+    "text": "Where did you leave your coat?",
+    "translation": "你把外套落在哪儿了？"
+   },
+   {
+    "text": "Where did you put the keys?",
+    "translation": "你把钥匙放哪儿了？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你吃了什么？",
+    "answer": "What did you eat?",
+    "accept": [
+     "What did you have?"
+    ]
+   },
+   {
+    "prompt": "你早饭吃的什么？",
+    "answer": "What did you have for breakfast?",
+    "accept": [
+     "What did you eat for breakfast?"
+    ]
+   },
+   {
+    "prompt": "这件外套你在哪儿买的？",
+    "answer": "Where did you buy this coat?",
+    "accept": [
+     "Where did you get this coat?"
+    ]
+   },
+   {
+    "prompt": "你把我的包放哪儿了？",
+    "answer": "Where did you put my bag?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 68,
+  "pattern": "… last night",
+  "meaning": "昨晚……／上个……",
+  "explain": "说过去的时间，用 last 加上 night、week、month、summer。它放在句子最后，前面不用加 on 或者 in。",
+  "examples": [
+   {
+    "text": "I arrived last night.",
+    "translation": "我昨晚到的。"
+   },
+   {
+    "text": "I saw her last week.",
+    "translation": "我上周见过她。"
+   },
+   {
+    "text": "I stayed here last month.",
+    "translation": "我上个月住过这儿。"
+   },
+   {
+    "text": "I started this job last month.",
+    "translation": "我上个月开始做这份工作。"
+   },
+   {
+    "text": "I didn't sleep well last night.",
+    "translation": "我昨晚没睡好。"
+   },
+   {
+    "text": "We went to the sea last summer.",
+    "translation": "我们去年夏天去了海边。"
+   },
+   {
+    "text": "Where were you last night?",
+    "translation": "你昨晚在哪儿？"
+   },
+   {
+    "text": "Did you work last weekend?",
+    "translation": "你上周末上班了吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我上周到的。",
+    "answer": "I arrived last week.",
+    "accept": [
+     "I got here last week."
+    ]
+   },
+   {
+    "prompt": "我上个月买了这辆车。",
+    "answer": "I bought this car last month.",
+    "accept": []
+   },
+   {
+    "prompt": "我们昨晚出去吃的。",
+    "answer": "We ate out last night.",
+    "accept": [
+     "We went out to eat last night."
+    ]
+   },
+   {
+    "prompt": "你上周末去哪儿了？",
+    "answer": "Where did you go last weekend?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 69,
+  "pattern": "I'm sorry I …",
+  "meaning": "对不起，我……",
+  "explain": "道歉的时候把原因直接接在 I'm sorry 后面。比如 I'm sorry I forgot，对不起我忘了。更诚恳可以说 I'm very sorry。",
+  "examples": [
+   {
+    "text": "I'm sorry we're late.",
+    "translation": "对不起，我们来晚了。"
+   },
+   {
+    "text": "I'm sorry I forgot.",
+    "translation": "对不起，我忘了。"
+   },
+   {
+    "text": "I'm sorry I didn't call.",
+    "translation": "对不起，我没打电话。"
+   },
+   {
+    "text": "I'm sorry I can't come.",
+    "translation": "对不起，我来不了。"
+   },
+   {
+    "text": "I'm sorry I was late yesterday.",
+    "translation": "对不起，我昨天迟到了。"
+   },
+   {
+    "text": "I'm sorry I forgot your birthday.",
+    "translation": "对不起，我忘了你的生日。"
+   },
+   {
+    "text": "I'm sorry I didn't tell you.",
+    "translation": "对不起，我没告诉你。"
+   },
+   {
+    "text": "I'm very sorry I can't help.",
+    "translation": "真对不起，我帮不上忙。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "对不起，我忘了你的名字。",
+    "answer": "I'm sorry I forgot your name.",
+    "accept": [
+     "I am sorry I forgot your name."
+    ]
+   },
+   {
+    "prompt": "对不起，我没等你。",
+    "answer": "I'm sorry I didn't wait for you.",
+    "accept": [
+     "I am sorry I did not wait for you.",
+     "I'm sorry I didn't wait.",
+     "I am sorry I did not wait."
+    ]
+   },
+   {
+    "prompt": "对不起，我明天来不了。",
+    "answer": "I'm sorry I can't come tomorrow.",
+    "accept": [
+     "I am sorry I cannot come tomorrow."
+    ]
+   },
+   {
+    "prompt": "对不起，我来早了。",
+    "answer": "I'm sorry I'm early.",
+    "accept": [
+     "I am sorry I am early."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 70,
+  "pattern": "I'm going to …",
+  "meaning": "我打算……",
+  "explain": "说已经想好要做的事，用 I'm going to，后面接动作。说我们打算做，用 We're going to。",
+  "examples": [
+   {
+    "text": "I'm going to pay by credit card.",
+    "translation": "我打算刷信用卡。"
+   },
+   {
+    "text": "I'm going to stay for a week.",
+    "translation": "我打算住一周。"
+   },
+   {
+    "text": "I'm going to travel this summer.",
+    "translation": "我打算今年夏天去旅行。"
+   },
+   {
+    "text": "I'm going to call the bank.",
+    "translation": "我打算给银行打个电话。"
+   },
+   {
+    "text": "I'm going to buy a ticket.",
+    "translation": "我打算买张票。"
+   },
+   {
+    "text": "I'm going to see my family.",
+    "translation": "我打算去看家人。"
+   },
+   {
+    "text": "I'm going to check out tomorrow.",
+    "translation": "我打算明天退房。"
+   },
+   {
+    "text": "We're going to get married.",
+    "translation": "我们要结婚了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我打算付现金。",
+    "answer": "I'm going to pay in cash.",
+    "accept": [
+     "I am going to pay in cash.",
+     "I'm going to pay cash.",
+     "I'm going to pay with cash.",
+     "I am going to pay cash.",
+     "I am going to pay with cash."
+    ]
+   },
+   {
+    "prompt": "我打算住三晚。",
+    "answer": "I'm going to stay for three nights.",
+    "accept": [
+     "I am going to stay for three nights.",
+     "I'm going to stay three nights.",
+     "I am going to stay three nights."
+    ]
+   },
+   {
+    "prompt": "我打算明天走。",
+    "answer": "I'm going to leave tomorrow.",
+    "accept": [
+     "I am going to leave tomorrow."
+    ]
+   },
+   {
+    "prompt": "我们打算坐火车。",
+    "answer": "We're going to take the train.",
+    "accept": [
+     "We are going to take the train.",
+     "We're going to take a train.",
+     "We're going to go by train.",
+     "We are going to take a train.",
+     "We are going to go by train."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 71,
+  "pattern": "Are you going to …?",
+  "meaning": "你打算……吗？",
+  "explain": "问对方有什么打算，把 are 放到 you 前面。前面加 What 或者 Where，可以问打算做什么、去哪儿。",
+  "examples": [
+   {
+    "text": "Are you going to see the garden?",
+    "translation": "你打算去看花园吗？"
+   },
+   {
+    "text": "Are you going to buy flowers?",
+    "translation": "你打算买花吗？"
+   },
+   {
+    "text": "Are you going to stay here?",
+    "translation": "你打算住这儿吗？"
+   },
+   {
+    "text": "Are you going to take a taxi?",
+    "translation": "你打算打车吗？"
+   },
+   {
+    "text": "Are you going to eat out tonight?",
+    "translation": "你今晚打算出去吃吗？"
+   },
+   {
+    "text": "Is she going to come?",
+    "translation": "她会来吗？"
+   },
+   {
+    "text": "What are you going to do tomorrow?",
+    "translation": "你明天打算做什么？"
+   },
+   {
+    "text": "Where are you going to stay?",
+    "translation": "你打算住哪儿？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你打算买这个吗？",
+    "answer": "Are you going to buy this?",
+    "accept": [
+     "Are you going to buy this one?"
+    ]
+   },
+   {
+    "prompt": "你打算给她打电话吗？",
+    "answer": "Are you going to call her?",
+    "accept": []
+   },
+   {
+    "prompt": "你这周末打算做什么？",
+    "answer": "What are you going to do this weekend?",
+    "accept": []
+   },
+   {
+    "prompt": "你打算坐火车吗？",
+    "answer": "Are you going to take the train?",
+    "accept": [
+     "Are you going to take a train?",
+     "Are you going to go by train?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 72,
+  "pattern": "I'll …",
+  "meaning": "我来……／我会……",
+  "explain": "当场决定做一件事，或者答应别人，用 I'll，也就是 I will。点餐的时候说 I'll have，意思是我要这个。",
+  "examples": [
+   {
+    "text": "I'll help you.",
+    "translation": "我来帮你。"
+   },
+   {
+    "text": "I'll call you tomorrow.",
+    "translation": "我明天给你打电话。"
+   },
+   {
+    "text": "I'll show you the photographs.",
+    "translation": "我给你看照片。"
+   },
+   {
+    "text": "I'll be back at five.",
+    "translation": "我五点回来。"
+   },
+   {
+    "text": "I'll have the fish.",
+    "translation": "我要鱼。"
+   },
+   {
+    "text": "I'll wait by the river.",
+    "translation": "我在河边等。"
+   },
+   {
+    "text": "I'll pay.",
+    "translation": "我来付。"
+   },
+   {
+    "text": "I'll meet you at the station.",
+    "translation": "我在车站跟你碰头。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我来开门。",
+    "answer": "I'll open the door.",
+    "accept": [
+     "I will open the door.",
+     "I'll get the door.",
+     "I will get the door."
+    ]
+   },
+   {
+    "prompt": "我今晚给你打电话。",
+    "answer": "I'll call you tonight.",
+    "accept": [
+     "I will call you tonight."
+    ]
+   },
+   {
+    "prompt": "我在酒店等你。",
+    "answer": "I'll wait for you at the hotel.",
+    "accept": [
+     "I will wait for you at the hotel.",
+     "I'll wait at the hotel.",
+     "I will wait at the hotel."
+    ]
+   },
+   {
+    "prompt": "我要汤。",
+    "answer": "I'll have the soup.",
+    "accept": [
+     "I will have the soup."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 73,
+  "pattern": "Will you …?",
+  "meaning": "你会……吗？",
+  "explain": "问以后的事，把 will 放到最前面。Will you 问对方会不会做，Will it 可以问天气，比如 Will it rain tomorrow。",
+  "examples": [
+   {
+    "text": "Will you show me the pictures?",
+    "translation": "你能给我看看那些照片吗？"
+   },
+   {
+    "text": "Will you be at home tonight?",
+    "translation": "你今晚在家吗？"
+   },
+   {
+    "text": "Will you come with us?",
+    "translation": "你跟我们一起来吗？"
+   },
+   {
+    "text": "Will you help me with this?",
+    "translation": "你能帮我弄一下这个吗？"
+   },
+   {
+    "text": "Will you be back for dinner?",
+    "translation": "你回来吃晚饭吗？"
+   },
+   {
+    "text": "Will it rain tomorrow?",
+    "translation": "明天会下雨吗？"
+   },
+   {
+    "text": "Will she be there?",
+    "translation": "她会在那儿吗？"
+   },
+   {
+    "text": "Will the train be late?",
+    "translation": "火车会晚点吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你明天会来吗？",
+    "answer": "Will you come tomorrow?",
+    "accept": []
+   },
+   {
+    "prompt": "你周六在办公室吗？",
+    "answer": "Will you be in the office on Saturday?",
+    "accept": [
+     "Will you be at the office on Saturday?"
+    ]
+   },
+   {
+    "prompt": "明天会下雪吗？",
+    "answer": "Will it snow tomorrow?",
+    "accept": []
+   },
+   {
+    "prompt": "你会给我打电话吗？",
+    "answer": "Will you call me?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 74,
+  "pattern": "When did …?",
+  "meaning": "……是什么时候……的？",
+  "explain": "问一件事是过去什么时候发生的，用 When did 开头，后面的动作用原来的样子。",
+  "examples": [
+   {
+    "text": "When did you arrive?",
+    "translation": "你什么时候到的？"
+   },
+   {
+    "text": "When did you get here?",
+    "translation": "你什么时候来的？"
+   },
+   {
+    "text": "When did the event start?",
+    "translation": "活动是什么时候开始的？"
+   },
+   {
+    "text": "When did you see him?",
+    "translation": "你什么时候见到他的？"
+   },
+   {
+    "text": "When did she leave?",
+    "translation": "她什么时候走的？"
+   },
+   {
+    "text": "When did you buy this picture?",
+    "translation": "这幅画你什么时候买的？"
+   },
+   {
+    "text": "When did you move here?",
+    "translation": "你什么时候搬来的？"
+   },
+   {
+    "text": "When did the rain stop?",
+    "translation": "雨是什么时候停的？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你什么时候订的房间？",
+    "answer": "When did you book the room?",
+    "accept": [
+     "When did you book your room?"
+    ]
+   },
+   {
+    "prompt": "火车什么时候开走的？",
+    "answer": "When did the train leave?",
+    "accept": []
+   },
+   {
+    "prompt": "你什么时候开始做这份工作的？",
+    "answer": "When did you start this job?",
+    "accept": []
+   },
+   {
+    "prompt": "他什么时候回来的？",
+    "answer": "When did he come back?",
+    "accept": [
+     "When did he get back?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 75,
+  "pattern": "I won't …",
+  "meaning": "我不会……",
+  "explain": "说以后不会做一件事，或者一件事不会发生，用 won't，也就是 will not。比如 I won't be late。",
+  "examples": [
+   {
+    "text": "I won't be late.",
+    "translation": "我不会迟到的。"
+   },
+   {
+    "text": "I won't forget.",
+    "translation": "我不会忘的。"
+   },
+   {
+    "text": "I won't tell her.",
+    "translation": "我不会告诉她的。"
+   },
+   {
+    "text": "I won't be at home tomorrow.",
+    "translation": "我明天不在家。"
+   },
+   {
+    "text": "It won't rain today.",
+    "translation": "今天不会下雨。"
+   },
+   {
+    "text": "We won't be long.",
+    "translation": "我们很快就好。"
+   },
+   {
+    "text": "She won't come.",
+    "translation": "她不会来的。"
+   },
+   {
+    "text": "The birds won't come near us.",
+    "translation": "那些鸟不会靠近我们。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我不会忘记你的生日。",
+    "answer": "I won't forget your birthday.",
+    "accept": [
+     "I will not forget your birthday."
+    ]
+   },
+   {
+    "prompt": "明天不会下雪。",
+    "answer": "It won't snow tomorrow.",
+    "accept": [
+     "It will not snow tomorrow."
+    ]
+   },
+   {
+    "prompt": "他今晚不会来。",
+    "answer": "He won't come tonight.",
+    "accept": [
+     "He will not come tonight."
+    ]
+   },
+   {
+    "prompt": "我不会告诉他的。",
+    "answer": "I won't tell him.",
+    "accept": [
+     "I will not tell him."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 76,
+  "pattern": "I think …",
+  "meaning": "我觉得……",
+  "explain": "说自己的看法，用 I think 开头，后面接一句完整的话。同意别人的说法可以说 I think so。",
+  "examples": [
+   {
+    "text": "I think it's a good plan.",
+    "translation": "我觉得这个计划不错。"
+   },
+   {
+    "text": "I think we should start.",
+    "translation": "我觉得我们该开始了。"
+   },
+   {
+    "text": "I think she's right.",
+    "translation": "我觉得她说得对。"
+   },
+   {
+    "text": "I think it's too expensive.",
+    "translation": "我觉得太贵了。"
+   },
+   {
+    "text": "I think so.",
+    "translation": "我也这么想。"
+   },
+   {
+    "text": "I think he's at a meeting.",
+    "translation": "我想他在开会。"
+   },
+   {
+    "text": "I think we need more time.",
+    "translation": "我觉得我们需要更多时间。"
+   },
+   {
+    "text": "I think this is the right way.",
+    "translation": "我觉得是这条路。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我觉得太晚了。",
+    "answer": "I think it's too late.",
+    "accept": [
+     "I think it is too late."
+    ]
+   },
+   {
+    "prompt": "我觉得他说得对。",
+    "answer": "I think he's right.",
+    "accept": [
+     "I think he is right."
+    ]
+   },
+   {
+    "prompt": "我觉得我们应该等一等。",
+    "answer": "I think we should wait.",
+    "accept": []
+   },
+   {
+    "prompt": "我觉得这是个好问题。",
+    "answer": "I think it's a good question.",
+    "accept": [
+     "I think it is a good question.",
+     "I think that's a good question.",
+     "I think this is a good question.",
+     "I think that is a good question."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 77,
+  "pattern": "I heard …",
+  "meaning": "我听说……",
+  "explain": "转告听来的消息，用 I heard 开头，后面接一句完整的话。比如 I heard the train is late。",
+  "examples": [
+   {
+    "text": "I heard the meeting is in a different room.",
+    "translation": "我听说会议换房间了。"
+   },
+   {
+    "text": "I heard you have good news.",
+    "translation": "我听说你有好消息。"
+   },
+   {
+    "text": "I heard she's ill.",
+    "translation": "我听说她病了。"
+   },
+   {
+    "text": "I heard the train is late.",
+    "translation": "我听说火车晚点了。"
+   },
+   {
+    "text": "I heard it's a good restaurant.",
+    "translation": "我听说那家餐厅不错。"
+   },
+   {
+    "text": "I heard he got a job.",
+    "translation": "我听说他找到工作了。"
+   },
+   {
+    "text": "I heard they're getting married.",
+    "translation": "我听说他们要结婚了。"
+   },
+   {
+    "text": "I heard the store is closed today.",
+    "translation": "我听说那家店今天不开门。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我听说他病了。",
+    "answer": "I heard he's ill.",
+    "accept": [
+     "I heard he is ill.",
+     "I heard he's sick.",
+     "I heard he is sick."
+    ]
+   },
+   {
+    "prompt": "我听说这家酒店很贵。",
+    "answer": "I heard this hotel is expensive.",
+    "accept": [
+     "I heard the hotel is expensive."
+    ]
+   },
+   {
+    "prompt": "我听说你要结婚了。",
+    "answer": "I heard you're getting married.",
+    "accept": [
+     "I heard you are getting married."
+    ]
+   },
+   {
+    "prompt": "我听说明天会下雨。",
+    "answer": "I heard it will rain tomorrow.",
+    "accept": [
+     "I heard it's going to rain tomorrow.",
+     "I heard it'll rain tomorrow.",
+     "I heard it is going to rain tomorrow."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 78,
+  "pattern": "I think … will …",
+  "meaning": "我觉得……会……",
+  "explain": "猜以后会怎么样，把 I think 和 will 连起来用。觉得不会，就说 I don't think it will。",
+  "examples": [
+   {
+    "text": "I think it will rain.",
+    "translation": "我觉得会下雨。"
+   },
+   {
+    "text": "I think the price will go up.",
+    "translation": "我觉得价格会涨。"
+   },
+   {
+    "text": "I think she will come.",
+    "translation": "我觉得她会来。"
+   },
+   {
+    "text": "I think we'll be late.",
+    "translation": "我觉得我们要迟到了。"
+   },
+   {
+    "text": "I think you'll like it.",
+    "translation": "我觉得你会喜欢的。"
+   },
+   {
+    "text": "I think the test will be easy.",
+    "translation": "我觉得考试会很简单。"
+   },
+   {
+    "text": "I think he'll call tonight.",
+    "translation": "我觉得他今晚会打电话来。"
+   },
+   {
+    "text": "I don't think it will snow.",
+    "translation": "我觉得不会下雪。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我觉得明天会很热。",
+    "answer": "I think it will be hot tomorrow.",
+    "accept": [
+     "I think it'll be hot tomorrow."
+    ]
+   },
+   {
+    "prompt": "我觉得他会迟到。",
+    "answer": "I think he'll be late.",
+    "accept": [
+     "I think he will be late."
+    ]
+   },
+   {
+    "prompt": "我觉得你会喜欢这家酒店。",
+    "answer": "I think you'll like this hotel.",
+    "accept": [
+     "I think you will like this hotel.",
+     "I think you'll like the hotel.",
+     "I think you will like the hotel."
+    ]
+   },
+   {
+    "prompt": "我觉得价格会降下来。",
+    "answer": "I think the price will go down.",
+    "accept": [
+     "I think the price will come down."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 79,
+  "pattern": "Let me …",
+  "meaning": "让我……／我来……",
+  "explain": "主动提出帮忙，或者请对方等自己一下，用 Let me，后面接动作。比如 Let me help you，Let me think。",
+  "examples": [
+   {
+    "text": "Let me help you.",
+    "translation": "我来帮你。"
+   },
+   {
+    "text": "Let me show you the office.",
+    "translation": "我带你看看办公室。"
+   },
+   {
+    "text": "Let me think.",
+    "translation": "让我想想。"
+   },
+   {
+    "text": "Let me see.",
+    "translation": "我看看。"
+   },
+   {
+    "text": "Let me introduce our new manager.",
+    "translation": "我来介绍一下我们的新经理。"
+   },
+   {
+    "text": "Let me check.",
+    "translation": "我查一下。"
+   },
+   {
+    "text": "Let me write that down.",
+    "translation": "我把它记下来。"
+   },
+   {
+    "text": "Let me carry your bag.",
+    "translation": "我来帮你拿包。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我带你看看你的房间。",
+    "answer": "Let me show you your room.",
+    "accept": [
+     "Let me show you to your room."
+    ]
+   },
+   {
+    "prompt": "我来关窗。",
+    "answer": "Let me shut the window.",
+    "accept": [
+     "Let me close the window."
+    ]
+   },
+   {
+    "prompt": "让我问一下经理。",
+    "answer": "Let me ask the manager.",
+    "accept": [
+     "Let me ask my manager."
+    ]
+   },
+   {
+    "prompt": "我来帮你拿外套。",
+    "answer": "Let me take your coat.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 80,
+  "pattern": "What should I …?",
+  "meaning": "我该……？",
+  "explain": "不知道该怎么办的时候，用 What、Where、Who 加上 should I 来问。比如 What should I do，Where should I sign。",
+  "examples": [
+   {
+    "text": "What should I do?",
+    "translation": "我该怎么办？"
+   },
+   {
+    "text": "What should I bring?",
+    "translation": "我该带什么？"
+   },
+   {
+    "text": "What should I say?",
+    "translation": "我该说什么？"
+   },
+   {
+    "text": "Where should I send it?",
+    "translation": "我该把它发到哪儿？"
+   },
+   {
+    "text": "Where should I sign?",
+    "translation": "我该在哪儿签字？"
+   },
+   {
+    "text": "Where should I wait?",
+    "translation": "我该在哪儿等？"
+   },
+   {
+    "text": "Who should I ask?",
+    "translation": "我该问谁？"
+   },
+   {
+    "text": "Who should I send the copy to?",
+    "translation": "这份副本我该发给谁？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我该穿什么？",
+    "answer": "What should I wear?",
+    "accept": []
+   },
+   {
+    "prompt": "我该把包放哪儿？",
+    "answer": "Where should I put my bag?",
+    "accept": [
+     "Where should I put my bags?"
+    ]
+   },
+   {
+    "prompt": "我该给谁打电话？",
+    "answer": "Who should I call?",
+    "accept": []
+   },
+   {
+    "prompt": "我该写什么？",
+    "answer": "What should I write?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 81,
+  "pattern": "I don't think …",
+  "meaning": "我觉得……不……",
+  "explain": "表示不同的看法，英语习惯把不字放在前面，说 I don't think，后面接一句肯定的话。这样说比较委婉。",
+  "examples": [
+   {
+    "text": "I don't think it's safe.",
+    "translation": "我觉得不安全。"
+   },
+   {
+    "text": "I don't think it's a good plan.",
+    "translation": "我觉得这个计划不太好。"
+   },
+   {
+    "text": "I don't think that's right.",
+    "translation": "我觉得那不对。"
+   },
+   {
+    "text": "I don't think we have enough time.",
+    "translation": "我觉得我们时间不够。"
+   },
+   {
+    "text": "I don't think he knows.",
+    "translation": "我觉得他不知道。"
+   },
+   {
+    "text": "I don't think she'll come.",
+    "translation": "我觉得她不会来。"
+   },
+   {
+    "text": "I don't think it's necessary.",
+    "translation": "我觉得没必要。"
+   },
+   {
+    "text": "I don't think we should wait.",
+    "translation": "我觉得我们不该等。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我觉得这不贵。",
+    "answer": "I don't think it's expensive.",
+    "accept": [
+     "I do not think it is expensive.",
+     "I don't think this is expensive.",
+     "I don't think that's expensive.",
+     "I do not think this is expensive.",
+     "I do not think that is expensive."
+    ]
+   },
+   {
+    "prompt": "我觉得他不会来。",
+    "answer": "I don't think he'll come.",
+    "accept": [
+     "I do not think he will come.",
+     "I don't think he's coming.",
+     "I do not think he is coming."
+    ]
+   },
+   {
+    "prompt": "我觉得我们不需要地图。",
+    "answer": "I don't think we need a map.",
+    "accept": [
+     "I do not think we need a map."
+    ]
+   },
+   {
+    "prompt": "我觉得这不难。",
+    "answer": "I don't think it's difficult.",
+    "accept": [
+     "I do not think it is difficult.",
+     "I don't think it's hard.",
+     "I don't think this is difficult.",
+     "I do not think it is hard.",
+     "I do not think this is difficult."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 82,
+  "pattern": "You look …",
+  "meaning": "你看起来……",
+  "explain": "说一个人看上去怎么样，用 You look，后面接 tired、sad 这样的词。说别人或者东西，look 要加 s。",
+  "examples": [
+   {
+    "text": "You look tired.",
+    "translation": "你看起来很累。"
+   },
+   {
+    "text": "You look sad.",
+    "translation": "你看起来不太开心。"
+   },
+   {
+    "text": "You look angry.",
+    "translation": "你看起来在生气。"
+   },
+   {
+    "text": "You look nice today.",
+    "translation": "你今天真好看。"
+   },
+   {
+    "text": "You look cold.",
+    "translation": "你看起来很冷。"
+   },
+   {
+    "text": "She looks ill.",
+    "translation": "她看起来不舒服。"
+   },
+   {
+    "text": "He looks busy.",
+    "translation": "他看起来很忙。"
+   },
+   {
+    "text": "It looks good.",
+    "translation": "看起来不错。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你看起来很饿。",
+    "answer": "You look hungry.",
+    "accept": []
+   },
+   {
+    "prompt": "你看起来很忙。",
+    "answer": "You look busy.",
+    "accept": []
+   },
+   {
+    "prompt": "她看起来很年轻。",
+    "answer": "She looks young.",
+    "accept": []
+   },
+   {
+    "prompt": "这看起来很贵。",
+    "answer": "It looks expensive.",
+    "accept": [
+     "This looks expensive.",
+     "That looks expensive."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 83,
+  "pattern": "How often …?",
+  "meaning": "多久……一次？",
+  "explain": "问一件事做得勤不勤，用 How often，后面接 do you 或者 does 加动作。回答可以说 every day，every week。",
+  "examples": [
+   {
+    "text": "How often do you read?",
+    "translation": "你多久看一次书？"
+   },
+   {
+    "text": "How often do you eat out?",
+    "translation": "你多久出去吃一次？"
+   },
+   {
+    "text": "How often do you see your friends?",
+    "translation": "你多久见一次朋友？"
+   },
+   {
+    "text": "How often do you go home?",
+    "translation": "你多久回一次家？"
+   },
+   {
+    "text": "How often do you travel?",
+    "translation": "你多久旅行一次？"
+   },
+   {
+    "text": "How often do you check your email?",
+    "translation": "你多久查一次邮件？"
+   },
+   {
+    "text": "How often does the bus come?",
+    "translation": "公交车多久来一班？"
+   },
+   {
+    "text": "How often does she call?",
+    "translation": "她多久打一次电话？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你多久游一次泳？",
+    "answer": "How often do you swim?",
+    "accept": [
+     "How often do you go swimming?"
+    ]
+   },
+   {
+    "prompt": "你多久给你妈妈打一次电话？",
+    "answer": "How often do you call your mother?",
+    "accept": []
+   },
+   {
+    "prompt": "火车多久来一班？",
+    "answer": "How often does the train come?",
+    "accept": [
+     "How often do the trains come?",
+     "How often does the train run?"
+    ]
+   },
+   {
+    "prompt": "你多久做一次饭？",
+    "answer": "How often do you cook?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 84,
+  "pattern": "…er than …",
+  "meaning": "比……更……",
+  "explain": "比较两样东西，在短的形容词后面加 er，再用 than 接比较的对象。good 比较特别，要说 better。",
+  "examples": [
+   {
+    "text": "This song is better than that one.",
+    "translation": "这首歌比那首好听。"
+   },
+   {
+    "text": "This band is louder than the last one.",
+    "translation": "这支乐队比上一支还吵。"
+   },
+   {
+    "text": "My room is smaller than yours.",
+    "translation": "我的房间比你的小。"
+   },
+   {
+    "text": "The train is cheaper than the plane.",
+    "translation": "火车比飞机便宜。"
+   },
+   {
+    "text": "Today is colder than yesterday.",
+    "translation": "今天比昨天冷。"
+   },
+   {
+    "text": "She's older than me.",
+    "translation": "她比我大。"
+   },
+   {
+    "text": "This bag is bigger than mine.",
+    "translation": "这个包比我的大。"
+   },
+   {
+    "text": "The bus is slower than the train.",
+    "translation": "公交车比火车慢。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "今天比昨天热。",
+    "answer": "Today is hotter than yesterday.",
+    "accept": [
+     "It's hotter today than yesterday.",
+     "It is hotter today than yesterday."
+    ]
+   },
+   {
+    "prompt": "他比我高。",
+    "answer": "He's taller than me.",
+    "accept": [
+     "He is taller than me.",
+     "He's taller than I am.",
+     "He is taller than I am."
+    ]
+   },
+   {
+    "prompt": "这家酒店比那家便宜。",
+    "answer": "This hotel is cheaper than that one.",
+    "accept": []
+   },
+   {
+    "prompt": "我的车比你的旧。",
+    "answer": "My car is older than yours.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 85,
+  "pattern": "more … than …",
+  "meaning": "比……更……",
+  "explain": "长一点的形容词不加 er，要在前面加 more，再用 than。比如 more expensive，more interesting。",
+  "examples": [
+   {
+    "text": "This story is more credible than that one.",
+    "translation": "这个说法比那个可信。"
+   },
+   {
+    "text": "This hotel is more expensive than that one.",
+    "translation": "这家酒店比那家贵。"
+   },
+   {
+    "text": "This book is more interesting than the last one.",
+    "translation": "这本书比上一本有意思。"
+   },
+   {
+    "text": "This test is more difficult than the last one.",
+    "translation": "这次考试比上次难。"
+   },
+   {
+    "text": "This map is more useful than that one.",
+    "translation": "这张地图比那张好用。"
+   },
+   {
+    "text": "This picture is more beautiful than that one.",
+    "translation": "这幅画比那幅漂亮。"
+   },
+   {
+    "text": "My job is more difficult than yours.",
+    "translation": "我的工作比你的难。"
+   },
+   {
+    "text": "It's more expensive than I thought.",
+    "translation": "比我想的要贵。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这家餐厅比那家贵。",
+    "answer": "This restaurant is more expensive than that one.",
+    "accept": []
+   },
+   {
+    "prompt": "这个故事比那个有意思。",
+    "answer": "This story is more interesting than that one.",
+    "accept": []
+   },
+   {
+    "prompt": "这座花园比我们的漂亮。",
+    "answer": "This garden is more beautiful than ours.",
+    "accept": []
+   },
+   {
+    "prompt": "这比我想的难。",
+    "answer": "It's more difficult than I thought.",
+    "accept": [
+     "It is more difficult than I thought.",
+     "This is more difficult than I thought.",
+     "It's harder than I thought.",
+     "It is harder than I thought."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 86,
+  "pattern": "First …, then …",
+  "meaning": "先……，再……",
+  "explain": "教别人按顺序做事，先做的那步用 First 开头，接着做的那步用 then 开头。",
+  "examples": [
+   {
+    "text": "First press the button, then pull.",
+    "translation": "先按按钮，再拉。"
+   },
+   {
+    "text": "First wash your hands, then eat.",
+    "translation": "先洗手，再吃饭。"
+   },
+   {
+    "text": "First turn left, then go straight.",
+    "translation": "先左转，再直走。"
+   },
+   {
+    "text": "First check in, then go to the gate.",
+    "translation": "先办登机，再去登机口。"
+   },
+   {
+    "text": "First read the instructions, then start.",
+    "translation": "先看说明，再开始。"
+   },
+   {
+    "text": "First heat the water, then put in the eggs.",
+    "translation": "先把水烧热，再放鸡蛋。"
+   },
+   {
+    "text": "First I'll call him, then I'll tell you.",
+    "translation": "我先给他打电话，再告诉你。"
+   },
+   {
+    "text": "First we'll have dinner, then we'll see the show.",
+    "translation": "我们先吃晚饭，再去看演出。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "先洗手，再做饭。",
+    "answer": "First wash your hands, then cook.",
+    "accept": [
+     "First, wash your hands, then cook."
+    ]
+   },
+   {
+    "prompt": "先右转，再直走。",
+    "answer": "First turn right, then go straight.",
+    "accept": [
+     "First, turn right, then go straight."
+    ]
+   },
+   {
+    "prompt": "先看菜单，再点菜。",
+    "answer": "First read the menu, then order.",
+    "accept": [
+     "First look at the menu, then order.",
+     "First, read the menu, then order."
+    ]
+   },
+   {
+    "prompt": "先付钱，再拿票。",
+    "answer": "First pay, then take the ticket.",
+    "accept": [
+     "First pay, then get the ticket.",
+     "First pay, then take your ticket.",
+     "First, pay, then take the ticket."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 87,
+  "pattern": "… before … / … after …",
+  "meaning": "在……之前／在……之后",
+  "explain": "把两件事的先后说清楚。before 是在什么之前，after 是在什么之后，后面可以接一句话，也可以接一个词。",
+  "examples": [
+   {
+    "text": "Read it before you sign.",
+    "translation": "签字之前先看一遍。"
+   },
+   {
+    "text": "Call me before you leave.",
+    "translation": "走之前给我打个电话。"
+   },
+   {
+    "text": "Wash your hands before you eat.",
+    "translation": "吃饭前先洗手。"
+   },
+   {
+    "text": "Lock the door before you go to bed.",
+    "translation": "睡觉前把门锁好。"
+   },
+   {
+    "text": "I always check my bag before I go out.",
+    "translation": "我出门前总要检查一下包。"
+   },
+   {
+    "text": "Let's eat after the meeting.",
+    "translation": "开完会我们去吃饭吧。"
+   },
+   {
+    "text": "I'll call you after I arrive.",
+    "translation": "我到了以后给你打电话。"
+   },
+   {
+    "text": "We can meet after work.",
+    "translation": "我们可以下班后见。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "睡觉前把灯关掉。",
+    "answer": "Turn off the light before you go to bed.",
+    "accept": [
+     "Turn the light off before you go to bed.",
+     "Turn off the lights before you go to bed."
+    ]
+   },
+   {
+    "prompt": "付钱之前先看看价格。",
+    "answer": "Check the price before you pay.",
+    "accept": []
+   },
+   {
+    "prompt": "我们午饭后见吧。",
+    "answer": "Let's meet after lunch.",
+    "accept": []
+   },
+   {
+    "prompt": "签字之前问问他。",
+    "answer": "Ask him before you sign.",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 88,
+  "pattern": "the …est",
+  "meaning": "最……的",
+  "explain": "在几样东西里说哪个最怎么样，在短的形容词后面加 est，前面加 the。good 比较特别，最好的要说 the best。",
+  "examples": [
+   {
+    "text": "This is the newest version.",
+    "translation": "这是最新的版本。"
+   },
+   {
+    "text": "This is the oldest building in town.",
+    "translation": "这是镇上最老的楼。"
+   },
+   {
+    "text": "It's the cheapest hotel in the city.",
+    "translation": "这是城里最便宜的酒店。"
+   },
+   {
+    "text": "She's the youngest in my family.",
+    "translation": "她是我们家最小的。"
+   },
+   {
+    "text": "Today is the hottest day this summer.",
+    "translation": "今天是今年夏天最热的一天。"
+   },
+   {
+    "text": "Which is the quickest way?",
+    "translation": "哪条路最快？"
+   },
+   {
+    "text": "This is the best restaurant in town.",
+    "translation": "这是镇上最好的餐厅。"
+   },
+   {
+    "text": "Where's the nearest bank?",
+    "translation": "最近的银行在哪儿？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这是城里最大的超市。",
+    "answer": "This is the biggest supermarket in the city.",
+    "accept": [
+     "It's the biggest supermarket in the city.",
+     "This is the biggest supermarket in town.",
+     "It is the biggest supermarket in the city."
+    ]
+   },
+   {
+    "prompt": "这是最便宜的票。",
+    "answer": "This is the cheapest ticket.",
+    "accept": [
+     "It's the cheapest ticket.",
+     "It is the cheapest ticket."
+    ]
+   },
+   {
+    "prompt": "最近的车站在哪儿？",
+    "answer": "Where's the nearest station?",
+    "accept": [
+     "Where is the nearest station?"
+    ]
+   },
+   {
+    "prompt": "这是最新的地图。",
+    "answer": "This is the newest map.",
+    "accept": [
+     "It's the newest map.",
+     "It is the newest map."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 89,
+  "pattern": "I was …ing",
+  "meaning": "我当时正在……",
+  "explain": "说过去某个时候正在做的事，用 was 或者 were，后面的动作加 ing。被人打断或者解释当时在干什么，都用它。",
+  "examples": [
+   {
+    "text": "I was talking to my manager.",
+    "translation": "我当时在跟经理说话。"
+   },
+   {
+    "text": "I was waiting for you.",
+    "translation": "我一直在等你。"
+   },
+   {
+    "text": "I was sleeping when you called.",
+    "translation": "你打电话来的时候我在睡觉。"
+   },
+   {
+    "text": "I was working all day.",
+    "translation": "我一整天都在工作。"
+   },
+   {
+    "text": "She was talking on the phone.",
+    "translation": "她当时在打电话。"
+   },
+   {
+    "text": "We were having dinner.",
+    "translation": "我们当时在吃晚饭。"
+   },
+   {
+    "text": "It was raining this morning.",
+    "translation": "今天早上在下雨。"
+   },
+   {
+    "text": "What were you doing last night?",
+    "translation": "你昨晚在干什么？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我当时在做饭。",
+    "answer": "I was cooking.",
+    "accept": []
+   },
+   {
+    "prompt": "我当时在跟朋友聊天。",
+    "answer": "I was talking to my friend.",
+    "accept": [
+     "I was talking with my friend.",
+     "I was talking to a friend."
+    ]
+   },
+   {
+    "prompt": "昨晚在下雪。",
+    "answer": "It was snowing last night.",
+    "accept": []
+   },
+   {
+    "prompt": "我们当时在等火车。",
+    "answer": "We were waiting for the train.",
+    "accept": [
+     "We were waiting for a train."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 90,
+  "pattern": "What kind of …?",
+  "meaning": "什么样的……？",
+  "explain": "问对方喜欢或者想要哪一类东西，用 What kind of，后面接东西，再接 do you like 这样的问句。",
+  "examples": [
+   {
+    "text": "What kind of books do you read?",
+    "translation": "你平时看什么书？"
+   },
+   {
+    "text": "What kind of music do you like?",
+    "translation": "你喜欢什么样的音乐？"
+   },
+   {
+    "text": "What kind of food do you like?",
+    "translation": "你喜欢吃什么？"
+   },
+   {
+    "text": "What kind of work do you do?",
+    "translation": "你做哪方面的工作？"
+   },
+   {
+    "text": "What kind of room would you like?",
+    "translation": "您想要什么样的房间？"
+   },
+   {
+    "text": "What kind of animals live here?",
+    "translation": "这儿有什么动物？"
+   },
+   {
+    "text": "What kind of car do you drive?",
+    "translation": "你开什么车？"
+   },
+   {
+    "text": "What kind of stories does your son like?",
+    "translation": "你儿子喜欢什么样的故事？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你喜欢什么样的歌？",
+    "answer": "What kind of songs do you like?",
+    "accept": [
+     "What kind of song do you like?"
+    ]
+   },
+   {
+    "prompt": "您想要什么样的包？",
+    "answer": "What kind of bag would you like?",
+    "accept": [
+     "What kind of bag do you want?"
+    ]
+   },
+   {
+    "prompt": "这是什么鸟？",
+    "answer": "What kind of bird is this?",
+    "accept": [
+     "What kind of bird is it?",
+     "What kind of bird is that?"
+    ]
+   },
+   {
+    "prompt": "你女儿喜欢什么样的书？",
+    "answer": "What kind of books does your daughter like?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 91,
+  "pattern": "What time …?",
+  "meaning": "几点……？",
+  "explain": "问具体几点钟，用 What time 开头。问现在几点说 What time is it，问别的事后面接 does、do、did 或者 will。",
+  "examples": [
+   {
+    "text": "What time is it?",
+    "translation": "现在几点？"
+   },
+   {
+    "text": "What time does the train leave?",
+    "translation": "火车几点开？"
+   },
+   {
+    "text": "What time do we meet?",
+    "translation": "我们几点见？"
+   },
+   {
+    "text": "What time does the store open?",
+    "translation": "商店几点开门？"
+   },
+   {
+    "text": "What time is breakfast?",
+    "translation": "早饭是几点？"
+   },
+   {
+    "text": "What time did you get up?",
+    "translation": "你几点起的床？"
+   },
+   {
+    "text": "What time will you be back?",
+    "translation": "你几点回来？"
+   },
+   {
+    "text": "What time does the show start?",
+    "translation": "演出几点开始？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你几点上班？",
+    "answer": "What time do you start work?",
+    "accept": [
+     "What time do you go to work?"
+    ]
+   },
+   {
+    "prompt": "银行几点关门？",
+    "answer": "What time does the bank close?",
+    "accept": []
+   },
+   {
+    "prompt": "晚饭是几点？",
+    "answer": "What time is dinner?",
+    "accept": []
+   },
+   {
+    "prompt": "你昨晚几点到的？",
+    "answer": "What time did you arrive last night?",
+    "accept": [
+     "What time did you get here last night?",
+     "What time did you get in last night?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 92,
+  "pattern": "It's made of …",
+  "meaning": "它是用……做的",
+  "explain": "说一样东西是什么材料做的，用 is made of，后面接材料。比如 It's made of gold，是金子做的。",
+  "examples": [
+   {
+    "text": "It's made of gold.",
+    "translation": "它是金子做的。"
+   },
+   {
+    "text": "It's made of stone.",
+    "translation": "它是石头做的。"
+   },
+   {
+    "text": "This ring is made of silver.",
+    "translation": "这枚戒指是银的。"
+   },
+   {
+    "text": "The table is made of wood.",
+    "translation": "这张桌子是木头做的。"
+   },
+   {
+    "text": "The bridge is made of steel.",
+    "translation": "这座桥是钢做的。"
+   },
+   {
+    "text": "This shirt is made of cotton.",
+    "translation": "这件衬衫是棉的。"
+   },
+   {
+    "text": "What is it made of?",
+    "translation": "它是什么做的？"
+   },
+   {
+    "text": "Is it made of leather?",
+    "translation": "它是皮的吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "它是铁做的。",
+    "answer": "It's made of iron.",
+    "accept": [
+     "It is made of iron."
+    ]
+   },
+   {
+    "prompt": "这个包是皮的。",
+    "answer": "This bag is made of leather.",
+    "accept": []
+   },
+   {
+    "prompt": "这座房子是木头做的。",
+    "answer": "This house is made of wood.",
+    "accept": []
+   },
+   {
+    "prompt": "这块表是金的吗？",
+    "answer": "Is this watch made of gold?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 93,
+  "pattern": "I'm interested in …",
+  "meaning": "我对……感兴趣",
+  "explain": "说自己对什么感兴趣，用 I'm interested in，后面接东西，或者接加了 ing 的动作。",
+  "examples": [
+   {
+    "text": "I'm interested in business.",
+    "translation": "我对做生意感兴趣。"
+   },
+   {
+    "text": "I'm interested in art.",
+    "translation": "我对艺术感兴趣。"
+   },
+   {
+    "text": "I'm interested in this job.",
+    "translation": "我对这份工作感兴趣。"
+   },
+   {
+    "text": "I'm interested in history.",
+    "translation": "我对历史感兴趣。"
+   },
+   {
+    "text": "I'm interested in learning languages.",
+    "translation": "我对学语言感兴趣。"
+   },
+   {
+    "text": "I'm not interested in the news.",
+    "translation": "我对新闻不感兴趣。"
+   },
+   {
+    "text": "She's interested in teaching.",
+    "translation": "她对教书感兴趣。"
+   },
+   {
+    "text": "Are you interested in this offer?",
+    "translation": "你对这个报价感兴趣吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我对音乐感兴趣。",
+    "answer": "I'm interested in music.",
+    "accept": [
+     "I am interested in music."
+    ]
+   },
+   {
+    "prompt": "我对这家公司感兴趣。",
+    "answer": "I'm interested in this company.",
+    "accept": [
+     "I am interested in this company."
+    ]
+   },
+   {
+    "prompt": "我对做饭感兴趣。",
+    "answer": "I'm interested in cooking.",
+    "accept": [
+     "I am interested in cooking."
+    ]
+   },
+   {
+    "prompt": "你对历史感兴趣吗？",
+    "answer": "Are you interested in history?",
+    "accept": []
+   }
+  ]
+ },
+ {
+  "day": 94,
+  "pattern": "as … as",
+  "meaning": "和……一样……",
+  "explain": "说两样东西差不多，把形容词夹在两个 as 中间。前面加 not，意思是没有那么怎么样。",
+  "examples": [
+   {
+    "text": "This word is as common as that one.",
+    "translation": "这个词和那个词一样常见。"
+   },
+   {
+    "text": "He's as tall as his father.",
+    "translation": "他和他爸爸一样高。"
+   },
+   {
+    "text": "My room is as big as yours.",
+    "translation": "我的房间和你的一样大。"
+   },
+   {
+    "text": "The bus is as quick as the train.",
+    "translation": "公交车和火车一样快。"
+   },
+   {
+    "text": "It's not as easy as it looks.",
+    "translation": "没有看起来那么容易。"
+   },
+   {
+    "text": "Today isn't as cold as yesterday.",
+    "translation": "今天没有昨天冷。"
+   },
+   {
+    "text": "I'm not as young as you.",
+    "translation": "我没你年轻。"
+   },
+   {
+    "text": "It's not as far as you think.",
+    "translation": "没你想的那么远。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "她和她妈妈一样高。",
+    "answer": "She's as tall as her mother.",
+    "accept": [
+     "She is as tall as her mother."
+    ]
+   },
+   {
+    "prompt": "今天没有昨天热。",
+    "answer": "Today isn't as hot as yesterday.",
+    "accept": [
+     "Today is not as hot as yesterday.",
+     "It's not as hot today as yesterday.",
+     "It isn't as hot today as yesterday.",
+     "It is not as hot today as yesterday."
+    ]
+   },
+   {
+    "prompt": "这家酒店和那家一样贵。",
+    "answer": "This hotel is as expensive as that one.",
+    "accept": []
+   },
+   {
+    "prompt": "这没有我想的那么难。",
+    "answer": "It's not as difficult as I thought.",
+    "accept": [
+     "It is not as difficult as I thought.",
+     "It's not as hard as I thought.",
+     "It isn't as difficult as I thought.",
+     "This isn't as difficult as I thought.",
+     "It is not as hard as I thought.",
+     "This is not as difficult as I thought."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 95,
+  "pattern": "the most …",
+  "meaning": "最……的",
+  "explain": "长一点的形容词说最怎么样，不加 est，要在前面加 the most。比如 the most important，the most beautiful。",
+  "examples": [
+   {
+    "text": "This is the most common disease.",
+    "translation": "这是最常见的病。"
+   },
+   {
+    "text": "It's the most beautiful garden in the city.",
+    "translation": "这是城里最美的花园。"
+   },
+   {
+    "text": "This is the most expensive hotel in town.",
+    "translation": "这是镇上最贵的酒店。"
+   },
+   {
+    "text": "What's the most important thing?",
+    "translation": "最重要的是什么？"
+   },
+   {
+    "text": "She's the most helpful person here.",
+    "translation": "她是这儿最热心的人。"
+   },
+   {
+    "text": "This is the most difficult question.",
+    "translation": "这是最难的一道题。"
+   },
+   {
+    "text": "It was the most interesting part of the show.",
+    "translation": "那是整场演出最精彩的一段。"
+   },
+   {
+    "text": "Sleep is the most important thing for your body.",
+    "translation": "对身体来说，睡觉最重要。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这是最贵的票。",
+    "answer": "This is the most expensive ticket.",
+    "accept": [
+     "It's the most expensive ticket.",
+     "It is the most expensive ticket."
+    ]
+   },
+   {
+    "prompt": "这是最有意思的故事。",
+    "answer": "This is the most interesting story.",
+    "accept": [
+     "It's the most interesting story.",
+     "It is the most interesting story."
+    ]
+   },
+   {
+    "prompt": "这是城里最美的桥。",
+    "answer": "It's the most beautiful bridge in the city.",
+    "accept": [
+     "It is the most beautiful bridge in the city.",
+     "This is the most beautiful bridge in the city.",
+     "It's the most beautiful bridge in town.",
+     "It is the most beautiful bridge in town."
+    ]
+   },
+   {
+    "prompt": "最难的部分是什么？",
+    "answer": "What's the most difficult part?",
+    "accept": [
+     "What is the most difficult part?",
+     "What's the hardest part?",
+     "What is the hardest part?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 96,
+  "pattern": "… because …",
+  "meaning": "……，因为……",
+  "explain": "解释原因，先说结果，再用 because 接上原因。回答 Why 开头的问题，也可以直接用 Because 开头。",
+  "examples": [
+   {
+    "text": "I'm late because the train was late.",
+    "translation": "我迟到是因为火车晚点了。"
+   },
+   {
+    "text": "I'm tired because I didn't sleep well.",
+    "translation": "我很累，因为没睡好。"
+   },
+   {
+    "text": "I like it because it's simple.",
+    "translation": "我喜欢它，因为它简单。"
+   },
+   {
+    "text": "We took a taxi because it was raining.",
+    "translation": "我们打了车，因为当时在下雨。"
+   },
+   {
+    "text": "I can't come because I have to work.",
+    "translation": "我来不了，因为我得上班。"
+   },
+   {
+    "text": "He's angry because we forgot.",
+    "translation": "他生气了，因为我们忘了。"
+   },
+   {
+    "text": "I went home because I felt ill.",
+    "translation": "我回家了，因为我不舒服。"
+   },
+   {
+    "text": "I'm learning this language because I want to travel.",
+    "translation": "我学这门语言，是因为我想去旅行。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我没去，因为我病了。",
+    "answer": "I didn't go because I was ill.",
+    "accept": [
+     "I did not go because I was ill.",
+     "I didn't go because I was sick.",
+     "I did not go because I was sick."
+    ]
+   },
+   {
+    "prompt": "我饿了，因为我没吃早饭。",
+    "answer": "I'm hungry because I didn't have breakfast.",
+    "accept": [
+     "I am hungry because I did not have breakfast.",
+     "I'm hungry because I didn't eat breakfast.",
+     "I am hungry because I did not eat breakfast."
+    ]
+   },
+   {
+    "prompt": "我喜欢这家酒店，因为它很安静。",
+    "answer": "I like this hotel because it's quiet.",
+    "accept": [
+     "I like this hotel because it is quiet."
+    ]
+   },
+   {
+    "prompt": "我们迟到了，因为公交车晚点了。",
+    "answer": "We were late because the bus was late.",
+    "accept": [
+     "We're late because the bus was late.",
+     "We are late because the bus was late."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 97,
+  "pattern": "It's easy to …",
+  "meaning": "做……很容易",
+  "explain": "说做一件事怎么样，用 It's 加形容词，再加 to 和动作。easy 可以换成 hard、nice、important、safe。",
+  "examples": [
+   {
+    "text": "It's easy to read.",
+    "translation": "读起来很容易。"
+   },
+   {
+    "text": "It's easy to find.",
+    "translation": "很好找。"
+   },
+   {
+    "text": "It's hard to see in the dark.",
+    "translation": "黑的地方很难看清。"
+   },
+   {
+    "text": "It's hard to say.",
+    "translation": "很难说。"
+   },
+   {
+    "text": "It's nice to meet you.",
+    "translation": "很高兴认识你。"
+   },
+   {
+    "text": "It's good to see you again.",
+    "translation": "真高兴又见到你。"
+   },
+   {
+    "text": "It's important to sleep well.",
+    "translation": "睡好觉很重要。"
+   },
+   {
+    "text": "It's safe to walk here.",
+    "translation": "在这儿走路很安全。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这个很好用。",
+    "answer": "It's easy to use.",
+    "accept": [
+     "It is easy to use."
+    ]
+   },
+   {
+    "prompt": "很难听清你说话。",
+    "answer": "It's hard to hear you.",
+    "accept": [
+     "It is hard to hear you.",
+     "It's difficult to hear you.",
+     "It is difficult to hear you."
+    ]
+   },
+   {
+    "prompt": "吃早饭很重要。",
+    "answer": "It's important to eat breakfast.",
+    "accept": [
+     "It is important to eat breakfast.",
+     "It's important to have breakfast.",
+     "It is important to have breakfast."
+    ]
+   },
+   {
+    "prompt": "很难打到车。",
+    "answer": "It's hard to find a taxi.",
+    "accept": [
+     "It is hard to find a taxi.",
+     "It's hard to get a taxi.",
+     "It's difficult to find a taxi.",
+     "It is hard to get a taxi.",
+     "It is difficult to find a taxi."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 98,
+  "pattern": "If …, I'll …",
+  "meaning": "如果……，我就……",
+  "explain": "说在某种情况下会怎么做。If 后面那半句用平常的说法，不加 will。后半句再用 I'll 或者 we can。",
+  "examples": [
+   {
+    "text": "If it's wrong, I'll change it.",
+    "translation": "如果错了，我就改。"
+   },
+   {
+    "text": "If it rains, I'll stay at home.",
+    "translation": "如果下雨，我就待在家里。"
+   },
+   {
+    "text": "If I have time, I'll call you.",
+    "translation": "如果有时间，我就给你打电话。"
+   },
+   {
+    "text": "If I see him, I'll tell him.",
+    "translation": "如果我见到他，就告诉他。"
+   },
+   {
+    "text": "If you're tired, we can rest.",
+    "translation": "如果你累了，我们可以歇一会儿。"
+   },
+   {
+    "text": "If you need help, ask me.",
+    "translation": "需要帮忙就问我。"
+   },
+   {
+    "text": "If we leave now, we'll be on time.",
+    "translation": "如果现在走，我们能准时到。"
+   },
+   {
+    "text": "If the weather is good, we'll walk.",
+    "translation": "如果天气好，我们就走路去。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "如果下雪，我就坐公交。",
+    "answer": "If it snows, I'll take the bus.",
+    "accept": [
+     "If it snows, I will take the bus.",
+     "If it snows, I'll take a bus.",
+     "If it snows, I will take a bus."
+    ]
+   },
+   {
+    "prompt": "如果我要迟到，我会给你打电话。",
+    "answer": "If I'm late, I'll call you.",
+    "accept": [
+     "If I am late, I will call you."
+    ]
+   },
+   {
+    "prompt": "如果你饿了，我们现在就可以吃。",
+    "answer": "If you're hungry, we can eat now.",
+    "accept": [
+     "If you are hungry, we can eat now."
+    ]
+   },
+   {
+    "prompt": "如果票便宜，我就买两张。",
+    "answer": "If the tickets are cheap, I'll buy two.",
+    "accept": [
+     "If the tickets are cheap, I will buy two."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 99,
+  "pattern": "I hope …",
+  "meaning": "我希望……",
+  "explain": "说自己的心愿或者祝福别人，用 I hope，后面接一句完整的话。希望自己能做什么，可以说 I hope to。",
+  "examples": [
+   {
+    "text": "I hope you like it.",
+    "translation": "希望你喜欢。"
+   },
+   {
+    "text": "I hope you're happy here.",
+    "translation": "希望你在这儿过得开心。"
+   },
+   {
+    "text": "I hope it doesn't rain.",
+    "translation": "希望别下雨。"
+   },
+   {
+    "text": "I hope to see you again.",
+    "translation": "希望能再见到你。"
+   },
+   {
+    "text": "I hope you feel better.",
+    "translation": "希望你好一点了。"
+   },
+   {
+    "text": "I hope she likes the present.",
+    "translation": "希望她喜欢这份礼物。"
+   },
+   {
+    "text": "I hope we're not late.",
+    "translation": "希望我们没迟到。"
+   },
+   {
+    "text": "I hope you have a great day.",
+    "translation": "祝你今天过得愉快。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "希望你喜欢这家酒店。",
+    "answer": "I hope you like the hotel.",
+    "accept": [
+     "I hope you like this hotel."
+    ]
+   },
+   {
+    "prompt": "希望明天不下雪。",
+    "answer": "I hope it doesn't snow tomorrow.",
+    "accept": [
+     "I hope it does not snow tomorrow.",
+     "I hope it won't snow tomorrow.",
+     "I hope it will not snow tomorrow."
+    ]
+   },
+   {
+    "prompt": "希望你今晚能来。",
+    "answer": "I hope you can come tonight.",
+    "accept": []
+   },
+   {
+    "prompt": "祝你旅途愉快。",
+    "answer": "I hope you have a great journey.",
+    "accept": [
+     "I hope you have a good journey.",
+     "I hope you have a great trip.",
+     "I hope you have a good trip."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 100,
+  "pattern": "…, so …",
+  "meaning": "……，所以……",
+  "explain": "先说原因，再用 so 接上结果。它和 because 正好反过来，because 后面是原因，so 后面是结果。",
+  "examples": [
+   {
+    "text": "It was raining, so we stayed at home.",
+    "translation": "当时在下雨，所以我们待在家里。"
+   },
+   {
+    "text": "I was tired, so I went to bed early.",
+    "translation": "我累了，所以早早睡了。"
+   },
+   {
+    "text": "The parcel is big, so I need help.",
+    "translation": "包裹很大，所以我需要人帮忙。"
+   },
+   {
+    "text": "I don't have cash, so I'll pay by card.",
+    "translation": "我没带现金，所以刷卡。"
+   },
+   {
+    "text": "The bus was late, so I took a taxi.",
+    "translation": "公交车晚点了，所以我打了车。"
+   },
+   {
+    "text": "I love this city, so I'll come back.",
+    "translation": "我很喜欢这座城市，所以还会再来。"
+   },
+   {
+    "text": "It's late, so let's go home.",
+    "translation": "不早了，我们回家吧。"
+   },
+   {
+    "text": "I was hungry, so I made some soup.",
+    "translation": "我饿了，所以做了点汤。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我病了，所以待在家里。",
+    "answer": "I was ill, so I stayed at home.",
+    "accept": [
+     "I was sick, so I stayed at home.",
+     "I was ill, so I stayed home.",
+     "I was sick, so I stayed home."
+    ]
+   },
+   {
+    "prompt": "太贵了，所以我没买。",
+    "answer": "It was too expensive, so I didn't buy it.",
+    "accept": [
+     "It was too expensive, so I did not buy it."
+    ]
+   },
+   {
+    "prompt": "我没时间，所以打了车。",
+    "answer": "I didn't have time, so I took a taxi.",
+    "accept": [
+     "I did not have time, so I took a taxi.",
+     "I had no time, so I took a taxi."
+    ]
+   },
+   {
+    "prompt": "天很冷，所以我穿了外套。",
+    "answer": "It was cold, so I wore a coat.",
+    "accept": [
+     "It was cold, so I wore my coat.",
+     "It was cold, so I put on a coat."
+    ]
+   }
+  ]
+ }
+]

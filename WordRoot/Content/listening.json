@@ -1,0 +1,6697 @@
+[
+ {
+  "day": 1,
+  "title": "买一瓶凉水",
+  "scene": "你在公园的小卖部前，想买点凉水喝。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "May I have some water, please?",
+    "translation": "请给我来点水，好吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Cold water?",
+    "translation": "好的。要凉的吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, please. Cold, with ice.",
+    "translation": "要凉的，加冰。"
+   },
+   {
+    "speaker": "B",
+    "text": "No ice. I am out of ice.",
+    "translation": "没冰了，冰用完了。"
+   },
+   {
+    "speaker": "A",
+    "text": "OK. No ice.",
+    "translation": "行，那就不加冰。"
+   },
+   {
+    "speaker": "B",
+    "text": "A glass or a bottle?",
+    "translation": "要一杯还是一瓶？"
+   },
+   {
+    "speaker": "A",
+    "text": "A bottle, please.",
+    "translation": "来一瓶吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "OK. A bottle of cold water.",
+    "translation": "好，一瓶凉水。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这个人最后拿到了什么？",
+    "options": [
+     "一瓶凉水",
+     "一杯热水",
+     "一杯加冰的水"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "为什么水里没有加冰？",
+    "options": [
+     "天气太冷了",
+     "他不喜欢冰",
+     "店里的冰用完了"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 2,
+  "title": "邻居帮忙搬箱子",
+  "scene": "你要把一个箱子搬出去，邻居正好路过，过来搭把手。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I need a little help, please.",
+    "translation": "能帮我个小忙吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "OK. Is it the box?",
+    "translation": "行。是这个箱子吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes. It needs to go out.",
+    "translation": "对，得把它搬出去。"
+   },
+   {
+    "speaker": "B",
+    "text": "Let me help.",
+    "translation": "我来帮你。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Is it out?",
+    "translation": "谢谢。搬出去了吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is out. Need help again?",
+    "translation": "搬出去了。还要帮忙吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "No, thanks. Have some cold water.",
+    "translation": "不用了，谢谢。喝点凉水吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, please. I need a drink!",
+    "translation": "好啊，我正想喝点东西！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "箱子要搬到哪儿去？",
+    "options": [
+     "搬进屋里",
+     "搬到楼上",
+     "搬到外面"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "搬完以后，邻居喝了什么？",
+    "options": [
+     "果汁",
+     "凉水",
+     "热茶"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "title": "今晚在哪儿吃",
+  "scene": "周五傍晚，两个人商量晚饭是出去吃还是在家吃。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I need food. Let's eat out.",
+    "translation": "我饿了，咱们出去吃吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Again? No. Let's eat here.",
+    "translation": "又出去？不了，就在家吃吧。"
+   },
+   {
+    "speaker": "A",
+    "text": "OK. Fish or meat?",
+    "translation": "行。吃鱼还是吃肉？"
+   },
+   {
+    "speaker": "B",
+    "text": "Fish, please. And some rice.",
+    "translation": "吃鱼吧，再来点米饭。"
+   },
+   {
+    "speaker": "A",
+    "text": "And soup?",
+    "translation": "要汤吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Your potato soup is good.",
+    "translation": "要。你做的土豆汤好喝。"
+   },
+   {
+    "speaker": "A",
+    "text": "OK. Fish, rice and potato soup.",
+    "translation": "好，鱼、米饭，加土豆汤。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他们最后决定在哪儿吃晚饭？",
+    "options": [
+     "去朋友家吃",
+     "出去吃",
+     "在家吃"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "晚饭的主菜是什么？",
+    "options": [
+     "肉",
+     "鸡蛋",
+     "鱼"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "title": "在商店买苹果",
+  "scene": "你在商店里找苹果，店员过来帮你。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Where are the apples, please?",
+    "translation": "请问苹果在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Here, near the oranges.",
+    "translation": "在这儿，橙子旁边。"
+   },
+   {
+    "speaker": "A",
+    "text": "What is the price?",
+    "translation": "怎么卖？"
+   },
+   {
+    "speaker": "B",
+    "text": "The apples are cheap. The berries are not.",
+    "translation": "苹果便宜，莓子不便宜。"
+   },
+   {
+    "speaker": "A",
+    "text": "OK. Some apples, please. No berries.",
+    "translation": "好，来点苹果，莓子不要。"
+   },
+   {
+    "speaker": "B",
+    "text": "A shopping bag?",
+    "translation": "要购物袋吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "No. I have this basket.",
+    "translation": "不用，我有这个篮子。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Here are your apples.",
+    "translation": "好的，您的苹果。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "顾客买了什么？",
+    "options": [
+     "莓子",
+     "苹果",
+     "橙子"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "顾客用什么装东西？",
+    "options": [
+     "自己带的篮子",
+     "一个纸箱",
+     "店里的购物袋"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 5,
+  "title": "没带钱用卡付",
+  "scene": "你在店里买好了鱼和米，到收银台才发现没带现金。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "How much is this?",
+    "translation": "这些多少钱？"
+   },
+   {
+    "speaker": "B",
+    "text": "The fish and the rice? $9, please.",
+    "translation": "鱼和米是吧？九块。"
+   },
+   {
+    "speaker": "A",
+    "text": "I have no money here. Is a card OK?",
+    "translation": "我没带钱，刷卡行吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. We can do card payments.",
+    "translation": "行，我们能刷卡。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Here is my card.",
+    "translation": "太好了，给你卡。"
+   },
+   {
+    "speaker": "B",
+    "text": "OK. A receipt?",
+    "translation": "好了。要小票吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, please. I keep my receipts.",
+    "translation": "要，我的小票都留着。"
+   },
+   {
+    "speaker": "B",
+    "text": "Here. Your card and your receipt.",
+    "translation": "给，您的卡和小票。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "顾客是怎么付钱的？",
+    "options": [
+     "刷卡",
+     "下次再付",
+     "付现金"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "顾客买了什么？",
+    "options": [
+     "肉和土豆",
+     "苹果和橙子",
+     "鱼和米"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "title": "一起做晚饭",
+  "scene": "晚饭前你走进家里，看见家人正在忙着做饭。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hello! What is in the pot?",
+    "translation": "嗨！锅里煮的什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "Potato soup. I need your help.",
+    "translation": "土豆汤。来帮我一下。"
+   },
+   {
+    "speaker": "A",
+    "text": "OK. What do I do?",
+    "translation": "行，我做什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "Put the bread in the oven, please.",
+    "translation": "把面包放进烤箱吧。"
+   },
+   {
+    "speaker": "A",
+    "text": "Do I heat the oven?",
+    "translation": "烤箱要先预热吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, it is on. Put water in the kettle.",
+    "translation": "不用，已经开着了。再往水壶里加点水。"
+   },
+   {
+    "speaker": "A",
+    "text": "OK. Bread in the oven, water in the kettle.",
+    "translation": "好，面包进烤箱，水进水壶。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. Let's eat!",
+    "translation": "谢啦。开饭吧！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "锅里煮的是什么？",
+    "options": [
+     "米饭",
+     "土豆汤",
+     "鱼汤"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "面包要放到哪儿？",
+    "options": [
+     "烤箱里",
+     "水壶旁边",
+     "锅里"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 7,
+  "title": "饭后一起洗锅",
+  "scene": "吃完饭，你想帮朋友把锅和杯子洗干净。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Can I help? I can wash the pots.",
+    "translation": "我来帮忙吧？我可以洗锅。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. The glasses go in the dishwasher.",
+    "translation": "谢谢。玻璃杯放洗碗机里。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. And this pot?",
+    "translation": "好。那这个锅呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, wash it in the basin. With soap and a brush.",
+    "translation": "这个不行，在水池里洗，用肥皂和刷子。"
+   },
+   {
+    "speaker": "A",
+    "text": "Where is the brush?",
+    "translation": "刷子在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Under the basin. Sorry, it is wet.",
+    "translation": "在水池下面。不好意思，它是湿的。"
+   },
+   {
+    "speaker": "A",
+    "text": "It is okay. One pot, and we are done!",
+    "translation": "没事。就一个锅，洗完就好了！"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. I can dry it.",
+    "translation": "好，我来把它擦干。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "玻璃杯放在哪儿洗？",
+    "options": [
+     "洗碗机里",
+     "水池里",
+     "水桶里"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "刷子在哪儿？",
+    "options": [
+     "水池下面",
+     "锅里",
+     "洗碗机里"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 8,
+  "title": "图书馆借来的书",
+  "scene": "朋友在看一本书，你好奇地过去问他在看什么。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "What is the book about?",
+    "translation": "这本书讲什么的？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is about a cook. A library book.",
+    "translation": "讲一个厨师的。图书馆借的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is it good?",
+    "translation": "好看吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. But I am a slow reader.",
+    "translation": "好看，不过我看得慢。"
+   },
+   {
+    "speaker": "A",
+    "text": "What page is this?",
+    "translation": "这是第几页了？"
+   },
+   {
+    "speaker": "B",
+    "text": "Page three. I reread the good pages.",
+    "translation": "第三页。好看的那几页我会重读。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I have the book at the end?",
+    "translation": "你看完能给我看看吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. But I am slow, sorry!",
+    "translation": "行。不过我看得慢，抱歉啦！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这本书是哪儿来的？",
+    "options": [
+     "书店买的",
+     "图书馆借的",
+     "朋友送的"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "他现在读到第几页了？",
+    "options": [
+     "最后一页",
+     "第二页",
+     "第三页"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "title": "错过了一个好球",
+  "scene": "两个人在看球赛，你一走神，差点错过一个进球。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I can't see the ball! Where is it?",
+    "translation": "我看不到球了！在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is in! Good play!",
+    "translation": "进了！踢得漂亮！"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh no. I did not see it.",
+    "translation": "哎呀，我没看到。"
+   },
+   {
+    "speaker": "B",
+    "text": "It is okay. They can replay it.",
+    "translation": "没事，他们会重播的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Do we know this player?",
+    "translation": "那就好。这个球员我们认识吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, player three. Not bad!",
+    "translation": "认识，三号球员。不赖吧！"
+   },
+   {
+    "speaker": "A",
+    "text": "Here is the replay. Oh, I see it!",
+    "translation": "重播来了。哦，我看到了！"
+   },
+   {
+    "speaker": "B",
+    "text": "They are so good together.",
+    "translation": "他们配合得真好。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "A 错过了什么？",
+    "options": [
+     "一首歌",
+     "一个进球",
+     "比赛的开场"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "进球的是几号球员？",
+    "options": [
+     "一号",
+     "两号",
+     "三号"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 10,
+  "title": "买个能带走的炉子",
+  "scene": "你想买一个出门能带着走的小炉子，在店里问店员。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hello. Do you have a small cooker?",
+    "translation": "你好，有小一点的炉子吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. These are small. Those are not.",
+    "translation": "有。这些是小的，那些不是。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is this one portable?",
+    "translation": "这个能带着走吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. You can take it in a bag.",
+    "translation": "能，放包里就能带走。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Can you give me a box?",
+    "translation": "好。能给我个盒子吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Here is the box. Do you need a bag?",
+    "translation": "行，盒子给你。要袋子吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "No, thanks. I have my bag. How much is it?",
+    "translation": "不用，谢谢，我有包。多少钱？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is $20.",
+    "translation": "二十块。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "顾客想买什么？",
+    "options": [
+     "便携的小炉子",
+     "一个水壶",
+     "一个大烤箱"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "顾客要袋子了吗？",
+    "options": [
+     "要了两个",
+     "要了一个",
+     "没要，他自己有包"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 11,
+  "title": "报名烹饪班",
+  "scene": "你到社区课堂报烹饪班，工作人员教你怎么填表。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hello. I need the form for the cooking class.",
+    "translation": "你好，我想要一张烹饪班的报名表。"
+   },
+   {
+    "speaker": "B",
+    "text": "Here it is. Put your name first.",
+    "translation": "给你。先写名字。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Can I have a pen, please?",
+    "translation": "好。能借支笔吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Put your number under your name.",
+    "translation": "给。名字下面写你的号码。"
+   },
+   {
+    "speaker": "A",
+    "text": "And what do I put here?",
+    "translation": "这里填什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "Your level. Is this your first class?",
+    "translation": "填你的级别。你是第一次上课吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes. I think I am level one.",
+    "translation": "是的，我想我算一级吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Give me the paper. You are in!",
+    "translation": "好。把表给我，报上了！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他报的是什么班？",
+    "options": [
+     "阅读班",
+     "音乐班",
+     "烹饪班"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "他填的级别是几级？",
+    "options": [
+     "一级",
+     "三级",
+     "二级"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 12,
+  "title": "名字写错了一个字母",
+  "scene": "你在柜台登记，要在表上写名字，结果写错了一个字母。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Please write your name on this form.",
+    "translation": "请在这张表上写下您的名字。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Is a pencil okay?",
+    "translation": "好。用铅笔行吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "No. Pen, please. Here is one.",
+    "translation": "不行，请用钢笔。这儿有一支。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. Oh no, I put the wrong letter.",
+    "translation": "谢谢。糟了，我写错了一个字母。"
+   },
+   {
+    "speaker": "A",
+    "text": "It is okay. I can give you the same form again.",
+    "translation": "没关系，我再给您一张一样的表。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. Let me rewrite it.",
+    "translation": "谢谢，我重写一遍。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Is the name the same as on your card?",
+    "translation": "好的。名字和您卡上的一样吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Five letters, the same.",
+    "translation": "一样，五个字母，一模一样。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "柜台要他用什么写？",
+    "options": [
+     "铅笔",
+     "粉笔",
+     "钢笔"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "写错以后是怎么解决的？",
+    "options": [
+     "重新拿一张表再写",
+     "让工作人员代写",
+     "在原表上涂改"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 13,
+  "title": "带点面包回家",
+  "scene": "你在朋友家做客，吃到了很好吃的面包，想带一些回家。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "This bread is so good! Is it from a shop?",
+    "translation": "这面包真好吃！是店里买的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, it is homemade. My mother makes it.",
+    "translation": "不是，是家里做的，我妈妈做的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I take some home to my family?",
+    "translation": "我能带点回去给家里人吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes! How much do you need?",
+    "translation": "当然！你要多少？"
+   },
+   {
+    "speaker": "A",
+    "text": "My little brother can eat six of these!",
+    "translation": "我弟弟一个人就能吃六个！"
+   },
+   {
+    "speaker": "B",
+    "text": "Take seven. Here is a bag.",
+    "translation": "那拿七个吧。给你个袋子。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Your mother is a good cook.",
+    "translation": "谢谢。你妈妈手艺真好。"
+   },
+   {
+    "speaker": "B",
+    "text": "I know. Eat it with soup!",
+    "translation": "那是。配汤吃更好！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "面包是谁做的？",
+    "options": [
+     "店里的师傅",
+     "朋友的妈妈",
+     "朋友的姐姐"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "客人最后带走了几个？",
+    "options": [
+     "六个",
+     "两个",
+     "七个"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 14,
+  "title": "在朋友家过夜",
+  "scene": "你在朋友家过夜，朋友带你看卧室，你还想知道洗手间在哪儿。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Where is my bedroom?",
+    "translation": "我的卧室在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Here. It is small, but it is quiet.",
+    "translation": "这间。小是小了点，不过很安静。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Do I need bed linen?",
+    "translation": "挺好。要我自己铺床单吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, it is on the bed. And take this cushion.",
+    "translation": "不用，已经铺好了。这个靠垫你也拿着。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. And where is the bathroom?",
+    "translation": "谢谢。洗手间在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Near your room. You can have a bath.",
+    "translation": "就在你房间旁边。你可以泡个澡。"
+   },
+   {
+    "speaker": "A",
+    "text": "A bath, and a good rest. I need it.",
+    "translation": "泡个澡，再好好歇歇，我正需要。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. We eat at eight. Have a good rest!",
+    "translation": "好。我们八点吃饭。好好休息！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这间卧室怎么样？",
+    "options": [
+     "有点吵",
+     "又大又亮",
+     "小但是安静"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "他们几点吃饭？",
+    "options": [
+     "九点",
+     "八点",
+     "七点"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 15,
+  "title": "汤洒在地板上了",
+  "scene": "饭后朋友不小心把汤洒在了地板上，你帮他一起收拾。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Let me help you clean up.",
+    "translation": "我来帮你收拾吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. The floor is so dirty. I dropped the soup.",
+    "translation": "谢谢。地板太脏了，我把汤洒了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh no. Where is the cloth?",
+    "translation": "哎呀。抹布在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "On the shelf, with the sponge.",
+    "translation": "在架子上，和海绵放一起。"
+   },
+   {
+    "speaker": "A",
+    "text": "I have it. And the bucket?",
+    "translation": "拿到了。水桶呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Under the basin. Put some soap in the water.",
+    "translation": "在水池下面。往水里加点肥皂。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. I can do the floor. You wash the pots.",
+    "translation": "好。我擦地，你洗锅。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. We can be done by ten.",
+    "translation": "行。十点前就能弄完。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "地板为什么脏了？",
+    "options": [
+     "牛奶洒了",
+     "落了很多灰",
+     "汤洒了"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "抹布放在哪儿？",
+    "options": [
+     "水池下面",
+     "架子上",
+     "水桶里"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 16,
+  "title": "约个时间见面",
+  "scene": "你想这周约朋友一起吃个饭，两个人商量时间和地点。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi! Can we eat together this week?",
+    "translation": "嗨！这周一起吃个饭吧？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, I want to! What day?",
+    "translation": "好啊，我正想呢！哪天？"
+   },
+   {
+    "speaker": "A",
+    "text": "Could we do tomorrow morning?",
+    "translation": "明天上午行吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Not early, please. I sleep late every morning!",
+    "translation": "别太早啊，我每天早上都起得晚！"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Is ten okay?",
+    "translation": "行。十点可以吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Ten is good. Where?",
+    "translation": "十点可以。在哪儿？"
+   },
+   {
+    "speaker": "A",
+    "text": "At the bread shop near my home.",
+    "translation": "我家附近那家面包店。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. See you tomorrow. Bye!",
+    "translation": "好，明天见。拜拜！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他们约在什么时候见面？",
+    "options": [
+     "今天晚上",
+     "明天上午十点",
+     "明天早上八点"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "他们在哪儿见面？",
+    "options": [
+     "市场",
+     "面包店",
+     "图书馆"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 17,
+  "title": "问公交车几点开",
+  "scene": "你在车站想坐车去市场，请工作人员帮你看时刻表。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. What time is the bus to the market?",
+    "translation": "你好，去市场的公交车几点开？"
+   },
+   {
+    "speaker": "B",
+    "text": "Let me see the timetable. It is at ten past nine.",
+    "translation": "我看看时刻表。九点十分。"
+   },
+   {
+    "speaker": "A",
+    "text": "And what time is it?",
+    "translation": "那现在几点？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is nine. You have ten minutes.",
+    "translation": "九点整。你还有十分钟。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. And the one after?",
+    "translation": "好。再后面一班呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "They run every hour. Ten past ten.",
+    "translation": "每小时一班，十点十分。"
+   },
+   {
+    "speaker": "A",
+    "text": "Do I have time to get some water?",
+    "translation": "我还来得及去买瓶水吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, but be here before ten past!",
+    "translation": "来得及，不过十分之前一定要回来！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这班车几点开？",
+    "options": [
+     "十点整",
+     "九点整",
+     "九点十分"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "公交车多久一班？",
+    "options": [
+     "一天只有两班",
+     "每小时一班",
+     "每十分钟一班"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 18,
+  "title": "电话里听不清",
+  "scene": "你在店里给朋友打电话，可是信号不好，对方听不清你说什么。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hello? Can you hear me?",
+    "translation": "喂？听得到吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Not well. The sound is bad.",
+    "translation": "听不太清，声音很差。"
+   },
+   {
+    "speaker": "A",
+    "text": "Sorry, I am having trouble with my phone.",
+    "translation": "抱歉，我手机有点毛病。"
+   },
+   {
+    "speaker": "B",
+    "text": "Say it again, please. Slowly.",
+    "translation": "再说一遍吧，慢一点。"
+   },
+   {
+    "speaker": "A",
+    "text": "Do you want tea or coffee? I am at the shop.",
+    "translation": "你要茶还是咖啡？我在店里呢。"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh! Coffee, please. A big one.",
+    "translation": "哦！咖啡，要大杯的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. One big hot coffee. Is the sound still bad?",
+    "translation": "好，一大杯热咖啡。声音还是不好吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, it is good. Thanks!",
+    "translation": "不会，现在清楚了。谢啦！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "A 打电话是想问什么？",
+    "options": [
+     "朋友要茶还是咖啡",
+     "明天几点见面",
+     "朋友现在在哪儿"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "朋友要了什么？",
+    "options": [
+     "一大杯热咖啡",
+     "一杯热茶",
+     "一小杯冰咖啡"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 19,
+  "title": "挑一本有声书",
+  "scene": "你想找一本坐车时能听的书，在书店里问店员。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I can't read on the bus. Do you have audiobooks?",
+    "translation": "你好，我在公交车上没法看书。你们有有声书吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, we have many. What do you read?",
+    "translation": "有，很多呢。你平时看什么书？"
+   },
+   {
+    "speaker": "A",
+    "text": "I read about food, and about music too.",
+    "translation": "我看讲吃的书，也看讲音乐的。"
+   },
+   {
+    "speaker": "B",
+    "text": "This one is good. It is about a coffee shop family.",
+    "translation": "这本不错，讲的是开咖啡店的一家人。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I play a little of it first?",
+    "translation": "我能先放一小段听听吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Here. Is the sound okay?",
+    "translation": "可以，给你。声音还行吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes. Good reader, no noise. I'll take it.",
+    "translation": "行。读得好，也没杂音。我要了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. It is $8.",
+    "translation": "好的，八块。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他为什么想买有声书？",
+    "options": [
+     "在公交车上没法看书",
+     "他想练习听力",
+     "他眼睛不太好"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "店员推荐的书讲的是什么？",
+    "options": [
+     "开咖啡店的一家人",
+     "一个音乐老师",
+     "一位有名的厨师"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 20,
+  "title": "旧箱子留不留",
+  "scene": "你和家人整理东西，翻出两个旧箱子，商量是留着还是扔掉。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Do we still need these boxes?",
+    "translation": "这两个箱子还要吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "What is in the wood one?",
+    "translation": "木头的那个里面装的什么？"
+   },
+   {
+    "speaker": "A",
+    "text": "Not much. Only paper.",
+    "translation": "没什么，就一些纸。"
+   },
+   {
+    "speaker": "B",
+    "text": "Keep the box. We can reuse it.",
+    "translation": "箱子留着，还能再用。"
+   },
+   {
+    "speaker": "A",
+    "text": "For what?",
+    "translation": "用来干吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "For my books. A wood box is so useful.",
+    "translation": "装我的书。木箱子可有用了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. And the other one? It is metal, but it is bent.",
+    "translation": "行。那另一个呢？是金属的，不过压弯了。"
+   },
+   {
+    "speaker": "B",
+    "text": "It is waste. We can't use it. Put it out.",
+    "translation": "那是废品了，用不了，拿出去扔了吧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "木箱子留下来做什么？",
+    "options": [
+     "装玩具",
+     "装书",
+     "装工具"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "金属箱子怎么处理？",
+    "options": [
+     "扔掉，因为压弯了",
+     "留着再用",
+     "送给邻居"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 21,
+  "title": "摸黑找钥匙",
+  "scene": "晚上房间里很暗，你找不到钥匙，朋友把手电筒借给你。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "It is so dark in here. Is the light off?",
+    "translation": "这里面好黑啊。灯是关着的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, the bulb is bad. Sorry.",
+    "translation": "不是，是灯泡坏了，不好意思。"
+   },
+   {
+    "speaker": "A",
+    "text": "I can't see my keys.",
+    "translation": "我看不到我的钥匙了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Here, use my flashlight. It is bright.",
+    "translation": "给，用我的手电筒，挺亮的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Not on the bed... not on the shelf...",
+    "translation": "谢谢。床上没有……架子上也没有……"
+   },
+   {
+    "speaker": "B",
+    "text": "Is it in your bag? It is by the window.",
+    "translation": "会不会在你包里？包在窗户旁边。"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes! Here in my bag. I have the keys!",
+    "translation": "对！就在包里。找到钥匙了！"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. I'll buy a bulb tomorrow.",
+    "translation": "太好了。我明天去买个灯泡。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "房间为什么这么暗？",
+    "options": [
+     "外面天还没亮",
+     "灯被关掉了",
+     "灯泡坏了"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "钥匙最后在哪儿找到的？",
+    "options": [
+     "架子上",
+     "包里",
+     "床上"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 22,
+  "title": "门铃坏了进不去",
+  "scene": "你到了朋友家门口，按了门铃没反应，只好打电话给他。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi, I am at your door. I pressed the button two times.",
+    "translation": "嗨，我在你家门口，门铃按了两次了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, sorry! The button is broken.",
+    "translation": "啊，抱歉！那个按钮坏了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Can you let me in?",
+    "translation": "好吧。你能给我开下门吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "I am in the bath! Push the door.",
+    "translation": "我在洗澡呢！你直接推门就行。"
+   },
+   {
+    "speaker": "A",
+    "text": "I am pushing. No good.",
+    "translation": "我在推呢，推不开。"
+   },
+   {
+    "speaker": "B",
+    "text": "Sorry, pull, not push!",
+    "translation": "抱歉，是拉，不是推！"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh! Okay, I am in.",
+    "translation": "哦！好了，我进来了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Make some tea. I'll be with you in a minute.",
+    "translation": "好。你先泡点茶，我马上就来。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "门铃按钮怎么了？",
+    "options": [
+     "坏了",
+     "声音太小",
+     "找不到"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "这扇门应该怎么开？",
+    "options": [
+     "往里推",
+     "往外拉",
+     "按一下按钮"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 23,
+  "title": "帮我拿一下包",
+  "scene": "你戴着手套在门口找钥匙，腾不出手，请朋友帮你拿一下手提包。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Can you give me a hand?",
+    "translation": "能帮我一下吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. What do you need?",
+    "translation": "行，要我做什么？"
+   },
+   {
+    "speaker": "A",
+    "text": "Take my handbag, please. I can't get the door key.",
+    "translation": "帮我拿一下手提包，我掏不出门钥匙。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, I have it. Is the key in your pocket?",
+    "translation": "好，我拿着了。钥匙在你口袋里吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "I have gloves on. My fingers can't grip a thing.",
+    "translation": "我戴着手套，手指什么都抓不住。"
+   },
+   {
+    "speaker": "B",
+    "text": "Take one glove off.",
+    "translation": "摘一只手套吧。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Oh! Here it is, in my other pocket!",
+    "translation": "好。哦！在这儿，在另一个口袋里！"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Here is your handbag. Let's go in. It is cold!",
+    "translation": "太好了。包还你。快进去吧，好冷！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "A 请朋友帮什么忙？",
+    "options": [
+     "拿一下手提包",
+     "帮忙找手套",
+     "帮忙开门"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "钥匙最后在哪儿？",
+    "options": [
+     "另一个口袋里",
+     "手套里",
+     "手提包里"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 24,
+  "title": "第一天上班",
+  "scene": "今天是你第一天上班，同事带你认识办公室。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Today is my first day. Where do I go?",
+    "translation": "你好，今天我第一天上班。我该去哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Hi! Your office is up here, by the window.",
+    "translation": "你好！你的办公室在上面这儿，靠窗。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. And where can I see the manager?",
+    "translation": "谢谢。我去哪儿见经理？"
+   },
+   {
+    "speaker": "B",
+    "text": "She is on the phone. Go in after lunch.",
+    "translation": "她正在打电话。你午饭后再进去找她吧。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. What time is lunch?",
+    "translation": "好。午饭是几点？"
+   },
+   {
+    "speaker": "B",
+    "text": "At one. We eat together on your first day.",
+    "translation": "一点。你第一天来，大家一起吃。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. And... the toilet?",
+    "translation": "好的。那……洗手间在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "By the door. Okay, let's get to work!",
+    "translation": "在门旁边。好了，开工吧！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "经理现在在做什么？",
+    "options": [
+     "打电话",
+     "吃午饭",
+     "开会"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "他们几点吃午饭？",
+    "options": [
+     "十二点",
+     "一点",
+     "两点"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 25,
+  "title": "别光说不做",
+  "scene": "你和朋友每周都说要办一个读书小组，却一直没动手，今天决定开始。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "We say \"let's start a reading group\" every week.",
+    "translation": "我们每个星期都说“办个读书小组吧”。"
+   },
+   {
+    "speaker": "B",
+    "text": "I know. But still no action.",
+    "translation": "是啊，可一直没行动。"
+   },
+   {
+    "speaker": "A",
+    "text": "So let's act now. Are you ready?",
+    "translation": "那现在就行动吧。准备好了吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes! What do we do first?",
+    "translation": "好了！先做什么？"
+   },
+   {
+    "speaker": "A",
+    "text": "We need a room. I can phone the library today.",
+    "translation": "得有个房间。我今天就给图书馆打电话。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. And I can write to the other readers.",
+    "translation": "好。我来给其他书友写信。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. When do we start?",
+    "translation": "行。那什么时候开始？"
+   },
+   {
+    "speaker": "B",
+    "text": "One week from today. It is on!",
+    "translation": "一周以后。就这么定了！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他们打算办什么？",
+    "options": [
+     "读书小组",
+     "烹饪班",
+     "一支球队"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "A 今天要做什么？",
+    "options": [
+     "给图书馆打电话订房间",
+     "去买一批书",
+     "给其他书友写信"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 26,
+  "title": "看懂路口的标志",
+  "scene": "你走到一个陌生的路口，看不懂那些标志，向路人请教。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I do not know these signs. Can you help me?",
+    "translation": "这些标志我看不懂，能帮我一下吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. What do you need to know?",
+    "translation": "行。你想知道什么？"
+   },
+   {
+    "speaker": "A",
+    "text": "That red circle. What is it for?",
+    "translation": "那个红圈是干什么的？"
+   },
+   {
+    "speaker": "B",
+    "text": "It says no cars. Only buses can go in.",
+    "translation": "意思是汽车不能进，只有公交车能进。"
+   },
+   {
+    "speaker": "A",
+    "text": "And that green signal?",
+    "translation": "那个绿色信号呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Green is for people. You can go now.",
+    "translation": "绿色是给行人的。你现在可以走了。"
+   },
+   {
+    "speaker": "A",
+    "text": "So I go on green, and not on red?",
+    "translation": "所以绿灯走，红灯不走，对吧？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Oh, it is red now. One more minute.",
+    "translation": "对。哦，现在变红了，再等一分钟。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "红色圆圈的标志是什么意思？",
+    "options": [
+     "汽车不能进",
+     "这里不许停车",
+     "所有车都要慢行"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "对话结束时，他们为什么没有马上过去？",
+    "options": [
+     "路上公交车太多",
+     "他们走错了路",
+     "信号变红了"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 27,
+  "title": "去市场坐哪路车",
+  "scene": "你想去镇上的市场，向路人打听在哪儿坐公交车。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Can I ask you about the buses?",
+    "translation": "你好，能跟你打听一下公交车吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Where do you want to go?",
+    "translation": "行。你想去哪儿？"
+   },
+   {
+    "speaker": "A",
+    "text": "To the town market. Where do I get the bus?",
+    "translation": "去镇上的市场。在哪儿坐车？"
+   },
+   {
+    "speaker": "B",
+    "text": "The bus stop is across the street, by the coffee shop.",
+    "translation": "公交站在街对面，咖啡店旁边。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Is it a nonstop bus?",
+    "translation": "谢谢。是直达的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No. It stops four times. About ten minutes.",
+    "translation": "不是，中间停四站，大概十分钟。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I walk? Is it a big distance?",
+    "translation": "能走着去吗？远不远？"
+   },
+   {
+    "speaker": "B",
+    "text": "You can, but it takes an hour. Take the bus!",
+    "translation": "能走，不过要一个小时。还是坐车吧！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "公交站在哪儿？",
+    "options": [
+     "图书馆旁边",
+     "市场门口",
+     "街对面的咖啡店旁边"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "走路去市场要多久？",
+    "options": [
+     "一个小时",
+     "十分钟",
+     "四十分钟"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 28,
+  "title": "问路去大桥",
+  "scene": "你想去大桥，在街角向一位路人问路。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Can you tell me how to get to the bridge?",
+    "translation": "你好，请问去大桥怎么走？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Go straight on this street.",
+    "translation": "行。沿着这条街一直走。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. And at the end?",
+    "translation": "好。走到头呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Turn left at the church.",
+    "translation": "在教堂那儿左转。"
+   },
+   {
+    "speaker": "A",
+    "text": "Left at the church. Is the bridge near that?",
+    "translation": "教堂左转。桥离那儿近吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. It is between the church and a big red building.",
+    "translation": "近，就在教堂和一栋红色大楼中间。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Can I walk?",
+    "translation": "好。走路能到吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. It is only five minutes.",
+    "translation": "能，只要五分钟。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "到了教堂以后该怎么走？",
+    "options": [
+     "继续直走",
+     "右转",
+     "左转"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "大桥在哪儿？",
+    "options": [
+     "咖啡店旁边",
+     "教堂和红色大楼之间",
+     "教堂的正对面"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 29,
+  "title": "人多找不到你",
+  "scene": "你和朋友约在餐厅门口见，人太多互相找不到，只好打电话。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi, I am at the restaurant door. Where are you?",
+    "translation": "嗨，我在餐厅门口。你在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Across the street, at the bus stop. Can you see me?",
+    "translation": "街对面，公交站这儿。看得到我吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "No. There are so many people.",
+    "translation": "看不到，人太多了。"
+   },
+   {
+    "speaker": "B",
+    "text": "I have a red bag. Is that visible from there?",
+    "translation": "我拿着个红包。从你那儿看得见吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Still no. Can you see the big green sign?",
+    "translation": "还是看不见。你能看到那个绿色的大招牌吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "The coffee sign? Yes, I see it.",
+    "translation": "咖啡店的招牌？嗯，看到了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. I am right under it. Walk to it.",
+    "translation": "好。我就在它正下面，你走过来吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Oh, now I see your face!",
+    "translation": "好。哦，我看到你的脸了！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "朋友打电话时在哪儿？",
+    "options": [
+     "咖啡店里",
+     "餐厅里面",
+     "街对面的公交站"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "A 站在哪儿等？",
+    "options": [
+     "绿色招牌的正下面",
+     "一栋红色大楼前",
+     "公交站旁边"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 30,
+  "title": "喝茶还是喝咖啡",
+  "scene": "你在咖啡店点饮料，想喝绿茶，可是店里今天没有了。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. What can I bring you to drink?",
+    "translation": "你好，喝点什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "I like tea. Do you have green tea?",
+    "translation": "我喜欢喝茶。有绿茶吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Sorry, we are out of green tea. Would you like coffee?",
+    "translation": "抱歉，绿茶卖完了。咖啡可以吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "I prefer tea. Do you have iced tea?",
+    "translation": "我还是更想喝茶。有冰茶吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes. With sugar?",
+    "translation": "有。加糖吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No sugar, thanks. But I'd like some cake.",
+    "translation": "不加糖，谢谢。不过我想来块蛋糕。"
+   },
+   {
+    "speaker": "A",
+    "text": "We have nut cake today. It is so good.",
+    "translation": "今天有坚果蛋糕，特别好吃。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. One iced tea and one nut cake, please.",
+    "translation": "好，那来一杯冰茶、一块坚果蛋糕。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "客人最后点了什么喝的？",
+    "options": [
+     "绿茶",
+     "冰茶",
+     "咖啡"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "客人还点了什么吃的？",
+    "options": [
+     "面包",
+     "水果果冻",
+     "坚果蛋糕"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 31,
+  "title": "农场商店买牛奶",
+  "scene": "你在农场商店看到牛奶，想问问是不是这里产的，还有什么别的产品。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Is this milk from your farm?",
+    "translation": "你好，这牛奶是你们农场的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. We produce it here every morning.",
+    "translation": "是的，每天早上就在这儿产的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. What other products do you make?",
+    "translation": "真好。你们还做什么别的产品？"
+   },
+   {
+    "speaker": "B",
+    "text": "Cheese, and some fruit jelly. Would you like some?",
+    "translation": "奶酪，还有水果果冻。要尝尝吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, please. Oh, this cheese is so good!",
+    "translation": "好啊。哇，这奶酪真好吃！"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. We make it by hand.",
+    "translation": "谢谢，是我们手工做的。"
+   },
+   {
+    "speaker": "A",
+    "text": "I'll take two bottles of milk and one cheese.",
+    "translation": "我要两瓶牛奶、一块奶酪。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Here is a bag to carry it home.",
+    "translation": "好的。给你个袋子拎回家。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这牛奶是哪儿产的？",
+    "options": [
+     "就在这个农场",
+     "城里的工厂",
+     "别的农场"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "顾客最后买了什么？",
+    "options": [
+     "一瓶牛奶和果冻",
+     "两瓶牛奶和一块奶酪",
+     "只买了奶酪"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 32,
+  "title": "去不去要看天气",
+  "scene": "朋友约你明天去远足，你想去，但要看会不会下雨。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "We are going on a big walk tomorrow. Are you in?",
+    "translation": "我们明天要去走一趟远路，你来吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "It depends. Is it going to be wet?",
+    "translation": "看情况吧。明天会下雨吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "They say sun in the morning.",
+    "translation": "听说上午出太阳。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. If it is dry, I am in. What time do we leave?",
+    "translation": "好。不下雨我就去。几点出发？"
+   },
+   {
+    "speaker": "A",
+    "text": "We leave from the bus stop at seven.",
+    "translation": "七点从公交站出发。"
+   },
+   {
+    "speaker": "B",
+    "text": "So early! When do we get home?",
+    "translation": "这么早！几点回到家？"
+   },
+   {
+    "speaker": "A",
+    "text": "About five. Bring water and lunch.",
+    "translation": "五点左右。带上水和午饭。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. If it is dry, see you at seven.",
+    "translation": "行。不下雨的话，七点见。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "朋友去不去取决于什么？",
+    "options": [
+     "明天下不下雨",
+     "有没有公交车",
+     "要不要上班"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "他们几点出发？",
+    "options": [
+     "九点",
+     "七点",
+     "五点"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 33,
+  "title": "一起拍张合影",
+  "scene": "旅行快结束了，你想和路上认识的朋友一起拍张照片。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Before we go, can we take a photograph together?",
+    "translation": "走之前，我们一起拍张照吧？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes! Let me ask that man to take it.",
+    "translation": "好啊！我请那位先生帮忙拍。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Here is my camera.",
+    "translation": "好。给，用我的相机。"
+   },
+   {
+    "speaker": "B",
+    "text": "Let's sit here, by the red door.",
+    "translation": "我们坐这儿吧，红门旁边。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Oh, wait. Your hat! I can't see your face.",
+    "translation": "好。等等，你的帽子！我看不到你的脸了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, hat off. Now?",
+    "translation": "行，帽子摘了。现在呢？"
+   },
+   {
+    "speaker": "A",
+    "text": "Now I can see you. Okay, we are ready!",
+    "translation": "现在看得到了。好，我们准备好了！"
+   },
+   {
+    "speaker": "B",
+    "text": "I want that photograph too. Here is my number.",
+    "translation": "这张照片我也要。这是我的号码。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他们请谁来拍照？",
+    "options": [
+     "餐厅的服务员",
+     "旁边的一位先生",
+     "A 的妹妹"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "拍照前朋友做了什么？",
+    "options": [
+     "换了一条裙子",
+     "把帽子摘了",
+     "戴上了手套"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 34,
+  "title": "这句话是谁说的",
+  "scene": "你在读一个故事，分不清这一页是谁在说话，请朋友帮忙。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Can you help me with this story?",
+    "translation": "能帮我看看这个故事吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. What is the trouble?",
+    "translation": "行，哪里不明白？"
+   },
+   {
+    "speaker": "A",
+    "text": "Who is speaking on this page? Is it the boy?",
+    "translation": "这一页是谁在说话？是那个男孩吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is a dialogue between the boy and the father.",
+    "translation": "这是男孩和爸爸之间的对话。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh. So who says \"It is a secret\"?",
+    "translation": "哦。那“这是个秘密”是谁说的？"
+   },
+   {
+    "speaker": "B",
+    "text": "The father. And the boy asks, \"Why?\"",
+    "translation": "是爸爸说的。然后男孩问：“为什么？”"
+   },
+   {
+    "speaker": "A",
+    "text": "Now I see. Two people, not one.",
+    "translation": "我明白了，是两个人，不是一个人。"
+   },
+   {
+    "speaker": "B",
+    "text": "Right. Now read it again.",
+    "translation": "对。现在再读一遍吧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这一页是谁在说话？",
+    "options": [
+     "男孩和爸爸两个人",
+     "只有男孩一个人",
+     "男孩和妈妈"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "“这是个秘密”是谁说的？",
+    "options": [
+     "讲故事的人",
+     "男孩",
+     "爸爸"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 35,
+  "title": "帮哥哥记个留言",
+  "scene": "你打电话找朋友的哥哥，他不在家，你请朋友帮忙记一条留言。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Is your brother home?",
+    "translation": "嗨，你哥哥在家吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, he is still at work. Can I help?",
+    "translation": "不在，他还在上班。有什么事吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, please. Do you have a pen? I'll dictate.",
+    "translation": "有的，麻烦了。你有笔吗？我说你写。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, I have a pen. Go slowly, please.",
+    "translation": "好，笔拿来了。请说慢一点。"
+   },
+   {
+    "speaker": "A",
+    "text": "\"Dinner is at seven, not six.\"",
+    "translation": "“晚饭是七点，不是六点。”"
+   },
+   {
+    "speaker": "B",
+    "text": "Seven... not six. Okay. Is that it?",
+    "translation": "七点……不是六点。好了。就这些吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "One more thing. \"Bring the cake.\"",
+    "translation": "还有一件事。“把蛋糕带来。”"
+   },
+   {
+    "speaker": "B",
+    "text": "\"Bring the cake.\" Okay. I'll show my brother when he gets home.",
+    "translation": "“把蛋糕带来。”好的。我哥回家我就给他看。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "晚饭是几点？",
+    "options": [
+     "八点",
+     "六点",
+     "七点"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "留言里还要哥哥带什么？",
+    "options": [
+     "蛋糕",
+     "相机",
+     "面包"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 36,
+  "title": "嗓子哑了怎么办",
+  "scene": "朗读会排练前，你发现搭档今天嗓子哑了，声音很低。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Are you okay? Your voice is so deep today.",
+    "translation": "你没事吧？你今天声音好低啊。"
+   },
+   {
+    "speaker": "B",
+    "text": "I know. I have a bad cough.",
+    "translation": "是啊，我咳嗽得厉害。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can you still do the reading today?",
+    "translation": "那今天的朗读你还行吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "I think so. Let me try the first page.",
+    "translation": "应该行。我先试试第一页。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Go slowly. Do not push your voice.",
+    "translation": "好。慢慢来，别硬撑着嗓子。"
+   },
+   {
+    "speaker": "B",
+    "text": "\"Dear mother and father...\" Oh, sorry.",
+    "translation": "“亲爱的爸爸妈妈……”哎，对不起。"
+   },
+   {
+    "speaker": "A",
+    "text": "Have some hot tea first. We can start in ten minutes.",
+    "translation": "先喝点热茶吧。我们十分钟后再开始。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. I'll rest my voice till we start.",
+    "translation": "谢谢。开始之前我先让嗓子歇歇。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "搭档今天怎么了？",
+    "options": [
+     "咳嗽，嗓子哑了",
+     "忘了带稿子",
+     "头疼得厉害"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "A 让搭档先做什么？",
+    "options": [
+     "把第一页再读一遍",
+     "回家休息",
+     "喝点热茶"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 37,
+  "title": "怎么表达感谢",
+  "scene": "经理帮了你很大的忙，你想好好谢谢她，就去请教朋友该怎么说。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Can I ask you a language question?",
+    "translation": "能问你一个语言上的问题吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. What is it?",
+    "translation": "行，什么问题？"
+   },
+   {
+    "speaker": "A",
+    "text": "My manager helped me so much. What can I say?",
+    "translation": "我的经理帮了我大忙。我该怎么说？"
+   },
+   {
+    "speaker": "B",
+    "text": "You can say \"Thanks for your help.\"",
+    "translation": "你可以说“谢谢你的帮助”。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is that too simple? I feel more than that.",
+    "translation": "会不会太简单了？我心里的感谢比这多得多。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. For example: \"Your help means so much to me.\"",
+    "translation": "好吧。比如：“你的帮助对我意义重大。”"
+   },
+   {
+    "speaker": "A",
+    "text": "\"Your help means so much to me.\" I like the sound of that.",
+    "translation": "“你的帮助对我意义重大。”这句听着不错。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Say it slowly. She'll hear how you feel.",
+    "translation": "好。慢慢说，她会听出你的心意的。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "A 想感谢的人是谁？",
+    "options": [
+     "经理",
+     "老师",
+     "邻居"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "A 最后喜欢哪一种说法？",
+    "options": [
+     "谢谢你的帮助",
+     "我请你吃饭吧",
+     "你的帮助对我意义重大"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 38,
+  "title": "球停了才能踢",
+  "scene": "你在学一个新的球类游戏，朋友教你什么时候才能踢球。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "How do I play this? Do I kick the ball now?",
+    "translation": "这个怎么玩？我现在踢球吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No! The ball is still in motion. You must wait.",
+    "translation": "不行！球还在动呢，你得等着。"
+   },
+   {
+    "speaker": "A",
+    "text": "Wait for what?",
+    "translation": "等什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "The ball must be motionless. That is when you kick.",
+    "translation": "球得完全停住，那时候才能踢。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. It stopped. Should I kick with my right foot?",
+    "translation": "好。它停了。我该用右脚踢吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Left or right is okay. But keep your balance.",
+    "translation": "左脚右脚都行，不过要保持平衡。"
+   },
+   {
+    "speaker": "A",
+    "text": "One step, and... kick! How is that?",
+    "translation": "迈一步，然后……踢！怎么样？"
+   },
+   {
+    "speaker": "B",
+    "text": "Good! Now it is my turn.",
+    "translation": "不错！现在轮到我了。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "什么时候才能踢球？",
+    "options": [
+     "球还在滚动的时候",
+     "对方喊开始的时候",
+     "球完全停住的时候"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "踢球时朋友提醒要注意什么？",
+    "options": [
+     "保持平衡",
+     "要先跳一下",
+     "只能用右脚"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 39,
+  "title": "出发前收拾行李",
+  "scene": "还有一个小时就要出发了，你请家人帮忙把东西装进包里。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Can you help me pack? We leave in an hour.",
+    "translation": "能帮我收拾行李吗？我们一小时后就走。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. What goes in the backpack?",
+    "translation": "行。背包里放什么？"
+   },
+   {
+    "speaker": "A",
+    "text": "The camera and my book. The dresses go in the big bag.",
+    "translation": "相机和我的书。裙子放大包里。"
+   },
+   {
+    "speaker": "B",
+    "text": "Should I fold this dress first?",
+    "translation": "这条裙子要先叠一下吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, fold it. But not too tight.",
+    "translation": "要，叠一下，不过别叠得太紧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Oh, the bag does not close.",
+    "translation": "好。哎呀，包关不上了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Take the red skirt out. I do not need it.",
+    "translation": "把那条红裙子拿出来吧，我用不着。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Now it closes. We are ready!",
+    "translation": "好了，关上了。可以出发了！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "相机放在哪儿？",
+    "options": [
+     "手提包里",
+     "大包里",
+     "背包里"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "包关不上，他们是怎么解决的？",
+    "options": [
+     "换了一个更大的包",
+     "把红裙子拿出来",
+     "用绳子把包捆紧"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 40,
+  "title": "计划去农场帮忙",
+  "scene": "你和朋友打算明天去农场帮忙，一起商量行程、要带的东西和天气。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Let's plan the day at the farm. When do we go?",
+    "translation": "咱们计划一下去农场那天吧。什么时候走？"
+   },
+   {
+    "speaker": "B",
+    "text": "Tomorrow morning. The journey takes two hours by bus.",
+    "translation": "明天上午。坐车要两个小时。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. What will we do there?",
+    "translation": "好。我们去那儿干什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "We will help the farmer with the potatoes.",
+    "translation": "帮农场主收拾土豆。"
+   },
+   {
+    "speaker": "A",
+    "text": "Should I bring a spade?",
+    "translation": "我要带铁锹吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, he has spades for us. Bring gloves and a hat.",
+    "translation": "不用，他给我们准备了。带上手套和帽子。"
+   },
+   {
+    "speaker": "A",
+    "text": "And the weather? Will it be warm?",
+    "translation": "天气呢？会暖和吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Warm in the morning, but wet after lunch. Take an umbrella.",
+    "translation": "上午暖和，但午饭后有雨。带把伞吧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "去农场路上要多久？",
+    "options": [
+     "坐车两小时",
+     "开车半小时",
+     "走路一小时"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "需要自己带什么？",
+    "options": [
+     "手套、帽子和雨伞",
+     "铁锹和水桶",
+     "午饭和相机"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 41,
+  "title": "把入住推迟一天",
+  "scene": "你订了明晚的酒店，现在想晚一天入住，打电话去改预订。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hello. I have a booking for tomorrow night. Can I rebook?",
+    "translation": "你好，我订了明天晚上的房间，可以改订吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. What would you like to do?",
+    "translation": "可以。您想怎么改？"
+   },
+   {
+    "speaker": "A",
+    "text": "I'd like to arrive one day later.",
+    "translation": "我想晚一天入住。"
+   },
+   {
+    "speaker": "B",
+    "text": "Let me see... Yes, we have a free room. How many nights?",
+    "translation": "我看看……可以，有空房。住几晚？"
+   },
+   {
+    "speaker": "A",
+    "text": "Three nights, please. Can I request a quiet room?",
+    "translation": "住三晚。能要一间安静点的房间吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. I can give you a quiet room with a wide bed.",
+    "translation": "可以。给您一间安静的大床房。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Is the price the same?",
+    "translation": "好。价钱一样吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, the same. Your booking is done. See you in two days!",
+    "translation": "一样。已经改好了。两天后见！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "客人想怎么改预订？",
+    "options": [
+     "少住一晚",
+     "早一天入住",
+     "晚一天入住"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "客人要住几晚？",
+    "options": [
+     "两晚",
+     "一晚",
+     "三晚"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 42,
+  "title": "拖着行李去火车站",
+  "scene": "你拖着行李刚进城，想知道怎么去火车站，向路人打听。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, which way is the train station?",
+    "translation": "请问，火车站往哪边走？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is not near. You can't walk with those bags.",
+    "translation": "不近呢。你拖着这些包走不过去的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is there a bus?",
+    "translation": "有公交车吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, bus nine. It stops right at the station.",
+    "translation": "有，九路车，正好停在火车站。"
+   },
+   {
+    "speaker": "A",
+    "text": "Where can I get it?",
+    "translation": "在哪儿坐？"
+   },
+   {
+    "speaker": "B",
+    "text": "Across the road, at the stop by the harbor.",
+    "translation": "马路对面，港口旁边那一站。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. How much time does it take? My train leaves at four.",
+    "translation": "好。要多长时间？我的火车四点开。"
+   },
+   {
+    "speaker": "B",
+    "text": "About ten minutes. You have time.",
+    "translation": "十分钟左右。来得及。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他打算怎么去火车站？",
+    "options": [
+     "走路过去",
+     "坐船过去",
+     "坐九路公交车"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "他的火车几点开？",
+    "options": [
+     "九点",
+     "十点",
+     "四点"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 43,
+  "title": "妹妹突然肚子疼",
+  "scene": "旅途中你妹妹突然不舒服，你到车站服务台求助，想知道医院在哪儿。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, I need help. My sister is ill.",
+    "translation": "不好意思，我需要帮助。我妹妹病了。"
+   },
+   {
+    "speaker": "B",
+    "text": "What is wrong with her?",
+    "translation": "她怎么了？"
+   },
+   {
+    "speaker": "A",
+    "text": "She has a bad pain in her stomach.",
+    "translation": "她肚子疼得厉害。"
+   },
+   {
+    "speaker": "B",
+    "text": "Is it serious? Can she walk?",
+    "translation": "严重吗？她能走路吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Not well. She feels so feeble. Where is the hospital?",
+    "translation": "走不太动，她一点力气都没有。医院在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Near here, but do not walk. I'll call a taxi for you.",
+    "translation": "离这儿不远，但别走过去。我帮你们叫辆出租车。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. How much time will it take?",
+    "translation": "谢谢。要多久？"
+   },
+   {
+    "speaker": "B",
+    "text": "Five minutes. Stay with her. I'll bring some water.",
+    "translation": "五分钟。你陪着她，我去拿点水来。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "妹妹哪里不舒服？",
+    "options": [
+     "胸口疼",
+     "喉咙疼",
+     "肚子疼"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "他们怎么去医院？",
+    "options": [
+     "坐公交车去",
+     "自己走路过去",
+     "工作人员帮忙叫出租车"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 44,
+  "title": "行李超重了",
+  "scene": "你在机场办托运，把旅行包放上去称，才发现超重了。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Here is my travel bag. Is the weight okay?",
+    "translation": "这是我的旅行包。重量没问题吧？"
+   },
+   {
+    "speaker": "B",
+    "text": "Put it here, please. Let me measure it.",
+    "translation": "请放这儿，我称一下。"
+   },
+   {
+    "speaker": "A",
+    "text": "I think it is about 20.",
+    "translation": "我估计二十公斤左右。"
+   },
+   {
+    "speaker": "B",
+    "text": "It is 25. You can only have 20.",
+    "translation": "二十五公斤。最多只能带二十公斤。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh no. Can I take some things out?",
+    "translation": "糟了。我能拿点东西出来吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Put them in your handbag.",
+    "translation": "可以，放进您的手提包里吧。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. These books and two wool shirts. And now?",
+    "translation": "好。这几本书，还有两件羊毛衬衫。现在呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Now it is 20. Good. Have a good journey!",
+    "translation": "现在二十公斤，行了。祝您旅途愉快！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "旅行包一开始称出来多重？",
+    "options": [
+     "十五公斤",
+     "二十五公斤",
+     "二十公斤"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "他从包里拿出了什么？",
+    "options": [
+     "几本书和两件羊毛衬衫",
+     "相机和雨伞",
+     "一双皮鞋和一件外套"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 45,
+  "title": "登机口换了",
+  "scene": "你走到登机口，发现门关着，赶紧去问工作人员。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, this gate is shut. Where do I go?",
+    "translation": "不好意思，这个登机口关了。我该去哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "Where are you going?",
+    "translation": "您去哪儿？"
+   },
+   {
+    "speaker": "A",
+    "text": "To Boston, at ten past four.",
+    "translation": "去波士顿，四点十分的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, your departure gate is not here now. It is gate nine.",
+    "translation": "哦，您的登机口不在这儿了，改到九号了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Gate nine? Where is that?",
+    "translation": "九号？在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "On the east side. Go straight, and turn right at the coffee shop.",
+    "translation": "在东边。直走，到咖啡店右转。"
+   },
+   {
+    "speaker": "A",
+    "text": "How much time do I have?",
+    "translation": "我还有多少时间？"
+   },
+   {
+    "speaker": "B",
+    "text": "The gate opens in ten minutes. You should go now.",
+    "translation": "十分钟后开始登机。您现在就该过去了。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "新的登机口是几号？",
+    "options": [
+     "九号",
+     "十号",
+     "四号"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "新登机口在哪一边？",
+    "options": [
+     "东边",
+     "北边",
+     "西边"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 46,
+  "title": "哪一组先登机",
+  "scene": "登机开始了，你想知道自己在第几组，什么时候可以上飞机。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Good evening. Is it boarding time?",
+    "translation": "晚上好。开始登机了吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. We are boarding group one now.",
+    "translation": "是的，现在是第一组登机。"
+   },
+   {
+    "speaker": "A",
+    "text": "I do not know my group. Where does it say?",
+    "translation": "我不知道自己是哪一组。在哪儿写着？"
+   },
+   {
+    "speaker": "B",
+    "text": "Here, on your boarding pass. You are in group three.",
+    "translation": "这儿，登机牌上。您是第三组。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. When can group three board?",
+    "translation": "好。第三组什么时候能上？"
+   },
+   {
+    "speaker": "B",
+    "text": "In about ten minutes. Please wait by the window.",
+    "translation": "大概十分钟后。请在窗边等一下。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Can my mother board early? She can't walk well.",
+    "translation": "谢谢。我妈妈能早点上吗？她腿脚不方便。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. She can board now, and you can go with her.",
+    "translation": "可以。她现在就能上，您可以陪她一起。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这位乘客在第几组？",
+    "options": [
+     "第三组",
+     "第二组",
+     "第一组"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "为什么他现在就可以登机？",
+    "options": [
+     "他买的是头等舱",
+     "他带着小孩",
+     "陪腿脚不方便的妈妈"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 47,
+  "title": "选个直飞的航班",
+  "scene": "你在柜台订去波士顿的机票，想选直飞的航班，还想坐靠窗的位置。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I'd like a flight to Boston on Monday, please.",
+    "translation": "我想订一张周一去波士顿的机票。"
+   },
+   {
+    "speaker": "B",
+    "text": "We have two. One in the morning, one at night.",
+    "translation": "有两班，一班上午，一班晚上。"
+   },
+   {
+    "speaker": "A",
+    "text": "Which one is nonstop?",
+    "translation": "哪一班是直飞的？"
+   },
+   {
+    "speaker": "B",
+    "text": "The morning flight. It takes six hours.",
+    "translation": "上午那班，飞六个小时。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Does it fly over water?",
+    "translation": "好。会从水面上飞过吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, for two hours. On a clear day, you can see boats.",
+    "translation": "会，大概有两个小时。天晴的话能看到船。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Can I sit by the window?",
+    "translation": "太好了。我能坐靠窗的位置吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. You are by the wing, on the left side.",
+    "translation": "可以。您在机翼旁边，左侧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他选了哪一班飞机？",
+    "options": [
+     "周一晚上的",
+     "周二上午的",
+     "周一上午直飞的"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "他想坐在哪儿？",
+    "options": [
+     "靠走道",
+     "靠窗",
+     "最前排"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 48,
+  "title": "飞机快落地了",
+  "scene": "飞机开始下降，你往窗外看只有大海，就问乘务员还有多久落地。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, when do we land?",
+    "translation": "请问，我们什么时候落地？"
+   },
+   {
+    "speaker": "B",
+    "text": "In about ten minutes. We are going down now.",
+    "translation": "大概十分钟后。现在已经在下降了。"
+   },
+   {
+    "speaker": "A",
+    "text": "I can see only sea. Where is the airport?",
+    "translation": "我只看得到海。机场在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is on a small island. See? Over there, on the right.",
+    "translation": "在一座小岛上。看到了吗？那边，右边。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, I see it! It is so small.",
+    "translation": "哦，看到了！好小啊。"
+   },
+   {
+    "speaker": "B",
+    "text": "It is small, but the landings are smooth.",
+    "translation": "是小，不过降落都很平稳。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. I do not like sudden drops.",
+    "translation": "那就好。我不喜欢突然往下掉。"
+   },
+   {
+    "speaker": "B",
+    "text": "You'll be okay. Please keep your bag down till we stop.",
+    "translation": "没事的。请把包放在下面，等飞机停稳。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "飞机还有多久落地？",
+    "options": [
+     "还要两个小时",
+     "大约十分钟",
+     "大约一个小时"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "机场在哪儿？",
+    "options": [
+     "山脚下",
+     "一座小岛上",
+     "海边的城市里"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 49,
+  "title": "办理酒店入住",
+  "scene": "你到酒店前台办入住，还想问清楚退房和早餐的时间。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Good afternoon. I have a booking for two nights.",
+    "translation": "下午好。我订了两晚的房间。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good afternoon. May I see your passport?",
+    "translation": "下午好。可以看一下您的护照吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Here it is. Am I on your list?",
+    "translation": "给。名单上有我吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Two nights, Friday and Saturday. Room 305.",
+    "translation": "有的。两晚，周五和周六。305 房间。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. What time is check out on Sunday?",
+    "translation": "谢谢。周日几点退房？"
+   },
+   {
+    "speaker": "B",
+    "text": "Check out is at ten in the morning.",
+    "translation": "上午十点退房。"
+   },
+   {
+    "speaker": "A",
+    "text": "And breakfast?",
+    "translation": "早餐呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "From seven to nine. Please write your name on this form.",
+    "translation": "七点到九点。请在这张表上写下您的名字。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "客人住哪两晚？",
+    "options": [
+     "周六和周日",
+     "周五和周六",
+     "周四和周五"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "周日几点退房？",
+    "options": [
+     "早上七点",
+     "上午十点",
+     "上午九点"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 50,
+  "title": "房卡打不开门",
+  "scene": "你拿着房卡回房间，门锁一直亮红灯，只好回前台问。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I can't get in my room. The lock stays red.",
+    "translation": "你好，我进不了房间，门锁一直是红的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Sorry about that. Which room is it?",
+    "translation": "很抱歉。是哪个房间？"
+   },
+   {
+    "speaker": "A",
+    "text": "Room 412. Is this key card broken?",
+    "translation": "412。这张房卡是不是坏了？"
+   },
+   {
+    "speaker": "B",
+    "text": "Let me check. Oh, this card is for 421, not 412.",
+    "translation": "我查一下。哦，这张卡是 421 的，不是 412 的。"
+   },
+   {
+    "speaker": "A",
+    "text": "So it is not mine!",
+    "translation": "原来不是我的卡！"
+   },
+   {
+    "speaker": "B",
+    "text": "No. I am so sorry. I gave you the wrong one.",
+    "translation": "不是。实在抱歉，是我给错了。"
+   },
+   {
+    "speaker": "A",
+    "text": "It is okay. Can I have the right one?",
+    "translation": "没关系。能把对的那张给我吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Here it is. Call me if the lock is still red.",
+    "translation": "给您。要是门锁还是红的，就打电话给我。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "房卡为什么打不开门？",
+    "options": [
+     "房卡坏了",
+     "门锁没电了",
+     "前台给了别的房间的卡"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "客人住哪个房间？",
+    "options": [
+     "421",
+     "412",
+     "402"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 51,
+  "title": "旅店里点早餐",
+  "scene": "你在旅店的餐厅吃早餐，想知道有什么吃的，还要多拿一个盘子。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Good morning. Am I too late for breakfast?",
+    "translation": "早上好。我来吃早餐是不是太晚了？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, we serve till ten. A hot meal or a cold one?",
+    "translation": "不晚，我们供应到十点。要热餐还是冷餐？"
+   },
+   {
+    "speaker": "A",
+    "text": "Hot, please. What do you have?",
+    "translation": "热的。有什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "Eggs, fish, and potato soup. And bread with butter.",
+    "translation": "鸡蛋、鱼、土豆汤，还有面包配黄油。"
+   },
+   {
+    "speaker": "A",
+    "text": "Eggs and bread, please. And a cup of coffee.",
+    "translation": "要鸡蛋和面包，再来一杯咖啡。"
+   },
+   {
+    "speaker": "B",
+    "text": "Here you go. The trays are by the door.",
+    "translation": "给您。托盘在门边。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Could I have one more plate? It is for my mother.",
+    "translation": "谢谢。能再给我一个盘子吗？给我妈妈用的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Here is a plate, and a knife and fork for her.",
+    "translation": "可以。给您盘子，还有她用的刀叉。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "早餐供应到几点？",
+    "options": [
+     "九点",
+     "十点",
+     "八点"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "客人多要了什么？",
+    "options": [
+     "一杯咖啡",
+     "一把勺子",
+     "一个盘子"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 52,
+  "title": "预付明天的晚餐",
+  "scene": "你想把一家人明天的餐费先付掉，到前台问一共多少钱。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Can I prepay for tomorrow's meals?",
+    "translation": "我能先把明天的餐费付了吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. How many people?",
+    "translation": "可以。几位？"
+   },
+   {
+    "speaker": "A",
+    "text": "My wife and me, and two children.",
+    "translation": "我和我太太，还有两个孩子。"
+   },
+   {
+    "speaker": "B",
+    "text": "Children eat free. Lunch and dinner?",
+    "translation": "孩子免费。午餐和晚餐都要吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Only dinner, please. What is the full amount?",
+    "translation": "只要晚餐。一共多少钱？"
+   },
+   {
+    "speaker": "B",
+    "text": "Twenty dollars for two, with tax.",
+    "translation": "两位含税二十块。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Here is my card.",
+    "translation": "好，给你卡。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. Here is your receipt. Show it at the door tomorrow.",
+    "translation": "谢谢。这是小票，明天在门口出示一下。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "孩子吃饭怎么收费？",
+    "options": [
+     "免费",
+     "和大人一样",
+     "半价"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "他预付的是哪一顿？",
+    "options": [
+     "午餐和晚餐",
+     "早餐和午餐",
+     "只有晚餐"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 53,
+  "title": "公园里找出口",
+  "scene": "你在公园里找出口，丈夫在南门等你，你向一位路人问路。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, which is the way out of here?",
+    "translation": "请问，从这儿出去往哪儿走？"
+   },
+   {
+    "speaker": "B",
+    "text": "Do you want the north gate or the south gate?",
+    "translation": "你要去北门还是南门？"
+   },
+   {
+    "speaker": "A",
+    "text": "The south gate. My husband is waiting there with the car.",
+    "translation": "南门。我丈夫开着车在那儿等我。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Do you see the yellow signpost by that big tree?",
+    "translation": "好。看到那棵大树旁边的黄色路标了吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "The yellow one? Yes.",
+    "translation": "黄色的那个？看到了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Take the narrow road there. Do not take the wide one.",
+    "translation": "从那儿走窄的那条路，别走宽的那条。"
+   },
+   {
+    "speaker": "A",
+    "text": "And after that?",
+    "translation": "然后呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Walk for five minutes. You will see blue signs for the gate.",
+    "translation": "走五分钟，就能看到指向大门的蓝色牌子。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "她要去哪个门？",
+    "options": [
+     "东门",
+     "南门",
+     "北门"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "到了黄色路标那儿，该走哪条路？",
+    "options": [
+     "窄的那条",
+     "过桥的那条",
+     "宽的那条"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 54,
+  "title": "看地图找入口",
+  "scene": "你来看艺术展，在门口拿了一张地图，想找到入口在哪儿。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Do you have a map of the art show?",
+    "translation": "你好，有艺术展的地图吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, here. We are at the top of the map, by the bank.",
+    "translation": "有，给你。我们在地图最上面，银行旁边。"
+   },
+   {
+    "speaker": "A",
+    "text": "I see. And where is the way in?",
+    "translation": "明白了。入口在哪儿？"
+   },
+   {
+    "speaker": "B",
+    "text": "In the middle, on the square. See the red line?",
+    "translation": "在中间，广场上。看到这条红线了吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes. Do I go across the grass?",
+    "translation": "看到了。我要穿过草地吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, please keep off the grass. Take the road on the left.",
+    "translation": "不，请不要踩草地。走左边那条路。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. How many minutes is it?",
+    "translation": "好。要走几分钟？"
+   },
+   {
+    "speaker": "B",
+    "text": "Only three. It is a small place.",
+    "translation": "三分钟就到。这地方不大。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "入口在哪儿？",
+    "options": [
+     "中间的广场上",
+     "银行旁边",
+     "草地后面"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "去入口应该怎么走？",
+    "options": [
+     "走左边那条路",
+     "直接穿过草地",
+     "沿着红线往右走"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 55,
+  "title": "把票转给妹妹",
+  "scene": "你买了周六的票却去不了，到服务台问能不能转给妹妹。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I have a ticket for Saturday, but I can't go.",
+    "translation": "你好，我有一张周六的票，可是我去不了了。"
+   },
+   {
+    "speaker": "B",
+    "text": "I am sorry. Would you like to exchange it?",
+    "translation": "真遗憾。您想换一张吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "No. Is it possible to give it to my sister?",
+    "translation": "不用。能把它转给我妹妹吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, you can transfer it. Is it in your account?",
+    "translation": "可以转让。票在您的账户里吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, I got it on the internet.",
+    "translation": "在，我是在网上买的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. I need her name and her email.",
+    "translation": "好。我需要她的名字和邮箱。"
+   },
+   {
+    "speaker": "A",
+    "text": "Here, I'll write them down. Do I have to pay?",
+    "translation": "好，我写下来。要付钱吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, it is free. She will get a message today.",
+    "translation": "不用，免费的。她今天会收到一条消息。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他想怎么处理这张票？",
+    "options": [
+     "把钱退回来",
+     "转给妹妹",
+     "换成别的日子"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "办理转让需要什么？",
+    "options": [
+     "再付一笔手续费",
+     "妹妹的名字和邮箱",
+     "妹妹的护照"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 56,
+  "title": "带孩子进展馆",
+  "scene": "你们一家带着两个孩子来看展，在售票处问门票和入场规定。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hello. Two of us, and two children. How much is admission?",
+    "translation": "你好，我们两个大人、两个孩子。门票多少钱？"
+   },
+   {
+    "speaker": "B",
+    "text": "Ten dollars for you two. How old are the children?",
+    "translation": "两位大人十块。孩子多大了？"
+   },
+   {
+    "speaker": "A",
+    "text": "The boy is seven, and the baby is one.",
+    "translation": "男孩七岁，小的才一岁。"
+   },
+   {
+    "speaker": "B",
+    "text": "Admission is free for children under eight.",
+    "translation": "八岁以下的孩子免费入场。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good! Is food permitted in the building?",
+    "translation": "太好了！馆里可以带吃的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Sorry, no food. That is the rule. But water is okay.",
+    "translation": "抱歉，不能带吃的，这是规定。水可以带。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. I'll leave our lunch in the car.",
+    "translation": "好。那我把午饭留在车里。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. Here are your tickets. Go right in.",
+    "translation": "谢谢。这是你们的票，直接进去吧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "两个孩子的门票多少钱？",
+    "options": [
+     "免费",
+     "每人十块",
+     "半价"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "什么东西不能带进去？",
+    "options": [
+     "食物",
+     "水",
+     "相机"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 57,
+  "title": "一日票能进几次",
+  "scene": "你在景区售票处，想弄清楚普通票和一日票有什么不一样。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. What is the difference between this ticket and a day pass?",
+    "translation": "你好，这种票和一日票有什么区别？"
+   },
+   {
+    "speaker": "B",
+    "text": "The ticket lets you in one time. The day pass has no limit.",
+    "translation": "普通票只能进一次，一日票不限次数。"
+   },
+   {
+    "speaker": "A",
+    "text": "So with a day pass, I can go out and come in again?",
+    "translation": "那买了一日票，我可以出去了再回来？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, as many times as you like, till six.",
+    "translation": "对，六点之前想进几次都行。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. We want to have lunch in town.",
+    "translation": "太好了。我们想去镇上吃午饭。"
+   },
+   {
+    "speaker": "B",
+    "text": "No problem. Show your pass when you go through the gate.",
+    "translation": "没问题。过闸口的时候出示一下票就行。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Two day passes, please.",
+    "translation": "好。来两张一日票。"
+   },
+   {
+    "speaker": "B",
+    "text": "That is twenty dollars.",
+    "translation": "一共二十块。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "一日票和普通票有什么不同？",
+    "options": [
+     "可以多次进出",
+     "价钱便宜一些",
+     "可以免费带小孩"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "他们为什么要买一日票？",
+    "options": [
+     "普通票卖完了",
+     "想中途去镇上吃午饭再回来",
+     "想一直待到晚上"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 58,
+  "title": "买今晚演出的票",
+  "scene": "你想看今晚的演出，到售票处买票，顺便问问座位和开演时间。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Do you still have tickets for tonight's show?",
+    "translation": "你好，今晚的演出还有票吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, but not many. How many do you need?",
+    "translation": "有，不过不多了。您要几张？"
+   },
+   {
+    "speaker": "A",
+    "text": "Only one. Can I get a seat near the stage?",
+    "translation": "就一张。能给我靠近舞台的座位吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Sorry, the front seats are all gone. I have one in the middle.",
+    "translation": "抱歉，前排的都卖完了。中间还有一个。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I see the stage well from there?",
+    "translation": "从那儿看舞台清楚吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. It is a good seat, and it is only twenty dollars.",
+    "translation": "清楚。位置不错，而且只要二十块。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay, I'll take it. What time does the show start?",
+    "translation": "好，就要这张。演出几点开始？"
+   },
+   {
+    "speaker": "B",
+    "text": "At eight. The doors open at seven.",
+    "translation": "八点。七点开始进场。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他买到的座位在哪儿？",
+    "options": [
+     "最后一排",
+     "最前排",
+     "中间"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "演出几点开始？",
+    "options": [
+     "九点",
+     "八点",
+     "七点"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 59,
+  "title": "下雨还开船吗",
+  "scene": "你打算坐船去岛上玩，可是天要下雨，你到码头问今天的船还开不开。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Good morning. Is the island boat still going today?",
+    "translation": "早上好。今天去岛上的船还开吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "The ten o'clock boat, yes. But the rain may disrupt the afternoon.",
+    "translation": "十点那班开。不过下午可能会受下雨影响。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is there a chance of thunder?",
+    "translation": "会打雷吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, after three. With thunder and wind, the boats stop.",
+    "translation": "会，三点以后。又打雷又刮风，船就停了。"
+   },
+   {
+    "speaker": "A",
+    "text": "I see. So when should we come home?",
+    "translation": "明白了。那我们该什么时候回来？"
+   },
+   {
+    "speaker": "B",
+    "text": "Take the two o'clock boat. Do not wait for a later one.",
+    "translation": "坐两点那班，别等更晚的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Two tickets for ten, please.",
+    "translation": "好。要两张十点的票。"
+   },
+   {
+    "speaker": "B",
+    "text": "Here you are. And bring an umbrella!",
+    "translation": "给您。记得带伞！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "下午的船为什么可能停开？",
+    "options": [
+     "坐船的人太少",
+     "船需要修理",
+     "可能打雷刮风"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "工作人员建议坐几点的船回来？",
+    "options": [
+     "十点",
+     "三点",
+     "两点"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 60,
+  "title": "周一的会要到场",
+  "scene": "周一有个会，同事那天在外地，想问你能不能打电话参加。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Do you intend to go to Monday's meeting?",
+    "translation": "周一的会你打算去吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, but I'll be out of town. Can I attend by phone?",
+    "translation": "想去，可我那时在外地。能打电话参加吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "I do not think so. The manager wants us all there in person.",
+    "translation": "恐怕不行。经理要我们全都亲自到场。"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh. What time does it start?",
+    "translation": "哦。几点开始？"
+   },
+   {
+    "speaker": "A",
+    "text": "At nine, in the big room.",
+    "translation": "九点，在大会议室。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. I'll take the early train on Monday.",
+    "translation": "好吧。那我周一坐早班火车赶回来。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. Do you want me to keep a seat for you?",
+    "translation": "好。要我帮你留个座吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, please. Near the door, if I am late!",
+    "translation": "要，麻烦了。留个靠门的，万一我迟到呢！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "经理对这次会议有什么要求？",
+    "options": [
+     "只要部门主管参加",
+     "所有人亲自到场",
+     "可以打电话参加"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "同事打算怎么赶回来？",
+    "options": [
+     "周日晚上开车回来",
+     "坐飞机回来",
+     "坐周一的早班火车"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 61,
+  "title": "火车为什么停了",
+  "scene": "你在车站看到火车停运的通知，去问工作人员原因和要等多久。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, why is the train not going?",
+    "translation": "请问，火车怎么不开了？"
+   },
+   {
+    "speaker": "B",
+    "text": "The trains are suspended for now.",
+    "translation": "火车暂时停运了。"
+   },
+   {
+    "speaker": "A",
+    "text": "What is the reason?",
+    "translation": "什么原因？"
+   },
+   {
+    "speaker": "B",
+    "text": "A water pipe burst. There is no power on the rails.",
+    "translation": "一根水管爆了，铁轨上没电。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh no. How many hours will it take?",
+    "translation": "糟糕。要多少个小时？"
+   },
+   {
+    "speaker": "B",
+    "text": "About two hours. We are sorry.",
+    "translation": "两个小时左右。很抱歉。"
+   },
+   {
+    "speaker": "A",
+    "text": "That is too late for me. Is there a bus?",
+    "translation": "那对我来说太晚了。有大巴吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, a free bus. It leaves from the front every ten minutes.",
+    "translation": "有，免费的。在车站正门口，每十分钟一班。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "火车为什么停运？",
+    "options": [
+     "雪下得太大",
+     "火车出了故障",
+     "水管爆了，铁轨没电"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "乘客可以怎么办？",
+    "options": [
+     "去窗口换票",
+     "等十分钟就恢复",
+     "坐免费的大巴"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 62,
+  "title": "取车前检查一下",
+  "scene": "你来取预订的车，出发前想让店员检查一下机油和刹车。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi, I am here to get the car I booked.",
+    "translation": "你好，我来取我预订的车。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, the blue one. Here are the keys.",
+    "translation": "好的，蓝色那辆。钥匙给您。"
+   },
+   {
+    "speaker": "A",
+    "text": "Before I go, can we check the oil?",
+    "translation": "出发前，能检查一下机油吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Let me open the front. See? The oil is full.",
+    "translation": "行。我把前盖打开。看到了吗？机油是满的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. And the brakes? I'll be driving in the snow.",
+    "translation": "好。刹车呢？我要在雪地里开。"
+   },
+   {
+    "speaker": "B",
+    "text": "The brakes are fine. We checked them this morning.",
+    "translation": "刹车没问题，今天早上刚检查过。"
+   },
+   {
+    "speaker": "A",
+    "text": "And if the engine has a problem on the road?",
+    "translation": "要是发动机在路上出了问题呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Call the number on the key ring. We will bring a different car.",
+    "translation": "打钥匙圈上的电话，我们给您送一辆别的车过去。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "出发前他让店员检查了什么？",
+    "options": [
+     "车锁和车窗",
+     "机油和刹车",
+     "轮子和车灯"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "路上车出了问题该怎么办？",
+    "options": [
+     "自己把车开回店里",
+     "找附近的警察",
+     "打钥匙圈上的电话"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 63,
+  "title": "帮我看着倒车",
+  "scene": "你要把车从车位里倒出来，请同伴下车帮你看着后面。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I need to reverse out. Can you check the back for me?",
+    "translation": "我得从这儿倒出去。你能帮我看着后面吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Wait! A car is going past.",
+    "translation": "行。等一下！有辆车正开过去。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Tell me when it is clear.",
+    "translation": "好。没车了告诉我。"
+   },
+   {
+    "speaker": "B",
+    "text": "Now it is clear. Reverse slowly.",
+    "translation": "现在可以了。慢慢倒。"
+   },
+   {
+    "speaker": "A",
+    "text": "How is my position? Am I too near that tree?",
+    "translation": "我的位置怎么样？是不是离那棵树太近了？"
+   },
+   {
+    "speaker": "B",
+    "text": "A little. Turn the wheel to the left. Good. Stop!",
+    "translation": "有点近。方向盘往左打。好。停！"
+   },
+   {
+    "speaker": "A",
+    "text": "Am I out?",
+    "translation": "我倒出来了吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, nice driving. Now wait for me. I am really not walking home!",
+    "translation": "出来了，开得不错。等等我啊，我可不想走路回家！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "同伴一开始为什么让他等一下？",
+    "options": [
+     "有小孩跑过去",
+     "后面有车经过",
+     "车门没关好"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "倒车时车离什么太近了？",
+    "options": [
+     "另一辆车",
+     "一面墙",
+     "一棵树"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 64,
+  "title": "先看看参观路线",
+  "scene": "进展馆之前，你想先了解一下向导安排的参观路线。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Before we go in, can I look at the guide's plan?",
+    "translation": "进去之前，我能看看向导的安排吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. We usually start at the old arch.",
+    "translation": "可以。我们一般从老拱门开始。"
+   },
+   {
+    "speaker": "A",
+    "text": "And after that?",
+    "translation": "然后呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "We walk through the history rooms, and end on the roof.",
+    "translation": "穿过几间历史展厅，最后到屋顶。"
+   },
+   {
+    "speaker": "A",
+    "text": "The roof? Is it far to walk? I have a bad leg.",
+    "translation": "屋顶？要走很远吗？我腿不太好。"
+   },
+   {
+    "speaker": "B",
+    "text": "Not far. And you can sit down in every room.",
+    "translation": "不远。而且每个展厅都可以坐下来歇歇。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. What can we see from the roof?",
+    "translation": "那就好。从屋顶能看到什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "A view of the old city. People say it is the best thing here.",
+    "translation": "能看到老城的景色。大家都说那是这儿最精彩的地方。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "参观从哪儿开始？",
+    "options": [
+     "历史展厅",
+     "老拱门",
+     "屋顶"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "在屋顶能看到什么？",
+    "options": [
+     "老城的景色",
+     "一片大海",
+     "一座花园"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 65,
+  "title": "过关检查行李",
+  "scene": "你在海关接受行李检查，想说明包的一侧在来之前就已经坏了。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Good morning. Please open your bag. I need to inspect it.",
+    "translation": "早上好。请把包打开，我需要检查一下。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. But look, this side was damaged before I got here.",
+    "translation": "好的。不过您看，这一侧在我到这儿之前就坏了。"
+   },
+   {
+    "speaker": "A",
+    "text": "I see the cut. What do you have inside?",
+    "translation": "我看到这道口子了。里面有什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "Just shirts, books, and some medicine.",
+    "translation": "就是衬衫、书，还有一些药。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is the medicine for you?",
+    "translation": "药是您自己用的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, for my knee. I have a letter from my doctor.",
+    "translation": "是的，治膝盖的。我有医生开的信。"
+   },
+   {
+    "speaker": "A",
+    "text": "That is fine. For the damage, ask at the office on the left.",
+    "translation": "没问题。包损坏的事，请到左边的办公室问。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. I have insurance, so I'll ask there.",
+    "translation": "谢谢。我买了保险，我去那儿问问。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "包里除了衬衫和书，还有什么？",
+    "options": [
+     "药",
+     "相机",
+     "食物"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "包损坏的事应该去哪儿问？",
+    "options": [
+     "左边的办公室",
+     "右边的医务室",
+     "出口的警察那儿"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 66,
+  "title": "前面施工要绕路",
+  "scene": "你走路去图书馆，发现前面的街道在施工，就问工人该怎么绕过去。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, can I walk through here?",
+    "translation": "请问，我能从这儿走过去吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, sorry. There is construction work here. It is not safe.",
+    "translation": "抱歉，不行。这里在施工，不安全。"
+   },
+   {
+    "speaker": "A",
+    "text": "I need to get to the library. Is there a different way?",
+    "translation": "我要去图书馆。有别的路吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Go back to the bank and turn right.",
+    "translation": "有。往回走到银行，然后右转。"
+   },
+   {
+    "speaker": "A",
+    "text": "And after that?",
+    "translation": "然后呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Walk by the brick wall to the church. The library is opposite.",
+    "translation": "沿着砖墙一直走到教堂。图书馆就在对面。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Is it safe that way?",
+    "translation": "谢谢。那条路安全吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Just stay outside the red line. There is a deep hole.",
+    "translation": "安全。只要别越过红线就行，里面有个很深的坑。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这条街为什么不能走？",
+    "options": [
+     "发了大水",
+     "正在施工",
+     "有警察在检查"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "她要去哪儿？",
+    "options": [
+     "教堂",
+     "银行",
+     "图书馆"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 67,
+  "title": "找回落下的外套",
+  "scene": "你早上把外套落在了火车上，到失物招领处去找。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I left my coat on the train this morning.",
+    "translation": "你好，我今天早上把外套落在火车上了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Can you describe it?",
+    "translation": "好的。您能描述一下吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "It is a long brown coat. Wool, I think.",
+    "translation": "是一件棕色的长外套，应该是羊毛的。"
+   },
+   {
+    "speaker": "B",
+    "text": "What size?",
+    "translation": "多大号？"
+   },
+   {
+    "speaker": "A",
+    "text": "Small. And there are red gloves in the pocket.",
+    "translation": "小号。口袋里还有一副红手套。"
+   },
+   {
+    "speaker": "B",
+    "text": "Wait a minute... Is this it?",
+    "translation": "稍等……是这件吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes! That is mine. Thanks so much!",
+    "translation": "对！就是我的。太感谢了！"
+   },
+   {
+    "speaker": "B",
+    "text": "Please sign here. And check your pockets.",
+    "translation": "请在这儿签个字。再检查一下口袋。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "她的外套是落在哪儿的？",
+    "options": [
+     "餐厅里",
+     "火车上",
+     "公交车上"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "她的外套是什么样的？",
+    "options": [
+     "红色的短外套",
+     "棕色的长外套",
+     "蓝色的羊毛外套"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 68,
+  "title": "想多住一个晚上",
+  "scene": "今天本该退房，可你想多住一晚，就到前台去问。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Good morning. Today is my last day, but I'd like one more night.",
+    "translation": "早上好。我本来今天退房，不过我想多住一晚。"
+   },
+   {
+    "speaker": "B",
+    "text": "Let me check. Your room is booked for tonight, though.",
+    "translation": "我查一下。不过您那间房今晚已经有人订了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh. Do you have a different room?",
+    "translation": "哦。那还有别的房间吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, a small one on the top floor. It is ten dollars cheaper.",
+    "translation": "有，顶楼有个小间，便宜十块钱。"
+   },
+   {
+    "speaker": "A",
+    "text": "That is fine. Do I have to move my things now?",
+    "translation": "可以。我现在就得搬东西吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Before ten, please. We can help with your bags.",
+    "translation": "请在十点之前搬。我们可以帮您拿行李。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Can I pay for it now?",
+    "translation": "谢谢。我现在付钱可以吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "You can pay tomorrow at check out. You are welcome to stay!",
+    "translation": "明天退房时再付就行。欢迎您继续入住！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "客人为什么要换房间？",
+    "options": [
+     "原来的房间太吵",
+     "他想要大一点的房间",
+     "原来的房间今晚被人订了"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "新房间是什么样的？",
+    "options": [
+     "一楼的大间，贵一些",
+     "和原来的一模一样",
+     "顶楼的小间，便宜一些"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 69,
+  "title": "迟到了怎么道歉",
+  "scene": "你和朋友约好一起吃晚饭，结果你迟到了一个小时，赶紧向他道歉。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I am so sorry I am late!",
+    "translation": "真对不起，我迟到了！"
+   },
+   {
+    "speaker": "B",
+    "text": "I have been here for an hour. Where were you?",
+    "translation": "我都等了一个小时了。你去哪儿了？"
+   },
+   {
+    "speaker": "A",
+    "text": "I got on the wrong bus. No excuse, I know.",
+    "translation": "我坐错公交车了。我知道，这不是借口。"
+   },
+   {
+    "speaker": "B",
+    "text": "You could have called me.",
+    "translation": "你可以给我打个电话啊。"
+   },
+   {
+    "speaker": "A",
+    "text": "My phone had no power. I feel very bad.",
+    "translation": "我手机没电了。我真的很过意不去。"
+   },
+   {
+    "speaker": "B",
+    "text": "It is okay. I had a coffee and read my book.",
+    "translation": "没事。我喝了杯咖啡，看了会儿书。"
+   },
+   {
+    "speaker": "A",
+    "text": "You are very kind. Let me pay for dinner.",
+    "translation": "你人真好。晚饭我来请。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay! But we need to go now. The table is booked for seven.",
+    "translation": "行！不过我们得走了，订的是七点的位子。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他为什么迟到？",
+    "options": [
+     "公司加班",
+     "坐错了公交车",
+     "睡过头了"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "他打算怎么补偿朋友？",
+    "options": [
+     "请朋友吃晚饭",
+     "送朋友一本书",
+     "请朋友喝咖啡"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 70,
+  "title": "国外刷卡刷不了",
+  "scene": "你在国外的商店结账，想用自己国家的信用卡，结果机器刷不出来。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. Do you take credit cards from other countries?",
+    "translation": "你好，你们收外国的信用卡吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Most of them. Which card do you have?",
+    "translation": "大部分都收。您是哪种卡？"
+   },
+   {
+    "speaker": "A",
+    "text": "This one, from my bank at home.",
+    "translation": "这张，我国内银行的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Let me try. Sorry, the machine says no.",
+    "translation": "我试试。抱歉，机器显示不行。"
+   },
+   {
+    "speaker": "A",
+    "text": "Strange. It worked at the hotel. Can you try again?",
+    "translation": "奇怪，在酒店还能用的。能再试一次吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Still no. Do you have a different card, or cash?",
+    "translation": "还是不行。您有别的卡或者现金吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "I have some cash. Is a hundred-dollar bill okay?",
+    "translation": "我有点现金。一百块的钞票行吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, that is fine. Here is your receipt and eight dollars back.",
+    "translation": "行，没问题。这是您的小票，找您八块。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "信用卡出了什么问题？",
+    "options": [
+     "机器刷不出来",
+     "这家店不收信用卡",
+     "卡落在酒店了"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "他最后是怎么付钱的？",
+    "options": [
+     "付现金",
+     "换了另一张卡",
+     "回酒店去付"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 71,
+  "title": "什么花吸引蜜蜂",
+  "scene": "你在参观花园，看到很多蜜蜂，就问向导是什么花把它们引来的。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Why are there so many bees in this garden?",
+    "translation": "这花园里怎么这么多蜜蜂？"
+   },
+   {
+    "speaker": "B",
+    "text": "The yellow flowers attract them. Bees like yellow and blue.",
+    "translation": "是黄色的花把它们引来的。蜜蜂喜欢黄色和蓝色。"
+   },
+   {
+    "speaker": "A",
+    "text": "Interesting. And the red ones?",
+    "translation": "有意思。那红色的呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Bees can't really see red. Those are more for us to look at.",
+    "translation": "蜜蜂其实看不清红色。那些主要是给我们看的。"
+   },
+   {
+    "speaker": "A",
+    "text": "I'd like bees in my garden at home. Which flowers should I get?",
+    "translation": "我也想让自家花园里有蜜蜂。我该种什么花？"
+   },
+   {
+    "speaker": "B",
+    "text": "Try these small blue ones. They are easy to keep.",
+    "translation": "试试这种蓝色的小花，很好养。"
+   },
+   {
+    "speaker": "A",
+    "text": "Do they need much sun?",
+    "translation": "它们需要很多阳光吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, and water every two days. We have them in the garden shop.",
+    "translation": "需要，而且每两天浇一次水。花园商店里有卖的。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "哪种颜色的花最吸引蜜蜂？",
+    "options": [
+     "绿色",
+     "黄色和蓝色",
+     "红色"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "向导建议他在家种什么花？",
+    "options": [
+     "红色的大花",
+     "蓝色的小花",
+     "黄色的大花"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 72,
+  "title": "这张照片在哪拍的",
+  "scene": "旅行回来，你和朋友一起整理照片，想给其中一张标上拍摄地点。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Look at this photograph. Where did we take it?",
+    "translation": "你看这张照片。我们是在哪儿拍的？"
+   },
+   {
+    "speaker": "B",
+    "text": "By the river, I think. On day two.",
+    "translation": "我想是在河边。第二天拍的。"
+   },
+   {
+    "speaker": "A",
+    "text": "Really? I see sand. Maybe it was the sea.",
+    "translation": "真的吗？我看到沙子了。说不定是海边。"
+   },
+   {
+    "speaker": "B",
+    "text": "No, look at the mountain at the back. It was the river.",
+    "translation": "不是，你看后面那座山。是河边。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, right. Let's geotag it so we do not forget.",
+    "translation": "哦，对。我们给它标上位置吧，免得忘了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good plan. How do you do that?",
+    "translation": "好主意。怎么标？"
+   },
+   {
+    "speaker": "A",
+    "text": "Press here, and choose the place on the map.",
+    "translation": "按这儿，然后在地图上选地点。"
+   },
+   {
+    "speaker": "B",
+    "text": "Done. Now do the other ones!",
+    "translation": "标好了。把其他几张也标上吧！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这张照片是在哪儿拍的？",
+    "options": [
+     "海边",
+     "河边",
+     "山顶上"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "朋友凭什么确定拍摄地点？",
+    "options": [
+     "照片里有一座桥",
+     "照片里有沙子",
+     "照片后面有一座山"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 73,
+  "title": "把照片投到墙上",
+  "scene": "朋友来你家，你想给他看旅行的照片，可是手机屏幕太小了。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Do you want to see the pictures from my journey?",
+    "translation": "想看看我旅行时拍的照片吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes! But your phone is so small.",
+    "translation": "想啊！可是你的手机太小了。"
+   },
+   {
+    "speaker": "A",
+    "text": "I have a projector. We can project them on the wall.",
+    "translation": "我有投影仪，可以把照片投到墙上。"
+   },
+   {
+    "speaker": "B",
+    "text": "Nice. But there is a picture hanging there.",
+    "translation": "不错。不过那儿挂着一幅画。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can you take it down? And turn down the lights, please.",
+    "translation": "你能把它取下来吗？再把灯调暗一点。"
+   },
+   {
+    "speaker": "B",
+    "text": "Done. Oh, that one is beautiful! Where is it?",
+    "translation": "弄好了。哇，这张真美！是哪儿？"
+   },
+   {
+    "speaker": "A",
+    "text": "That is the harbor at night. I took it from the boat.",
+    "translation": "是夜里的港口，我在船上拍的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Really beautiful. You should frame that one.",
+    "translation": "真漂亮。这张你应该裱起来。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "投影之前，朋友做了什么？",
+    "options": [
+     "关掉手机，打开电脑",
+     "取下墙上的画，把灯调暗",
+     "拉上窗帘，搬开桌子"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "那张很美的照片拍的是什么？",
+    "options": [
+     "山上的日出",
+     "夜里的港口",
+     "老城的街道"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 74,
+  "title": "历史展从哪看起",
+  "scene": "你来看一个历史展，时间不多，想知道展厅是怎么排的、哪间最值得看。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, where does this history show start?",
+    "translation": "请问，这个历史展从哪儿开始看？"
+   },
+   {
+    "speaker": "B",
+    "text": "Here, on the left. It is chronological. Room one is the oldest.",
+    "translation": "从这儿，左边。是按年代排的，一号厅最早。"
+   },
+   {
+    "speaker": "A",
+    "text": "So the old events come first?",
+    "translation": "就是说，早的事件排在前面？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Room one is the old city. Room two is the army days.",
+    "translation": "对。一号厅是老城，二号厅是军队时期。"
+   },
+   {
+    "speaker": "A",
+    "text": "And the last room?",
+    "translation": "最后一间呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "That is the present day, with pictures of the city now.",
+    "translation": "那是现在，有这座城市今天的照片。"
+   },
+   {
+    "speaker": "A",
+    "text": "I only have an hour. Which room is the best?",
+    "translation": "我只有一个小时。哪间最值得看？"
+   },
+   {
+    "speaker": "B",
+    "text": "Room two. The old military maps are very interesting.",
+    "translation": "二号厅。那些旧的军用地图很有意思。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "展厅是按什么顺序排的？",
+    "options": [
+     "年代先后",
+     "展品大小",
+     "国家远近"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "工作人员推荐哪个展厅？",
+    "options": [
+     "二号厅",
+     "一号厅",
+     "最后一间"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 75,
+  "title": "湿地里的动植物",
+  "scene": "你跟着向导走进湿地保护区，想了解这里的植物和动物。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "What a quiet place. Do many animals live here?",
+    "translation": "这地方真安静。这里住着很多动物吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Most of them are birds and fish. And many insects.",
+    "translation": "是的，大多是鸟和鱼，还有很多昆虫。"
+   },
+   {
+    "speaker": "A",
+    "text": "What is that tall plant in the water?",
+    "translation": "水里那种高高的植物是什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is a tall grass. Birds make their homes between the stems.",
+    "translation": "是一种长得很高的草。鸟儿在茎和茎之间做窝。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I take a leaf home?",
+    "translation": "我能带一片叶子回家吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Sorry, no. Please leave the plants as they are.",
+    "translation": "抱歉，不行。请让植物保持原样。"
+   },
+   {
+    "speaker": "A",
+    "text": "I understand. Oh, look! A big blue bird!",
+    "translation": "明白了。哦，快看！一只蓝色的大鸟！"
+   },
+   {
+    "speaker": "B",
+    "text": "Nice! We do not see that one often. Take a picture!",
+    "translation": "真棒！这种鸟可不常见。快拍一张！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这里主要有哪些动物？",
+    "options": [
+     "马和羊",
+     "鸟、鱼和昆虫",
+     "猴子和蛇"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "游客可以带一片叶子回家吗？",
+    "options": [
+     "不可以，植物要保持原样",
+     "可以，只能带一片",
+     "可以，但要问向导要"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 76,
+  "title": "加入小组的讨论",
+  "scene": "你第一次参加小组会，想加入大家的讨论，并说出自己的看法。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry to interrupt. Can I join the discussion?",
+    "translation": "抱歉打断一下。我能加入讨论吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, please. This discussion is about the summer plan.",
+    "translation": "当然，请吧。我们在讨论夏天的计划。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. I have a question about the people we need.",
+    "translation": "好。关于需要的人手，我有个问题。"
+   },
+   {
+    "speaker": "B",
+    "text": "Go on.",
+    "translation": "你说。"
+   },
+   {
+    "speaker": "A",
+    "text": "The plan needs ten people. But we only have six.",
+    "translation": "这个计划需要十个人，可我们只有六个。"
+   },
+   {
+    "speaker": "B",
+    "text": "You are right. What do you think we should do?",
+    "translation": "你说得对。你觉得我们该怎么办？"
+   },
+   {
+    "speaker": "A",
+    "text": "We could ask the other office to help for two weeks.",
+    "translation": "可以请另一个办公室来帮两个星期。"
+   },
+   {
+    "speaker": "B",
+    "text": "I like that. Are we all in agreement? Good. Let's do it.",
+    "translation": "这个主意好。大家都同意吗？好，就这么办。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "A 指出了什么问题？",
+    "options": [
+     "时间太紧",
+     "人手不够",
+     "钱不够"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "A 的建议是什么？",
+    "options": [
+     "请另一个办公室帮忙两周",
+     "把计划交给另一个办公室",
+     "把计划推迟两周"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 77,
+  "title": "会议室换地方了",
+  "scene": "下午开会的地点变了，你去告诉同事新的地点和时间。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I have news about this afternoon's meeting.",
+    "translation": "嗨，今天下午的会有新消息。"
+   },
+   {
+    "speaker": "B",
+    "text": "Is it still on?",
+    "translation": "还开吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, but the place is different. The connection in room two is down.",
+    "translation": "开，不过换地方了。二号会议室的网断了。"
+   },
+   {
+    "speaker": "B",
+    "text": "So where is it now?",
+    "translation": "那现在在哪儿开？"
+   },
+   {
+    "speaker": "A",
+    "text": "Room five, on the top floor. The time is the same, three o'clock.",
+    "translation": "五号会议室，顶楼。时间不变，还是三点。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. Do the others know?",
+    "translation": "好。其他人知道了吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Not all of them. I'll email the details now.",
+    "translation": "还没都知道。我这就把详细情况用邮件发出去。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. I'll tell the people in my office.",
+    "translation": "谢谢。我去告诉我办公室的人。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "会议为什么换了地方？",
+    "options": [
+     "原来房间的网断了",
+     "原来的房间太小",
+     "原来的房间被别人订了"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "新的安排是什么？",
+    "options": [
+     "五点在二号会议室",
+     "三点在顶楼二号会议室",
+     "三点在顶楼五号会议室"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 78,
+  "title": "预测河水的水位",
+  "scene": "你和同事一起看这几天的水位记录，想预测明天河水会怎么变化。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Look at these numbers. The river was low on Monday.",
+    "translation": "你看这些数字。周一河水还很低。"
+   },
+   {
+    "speaker": "B",
+    "text": "And now it is high. What is the cause?",
+    "translation": "现在却很高。是什么原因？"
+   },
+   {
+    "speaker": "A",
+    "text": "The rain in the mountains. It takes two days to get here.",
+    "translation": "山里下了雨。水流到这儿要两天。"
+   },
+   {
+    "speaker": "B",
+    "text": "So what do you predict for tomorrow?",
+    "translation": "那你预测明天会怎么样？"
+   },
+   {
+    "speaker": "A",
+    "text": "It may go up a little more, then go down.",
+    "translation": "可能还会再涨一点，然后回落。"
+   },
+   {
+    "speaker": "B",
+    "text": "Are you certain?",
+    "translation": "你确定吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Not quite. We need one more observation tonight.",
+    "translation": "不太确定。今晚还得再观测一次。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay. I'll check the level at eight and call you.",
+    "translation": "好。我八点去看水位，然后打电话给你。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "河水为什么涨了？",
+    "options": [
+     "山里下了雨",
+     "海水涨上来了",
+     "山上的雪化了"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "A 预测明天水位会怎样？",
+    "options": [
+     "马上回落",
+     "再涨一点，然后回落",
+     "一直往上涨"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 79,
+  "title": "欢迎新来的同事",
+  "scene": "办公室来了一位新同事，你作为经理去迎接他，带他认识大家。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Good morning! You must be the new designer. I am the office manager.",
+    "translation": "早上好！你一定是新来的设计师吧。我是办公室经理。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, today is my first day. Nice to meet you.",
+    "translation": "是的，今天是我第一天上班。很高兴认识您。"
+   },
+   {
+    "speaker": "A",
+    "text": "Welcome! Let me introduce you to the group.",
+    "translation": "欢迎！我带你认识一下组里的人。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. How many people are there?",
+    "translation": "谢谢。组里有多少人？"
+   },
+   {
+    "speaker": "A",
+    "text": "Six, with you. Most of us have been here a long time.",
+    "translation": "算上你六个。我们大多数人在这儿好多年了。"
+   },
+   {
+    "speaker": "B",
+    "text": "I am just out of school. I do not have much experience.",
+    "translation": "我刚毕业，没什么经验。"
+   },
+   {
+    "speaker": "A",
+    "text": "That is okay. We like teaching new people.",
+    "translation": "没关系。我们很乐意带新人。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. I'll take notes!",
+    "translation": "太好了。我会做笔记的！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这位新同事的情况是？",
+    "options": [
+     "刚毕业，经验不多",
+     "已经工作很多年",
+     "从别的办公室调来"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "算上新同事，组里一共几个人？",
+    "options": [
+     "六个",
+     "七个",
+     "五个"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 80,
+  "title": "申请表交给谁",
+  "scene": "你填好了一份申请表，想知道该交给谁、能不能发电子版。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "My request form is ready. Who do I give it to?",
+    "translation": "我的申请表填好了。该交给谁？"
+   },
+   {
+    "speaker": "B",
+    "text": "The manager of your division. She is responsible for approvals.",
+    "translation": "交给你们部门的经理。审批由她负责。"
+   },
+   {
+    "speaker": "A",
+    "text": "Does she need a paper copy?",
+    "translation": "她需要纸质的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No. You can send it by email.",
+    "translation": "不用。发邮件就行。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. When will I get a decision?",
+    "translation": "好。什么时候能有结果？"
+   },
+   {
+    "speaker": "B",
+    "text": "Usually in one week.",
+    "translation": "一般一个星期。"
+   },
+   {
+    "speaker": "A",
+    "text": "And if I do not hear back?",
+    "translation": "要是一直没回音呢？"
+   },
+   {
+    "speaker": "B",
+    "text": "Then ask me. I'll check with her office.",
+    "translation": "那就来问我。我去她办公室帮你问。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "申请表应该交给谁？",
+    "options": [
+     "部门经理",
+     "公司老板",
+     "门口的秘书"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "多久能有结果？",
+    "options": [
+     "通常一个星期",
+     "通常一个月",
+     "两天之内"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 81,
+  "title": "礼貌地提出异议",
+  "scene": "大家在讨论一个方案，你觉得测试的时间不够，想礼貌地说出来。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "So, what is your opinion of the plan?",
+    "translation": "那么，你对这个方案有什么看法？"
+   },
+   {
+    "speaker": "B",
+    "text": "Most of it is good. But with respect, I see one problem.",
+    "translation": "大部分都挺好。不过恕我直言，我看到一个问题。"
+   },
+   {
+    "speaker": "A",
+    "text": "Please, go on.",
+    "translation": "请说。"
+   },
+   {
+    "speaker": "B",
+    "text": "Two weeks is not enough time for the tests.",
+    "translation": "两个星期做测试，时间不够。"
+   },
+   {
+    "speaker": "A",
+    "text": "I see your point. How much time do you need?",
+    "translation": "我明白你的意思。你需要多长时间？"
+   },
+   {
+    "speaker": "B",
+    "text": "Three weeks. Then we can be certain of the quality.",
+    "translation": "三个星期。这样质量才有把握。"
+   },
+   {
+    "speaker": "A",
+    "text": "That is a good argument. But it will be more expensive.",
+    "translation": "这个理由很充分。不过那样花费会更高。"
+   },
+   {
+    "speaker": "B",
+    "text": "A little. But a bad product is more expensive.",
+    "translation": "是高一点。可是产品做坏了，代价更大。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "B 对方案的哪一点有意见？",
+    "options": [
+     "产品定价太高",
+     "测试时间不够",
+     "人手太少"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "B 希望测试用多长时间？",
+    "options": [
+     "一个月",
+     "三个星期",
+     "两个星期"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 82,
+  "title": "朋友今天不开心",
+  "scene": "朋友今天看起来很难过，你想知道发生了什么，也想陪陪他。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "You look sad today. Are you okay?",
+    "translation": "你今天看起来不太开心。没事吧？"
+   },
+   {
+    "speaker": "B",
+    "text": "Not really. I had a fight with my brother.",
+    "translation": "不太好。我跟我哥吵了一架。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, I am sorry. What was it about?",
+    "translation": "哎，真遗憾。为了什么事？"
+   },
+   {
+    "speaker": "B",
+    "text": "Money. He said some things, and I got angry.",
+    "translation": "为了钱。他说了些话，我就火了。"
+   },
+   {
+    "speaker": "A",
+    "text": "That is difficult. Do you want to tell me about it?",
+    "translation": "那确实不好受。想跟我说说吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Maybe later. Now I just feel tired.",
+    "translation": "也许晚点吧。我现在只觉得累。"
+   },
+   {
+    "speaker": "A",
+    "text": "I understand. Let's get some tea and sit for a while.",
+    "translation": "我懂。咱们去喝点茶，坐一会儿吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Thanks. You are a good friend.",
+    "translation": "谢谢。你真是个好朋友。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "朋友为什么难过？",
+    "options": [
+     "和哥哥吵架了",
+     "和朋友闹翻了",
+     "工作上出了错"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "他们是为了什么吵起来的？",
+    "options": [
+     "房子",
+     "钱",
+     "工作"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 83,
+  "title": "订一份每周书讯",
+  "scene": "你看到一份读书简报的广告，想问问多久发一次、怎么收费。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I saw the advertisement for your book news. How frequent is it?",
+    "translation": "你好，我看到你们书讯的广告了。多久发一次？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is weekly. We send it every Friday by email.",
+    "translation": "每周一期。每周五用邮件发出。"
+   },
+   {
+    "speaker": "A",
+    "text": "What is in it?",
+    "translation": "里面有什么内容？"
+   },
+   {
+    "speaker": "B",
+    "text": "A selection of new books. Fiction, history, and writing by our readers.",
+    "translation": "新书精选。有小说、历史，还有读者写的文章。"
+   },
+   {
+    "speaker": "A",
+    "text": "Nice. How much is the subscription?",
+    "translation": "不错。订阅多少钱？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is free for the first month. After that, two dollars a month.",
+    "translation": "第一个月免费，之后每个月两块。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is there a trick? Can I stop any time?",
+    "translation": "没什么套路吧？我能随时停订吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No trick. You can stop when you like.",
+    "translation": "没有套路。您想停随时可以停。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这份书讯多久发一次？",
+    "options": [
+     "每周五",
+     "每月一次",
+     "每天"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "订阅怎么收费？",
+    "options": [
+     "每周两块",
+     "第一个月免费，之后每月两块",
+     "一直免费"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 84,
+  "title": "乐队试唱",
+  "scene": "你来参加乐队的试唱，想问评委能不能唱自己写的歌。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I am here for the band audition.",
+    "translation": "你好，我是来参加乐队试唱的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Welcome. I am one of the judges. What will you do for us?",
+    "translation": "欢迎。我是评委之一。你要给我们表演什么？"
+   },
+   {
+    "speaker": "A",
+    "text": "I'd like to do a song I wrote. Is that okay?",
+    "translation": "我想唱一首自己写的歌，可以吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. But just the first verse, please. We have many people today.",
+    "translation": "可以。不过只唱第一段，今天人很多。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. Should I wait for the bell?",
+    "translation": "好。我要等铃响吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, start on the bell. And be loud. It is a big room.",
+    "translation": "对，听到铃声就开始。声音大一点，这屋子很大。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. When will I know the decision?",
+    "translation": "好的。我什么时候能知道结果？"
+   },
+   {
+    "speaker": "B",
+    "text": "We will call you by Friday. Now, are you ready?",
+    "translation": "周五之前我们会给你打电话。好了，准备好了吗？"
+   }
+  ],
+  "questions": [
+   {
+    "question": "评委让她唱多少？",
+    "options": [
+     "唱完整首歌",
+     "只唱第一段",
+     "唱两首歌"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "她什么时候能知道结果？",
+    "options": [
+     "唱完当场就知道",
+     "周五之前会接到电话",
+     "一个月以后"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 85,
+  "title": "这条消息可信吗",
+  "scene": "朋友转来一条说咖啡伤心脏的消息，你们一起判断它可不可信。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Did you see this? It says coffee is bad for your heart.",
+    "translation": "你看到这个了吗？上面说咖啡对心脏不好。"
+   },
+   {
+    "speaker": "B",
+    "text": "Who wrote it?",
+    "translation": "谁写的？"
+   },
+   {
+    "speaker": "A",
+    "text": "I do not know. A friend sent it to me.",
+    "translation": "不知道。一个朋友转给我的。"
+   },
+   {
+    "speaker": "B",
+    "text": "Then I doubt it. Does it say where the facts are from?",
+    "translation": "那我表示怀疑。它说了这些事实是哪儿来的吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "No. No names, no numbers.",
+    "translation": "没有。没有名字，也没有数字。"
+   },
+   {
+    "speaker": "B",
+    "text": "Then it may be false. Let's look at what doctors say.",
+    "translation": "那可能是假的。咱们看看医生怎么说。"
+   },
+   {
+    "speaker": "A",
+    "text": "Here. A hospital study says two cups a day is fine.",
+    "translation": "这儿。一家医院的研究说，每天两杯没问题。"
+   },
+   {
+    "speaker": "B",
+    "text": "See? That one is credible. Keep your coffee!",
+    "translation": "看到了吧？这个才可信。咖啡接着喝吧！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "B 为什么怀疑这条消息？",
+    "options": [
+     "是朋友自己写的",
+     "不知道谁写的，也没有事实来源",
+     "里面的数字太多"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "医院的研究是怎么说的？",
+    "options": [
+     "每天两杯没问题",
+     "咖啡对心脏不好",
+     "最好一杯都别喝"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 86,
+  "title": "教练教你用器材",
+  "scene": "你第一次用健身房的这台器材，请教练一步一步教你。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. This is my first time on this machine. Can you show me?",
+    "translation": "你好，我第一次用这台机器。能教教我吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Do the steps in order. First, sit down and put your feet here.",
+    "translation": "行。按顺序一步步来。首先坐下，把脚放在这儿。"
+   },
+   {
+    "speaker": "A",
+    "text": "Like this?",
+    "translation": "这样吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Good. Now grip this with two hands, and pull slowly.",
+    "translation": "很好。现在两只手抓住这个，慢慢拉。"
+   },
+   {
+    "speaker": "A",
+    "text": "It is very stiff. Should I use more force?",
+    "translation": "好紧啊。我要再用点力吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, do not force it. Let me make the weight lower.",
+    "translation": "不，别硬拉。我把重量调低一点。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh, that is better. How many times?",
+    "translation": "哦，好多了。做几次？"
+   },
+   {
+    "speaker": "B",
+    "text": "Ten times, then rest. Not bad for a first attempt!",
+    "translation": "十次，然后休息。第一次试，做得不错！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "教练说第一步做什么？",
+    "options": [
+     "先把重量调高",
+     "两手抓紧往下拉",
+     "坐下，把脚放好"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "器材太紧拉不动时，教练怎么处理？",
+    "options": [
+     "让他换一台机器",
+     "让他再用点力",
+     "把重量调低"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 87,
+  "title": "签合同前问清楚",
+  "scene": "签租房合同之前，你想把看不懂的一段问清楚。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Before I sign, can I ask about one part of the contract?",
+    "translation": "签字之前，我能问一下合同里的一个地方吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Which part?",
+    "translation": "可以。哪个地方？"
+   },
+   {
+    "speaker": "A",
+    "text": "Paragraph four. It says the owner can increase the price.",
+    "translation": "第四段。上面说房东可以涨价。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, but only one time a year. That is the law.",
+    "translation": "对，不过一年只能涨一次。这是法律规定的。"
+   },
+   {
+    "speaker": "A",
+    "text": "By how much?",
+    "translation": "能涨多少？"
+   },
+   {
+    "speaker": "B",
+    "text": "Not more than twenty dollars a month.",
+    "translation": "每个月不超过二十块。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. And who pays for damage to the property?",
+    "translation": "好。那房子有损坏，谁出钱？"
+   },
+   {
+    "speaker": "B",
+    "text": "The owner, if you did not cause it. It is in paragraph six.",
+    "translation": "只要不是您造成的，就由房东出。写在第六段。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "她问的第四段讲的是什么？",
+    "options": [
+     "房东可以涨价",
+     "房子损坏谁出钱",
+     "合同什么时候到期"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "房东多久可以涨一次价？",
+    "options": [
+     "六个月一次",
+     "每个月一次",
+     "一年一次"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 88,
+  "title": "文件打不开",
+  "scene": "同事发来的文件你打不开，就去问他能不能换一种格式。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I can't open the file you sent me.",
+    "translation": "你发给我的文件我打不开。"
+   },
+   {
+    "speaker": "B",
+    "text": "Strange. What does your computer say?",
+    "translation": "奇怪。你的电脑怎么提示的？"
+   },
+   {
+    "speaker": "A",
+    "text": "It says \"wrong format.\" Maybe my system is too old.",
+    "translation": "提示“格式错误”。可能我的系统太旧了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Maybe. I used the new version. I can change the format for you.",
+    "translation": "有可能。我用的是新版本。我帮你换个格式吧。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Is the conversion difficult?",
+    "translation": "谢谢。转换麻烦吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No, it is automatic. It takes one minute.",
+    "translation": "不麻烦，是自动的，一分钟就好。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. And is the price list complete now?",
+    "translation": "好。那价格表现在是完整的吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Not quite. I'll send the last page this afternoon.",
+    "translation": "还差一点。最后一页我今天下午发给你。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "文件为什么打不开？",
+    "options": [
+     "他的电脑没有连上网",
+     "格式不对，他的系统太旧",
+     "文件没有发完整"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "同事打算怎么办？",
+    "options": [
+     "帮他换一台新电脑",
+     "把文件打印出来",
+     "换个格式再发一次"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 89,
+  "title": "让我把话说完",
+  "scene": "你正在会上介绍夏天的计划，话说到一半被同事打断了。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "So, our plan for the summer is...",
+    "translation": "那么，我们夏天的计划是……"
+   },
+   {
+    "speaker": "B",
+    "text": "Sorry, can I ask about the money?",
+    "translation": "抱歉，我能问一下钱的事吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Could I finish my point first? I'll be quick.",
+    "translation": "能让我先把这一点说完吗？我很快。"
+   },
+   {
+    "speaker": "B",
+    "text": "Oh, sorry. Please go on.",
+    "translation": "哦，对不起。请继续。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. As I was saying, we will open a new shop in the summer.",
+    "translation": "谢谢。我刚才说到，我们夏天要开一家新店。"
+   },
+   {
+    "speaker": "B",
+    "text": "A new shop? That is a surprise!",
+    "translation": "开新店？真没想到！"
+   },
+   {
+    "speaker": "A",
+    "text": "I know. Now, what was your question?",
+    "translation": "是啊。好了，你刚才想问什么？"
+   },
+   {
+    "speaker": "B",
+    "text": "You just answered it. I wanted to know why we need more money.",
+    "translation": "你已经回答了。我就是想知道为什么需要更多钱。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "A 被打断时正在讲什么？",
+    "options": [
+     "去年的收入",
+     "夏天的计划",
+     "新来的同事"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "公司夏天打算做什么？",
+    "options": [
+     "关掉一家店",
+     "开一家新店",
+     "搬到新的办公室"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 90,
+  "title": "给女儿挑本传记",
+  "scene": "你到图书馆想给十岁的女儿借一本传记，请管理员推荐。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hi. I am looking for a biography for my daughter.",
+    "translation": "你好，我想给我女儿找一本传记。"
+   },
+   {
+    "speaker": "B",
+    "text": "How old is she? And what does she like?",
+    "translation": "她多大了？喜欢什么？"
+   },
+   {
+    "speaker": "A",
+    "text": "She is ten. She likes animals very much.",
+    "translation": "十岁。她特别喜欢动物。"
+   },
+   {
+    "speaker": "B",
+    "text": "Then try this one. It is about a woman who lived with monkeys.",
+    "translation": "那试试这本。讲的是一位和猴子一起生活的女士。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is she still living?",
+    "translation": "她还在世吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. The book goes from her birth to the present day.",
+    "translation": "在世。这本书从她出生一直写到现在。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is it too difficult for her age?",
+    "translation": "对她这个年纪来说会不会太难？"
+   },
+   {
+    "speaker": "B",
+    "text": "No. It has short paragraphs and many pictures.",
+    "translation": "不会。段落都很短，图也很多。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这本传记是给谁借的？",
+    "options": [
+     "十岁的儿子",
+     "他自己",
+     "十岁的女儿"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "这本书写的是谁？",
+    "options": [
+     "一位和猴子一起生活的女士",
+     "一位给动物看病的医生",
+     "一位养羊的农场主"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 91,
+  "title": "出发前对一下表",
+  "scene": "小组在车站分头行动之前，你提议大家先把手表对准。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Before we go, let's synchronize our watches.",
+    "translation": "出发之前，我们先对一下表吧。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good thinking. What time do you have?",
+    "translation": "想得周到。你的表几点？"
+   },
+   {
+    "speaker": "A",
+    "text": "Two minutes past nine.",
+    "translation": "九点零二分。"
+   },
+   {
+    "speaker": "B",
+    "text": "Mine says nine o'clock. My watch must be slow.",
+    "translation": "我的是九点整。我的表肯定慢了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Let's use the station clock. It says two past nine.",
+    "translation": "以车站的钟为准吧。它是九点零二分。"
+   },
+   {
+    "speaker": "B",
+    "text": "Okay, I'll put mine forward. Done.",
+    "translation": "好，我把我的往前调。调好了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good. We all meet back here at one o'clock. Not a second late!",
+    "translation": "好。大家一点整回到这儿集合，一秒都别晚！"
+   },
+   {
+    "speaker": "B",
+    "text": "One o'clock, at the station clock. See you then.",
+    "translation": "一点整，车站大钟下面。到时候见。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "谁的表慢了？",
+    "options": [
+     "A 的表",
+     "车站的钟",
+     "B 的表"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "他们约好几点回来集合？",
+    "options": [
+     "两点",
+     "一点",
+     "九点"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 92,
+  "title": "这块石头是金子吗",
+  "scene": "你在岩石展上看到一块金灿灿的石头，问工作人员它是不是金子。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, what is this yellow stone? Is it gold?",
+    "translation": "请问，这块黄色的石头是什么？是金子吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No. It only looks like gold. It has iron in it.",
+    "translation": "不是。它只是看着像金子，里面含的是铁。"
+   },
+   {
+    "speaker": "A",
+    "text": "Really? It is so bright.",
+    "translation": "真的吗？它这么亮。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. But it is harder than gold, and much cheaper.",
+    "translation": "是啊。不过它比金子硬，也便宜得多。"
+   },
+   {
+    "speaker": "A",
+    "text": "Where is it from?",
+    "translation": "它是哪儿来的？"
+   },
+   {
+    "speaker": "B",
+    "text": "From deep in the earth, near the old coal town in the north.",
+    "translation": "来自很深的地下，在北边那个老煤城附近。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I take it in my hand?",
+    "translation": "我能拿在手里看看吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, this one you can. Feel the weight. It is solid.",
+    "translation": "可以，这块可以拿。掂掂分量，很实在的。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这块黄色的石头其实是什么？",
+    "options": [
+     "含铁的石头，只是像金子",
+     "真正的金子",
+     "一块铜"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "它是从哪儿来的？",
+    "options": [
+     "北边老煤城附近的地下深处",
+     "一座海岛上",
+     "南边的一条河里"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 93,
+  "title": "咨询职业课程",
+  "scene": "你想换个方向自己做生意，到职业学校咨询有没有合适的课程。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Hello. I'd like to study for a new job. What do you offer?",
+    "translation": "你好，我想为换工作学点东西。你们有什么课？"
+   },
+   {
+    "speaker": "B",
+    "text": "We have vocational courses in business, cooking, and design.",
+    "translation": "我们有商务、烹饪和设计方面的职业课程。"
+   },
+   {
+    "speaker": "A",
+    "text": "I work in an office, but I want to start a small business.",
+    "translation": "我现在在办公室上班，不过我想自己做点小生意。"
+   },
+   {
+    "speaker": "B",
+    "text": "Then the business course is for you. It is two evenings a week.",
+    "translation": "那商务课适合您。每周上两个晚上。"
+   },
+   {
+    "speaker": "A",
+    "text": "That is good. I work in the day. How many months is it?",
+    "translation": "那挺好，我白天要上班。一共几个月？"
+   },
+   {
+    "speaker": "B",
+    "text": "Six months. You learn about money, tax, and the law.",
+    "translation": "六个月。学的是理财、税务和法律。"
+   },
+   {
+    "speaker": "A",
+    "text": "Do I need a degree?",
+    "translation": "需要学位吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No. The only important thing is that you attend every week.",
+    "translation": "不需要。唯一重要的是每周都来上课。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "他为什么想来学习？",
+    "options": [
+     "想当厨师",
+     "想在办公室升职",
+     "想自己做小生意"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "这门课怎么上？",
+    "options": [
+     "每周六全天，共六个月",
+     "每天上午，共两个月",
+     "每周两个晚上，共六个月"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 94,
+  "title": "读音一样的两个词",
+  "scene": "你在课上听到两个读音一样的词，想请老师讲讲它们有什么不同。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Teacher, I heard two words that sound the same. \"Knows\" and \"nose.\"",
+    "translation": "老师，我听到两个读音一样的词：“knows”和“nose”。"
+   },
+   {
+    "speaker": "B",
+    "text": "Good ear! They are homophones. Same sound, different letters.",
+    "translation": "耳朵真灵！它们是同音词。读音相同，字母不同。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can you write the two words for me?",
+    "translation": "您能把这两个词写给我看看吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. The one on your face starts with N. The other one starts with K.",
+    "translation": "行。脸上的那个“鼻子”以 N 开头，另一个以 K 开头。"
+   },
+   {
+    "speaker": "A",
+    "text": "K? But I do not hear a K.",
+    "translation": "K？可是我没听到 K 的音啊。"
+   },
+   {
+    "speaker": "B",
+    "text": "Right. You do not say the K. That is very common.",
+    "translation": "对。这个 K 不发音，这种情况很常见。"
+   },
+   {
+    "speaker": "A",
+    "text": "Are there many words of this sort?",
+    "translation": "这一类的词多吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. \"Know\" and \"no,\" for example. I'll write a list for you.",
+    "translation": "多。比如“know”和“no”。我给你写一张单子。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这两个词有什么特点？",
+    "options": [
+     "字母相同，读音不同",
+     "读音相同，字母不同",
+     "意思相同，读音不同"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "“knows”里的字母 K 怎么读？",
+    "options": [
+     "要读得很重",
+     "不发音",
+     "和 N 连在一起读"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 95,
+  "title": "叶子为什么变黄",
+  "scene": "你在自然展上看到一棵叶子发黄的植物，问讲解员它得了什么病。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, why are the leaves on this plant brown?",
+    "translation": "请问，这棵植物的叶子怎么是黄褐色的？"
+   },
+   {
+    "speaker": "B",
+    "text": "It has a disease. A small worm attacks the roots.",
+    "translation": "它生病了。有一种小虫子在咬它的根。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is that natural, or is it caused by chemicals?",
+    "translation": "这是自然现象，还是化学品造成的？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is natural. The worm lives in wet earth.",
+    "translation": "是自然现象。这种虫子生活在潮湿的土里。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can the plant get healthy again?",
+    "translation": "这棵植物还能恢复健康吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, if we keep the earth dry for two weeks.",
+    "translation": "能，只要让土壤保持干燥两个星期。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is the disease a danger to people?",
+    "translation": "这种病对人有危险吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "No. It is only a danger to other plants.",
+    "translation": "没有。它只对别的植物有危险。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这棵植物的叶子为什么变色了？",
+    "options": [
+     "化学品放得太多",
+     "小虫子咬根，它生病了",
+     "水浇得太少"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "怎样能让它恢复健康？",
+    "options": [
+     "每天多浇一些水",
+     "让土壤保持干燥两周",
+     "把它搬到太阳下面"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 96,
+  "title": "打个比方就懂了",
+  "scene": "你一直不明白照片存在云端是什么意思，朋友用一个比方讲给你听。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "People say my pictures are \"in the cloud.\" I do not get the idea.",
+    "translation": "人家说我的照片“在云端”。我不明白这是什么意思。"
+   },
+   {
+    "speaker": "B",
+    "text": "It is a little complex. Do you want an analogy?",
+    "translation": "这个有点复杂。要我打个比方吗？"
+   },
+   {
+    "speaker": "A",
+    "text": "Yes, please. Keep it simple.",
+    "translation": "好啊。讲简单点。"
+   },
+   {
+    "speaker": "B",
+    "text": "Think of a bank. You do not keep all your money at home, right?",
+    "translation": "你想想银行。你不会把所有的钱都放在家里，对吧？"
+   },
+   {
+    "speaker": "A",
+    "text": "No. The bank keeps it for me.",
+    "translation": "不会。银行替我保管着。"
+   },
+   {
+    "speaker": "B",
+    "text": "The cloud is like a bank for pictures. A big computer keeps them safe.",
+    "translation": "云端就像一家存照片的银行。有一台大电脑替你保管它们。"
+   },
+   {
+    "speaker": "A",
+    "text": "Oh! So I can get them back any time, like money?",
+    "translation": "哦！所以我随时都能取回来，就像取钱一样？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, from any phone. See? Not so complex.",
+    "translation": "对，用哪部手机都行。你看，没那么复杂吧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "A 不明白的是什么？",
+    "options": [
+     "怎么用手机拍照片",
+     "怎么把钱存进银行",
+     "照片存在云端是什么意思"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "朋友用什么来打比方？",
+    "options": [
+     "图书馆",
+     "一个大箱子",
+     "银行"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 97,
+  "title": "把信分成两段",
+  "scene": "你写好了一封信，打印之前请朋友帮忙看看好不好读。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Can you look at my letter before I print it?",
+    "translation": "我打印之前，你能帮我看看这封信吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Oh. It is one very long paragraph.",
+    "translation": "行。哦，整封信就是长长的一大段。"
+   },
+   {
+    "speaker": "A",
+    "text": "Is that a problem?",
+    "translation": "这有问题吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "It is hard to read. Start a new paragraph for every new idea.",
+    "translation": "读起来费劲。每讲一个新的意思，就另起一段。"
+   },
+   {
+    "speaker": "A",
+    "text": "Okay. So one for my news, and one for my question?",
+    "translation": "好。那我的近况一段，我的问题一段？"
+   },
+   {
+    "speaker": "B",
+    "text": "Right. And put a space between them.",
+    "translation": "对。两段中间再空一行。"
+   },
+   {
+    "speaker": "A",
+    "text": "Like this? Now there is more white on the page.",
+    "translation": "这样吗？现在纸上的空白多了。"
+   },
+   {
+    "speaker": "B",
+    "text": "Much better. Now it is easy to read. Print it in black ink!",
+    "translation": "好多了。现在读起来很轻松。用黑色墨水打印吧！"
+   }
+  ],
+  "questions": [
+   {
+    "question": "这封信原来有什么问题？",
+    "options": [
+     "写得太短，内容不够",
+     "字太小，看不清",
+     "只有一大段，不好读"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "朋友建议怎么改？",
+    "options": [
+     "换成彩色墨水打印",
+     "全部重新写一遍",
+     "分成两段，中间空一行"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "day": 98,
+  "title": "改一改再交一次",
+  "scene": "同事看了你的计划书并提了意见，你想把错误改掉再发一次。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "I read your suggestions on my plan. You found an error!",
+    "translation": "我看了你对我计划书的意见。你发现了一个错误！"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes, on page two. The amount should be six thousand, not six hundred.",
+    "translation": "对，在第二页。金额应该是六千，不是六百。"
+   },
+   {
+    "speaker": "A",
+    "text": "What a foolish error. I'll revise it today.",
+    "translation": "这错误真够傻的。我今天就改。"
+   },
+   {
+    "speaker": "B",
+    "text": "It is a small thing. The rest is almost ready.",
+    "translation": "小事一桩。其余部分差不多可以了。"
+   },
+   {
+    "speaker": "A",
+    "text": "Should I make any additions?",
+    "translation": "我还需要补充什么吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Maybe one. Put in a line about the time it will take.",
+    "translation": "也许补一条。加一行说明需要多长时间。"
+   },
+   {
+    "speaker": "A",
+    "text": "Good idea. Can I send you the new version tonight?",
+    "translation": "好主意。我今晚把新版本发给你行吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. I'll look at it first thing tomorrow.",
+    "translation": "行。我明天一早就看。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "同事发现了什么错误？",
+    "options": [
+     "计划书少了一页",
+     "第二页的名字写错了",
+     "第二页的金额写错了"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "同事建议补充什么内容？",
+    "options": [
+     "加一张价格表",
+     "说明需要多长时间",
+     "说明需要多少人"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "day": 99,
+  "title": "对我妹妹印象如何",
+  "scene": "朋友昨天第一次见到你妹妹，你想听听他对她的印象。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "So, you met my sister yesterday. What did you think?",
+    "translation": "对了，你昨天见到我妹妹了。觉得怎么样？"
+   },
+   {
+    "speaker": "B",
+    "text": "I liked her very much. She has such a warm smile.",
+    "translation": "我很喜欢她。她笑起来特别温暖。"
+   },
+   {
+    "speaker": "A",
+    "text": "I am happy to hear that. She can be quiet with new people.",
+    "translation": "听你这么说我真高兴。她见了生人一般话不多。"
+   },
+   {
+    "speaker": "B",
+    "text": "Quiet? No! We talked for two hours about music.",
+    "translation": "话不多？才不是！我们聊音乐聊了两个小时。"
+   },
+   {
+    "speaker": "A",
+    "text": "Really? She even hates talking on the phone!",
+    "translation": "真的？她可是连打电话都讨厌的人！"
+   },
+   {
+    "speaker": "B",
+    "text": "Well, she remembered my name and asked about my work. I was impressed.",
+    "translation": "反正她记住了我的名字，还问起我的工作。我印象很深。"
+   },
+   {
+    "speaker": "A",
+    "text": "I hope you two will be friends.",
+    "translation": "希望你们俩能成为朋友。"
+   },
+   {
+    "speaker": "B",
+    "text": "I think we are. We are going to a show on Saturday.",
+    "translation": "我觉得已经是了。我们周六要一起去看演出。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "朋友对 A 的妹妹印象怎样？",
+    "options": [
+     "觉得她只爱聊工作",
+     "觉得她太安静了",
+     "很好，觉得她笑容温暖"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "朋友和妹妹周六打算做什么？",
+    "options": [
+     "一起去看演出",
+     "打电话聊天",
+     "一起去听音乐课"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "day": 100,
+  "title": "错过火车改下一班",
+  "scene": "你带着很重的行李赶到车站，火车刚开走，只好请行李员帮忙改坐下一班。",
+  "lines": [
+   {
+    "speaker": "A",
+    "text": "Sorry, are you a porter? I need help with these bags.",
+    "translation": "请问，您是行李员吗？我这些包需要人帮忙。"
+   },
+   {
+    "speaker": "B",
+    "text": "Yes. Where are you going?",
+    "translation": "是的。您要去哪儿？"
+   },
+   {
+    "speaker": "A",
+    "text": "To the harbor. But my train just left without me.",
+    "translation": "去港口。可是我的火车刚刚开走了。"
+   },
+   {
+    "speaker": "B",
+    "text": "That is okay. There is one more in an hour.",
+    "translation": "没关系。一个小时后还有一班。"
+   },
+   {
+    "speaker": "A",
+    "text": "Can I use the same ticket?",
+    "translation": "我还能用这张票吗？"
+   },
+   {
+    "speaker": "B",
+    "text": "You need to change it at the ticket office. I'll take you there.",
+    "translation": "您得去售票处改签。我带您过去。"
+   },
+   {
+    "speaker": "A",
+    "text": "Thanks. Could you carry this parcel? There is glass inside.",
+    "translation": "谢谢。您能帮我拿这个包裹吗？里面有玻璃。"
+   },
+   {
+    "speaker": "B",
+    "text": "No problem. I'll put it on the cart and wait at the gate.",
+    "translation": "没问题。我把它放在推车上，在检票口等您。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "她为什么要改签？",
+    "options": [
+     "她买错了车票",
+     "她想换一个座位",
+     "原来那班火车刚开走"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "下一班火车什么时候开？",
+    "options": [
+     "十分钟以后",
+     "明天早上",
+     "一个小时以后"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+]
