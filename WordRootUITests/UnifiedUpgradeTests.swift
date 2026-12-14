@@ -199,15 +199,15 @@ final class UnifiedUpgradeTests: XCTestCase {
         tap("course.transfer")
         tap("transfer.oral")
         tap("course.transfer")
-        XCTAssertTrue(app.staticTexts["已记下这次独立的口头尝试"].exists)
+        XCTAssertTrue(app.staticTexts["上次记录为独立口头尝试"].waitForExistence(timeout: 5))
         tap("transfer.reveal")
         tap("transfer.later")
         tap("course.transfer")
         tap("transfer.oral")
 
         tap("course.transfer")
-        XCTAssertTrue(app.staticTexts["已记下这次独立的口头尝试"].exists)
-        XCTAssertFalse(app.staticTexts["已记下这次听过示范后的口头尝试"].exists)
+        XCTAssertTrue(app.staticTexts["上次记录为独立口头尝试"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.staticTexts["上次记录为看过示范后的口头尝试"].exists)
     }
 
     func testOverdueLessonsAreOfferedInCompletionOrderEvenAfterARevisit() {

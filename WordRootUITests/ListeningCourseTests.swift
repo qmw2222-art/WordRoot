@@ -35,7 +35,8 @@ final class ListeningCourseTests: XCTestCase {
             if app.buttons["family.revealMeaning"].exists { tap("family.revealMeaning") }
             XCTAssertTrue(meaning.waitForExistence(timeout: 8), english)
             XCTAssertTrue(meaning.label.contains(chinese), meaning.label)
-            if id == "port.transportation" {
+            // The narrated parts list belongs to the taught card; derived words show the closed puzzle card instead.
+            if id == "sense.import.goods" {
                 let part = app.descendants(matching: .any).matching(identifier: "family.part.0").firstMatch
                 XCTAssertEqual(XCTWaiter.wait(for: [XCTNSPredicateExpectation(
                     predicate: NSPredicate(format: "value == %@", "正在讲这一段"), object: part)], timeout: 12), .completed)
@@ -237,6 +238,9 @@ final class ListeningCourseTests: XCTestCase {
         tap("course.start")
         assertVisibleWords(prefix: "course.branch.", count: 17, bottom: app.buttons["course.next"].frame.minY)
         snapshot("entire-first-lesson")
+        // Build 52 hides the tab bar inside a lesson.
+        XCTAssertFalse(app.tabBars.firstMatch.exists)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
         app.tabBars.buttons["地图"].tap()
         assertVisibleWords(prefix: "catalog.", count: 8, bottom: app.tabBars.firstMatch.frame.minY)
         snapshot("entire-port-map")

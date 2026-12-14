@@ -34,7 +34,10 @@ final class WordFlowTests: XCTestCase {
         tap("course.next")
         XCTAssertTrue(app.staticTexts["course.word"].waitForExistence(timeout: 6))
         XCTAssertEqual(app.staticTexts["course.word"].label, "I")
-        XCTAssertEqual(app.staticTexts["course.context.line"].label, "Can I take this portable lamp in my bag?")
+        XCTAssertEqual(app.staticTexts["course.example"].label, "Can I take this portable lamp in my bag?")
+        // The sentence with tappable neighbours sits on the family word it was written for: portable.
+        for _ in 0..<5 { tap("course.previous") }
+        XCTAssertEqual(app.staticTexts["course.word"].label, "portable")
         tap("course.context.basic.bag")
         XCTAssertTrue(app.staticTexts["course.word"].waitForExistence(timeout: 6))
         XCTAssertEqual(app.staticTexts["course.word"].label, "bag")
@@ -90,11 +93,19 @@ final class WordFlowTests: XCTestCase {
         tap("course.branch.sense.transport.carry")
         XCTAssertEqual(app.staticTexts["course.ipa"].label, "/trænˈspɔrt/")
         tap("course.audio.word")
-        tap("course.next")
-        tap("course.next")
+        // The noun comes later in this lesson than it once did; walk on until the spelling returns.
+        var between: [String] = []
+        for _ in 0..<8 {
+            tap("course.next")
+            let current = app.staticTexts["course.word"].label
+            if current == "transport" { break }
+            between.append(current)
+        }
+        XCTAssertFalse(between.isEmpty)
+        XCTAssertFalse(between.contains("transport"), between.joined(separator: " "))
         XCTAssertEqual(app.staticTexts["course.word"].label, "transport")
         XCTAssertEqual(app.staticTexts["course.ipa"].label, "/ˈtrænspɔrt/")
-        XCTAssertTrue(app.staticTexts["course.context.line"].label.contains("public transport"))
+        XCTAssertTrue(app.staticTexts["course.example"].label.contains("public transport"), app.staticTexts["course.example"].label)
         tap("course.audio.word")
         XCTAssertFalse(app.alerts.firstMatch.exists)
     }

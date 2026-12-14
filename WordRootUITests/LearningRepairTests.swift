@@ -117,7 +117,8 @@ final class LearningRepairTests: XCTestCase {
         let guide = app.staticTexts["course.guide"]
         XCTAssertTrue(guide.waitForExistence(timeout: 6))
         XCTAssertTrue(guide.label.contains("ex-") && guide.label.contains("出口"), guide.label)
-        XCTAssertTrue(guide.label.contains("-able") && guide.label.contains("便携"), guide.label)
+        // The two sides are the directions: im- brings goods in, ex- sends them out.
+        XCTAssertTrue(guide.label.contains("im-") && guide.label.contains("进口"), guide.label)
         XCTAssertFalse(guide.label.contains("看开头就知道"), guide.label)
     }
 }

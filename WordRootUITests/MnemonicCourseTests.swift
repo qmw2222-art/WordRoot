@@ -46,7 +46,9 @@ final class MnemonicCourseTests: XCTestCase {
 
     func testBasic850IsPartOfTheDayAndOffersAnOriginalReply() {
         tap("course.start")
-        tap("course.context.basic.i")
+        // The opening sentence is now "We import tea."; the everyday words are listed under 本课还会用到.
+        XCTAssertTrue(app.staticTexts["course.overview.other"].waitForExistence(timeout: 6))
+        tap("course.branch.basic.i")
         XCTAssertEqual(app.staticTexts["course.word"].label, "I")
         XCTAssertTrue(app.staticTexts["course.coach.word"].label.contains("自己"))
         XCTAssertTrue(app.buttons["course.demo"].exists)
@@ -121,6 +123,8 @@ final class MnemonicCourseTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // A derived word asks the learner to work out its meaning before moving on.
+        if id == "course.next", app.buttons["course.revealMeaning"].exists { app.buttons["course.revealMeaning"].tap() }
         let button = app.buttons[id].firstMatch
         if id.hasPrefix("course.branch.") && button.exists {
             let scroll = app.scrollViews.firstMatch
