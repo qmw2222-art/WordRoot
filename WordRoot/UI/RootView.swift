@@ -109,7 +109,7 @@ private struct HistoryView: View {
             Section("阶段测") {
                 ForEach(journal.tests.sorted { $0.day > $1.day }) { test in
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(test.day >= 100 ? "结业测" : "第 \(test.day) 天").font(.headline)
+                        Text(test.day == 0 ? "入学测" : (test.day >= 100 ? "结业测" : "第 \(test.day) 天")).font(.headline)
                         Text("单词 \(test.wordsCorrect)/\(test.wordsTotal)" + (test.sentencesTotal > 0 ? " · 句子 \(test.sentencesCorrect)/\(test.sentencesTotal)" : "") + " · \(test.takenAt.formatted(date: .abbreviated, time: .omitted))")
                             .font(.footnote).foregroundStyle(MapStyle.secondary)
                     }.accessibilityIdentifier("history.test.\(test.day)")

@@ -8,6 +8,8 @@ struct DailyPlanSection: View {
     /// Whether the words of that lesson are finished.
     let wordsFinished: Bool
     let completedDayCount: Int
+    /// Nothing opened yet: offer the placement check.
+    let newLearner: Bool
     let content: DailyContent
 
     @Query private var cards: [ReviewCardRecord]
@@ -25,6 +27,10 @@ struct DailyPlanSection: View {
             if let stage = journal.pendingStageTest(completedDays: completedDayCount), !cards.isEmpty {
                 row(.test(stage), title: stage >= 100 ? "结业测" : "第 \(stage) 天阶段测", detail: "约 5 分钟 · 看看哪些词要回炉",
                     symbol: "checklist", done: false, identifier: "plan.test")
+            }
+            if newLearner, !journal.tests.contains(where: { $0.day == 0 }) {
+                row(.test(0), title: "入学测（可跳过）", detail: "约 3 分钟 · 看看已经认识多少词",
+                    symbol: "checklist", done: false, identifier: "plan.entryTest")
             }
             Text(wordsFinished ? "第 \(day) 天还剩" : "学完新词后").font(.subheadline.weight(.semibold))
                 .foregroundStyle(MapStyle.secondary).padding(.top, 8).padding(.bottom, 2)

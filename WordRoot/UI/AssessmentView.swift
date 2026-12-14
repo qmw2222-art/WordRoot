@@ -3,8 +3,22 @@ import SwiftUI
 
 /// A five-minute check every ten days: twelve words and four sentences, then what to relearn.
 struct AssessmentView: View {
+    /// 0 is the placement check before the first lesson.
     let stage: Int
     let lexicon: Lexicon
+    /// Words spread over the whole course, for the placement check.
+    var entryPool: [Word] = []
+
+    static let entryCount = 20
+    static let confidentShare = 0.8
+
+    /// Every n-th word of the course, so the sample runs from the first day to the last.
+    static func entrySample(from course: DailyCourse, lexicon: Lexicon) -> [Word] {
+        var seen = Set<String>()
+        let words = course.days.flatMap(\.lessonIDs).filter { seen.insert($0).inserted }.compactMap { lexicon.word(id: $0) }
+        guard words.count > entryCount else { return words }
+        return stride(from: 0, to: words.count, by: words.count / entryCount).prefix(entryCount).map { words[$0] }
+    }
 
     static let wordCount = 12
     static let sentenceCount = 4
@@ -42,15 +56,27 @@ struct AssessmentView: View {
             .frame(maxWidth: 640).frame(maxWidth: .infinity, alignment: .leading)
         }
         .background(MapStyle.page.ignoresSafeArea())
-        .navigationTitle(stage >= 100 ? "结业测" : "第 \(stage) 天阶段测").navigationBarTitleDisplayMode(.inline)
+        .navigationTitle(stage == 0 ? "入学测" : (stage >= 100 ? "结业测" : "第 \(stage) 天阶段测")).navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar).toolbar(.hidden, for: .tabBar)
         .onAppear {
             guard items == nil else { return }
-            let built = Self.build(stage: stage, learned: Set(cards.map(\.senseID)), lexicon: lexicon, content: .bundled)
+            let built = stage == 0 ? Self.entryItems(entryPool)
+                : Self.build(stage: stage, learned: Set(cards.map(\.senseID)), lexicon: lexicon, content: .bundled)
             items = built
             if built.isEmpty { finish() } else { play(built[0]) }
         }
         .onDisappear { if let id = speaker.activeID, id.hasPrefix("test.") { speaker.stop(id: id) } }
+    }
+
+    static func entryItems(_ pool: [Word]) -> [Item] {
+        guard pool.count >= 4 else { return [] }
+        return pool.map { word in
+            let others = pool.filter { $0.id != word.id && $0.primaryMeaning != word.primaryMeaning }.shuffled().prefix(3)
+            let options = (others.map(\.primaryMeaning) + [word.primaryMeaning]).shuffled()
+            return Item(kind: .listen, wordID: word.id, prompt: "「\(word.word)」是什么意思？",
+                        audio: (word.word, word.pronunciation), options: options,
+                        answer: options.firstIndex(of: word.primaryMeaning) ?? 0)
+        }
     }
 
     static func build(stage: Int, learned: Set<String>, lexicon: Lexicon, content: DailyContent) -> [Item] {
@@ -118,7 +144,14 @@ struct AssessmentView: View {
     private func report(_ result: StudyJournal.TestResult) -> some View {
         Group {
             Label("测完了", systemImage: "checkmark.seal.fill").font(.title2.weight(.bold)).foregroundStyle(MapStyle.ink)
-            if result.wordsTotal == 0 {
+            if stage == 0 {
+                Text("抽查的 \(result.wordsTotal) 个词里认识 \(result.wordsCorrect) 个").font(.headline)
+                    .accessibilityIdentifier("test.words")
+                Text(Double(result.wordsCorrect) >= Double(result.wordsTotal) * Self.confidentShare
+                     ? "基础不错。前面的词可以学快一点，把时间多放在句型和开口说上。"
+                     : "从第 1 天按顺序学就好，每天的任务都做完。")
+                    .foregroundStyle(MapStyle.secondary)
+            } else if result.wordsTotal == 0 {
                 Text("学过的词还太少，学完几课再来测。").foregroundStyle(MapStyle.secondary)
             } else {
                 Text("单词答对 \(result.wordsCorrect) / \(result.wordsTotal)").font(.headline).accessibilityIdentifier("test.words")
@@ -157,12 +190,12 @@ struct AssessmentView: View {
         let words = all.filter { $0.kind != .sentence }, sentences = all.filter { $0.kind == .sentence }
         let weak = wrong.compactMap(\.wordID)
         let outcome = StudyJournal.TestResult(
-            kind: stage >= 100 ? "final" : "stage", day: stage, takenAt: .now,
+            kind: stage == 0 ? "entry" : (stage >= 100 ? "final" : "stage"), day: stage, takenAt: .now,
             wordsCorrect: words.count - weak.count, wordsTotal: words.count,
             sentencesCorrect: sentences.count - wrong.filter { $0.kind == .sentence }.count, sentencesTotal: sentences.count,
             weakWordIDs: weak)
         // A missed word comes back in the next review round.
-        for id in weak { _ = try? CourseReview.grade(id, as: .again, attemptID: UUID(), in: context) }
+        for id in weak where stage > 0 { _ = try? CourseReview.grade(id, as: .again, attemptID: UUID(), in: context) }
         try? context.save()
         if !all.isEmpty {
             var journal = StudyJournal.decode(journalData).marking(.now)

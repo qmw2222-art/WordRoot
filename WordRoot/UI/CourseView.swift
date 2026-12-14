@@ -178,7 +178,8 @@ struct CourseView: View {
                 case .speaking(let number):
                     SpeakingRoundView(day: number, lexicon: lexicon)
                 case .test(let stage):
-                    AssessmentView(stage: stage, lexicon: lexicon)
+                    AssessmentView(stage: stage, lexicon: lexicon,
+                                   entryPool: stage == 0 ? AssessmentView.entrySample(from: course, lexicon: lexicon) : [])
                 }
             }
         }
@@ -333,7 +334,7 @@ struct CourseView: View {
             }
             if let plan = planDay {
                 DailyPlanSection(day: plan.day, wordsFinished: plan.wordsFinished,
-                                 completedDayCount: completedDays.count, content: content)
+                                 completedDayCount: completedDays.count, newLearner: records.isEmpty, content: content)
             }
             Divider().padding(.top, 6)
             TimelineView(.everyMinute) { tick in
