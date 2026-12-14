@@ -101,7 +101,7 @@ struct Lexicon {
             throw CocoaError(.fileNoSuchFile)
         }
         let basic = try decoder.decode([Word].self, from: Data(contentsOf: basicURL))
-        guard basic.count == 850, basic.allSatisfy(\.isValid),
+        guard basic.count >= 850, basic.allSatisfy(\.isValid),
               Set(basic.map(\.id)).count == basic.count,
               Set(basic.map { $0.word.lowercased() }).count == basic.count else {
             throw CocoaError(.fileReadCorruptFile)

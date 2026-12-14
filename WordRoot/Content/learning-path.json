@@ -212,6 +212,10 @@
       "drink.drink",
       "drink.drinkable",
       "drink.drinking-water"
+    ],
+    "coreIDs": [
+      "basic.is",
+      "basic.am"
     ]
   },
   {
@@ -394,6 +398,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.are",
+      "basic.it"
     ]
   },
   {
@@ -586,7 +594,11 @@
         ]
       }
     ],
-    "previousDay": 4
+    "previousDay": 4,
+    "coreIDs": [
+      "basic.my",
+      "basic.your"
+    ]
   },
   {
     "unit": 9,
@@ -790,7 +802,11 @@
         ]
       }
     ],
-    "previousDay": 5
+    "previousDay": 5,
+    "coreIDs": [
+      "basic.what",
+      "basic.can"
+    ]
   },
   {
     "unit": 10,
@@ -981,7 +997,11 @@
         ]
       }
     ],
-    "previousDay": 6
+    "previousDay": 6,
+    "coreIDs": [
+      "basic.want",
+      "basic.we"
+    ]
   },
   {
     "unit": 2,
@@ -1159,7 +1179,11 @@
         ]
       }
     ],
-    "previousDay": 7
+    "previousDay": 7,
+    "coreIDs": [
+      "basic.hello",
+      "basic.thanks"
+    ]
   },
   {
     "unit": 3,
@@ -1300,7 +1324,12 @@
         ]
       }
     ],
-    "previousDay": 8
+    "previousDay": 8,
+    "coreIDs": [
+      "basic.sorry",
+      "basic.okay",
+      "basic.one"
+    ]
   },
   {
     "unit": 6,
@@ -1502,7 +1531,11 @@
         ]
       }
     ],
-    "previousDay": 9
+    "previousDay": 9,
+    "coreIDs": [
+      "basic.two",
+      "basic.three"
+    ]
   },
   {
     "unit": 7,
@@ -1693,7 +1726,11 @@
         ]
       }
     ],
-    "previousDay": 10
+    "previousDay": 10,
+    "coreIDs": [
+      "basic.know",
+      "basic.they"
+    ]
   },
   {
     "unit": 1,
@@ -1873,7 +1910,13 @@
         ]
       }
     ],
-    "previousDay": 1
+    "previousDay": 1,
+    "coreIDs": [
+      "basic.she",
+      "basic.me",
+      "basic.these",
+      "basic.those"
+    ]
   },
   {
     "unit": 11,
@@ -1932,6 +1975,10 @@
         ],
         "translation": "填纸质表格时请用这种格式。"
       }
+    ],
+    "coreIDs": [
+      "basic.today",
+      "basic.think"
     ]
   },
   {
@@ -1966,6 +2013,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.four",
+      "basic.five"
     ]
   },
   {
@@ -2005,6 +2056,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.six",
+      "basic.seven"
     ]
   },
   {
@@ -2042,6 +2097,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.eight",
+      "basic.nine"
     ]
   },
   {
@@ -2082,6 +2141,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.ten",
+      "basic.hi"
     ]
   },
   {
@@ -2116,6 +2179,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.bye",
+      "basic.could"
     ]
   },
   {
@@ -2151,6 +2218,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.would",
+      "basic.big"
     ]
   },
   {
@@ -2195,6 +2266,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.hot",
+      "basic.coffee",
+      "basic.tea",
+      "basic.buy"
     ]
   },
   {
@@ -2239,6 +2316,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.people",
+      "basic.too",
+      "basic.also",
+      "basic.many"
     ]
   },
   {
@@ -2273,6 +2356,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.more",
+      "basic.hotel"
     ]
   },
   {
@@ -2306,6 +2393,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.bus",
+      "basic.car"
     ]
   },
   {
@@ -2370,6 +2461,10 @@
         ],
         "translation": "经济萧条时，我们会把坏掉的东西修好。"
       }
+    ],
+    "coreIDs": [
+      "basic.taxi",
+      "basic.airport"
     ]
   },
   {
@@ -2407,6 +2502,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.restaurant",
+      "basic.breakfast"
     ]
   },
   {
@@ -2438,6 +2537,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.lunch",
+      "basic.dinner",
+      "basic.menu",
+      "basic.toilet"
     ]
   },
   {
@@ -2478,6 +2583,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.cash",
+      "basic.dollar"
     ]
   },
   {
@@ -2524,6 +2633,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.bill",
+      "basic.passport"
     ]
   },
   {
@@ -2557,6 +2670,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.luggage",
+      "basic.ask"
     ]
   },
   {
@@ -2593,6 +2710,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.tell",
+      "basic.speak"
     ]
   },
   {
@@ -2637,6 +2758,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.call",
+      "basic.wait"
     ]
   },
   {
@@ -2683,6 +2808,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.find",
+      "basic.bring"
     ]
   },
   {
@@ -2729,6 +2858,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.carry",
+      "basic.stay"
     ]
   },
   {
@@ -2774,6 +2907,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.leave",
+      "basic.arrive"
     ]
   },
   {
@@ -2820,6 +2957,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.meet",
+      "basic.sit"
     ]
   },
   {
@@ -2865,6 +3006,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.stand",
+      "basic.close"
     ]
   },
   {
@@ -2908,6 +3053,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.finish",
+      "basic.try",
+      "basic.show",
+      "basic.live"
     ]
   },
   {
@@ -2951,6 +3102,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.learn",
+      "basic.understand",
+      "basic.mean",
+      "basic.remember"
     ]
   },
   {
@@ -2984,6 +3141,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.forget",
+      "basic.listen",
+      "basic.hear",
+      "basic.feel"
     ]
   },
   {
@@ -3031,6 +3194,10 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.should",
+      "basic.must"
     ]
   },
   {
@@ -3065,6 +3232,10 @@
         ],
         "translation": "先把衬衫叠好，再装进行李。"
       }
+    ],
+    "coreIDs": [
+      "basic.her",
+      "basic.him"
     ]
   },
   {
@@ -3115,6 +3286,10 @@
         ],
         "translation": "菜园里要用铁锹，田里要用犁。"
       }
+    ],
+    "coreIDs": [
+      "basic.his",
+      "basic.us"
     ]
   },
   {
@@ -3165,6 +3340,11 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.them",
+      "basic.our",
+      "basic.their"
     ]
   },
   {
@@ -3199,6 +3379,11 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.was",
+      "basic.were",
+      "basic.which"
     ]
   },
   {
@@ -3340,6 +3525,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.tonight",
+      "basic.afternoon",
+      "basic.evening",
+      "basic.weekend"
     ]
   },
   {
@@ -3374,6 +3565,9 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.monday"
     ]
   },
   {
@@ -3406,6 +3600,11 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.tuesday",
+      "basic.wednesday",
+      "basic.thursday"
     ]
   },
   {
@@ -3435,6 +3634,12 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.friday",
+      "basic.saturday",
+      "basic.sunday",
+      "basic.hundred"
     ]
   },
   {
@@ -3470,6 +3675,9 @@
           }
         ]
       }
+    ],
+    "coreIDs": [
+      "basic.thousand"
     ]
   },
   {
@@ -3542,6 +3750,12 @@
         ],
         "translation": "我可以预付全款吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.twenty",
+      "basic.child",
+      "basic.children",
+      "basic.wife"
     ]
   },
   {
@@ -3576,6 +3790,12 @@
         ],
         "translation": "路标在树旁边。"
       }
+    ],
+    "coreIDs": [
+      "basic.husband",
+      "basic.doctor",
+      "basic.medicine",
+      "basic.police"
     ]
   },
   {
@@ -3611,6 +3831,12 @@
         ],
         "translation": "这张信息图里有一幅地图。"
       }
+    ],
+    "coreIDs": [
+      "basic.bank",
+      "basic.supermarket",
+      "basic.city",
+      "basic.job"
     ]
   },
   {
@@ -3644,6 +3870,12 @@
         ],
         "translation": "我能把票转到她的账户吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.computer",
+      "basic.internet",
+      "basic.email",
+      "basic.message"
     ]
   },
   {
@@ -3719,6 +3951,12 @@
         ],
         "translation": "这张一日票有使用次数限制吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.password",
+      "basic.address",
+      "basic.age",
+      "basic.problem"
     ]
   },
   {
@@ -3809,6 +4047,10 @@
         ],
         "translation": "这场雨会打乱我们的行程吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.hungry",
+      "basic.thirsty"
     ]
   },
   {
@@ -3884,6 +4126,12 @@
         ],
         "translation": "这次暂停是什么原因？"
       }
+    ],
+    "coreIDs": [
+      "basic.busy",
+      "basic.easy",
+      "basic.difficult",
+      "basic.expensive"
     ]
   },
   {
@@ -3921,6 +4169,9 @@
         ],
         "translation": "这台电动机需要加润滑油吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.fine"
     ]
   },
   {
@@ -3947,6 +4198,12 @@
         ],
         "translation": "我能从这个位置倒车吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.nice",
+      "basic.really",
+      "basic.maybe",
+      "basic.always"
     ]
   },
   {
@@ -3981,6 +4238,12 @@
         ],
         "translation": "我能先看一下这份导览吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.never",
+      "basic.sometimes",
+      "basic.often",
+      "basic.usually"
     ]
   },
   {
@@ -4015,6 +4278,12 @@
         ],
         "translation": "你能检查一下我包上损坏的地方吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.just",
+      "basic.most",
+      "basic.without",
+      "basic.inside"
     ]
   },
   {
@@ -4061,6 +4330,9 @@
         ],
         "translation": "那堵墙后面正在施工。"
       }
+    ],
+    "coreIDs": [
+      "basic.outside"
     ]
   },
   {
@@ -4106,6 +4378,10 @@
         ],
         "translation": "你能描述一下你的外套吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.drive",
+      "basic.wear"
     ]
   },
   {
@@ -4136,6 +4412,12 @@
         ],
         "translation": "我可以住到星期五吗？"
       }
+    ],
+    "coreIDs": [
+      "basic.choose",
+      "basic.study",
+      "basic.teach",
+      "basic.welcome"
     ]
   },
   {
@@ -4168,6 +4450,9 @@
         ],
         "translation": "谢谢你愿意接受我的道歉。"
       }
+    ],
+    "coreIDs": [
+      "basic.excuse"
     ]
   },
   {

@@ -17777,5 +17777,2858 @@
     ],
     "formation": "wrong · 错的",
     "explanation": "「错的」用 wrong。最后一个字母写错了。"
+  },
+  {
+    "id": "basic.is",
+    "word": "is",
+    "meaning": "是",
+    "pronunciation": "ɪz",
+    "example": "This is my bag.",
+    "translation": "这是我的包。",
+    "memoryCue": "说一个人或一样东西「是」什么，用 is。This is 就是「这是」。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词形式",
+    "acceptedAnswers": [
+      "是"
+    ],
+    "formation": "is · 是",
+    "explanation": "说一个人或一样东西「是」什么，用 is。This is 就是「这是」。",
+    "assigned": 1
+  },
+  {
+    "id": "basic.am",
+    "word": "am",
+    "meaning": "是",
+    "pronunciation": "æm",
+    "example": "I am here.",
+    "translation": "我在这儿。",
+    "memoryCue": "am 只跟在 I 后面。I am 就是「我是」「我在」。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词形式",
+    "acceptedAnswers": [
+      "是"
+    ],
+    "formation": "am · 是",
+    "explanation": "am 只跟在 I 后面。I am 就是「我是」「我在」。",
+    "assigned": 1
+  },
+  {
+    "id": "basic.are",
+    "word": "are",
+    "meaning": "是",
+    "pronunciation": "ɑr",
+    "example": "You are right.",
+    "translation": "你说得对。",
+    "memoryCue": "you、we、they 后面的「是」用 are。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词形式",
+    "acceptedAnswers": [
+      "是"
+    ],
+    "formation": "are · 是",
+    "explanation": "you、we、they 后面的「是」用 are。",
+    "assigned": 2
+  },
+  {
+    "id": "basic.it",
+    "word": "it",
+    "meaning": "它",
+    "pronunciation": "ɪt",
+    "example": "It is cold today.",
+    "translation": "今天很冷。",
+    "memoryCue": "不说名字、指一样东西或一件事，用 it。说天气也用 it 开头。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "它"
+    ],
+    "formation": "it · 它",
+    "explanation": "不说名字、指一样东西或一件事，用 it。说天气也用 it 开头。",
+    "assigned": 2
+  },
+  {
+    "id": "basic.my",
+    "word": "my",
+    "meaning": "我的",
+    "pronunciation": "maɪ",
+    "example": "This is my room key.",
+    "translation": "这是我的房间钥匙。",
+    "memoryCue": "东西是自己的，前面加 my。my bag 就是「我的包」。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "我的"
+    ],
+    "formation": "my · 我的",
+    "explanation": "东西是自己的，前面加 my。my bag 就是「我的包」。",
+    "assigned": 3
+  },
+  {
+    "id": "basic.your",
+    "word": "your",
+    "meaning": "你的；你们的",
+    "pronunciation": "jʊr",
+    "example": "Is this your bag?",
+    "translation": "这是你的包吗？",
+    "memoryCue": "东西是对方的，前面加 your。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "你的",
+      "你们的",
+      "你的；你们的"
+    ],
+    "formation": "your · 你的；你们的",
+    "explanation": "东西是对方的，前面加 your。",
+    "assigned": 3
+  },
+  {
+    "id": "basic.what",
+    "word": "what",
+    "meaning": "什么",
+    "pronunciation": "wʌt",
+    "example": "What is this?",
+    "translation": "这是什么？",
+    "memoryCue": "想知道是什么东西，用 what 开头问。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "什么"
+    ],
+    "formation": "what · 什么",
+    "explanation": "想知道是什么东西，用 what 开头问。",
+    "assigned": 4
+  },
+  {
+    "id": "basic.can",
+    "word": "can",
+    "meaning": "能；可以；会",
+    "pronunciation": "kæn",
+    "example": "Can I sit here?",
+    "translation": "我可以坐这儿吗？",
+    "memoryCue": "问行不行、说会不会，都用 can。Can I 就是「我可以……吗」。",
+    "category": "核心高频词",
+    "partOfSpeech": "情态动词",
+    "acceptedAnswers": [
+      "能",
+      "可以",
+      "会",
+      "能；可以；会"
+    ],
+    "formation": "can · 能；可以；会",
+    "explanation": "问行不行、说会不会，都用 can。Can I 就是「我可以……吗」。",
+    "assigned": 4
+  },
+  {
+    "id": "basic.want",
+    "word": "want",
+    "meaning": "想要",
+    "pronunciation": "wɑnt",
+    "example": "I want some water.",
+    "translation": "我想要点水。",
+    "memoryCue": "心里想要一样东西，用 want。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "想要"
+    ],
+    "formation": "want · 想要",
+    "explanation": "心里想要一样东西，用 want。",
+    "assigned": 5
+  },
+  {
+    "id": "basic.we",
+    "word": "we",
+    "meaning": "我们",
+    "pronunciation": "wi",
+    "example": "We are friends.",
+    "translation": "我们是朋友。",
+    "memoryCue": "说话的人加上别人，一起叫 we。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "我们"
+    ],
+    "formation": "we · 我们",
+    "explanation": "说话的人加上别人，一起叫 we。",
+    "assigned": 5
+  },
+  {
+    "id": "basic.hello",
+    "word": "hello",
+    "meaning": "你好",
+    "pronunciation": "həˈloʊ",
+    "example": "Hello, my name is Li.",
+    "translation": "你好，我姓李。",
+    "memoryCue": "见面打招呼，说 hello。",
+    "category": "核心高频词",
+    "partOfSpeech": "感叹词",
+    "acceptedAnswers": [
+      "你好"
+    ],
+    "formation": "hello · 你好",
+    "explanation": "见面打招呼，说 hello。",
+    "assigned": 6
+  },
+  {
+    "id": "basic.thanks",
+    "word": "thanks",
+    "meaning": "谢谢",
+    "pronunciation": "θæŋks",
+    "example": "Thanks for your help.",
+    "translation": "谢谢你帮忙。",
+    "memoryCue": "「谢谢」随口就说 thanks。",
+    "category": "核心高频词",
+    "partOfSpeech": "感叹词",
+    "acceptedAnswers": [
+      "谢谢"
+    ],
+    "formation": "thanks · 谢谢",
+    "explanation": "「谢谢」随口就说 thanks。",
+    "assigned": 6
+  },
+  {
+    "id": "basic.sorry",
+    "word": "sorry",
+    "meaning": "对不起；抱歉",
+    "pronunciation": "ˈsɑri",
+    "example": "Sorry, I am late.",
+    "translation": "对不起，我迟到了。",
+    "memoryCue": "做错了事或打扰了别人，先说 sorry。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "对不起",
+      "抱歉",
+      "对不起；抱歉"
+    ],
+    "formation": "sorry · 对不起；抱歉",
+    "explanation": "做错了事或打扰了别人，先说 sorry。",
+    "assigned": 7
+  },
+  {
+    "id": "basic.okay",
+    "word": "okay",
+    "meaning": "好的；行",
+    "pronunciation": "ˌoʊˈkeɪ",
+    "example": "Okay, see you at six.",
+    "translation": "好的，六点见。",
+    "memoryCue": "同意对方的话，说 okay。",
+    "category": "核心高频词",
+    "partOfSpeech": "感叹词",
+    "acceptedAnswers": [
+      "好的",
+      "行",
+      "好的；行"
+    ],
+    "formation": "okay · 好的；行",
+    "explanation": "同意对方的话，说 okay。",
+    "assigned": 7
+  },
+  {
+    "id": "basic.one",
+    "word": "one",
+    "meaning": "一",
+    "pronunciation": "wʌn",
+    "example": "One coffee, please.",
+    "translation": "请来一杯咖啡。",
+    "memoryCue": "数数从 one 开始。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "一"
+    ],
+    "formation": "one · 一",
+    "explanation": "数数从 one 开始。",
+    "assigned": 7
+  },
+  {
+    "id": "basic.two",
+    "word": "two",
+    "meaning": "二",
+    "pronunciation": "tu",
+    "example": "We need two tickets.",
+    "translation": "我们需要两张票。",
+    "memoryCue": "one 后面是 two。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "二"
+    ],
+    "formation": "two · 二",
+    "explanation": "one 后面是 two。",
+    "assigned": 8
+  },
+  {
+    "id": "basic.three",
+    "word": "three",
+    "meaning": "三",
+    "pronunciation": "θri",
+    "example": "I have three bags.",
+    "translation": "我有三个包。",
+    "memoryCue": "two 后面是 three。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "三"
+    ],
+    "formation": "three · 三",
+    "explanation": "two 后面是 three。",
+    "assigned": 8
+  },
+  {
+    "id": "basic.know",
+    "word": "know",
+    "meaning": "知道；认识",
+    "pronunciation": "noʊ",
+    "example": "I know the way.",
+    "translation": "我认识路。",
+    "memoryCue": "心里清楚一件事，用 know。开头的 k 不发音。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "知道",
+      "认识",
+      "知道；认识"
+    ],
+    "formation": "know · 知道；认识",
+    "explanation": "心里清楚一件事，用 know。开头的 k 不发音。",
+    "assigned": 9
+  },
+  {
+    "id": "basic.they",
+    "word": "they",
+    "meaning": "他们；她们；它们",
+    "pronunciation": "ðeɪ",
+    "example": "They are at the station.",
+    "translation": "他们在车站。",
+    "memoryCue": "说别的几个人或几样东西，用 they。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "他们",
+      "她们",
+      "它们",
+      "他们；她们；它们"
+    ],
+    "formation": "they · 他们；她们；它们",
+    "explanation": "说别的几个人或几样东西，用 they。",
+    "assigned": 9
+  },
+  {
+    "id": "basic.she",
+    "word": "she",
+    "meaning": "她",
+    "pronunciation": "ʃi",
+    "example": "She is my friend.",
+    "translation": "她是我的朋友。",
+    "memoryCue": "说一位女性，用 she。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "她"
+    ],
+    "formation": "she · 她",
+    "explanation": "说一位女性，用 she。",
+    "assigned": 10
+  },
+  {
+    "id": "basic.me",
+    "word": "me",
+    "meaning": "我",
+    "pronunciation": "mi",
+    "example": "Can you help me?",
+    "translation": "你能帮我吗？",
+    "memoryCue": "「我」放在动词后面时，用 me。help me 就是「帮我」。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "我"
+    ],
+    "formation": "me · 我",
+    "explanation": "「我」放在动词后面时，用 me。help me 就是「帮我」。",
+    "assigned": 10
+  },
+  {
+    "id": "basic.these",
+    "word": "these",
+    "meaning": "这些",
+    "pronunciation": "ðiz",
+    "example": "These cups are clean.",
+    "translation": "这些杯子是干净的。",
+    "memoryCue": "近处不止一个，this 变成 these。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "这些"
+    ],
+    "formation": "these · 这些",
+    "explanation": "近处不止一个，this 变成 these。",
+    "assigned": 10
+  },
+  {
+    "id": "basic.those",
+    "word": "those",
+    "meaning": "那些",
+    "pronunciation": "ðoʊz",
+    "example": "Those seats are free.",
+    "translation": "那些座位没人。",
+    "memoryCue": "远处不止一个，that 变成 those。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "那些"
+    ],
+    "formation": "those · 那些",
+    "explanation": "远处不止一个，that 变成 those。",
+    "assigned": 10
+  },
+  {
+    "id": "basic.today",
+    "word": "today",
+    "meaning": "今天",
+    "pronunciation": "təˈdeɪ",
+    "example": "I am busy today.",
+    "translation": "我今天很忙。",
+    "memoryCue": "day 是一天，today 就是今天这一天。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "今天"
+    ],
+    "formation": "today · 今天",
+    "explanation": "day 是一天，today 就是今天这一天。",
+    "assigned": 11
+  },
+  {
+    "id": "basic.think",
+    "word": "think",
+    "meaning": "想；认为",
+    "pronunciation": "θɪŋk",
+    "example": "I think it is open.",
+    "translation": "我想它开着门。",
+    "memoryCue": "说自己的看法，用 I think 开头。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "想",
+      "认为",
+      "想；认为"
+    ],
+    "formation": "think · 想；认为",
+    "explanation": "说自己的看法，用 I think 开头。",
+    "assigned": 11
+  },
+  {
+    "id": "basic.four",
+    "word": "four",
+    "meaning": "四",
+    "pronunciation": "fɔr",
+    "example": "Table for four, please.",
+    "translation": "请给我们四人桌。",
+    "memoryCue": "three 后面是 four。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "四"
+    ],
+    "formation": "four · 四",
+    "explanation": "three 后面是 four。",
+    "assigned": 12
+  },
+  {
+    "id": "basic.five",
+    "word": "five",
+    "meaning": "五",
+    "pronunciation": "faɪv",
+    "example": "It is five dollars.",
+    "translation": "五美元。",
+    "memoryCue": "four 后面是 five。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "五"
+    ],
+    "formation": "five · 五",
+    "explanation": "four 后面是 five。",
+    "assigned": 12
+  },
+  {
+    "id": "basic.six",
+    "word": "six",
+    "meaning": "六",
+    "pronunciation": "sɪks",
+    "example": "We eat at six.",
+    "translation": "我们六点吃饭。",
+    "memoryCue": "five 后面是 six。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "六"
+    ],
+    "formation": "six · 六",
+    "explanation": "five 后面是 six。",
+    "assigned": 13
+  },
+  {
+    "id": "basic.seven",
+    "word": "seven",
+    "meaning": "七",
+    "pronunciation": "ˈsɛvən",
+    "example": "The shop opens at seven.",
+    "translation": "商店七点开门。",
+    "memoryCue": "six 后面是 seven。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "七"
+    ],
+    "formation": "seven · 七",
+    "explanation": "six 后面是 seven。",
+    "assigned": 13
+  },
+  {
+    "id": "basic.eight",
+    "word": "eight",
+    "meaning": "八",
+    "pronunciation": "eɪt",
+    "example": "I get up at eight.",
+    "translation": "我八点起床。",
+    "memoryCue": "seven 后面是 eight。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "八"
+    ],
+    "formation": "eight · 八",
+    "explanation": "seven 后面是 eight。",
+    "assigned": 14
+  },
+  {
+    "id": "basic.nine",
+    "word": "nine",
+    "meaning": "九",
+    "pronunciation": "naɪn",
+    "example": "The train leaves at nine.",
+    "translation": "火车九点开。",
+    "memoryCue": "eight 后面是 nine。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "九"
+    ],
+    "formation": "nine · 九",
+    "explanation": "eight 后面是 nine。",
+    "assigned": 14
+  },
+  {
+    "id": "basic.ten",
+    "word": "ten",
+    "meaning": "十",
+    "pronunciation": "tɛn",
+    "example": "Wait ten minutes, please.",
+    "translation": "请等十分钟。",
+    "memoryCue": "nine 后面是 ten。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "十"
+    ],
+    "formation": "ten · 十",
+    "explanation": "nine 后面是 ten。",
+    "assigned": 15
+  },
+  {
+    "id": "basic.hi",
+    "word": "hi",
+    "meaning": "嗨；你好",
+    "pronunciation": "haɪ",
+    "example": "Hi, how are you?",
+    "translation": "嗨，你好吗？",
+    "memoryCue": "熟人见面，说 hi 比 hello 更随意。",
+    "category": "核心高频词",
+    "partOfSpeech": "感叹词",
+    "acceptedAnswers": [
+      "嗨",
+      "你好",
+      "嗨；你好"
+    ],
+    "formation": "hi · 嗨；你好",
+    "explanation": "熟人见面，说 hi 比 hello 更随意。",
+    "assigned": 15
+  },
+  {
+    "id": "basic.bye",
+    "word": "bye",
+    "meaning": "再见",
+    "pronunciation": "baɪ",
+    "example": "Bye, see you tomorrow.",
+    "translation": "再见，明天见。",
+    "memoryCue": "分开的时候说 bye。",
+    "category": "核心高频词",
+    "partOfSpeech": "感叹词",
+    "acceptedAnswers": [
+      "再见"
+    ],
+    "formation": "bye · 再见",
+    "explanation": "分开的时候说 bye。",
+    "assigned": 16
+  },
+  {
+    "id": "basic.could",
+    "word": "could",
+    "meaning": "能；可以",
+    "pronunciation": "kʊd",
+    "example": "Could you help me?",
+    "translation": "您能帮我一下吗？",
+    "memoryCue": "请人帮忙想客气一点，把 can 换成 could。",
+    "category": "核心高频词",
+    "partOfSpeech": "情态动词",
+    "acceptedAnswers": [
+      "能",
+      "可以",
+      "能；可以"
+    ],
+    "formation": "could · 能；可以",
+    "explanation": "请人帮忙想客气一点，把 can 换成 could。",
+    "assigned": 16
+  },
+  {
+    "id": "basic.would",
+    "word": "would",
+    "meaning": "想；会",
+    "pronunciation": "wʊd",
+    "example": "I would like some tea.",
+    "translation": "我想要点茶。",
+    "memoryCue": "I would like 是客气地说「我想要」。",
+    "category": "核心高频词",
+    "partOfSpeech": "情态动词",
+    "acceptedAnswers": [
+      "想",
+      "会",
+      "想；会"
+    ],
+    "formation": "would · 想；会",
+    "explanation": "I would like 是客气地说「我想要」。",
+    "assigned": 17
+  },
+  {
+    "id": "basic.big",
+    "word": "big",
+    "meaning": "大的",
+    "pronunciation": "bɪɡ",
+    "example": "I need a big bag.",
+    "translation": "我需要一个大包。",
+    "memoryCue": "东西大，用 big。它的反面是 small。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "大的"
+    ],
+    "formation": "big · 大的",
+    "explanation": "东西大，用 big。它的反面是 small。",
+    "assigned": 17
+  },
+  {
+    "id": "basic.hot",
+    "word": "hot",
+    "meaning": "热的；烫的",
+    "pronunciation": "hɑt",
+    "example": "The tea is hot.",
+    "translation": "茶很烫。",
+    "memoryCue": "温度高，用 hot。它的反面是 cold。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "热的",
+      "烫的",
+      "热的；烫的"
+    ],
+    "formation": "hot · 热的；烫的",
+    "explanation": "温度高，用 hot。它的反面是 cold。",
+    "assigned": 18
+  },
+  {
+    "id": "basic.coffee",
+    "word": "coffee",
+    "meaning": "咖啡",
+    "pronunciation": "ˈkɔfi",
+    "example": "A coffee with milk, please.",
+    "translation": "请来一杯加奶的咖啡。",
+    "memoryCue": "coffee 听起来就像「咖啡」。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "咖啡"
+    ],
+    "formation": "coffee · 咖啡",
+    "explanation": "coffee 听起来就像「咖啡」。",
+    "assigned": 18
+  },
+  {
+    "id": "basic.tea",
+    "word": "tea",
+    "meaning": "茶",
+    "pronunciation": "ti",
+    "example": "Would you like some tea?",
+    "translation": "你想喝点茶吗？",
+    "memoryCue": "喝的茶叫 tea。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "茶"
+    ],
+    "formation": "tea · 茶",
+    "explanation": "喝的茶叫 tea。",
+    "assigned": 18
+  },
+  {
+    "id": "basic.buy",
+    "word": "buy",
+    "meaning": "买",
+    "pronunciation": "baɪ",
+    "example": "I want to buy a ticket.",
+    "translation": "我想买一张票。",
+    "memoryCue": "付钱把东西带走，用 buy。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "买"
+    ],
+    "formation": "buy · 买",
+    "explanation": "付钱把东西带走，用 buy。",
+    "assigned": 18
+  },
+  {
+    "id": "basic.people",
+    "word": "people",
+    "meaning": "人；人们",
+    "pronunciation": "ˈpipəl",
+    "example": "Many people are waiting.",
+    "translation": "很多人在等。",
+    "memoryCue": "不止一个人，说 people。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "人",
+      "人们",
+      "人；人们"
+    ],
+    "formation": "people · 人；人们",
+    "explanation": "不止一个人，说 people。",
+    "assigned": 19
+  },
+  {
+    "id": "basic.too",
+    "word": "too",
+    "meaning": "也；太",
+    "pronunciation": "tu",
+    "example": "It is too hot.",
+    "translation": "太热了。",
+    "memoryCue": "放在形容词前面是「太」，放在句子末尾是「也」。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "也",
+      "太",
+      "也；太"
+    ],
+    "formation": "too · 也；太",
+    "explanation": "放在形容词前面是「太」，放在句子末尾是「也」。",
+    "assigned": 19
+  },
+  {
+    "id": "basic.also",
+    "word": "also",
+    "meaning": "也",
+    "pronunciation": "ˈɔlsoʊ",
+    "example": "I also need a spoon.",
+    "translation": "我还需要一把勺子。",
+    "memoryCue": "再加上一样，用 also。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "也"
+    ],
+    "formation": "also · 也",
+    "explanation": "再加上一样，用 also。",
+    "assigned": 19
+  },
+  {
+    "id": "basic.many",
+    "word": "many",
+    "meaning": "许多",
+    "pronunciation": "ˈmɛni",
+    "example": "There are many shops here.",
+    "translation": "这里有很多商店。",
+    "memoryCue": "能一个一个数的东西很多，用 many。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "许多"
+    ],
+    "formation": "many · 许多",
+    "explanation": "能一个一个数的东西很多，用 many。",
+    "assigned": 19
+  },
+  {
+    "id": "basic.more",
+    "word": "more",
+    "meaning": "更多的；更",
+    "pronunciation": "mɔr",
+    "example": "Can I have more rice?",
+    "translation": "能再给我点米饭吗？",
+    "memoryCue": "还想再要一些，用 more。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "更多的",
+      "更",
+      "更多的；更"
+    ],
+    "formation": "more · 更多的；更",
+    "explanation": "还想再要一些，用 more。",
+    "assigned": 20
+  },
+  {
+    "id": "basic.hotel",
+    "word": "hotel",
+    "meaning": "酒店；旅馆",
+    "pronunciation": "hoʊˈtɛl",
+    "example": "Where is the hotel?",
+    "translation": "酒店在哪儿？",
+    "memoryCue": "出门住的地方叫 hotel，重音在后面。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "酒店",
+      "旅馆",
+      "酒店；旅馆"
+    ],
+    "formation": "hotel · 酒店；旅馆",
+    "explanation": "出门住的地方叫 hotel，重音在后面。",
+    "assigned": 20
+  },
+  {
+    "id": "basic.bus",
+    "word": "bus",
+    "meaning": "公共汽车",
+    "pronunciation": "bʌs",
+    "example": "Where is the bus stop?",
+    "translation": "公交站在哪儿？",
+    "memoryCue": "bus 听起来像「巴士」。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "公共汽车"
+    ],
+    "formation": "bus · 公共汽车",
+    "explanation": "bus 听起来像「巴士」。",
+    "assigned": 21
+  },
+  {
+    "id": "basic.car",
+    "word": "car",
+    "meaning": "汽车；小汽车",
+    "pronunciation": "kɑr",
+    "example": "My car is outside.",
+    "translation": "我的车在外面。",
+    "memoryCue": "自己开的小汽车叫 car。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "汽车",
+      "小汽车",
+      "汽车；小汽车"
+    ],
+    "formation": "car · 汽车；小汽车",
+    "explanation": "自己开的小汽车叫 car。",
+    "assigned": 21
+  },
+  {
+    "id": "basic.taxi",
+    "word": "taxi",
+    "meaning": "出租车",
+    "pronunciation": "ˈtæksi",
+    "example": "Let us take a taxi.",
+    "translation": "我们打车吧。",
+    "memoryCue": "taxi 听起来像「的士」。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "出租车"
+    ],
+    "formation": "taxi · 出租车",
+    "explanation": "taxi 听起来像「的士」。",
+    "assigned": 22
+  },
+  {
+    "id": "basic.airport",
+    "word": "airport",
+    "meaning": "机场",
+    "pronunciation": "ˈɛrpɔrt",
+    "example": "How far is the airport?",
+    "translation": "机场有多远？",
+    "memoryCue": "air 是空中，port 是港口。飞机的港口就是机场。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "机场"
+    ],
+    "formation": "airport · 机场",
+    "explanation": "air 是空中，port 是港口。飞机的港口就是机场。",
+    "assigned": 22
+  },
+  {
+    "id": "basic.restaurant",
+    "word": "restaurant",
+    "meaning": "餐厅；饭店",
+    "pronunciation": "ˈrɛstərɑnt",
+    "example": "This restaurant is good.",
+    "translation": "这家餐厅不错。",
+    "memoryCue": "坐下来吃饭的店叫 restaurant。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "餐厅",
+      "饭店",
+      "餐厅；饭店"
+    ],
+    "formation": "restaurant · 餐厅；饭店",
+    "explanation": "坐下来吃饭的店叫 restaurant。",
+    "assigned": 23
+  },
+  {
+    "id": "basic.breakfast",
+    "word": "breakfast",
+    "meaning": "早餐",
+    "pronunciation": "ˈbrɛkfəst",
+    "example": "Breakfast is at seven.",
+    "translation": "早餐七点开始。",
+    "memoryCue": "早上吃的那顿饭叫 breakfast。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "早餐"
+    ],
+    "formation": "breakfast · 早餐",
+    "explanation": "早上吃的那顿饭叫 breakfast。",
+    "assigned": 23
+  },
+  {
+    "id": "basic.lunch",
+    "word": "lunch",
+    "meaning": "午餐",
+    "pronunciation": "lʌntʃ",
+    "example": "Let us have lunch.",
+    "translation": "我们吃午饭吧。",
+    "memoryCue": "中午吃的那顿饭叫 lunch。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "午餐"
+    ],
+    "formation": "lunch · 午餐",
+    "explanation": "中午吃的那顿饭叫 lunch。",
+    "assigned": 24
+  },
+  {
+    "id": "basic.dinner",
+    "word": "dinner",
+    "meaning": "晚餐",
+    "pronunciation": "ˈdɪnɚ",
+    "example": "What is for dinner?",
+    "translation": "晚饭吃什么？",
+    "memoryCue": "晚上吃的那顿饭叫 dinner。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "晚餐"
+    ],
+    "formation": "dinner · 晚餐",
+    "explanation": "晚上吃的那顿饭叫 dinner。",
+    "assigned": 24
+  },
+  {
+    "id": "basic.menu",
+    "word": "menu",
+    "meaning": "菜单",
+    "pronunciation": "ˈmɛnju",
+    "example": "Can I see the menu?",
+    "translation": "我能看看菜单吗？",
+    "memoryCue": "点菜前先要 menu。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "菜单"
+    ],
+    "formation": "menu · 菜单",
+    "explanation": "点菜前先要 menu。",
+    "assigned": 24
+  },
+  {
+    "id": "basic.toilet",
+    "word": "toilet",
+    "meaning": "厕所；洗手间",
+    "pronunciation": "ˈtɔɪlət",
+    "example": "Where is the toilet?",
+    "translation": "洗手间在哪儿？",
+    "memoryCue": "出门找洗手间，问 toilet。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "厕所",
+      "洗手间",
+      "厕所；洗手间"
+    ],
+    "formation": "toilet · 厕所；洗手间",
+    "explanation": "出门找洗手间，问 toilet。",
+    "assigned": 24
+  },
+  {
+    "id": "basic.cash",
+    "word": "cash",
+    "meaning": "现金",
+    "pronunciation": "kæʃ",
+    "example": "Can I pay in cash?",
+    "translation": "我可以付现金吗？",
+    "memoryCue": "纸币和硬币叫 cash。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "现金"
+    ],
+    "formation": "cash · 现金",
+    "explanation": "纸币和硬币叫 cash。",
+    "assigned": 25
+  },
+  {
+    "id": "basic.dollar",
+    "word": "dollar",
+    "meaning": "美元",
+    "pronunciation": "ˈdɑlɚ",
+    "example": "It is ten dollars.",
+    "translation": "十美元。",
+    "memoryCue": "美国的钱按 dollar 算。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "美元"
+    ],
+    "formation": "dollar · 美元",
+    "explanation": "美国的钱按 dollar 算。",
+    "assigned": 25
+  },
+  {
+    "id": "basic.bill",
+    "word": "bill",
+    "meaning": "账单",
+    "pronunciation": "bɪl",
+    "example": "Can I have the bill?",
+    "translation": "请给我账单。",
+    "memoryCue": "吃完饭结账，要 bill。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "账单"
+    ],
+    "formation": "bill · 账单",
+    "explanation": "吃完饭结账，要 bill。",
+    "assigned": 26
+  },
+  {
+    "id": "basic.passport",
+    "word": "passport",
+    "meaning": "护照",
+    "pronunciation": "ˈpæspɔrt",
+    "example": "Here is my passport.",
+    "translation": "这是我的护照。",
+    "memoryCue": "pass 是通过，port 是口岸。过口岸要用的证件就是护照。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "护照"
+    ],
+    "formation": "passport · 护照",
+    "explanation": "pass 是通过，port 是口岸。过口岸要用的证件就是护照。",
+    "assigned": 26
+  },
+  {
+    "id": "basic.luggage",
+    "word": "luggage",
+    "meaning": "行李",
+    "pronunciation": "ˈlʌɡɪdʒ",
+    "example": "This is my luggage.",
+    "translation": "这是我的行李。",
+    "memoryCue": "出门带的箱子和包，合起来叫 luggage。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "行李"
+    ],
+    "formation": "luggage · 行李",
+    "explanation": "出门带的箱子和包，合起来叫 luggage。",
+    "assigned": 27
+  },
+  {
+    "id": "basic.ask",
+    "word": "ask",
+    "meaning": "问；请求",
+    "pronunciation": "æsk",
+    "example": "Can I ask a question?",
+    "translation": "我能问个问题吗？",
+    "memoryCue": "有事想知道，就 ask。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "问",
+      "请求",
+      "问；请求"
+    ],
+    "formation": "ask · 问；请求",
+    "explanation": "有事想知道，就 ask。",
+    "assigned": 27
+  },
+  {
+    "id": "basic.tell",
+    "word": "tell",
+    "meaning": "告诉",
+    "pronunciation": "tɛl",
+    "example": "Please tell me the way.",
+    "translation": "请告诉我怎么走。",
+    "memoryCue": "把事情说给某个人听，用 tell。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "告诉"
+    ],
+    "formation": "tell · 告诉",
+    "explanation": "把事情说给某个人听，用 tell。",
+    "assigned": 28
+  },
+  {
+    "id": "basic.speak",
+    "word": "speak",
+    "meaning": "说；讲",
+    "pronunciation": "spik",
+    "example": "Do you speak English?",
+    "translation": "你会说英语吗？",
+    "memoryCue": "会说哪种语言，用 speak。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "说",
+      "讲",
+      "说；讲"
+    ],
+    "formation": "speak · 说；讲",
+    "explanation": "会说哪种语言，用 speak。",
+    "assigned": 28
+  },
+  {
+    "id": "basic.call",
+    "word": "call",
+    "meaning": "打电话；叫",
+    "pronunciation": "kɔl",
+    "example": "Please call a taxi.",
+    "translation": "请叫一辆出租车。",
+    "memoryCue": "打电话、叫车、叫人，都可以用 call。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "打电话",
+      "叫",
+      "打电话；叫"
+    ],
+    "formation": "call · 打电话；叫",
+    "explanation": "打电话、叫车、叫人，都可以用 call。",
+    "assigned": 29
+  },
+  {
+    "id": "basic.wait",
+    "word": "wait",
+    "meaning": "等",
+    "pronunciation": "weɪt",
+    "example": "Please wait here.",
+    "translation": "请在这儿等。",
+    "memoryCue": "停下来等人或等车，用 wait。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "等"
+    ],
+    "formation": "wait · 等",
+    "explanation": "停下来等人或等车，用 wait。",
+    "assigned": 29
+  },
+  {
+    "id": "basic.find",
+    "word": "find",
+    "meaning": "找到",
+    "pronunciation": "faɪnd",
+    "example": "I cannot find my key.",
+    "translation": "我找不到钥匙了。",
+    "memoryCue": "东西找着了，用 find。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "找到"
+    ],
+    "formation": "find · 找到",
+    "explanation": "东西找着了，用 find。",
+    "assigned": 30
+  },
+  {
+    "id": "basic.bring",
+    "word": "bring",
+    "meaning": "带来；拿来",
+    "pronunciation": "brɪŋ",
+    "example": "Please bring me some water.",
+    "translation": "请给我拿点水来。",
+    "memoryCue": "把东西带到这边来，用 bring。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "带来",
+      "拿来",
+      "带来；拿来"
+    ],
+    "formation": "bring · 带来；拿来",
+    "explanation": "把东西带到这边来，用 bring。",
+    "assigned": 30
+  },
+  {
+    "id": "basic.carry",
+    "word": "carry",
+    "meaning": "拿；提；搬",
+    "pronunciation": "ˈkæri",
+    "example": "Can you carry this bag?",
+    "translation": "你能提这个包吗？",
+    "memoryCue": "用手提着或抱着走，用 carry。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "拿",
+      "提",
+      "搬",
+      "拿；提；搬"
+    ],
+    "formation": "carry · 拿；提；搬",
+    "explanation": "用手提着或抱着走，用 carry。",
+    "assigned": 31
+  },
+  {
+    "id": "basic.stay",
+    "word": "stay",
+    "meaning": "停留；住",
+    "pronunciation": "steɪ",
+    "example": "We stay here for two nights.",
+    "translation": "我们在这儿住两晚。",
+    "memoryCue": "留在一个地方不走，用 stay。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "停留",
+      "住",
+      "停留；住"
+    ],
+    "formation": "stay · 停留；住",
+    "explanation": "留在一个地方不走，用 stay。",
+    "assigned": 31
+  },
+  {
+    "id": "basic.leave",
+    "word": "leave",
+    "meaning": "离开；出发",
+    "pronunciation": "liv",
+    "example": "The bus leaves at eight.",
+    "translation": "公交车八点出发。",
+    "memoryCue": "从一个地方走开，用 leave。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "离开",
+      "出发",
+      "离开；出发"
+    ],
+    "formation": "leave · 离开；出发",
+    "explanation": "从一个地方走开，用 leave。",
+    "assigned": 32
+  },
+  {
+    "id": "basic.arrive",
+    "word": "arrive",
+    "meaning": "到达",
+    "pronunciation": "əˈraɪv",
+    "example": "We arrive at nine.",
+    "translation": "我们九点到。",
+    "memoryCue": "到了要去的地方，用 arrive。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "到达"
+    ],
+    "formation": "arrive · 到达",
+    "explanation": "到了要去的地方，用 arrive。",
+    "assigned": 32
+  },
+  {
+    "id": "basic.meet",
+    "word": "meet",
+    "meaning": "见面；遇见",
+    "pronunciation": "mit",
+    "example": "Nice to meet you.",
+    "translation": "很高兴认识你。",
+    "memoryCue": "和人见面，用 meet。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "见面",
+      "遇见",
+      "见面；遇见"
+    ],
+    "formation": "meet · 见面；遇见",
+    "explanation": "和人见面，用 meet。",
+    "assigned": 33
+  },
+  {
+    "id": "basic.sit",
+    "word": "sit",
+    "meaning": "坐",
+    "pronunciation": "sɪt",
+    "example": "Please sit here.",
+    "translation": "请坐这儿。",
+    "memoryCue": "坐下来，用 sit。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "坐"
+    ],
+    "formation": "sit · 坐",
+    "explanation": "坐下来，用 sit。",
+    "assigned": 33
+  },
+  {
+    "id": "basic.stand",
+    "word": "stand",
+    "meaning": "站",
+    "pronunciation": "stænd",
+    "example": "Please stand in line.",
+    "translation": "请排队。",
+    "memoryCue": "站着不坐，用 stand。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "站"
+    ],
+    "formation": "stand · 站",
+    "explanation": "站着不坐，用 stand。",
+    "assigned": 34
+  },
+  {
+    "id": "basic.close",
+    "word": "close",
+    "meaning": "关；关闭",
+    "pronunciation": "kloʊz",
+    "example": "Please close the door.",
+    "translation": "请关门。",
+    "memoryCue": "把门或店关上，用 close。它的反面是 open。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "关",
+      "关闭",
+      "关；关闭"
+    ],
+    "formation": "close · 关；关闭",
+    "explanation": "把门或店关上，用 close。它的反面是 open。",
+    "assigned": 34
+  },
+  {
+    "id": "basic.finish",
+    "word": "finish",
+    "meaning": "完成；结束",
+    "pronunciation": "ˈfɪnɪʃ",
+    "example": "I finish work at six.",
+    "translation": "我六点下班。",
+    "memoryCue": "事情做完了，用 finish。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "完成",
+      "结束",
+      "完成；结束"
+    ],
+    "formation": "finish · 完成；结束",
+    "explanation": "事情做完了，用 finish。",
+    "assigned": 35
+  },
+  {
+    "id": "basic.try",
+    "word": "try",
+    "meaning": "试；尝试",
+    "pronunciation": "traɪ",
+    "example": "Can I try this on?",
+    "translation": "我可以试穿这件吗？",
+    "memoryCue": "没做过的事做做看，用 try。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "试",
+      "尝试",
+      "试；尝试"
+    ],
+    "formation": "try · 试；尝试",
+    "explanation": "没做过的事做做看，用 try。",
+    "assigned": 35
+  },
+  {
+    "id": "basic.show",
+    "word": "show",
+    "meaning": "给……看；展示",
+    "pronunciation": "ʃoʊ",
+    "example": "Please show me the way.",
+    "translation": "请给我指一下路。",
+    "memoryCue": "把东西拿给别人看，用 show。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "给……看",
+      "展示",
+      "给……看；展示"
+    ],
+    "formation": "show · 给……看；展示",
+    "explanation": "把东西拿给别人看，用 show。",
+    "assigned": 35
+  },
+  {
+    "id": "basic.live",
+    "word": "live",
+    "meaning": "住；生活",
+    "pronunciation": "lɪv",
+    "example": "I live in this city.",
+    "translation": "我住在这座城市。",
+    "memoryCue": "长期住在一个地方，用 live。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "住",
+      "生活",
+      "住；生活"
+    ],
+    "formation": "live · 住；生活",
+    "explanation": "长期住在一个地方，用 live。",
+    "assigned": 35
+  },
+  {
+    "id": "basic.learn",
+    "word": "learn",
+    "meaning": "学；学会",
+    "pronunciation": "lɝn",
+    "example": "I want to learn English.",
+    "translation": "我想学英语。",
+    "memoryCue": "把不会的学到会，用 learn。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "学",
+      "学会",
+      "学；学会"
+    ],
+    "formation": "learn · 学；学会",
+    "explanation": "把不会的学到会，用 learn。",
+    "assigned": 36
+  },
+  {
+    "id": "basic.understand",
+    "word": "understand",
+    "meaning": "明白；理解",
+    "pronunciation": "ˌʌndɚˈstænd",
+    "example": "I do not understand.",
+    "translation": "我不明白。",
+    "memoryCue": "听懂了、弄清楚了，用 understand。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "明白",
+      "理解",
+      "明白；理解"
+    ],
+    "formation": "understand · 明白；理解",
+    "explanation": "听懂了、弄清楚了，用 understand。",
+    "assigned": 36
+  },
+  {
+    "id": "basic.mean",
+    "word": "mean",
+    "meaning": "意思是",
+    "pronunciation": "min",
+    "example": "What does this word mean?",
+    "translation": "这个词是什么意思？",
+    "memoryCue": "问一个词的意思，用 mean。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "意思是"
+    ],
+    "formation": "mean · 意思是",
+    "explanation": "问一个词的意思，用 mean。",
+    "assigned": 36
+  },
+  {
+    "id": "basic.remember",
+    "word": "remember",
+    "meaning": "记得；记住",
+    "pronunciation": "rɪˈmɛmbɚ",
+    "example": "I remember your name.",
+    "translation": "我记得你的名字。",
+    "memoryCue": "事情还在脑子里，用 remember。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "记得",
+      "记住",
+      "记得；记住"
+    ],
+    "formation": "remember · 记得；记住",
+    "explanation": "事情还在脑子里，用 remember。",
+    "assigned": 36
+  },
+  {
+    "id": "basic.forget",
+    "word": "forget",
+    "meaning": "忘记",
+    "pronunciation": "fɚˈɡɛt",
+    "example": "Do not forget your key.",
+    "translation": "别忘了你的钥匙。",
+    "memoryCue": "事情想不起来了，用 forget。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "忘记"
+    ],
+    "formation": "forget · 忘记",
+    "explanation": "事情想不起来了，用 forget。",
+    "assigned": 37
+  },
+  {
+    "id": "basic.listen",
+    "word": "listen",
+    "meaning": "听",
+    "pronunciation": "ˈlɪsən",
+    "example": "Please listen to me.",
+    "translation": "请听我说。",
+    "memoryCue": "用心去听，用 listen。中间的 t 不发音。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "听"
+    ],
+    "formation": "listen · 听",
+    "explanation": "用心去听，用 listen。中间的 t 不发音。",
+    "assigned": 37
+  },
+  {
+    "id": "basic.hear",
+    "word": "hear",
+    "meaning": "听见",
+    "pronunciation": "hir",
+    "example": "I cannot hear you.",
+    "translation": "我听不见你说话。",
+    "memoryCue": "声音进到耳朵里，用 hear。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "听见"
+    ],
+    "formation": "hear · 听见",
+    "explanation": "声音进到耳朵里，用 hear。",
+    "assigned": 37
+  },
+  {
+    "id": "basic.feel",
+    "word": "feel",
+    "meaning": "感觉；觉得",
+    "pronunciation": "fil",
+    "example": "I feel tired.",
+    "translation": "我觉得累。",
+    "memoryCue": "说身体或心里的感觉，用 feel。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "感觉",
+      "觉得",
+      "感觉；觉得"
+    ],
+    "formation": "feel · 感觉；觉得",
+    "explanation": "说身体或心里的感觉，用 feel。",
+    "assigned": 37
+  },
+  {
+    "id": "basic.should",
+    "word": "should",
+    "meaning": "应该",
+    "pronunciation": "ʃʊd",
+    "example": "You should see a doctor.",
+    "translation": "你应该去看医生。",
+    "memoryCue": "给建议，说「应该」，用 should。",
+    "category": "核心高频词",
+    "partOfSpeech": "情态动词",
+    "acceptedAnswers": [
+      "应该"
+    ],
+    "formation": "should · 应该",
+    "explanation": "给建议，说「应该」，用 should。",
+    "assigned": 38
+  },
+  {
+    "id": "basic.must",
+    "word": "must",
+    "meaning": "必须",
+    "pronunciation": "mʌst",
+    "example": "You must wear a seat belt.",
+    "translation": "你必须系安全带。",
+    "memoryCue": "非做不可，用 must。",
+    "category": "核心高频词",
+    "partOfSpeech": "情态动词",
+    "acceptedAnswers": [
+      "必须"
+    ],
+    "formation": "must · 必须",
+    "explanation": "非做不可，用 must。",
+    "assigned": 38
+  },
+  {
+    "id": "basic.her",
+    "word": "her",
+    "meaning": "她；她的",
+    "pronunciation": "hɝ",
+    "example": "This is her bag.",
+    "translation": "这是她的包。",
+    "memoryCue": "she 放在动词后面，或者说「她的」，都用 her。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "她",
+      "她的",
+      "她；她的"
+    ],
+    "formation": "her · 她；她的",
+    "explanation": "she 放在动词后面，或者说「她的」，都用 her。",
+    "assigned": 39
+  },
+  {
+    "id": "basic.him",
+    "word": "him",
+    "meaning": "他",
+    "pronunciation": "hɪm",
+    "example": "Please tell him.",
+    "translation": "请告诉他。",
+    "memoryCue": "he 放在动词后面时，用 him。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "他"
+    ],
+    "formation": "him · 他",
+    "explanation": "he 放在动词后面时，用 him。",
+    "assigned": 39
+  },
+  {
+    "id": "basic.his",
+    "word": "his",
+    "meaning": "他的",
+    "pronunciation": "hɪz",
+    "example": "His phone is new.",
+    "translation": "他的手机是新的。",
+    "memoryCue": "东西是他的，前面加 his。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "他的"
+    ],
+    "formation": "his · 他的",
+    "explanation": "东西是他的，前面加 his。",
+    "assigned": 40
+  },
+  {
+    "id": "basic.us",
+    "word": "us",
+    "meaning": "我们",
+    "pronunciation": "ʌs",
+    "example": "Please help us.",
+    "translation": "请帮帮我们。",
+    "memoryCue": "we 放在动词后面时，用 us。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "我们"
+    ],
+    "formation": "us · 我们",
+    "explanation": "we 放在动词后面时，用 us。",
+    "assigned": 40
+  },
+  {
+    "id": "basic.them",
+    "word": "them",
+    "meaning": "他们；她们；它们",
+    "pronunciation": "ðɛm",
+    "example": "I know them.",
+    "translation": "我认识他们。",
+    "memoryCue": "they 放在动词后面时，用 them。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "他们",
+      "她们",
+      "它们",
+      "他们；她们；它们"
+    ],
+    "formation": "them · 他们；她们；它们",
+    "explanation": "they 放在动词后面时，用 them。",
+    "assigned": 41
+  },
+  {
+    "id": "basic.our",
+    "word": "our",
+    "meaning": "我们的",
+    "pronunciation": "ˈaʊɚ",
+    "example": "This is our room.",
+    "translation": "这是我们的房间。",
+    "memoryCue": "东西是我们大家的，前面加 our。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "我们的"
+    ],
+    "formation": "our · 我们的",
+    "explanation": "东西是我们大家的，前面加 our。",
+    "assigned": 41
+  },
+  {
+    "id": "basic.their",
+    "word": "their",
+    "meaning": "他们的",
+    "pronunciation": "ðɛr",
+    "example": "Their house is big.",
+    "translation": "他们的房子很大。",
+    "memoryCue": "东西是他们的，前面加 their。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "他们的"
+    ],
+    "formation": "their · 他们的",
+    "explanation": "东西是他们的，前面加 their。",
+    "assigned": 41
+  },
+  {
+    "id": "basic.was",
+    "word": "was",
+    "meaning": "是",
+    "pronunciation": "wʌz",
+    "example": "I was at home yesterday.",
+    "translation": "我昨天在家。",
+    "memoryCue": "说过去的事，is 和 am 变成 was。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词形式",
+    "acceptedAnswers": [
+      "是"
+    ],
+    "formation": "was · 是",
+    "explanation": "说过去的事，is 和 am 变成 was。",
+    "assigned": 42
+  },
+  {
+    "id": "basic.were",
+    "word": "were",
+    "meaning": "是",
+    "pronunciation": "wɝ",
+    "example": "We were late.",
+    "translation": "我们迟到了。",
+    "memoryCue": "说过去的事，are 变成 were。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词形式",
+    "acceptedAnswers": [
+      "是"
+    ],
+    "formation": "were · 是",
+    "explanation": "说过去的事，are 变成 were。",
+    "assigned": 42
+  },
+  {
+    "id": "basic.which",
+    "word": "which",
+    "meaning": "哪个；哪些",
+    "pronunciation": "wɪtʃ",
+    "example": "Which bus goes to the airport?",
+    "translation": "哪路车去机场？",
+    "memoryCue": "在几样里面挑，用 which 问。",
+    "category": "核心高频词",
+    "partOfSpeech": "代词",
+    "acceptedAnswers": [
+      "哪个",
+      "哪些",
+      "哪个；哪些"
+    ],
+    "formation": "which · 哪个；哪些",
+    "explanation": "在几样里面挑，用 which 问。",
+    "assigned": 42
+  },
+  {
+    "id": "basic.tonight",
+    "word": "tonight",
+    "meaning": "今晚",
+    "pronunciation": "təˈnaɪt",
+    "example": "Are you free tonight?",
+    "translation": "你今晚有空吗？",
+    "memoryCue": "night 是夜晚，tonight 就是今天晚上。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "今晚"
+    ],
+    "formation": "tonight · 今晚",
+    "explanation": "night 是夜晚，tonight 就是今天晚上。",
+    "assigned": 46
+  },
+  {
+    "id": "basic.afternoon",
+    "word": "afternoon",
+    "meaning": "下午",
+    "pronunciation": "ˌæftɚˈnun",
+    "example": "See you this afternoon.",
+    "translation": "今天下午见。",
+    "memoryCue": "after 是之后，noon 是正午。正午之后就是下午。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "下午"
+    ],
+    "formation": "afternoon · 下午",
+    "explanation": "after 是之后，noon 是正午。正午之后就是下午。",
+    "assigned": 46
+  },
+  {
+    "id": "basic.evening",
+    "word": "evening",
+    "meaning": "晚上；傍晚",
+    "pronunciation": "ˈivnɪŋ",
+    "example": "Good evening.",
+    "translation": "晚上好。",
+    "memoryCue": "天黑前后到睡觉前，叫 evening。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "晚上",
+      "傍晚",
+      "晚上；傍晚"
+    ],
+    "formation": "evening · 晚上；傍晚",
+    "explanation": "天黑前后到睡觉前，叫 evening。",
+    "assigned": 46
+  },
+  {
+    "id": "basic.weekend",
+    "word": "weekend",
+    "meaning": "周末",
+    "pronunciation": "ˈwikˌɛnd",
+    "example": "Have a nice weekend.",
+    "translation": "周末愉快。",
+    "memoryCue": "week 是一周，end 是末尾。一周的末尾就是周末。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "周末"
+    ],
+    "formation": "weekend · 周末",
+    "explanation": "week 是一周，end 是末尾。一周的末尾就是周末。",
+    "assigned": 46
+  },
+  {
+    "id": "basic.monday",
+    "word": "Monday",
+    "meaning": "星期一",
+    "pronunciation": "ˈmʌndeɪ",
+    "example": "See you on Monday.",
+    "translation": "星期一见。",
+    "memoryCue": "一周上班的第一天是 Monday。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "星期一"
+    ],
+    "formation": "Monday · 星期一",
+    "explanation": "一周上班的第一天是 Monday。",
+    "assigned": 47
+  },
+  {
+    "id": "basic.tuesday",
+    "word": "Tuesday",
+    "meaning": "星期二",
+    "pronunciation": "ˈtuzdeɪ",
+    "example": "The shop is closed on Tuesday.",
+    "translation": "这家店星期二不开门。",
+    "memoryCue": "Monday 后面是 Tuesday。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "星期二"
+    ],
+    "formation": "Tuesday · 星期二",
+    "explanation": "Monday 后面是 Tuesday。",
+    "assigned": 48
+  },
+  {
+    "id": "basic.wednesday",
+    "word": "Wednesday",
+    "meaning": "星期三",
+    "pronunciation": "ˈwɛnzdeɪ",
+    "example": "I work on Wednesday.",
+    "translation": "我星期三上班。",
+    "memoryCue": "Tuesday 后面是 Wednesday。中间的 d 不发音。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "星期三"
+    ],
+    "formation": "Wednesday · 星期三",
+    "explanation": "Tuesday 后面是 Wednesday。中间的 d 不发音。",
+    "assigned": 48
+  },
+  {
+    "id": "basic.thursday",
+    "word": "Thursday",
+    "meaning": "星期四",
+    "pronunciation": "ˈθɝzdeɪ",
+    "example": "We meet on Thursday.",
+    "translation": "我们星期四见面。",
+    "memoryCue": "Wednesday 后面是 Thursday。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "星期四"
+    ],
+    "formation": "Thursday · 星期四",
+    "explanation": "Wednesday 后面是 Thursday。",
+    "assigned": 48
+  },
+  {
+    "id": "basic.friday",
+    "word": "Friday",
+    "meaning": "星期五",
+    "pronunciation": "ˈfraɪdeɪ",
+    "example": "I am free on Friday.",
+    "translation": "我星期五有空。",
+    "memoryCue": "Thursday 后面是 Friday，过完就是周末。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "星期五"
+    ],
+    "formation": "Friday · 星期五",
+    "explanation": "Thursday 后面是 Friday，过完就是周末。",
+    "assigned": 49
+  },
+  {
+    "id": "basic.saturday",
+    "word": "Saturday",
+    "meaning": "星期六",
+    "pronunciation": "ˈsætɚdeɪ",
+    "example": "We shop on Saturday.",
+    "translation": "我们星期六去购物。",
+    "memoryCue": "周末的第一天是 Saturday。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "星期六"
+    ],
+    "formation": "Saturday · 星期六",
+    "explanation": "周末的第一天是 Saturday。",
+    "assigned": 49
+  },
+  {
+    "id": "basic.sunday",
+    "word": "Sunday",
+    "meaning": "星期日",
+    "pronunciation": "ˈsʌndeɪ",
+    "example": "The bank is closed on Sunday.",
+    "translation": "银行星期天不开门。",
+    "memoryCue": "周末的第二天是 Sunday。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "星期日"
+    ],
+    "formation": "Sunday · 星期日",
+    "explanation": "周末的第二天是 Sunday。",
+    "assigned": 49
+  },
+  {
+    "id": "basic.hundred",
+    "word": "hundred",
+    "meaning": "百",
+    "pronunciation": "ˈhʌndrəd",
+    "example": "It is one hundred dollars.",
+    "translation": "一百美元。",
+    "memoryCue": "十个十是 one hundred。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "百"
+    ],
+    "formation": "hundred · 百",
+    "explanation": "十个十是 one hundred。",
+    "assigned": 49
+  },
+  {
+    "id": "basic.thousand",
+    "word": "thousand",
+    "meaning": "千",
+    "pronunciation": "ˈθaʊzənd",
+    "example": "Two thousand people live here.",
+    "translation": "这里住着两千人。",
+    "memoryCue": "十个一百是 one thousand。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "千"
+    ],
+    "formation": "thousand · 千",
+    "explanation": "十个一百是 one thousand。",
+    "assigned": 50
+  },
+  {
+    "id": "basic.twenty",
+    "word": "twenty",
+    "meaning": "二十",
+    "pronunciation": "ˈtwɛnti",
+    "example": "It takes twenty minutes.",
+    "translation": "要二十分钟。",
+    "memoryCue": "两个十是 twenty。",
+    "category": "核心高频词",
+    "partOfSpeech": "数词",
+    "acceptedAnswers": [
+      "二十"
+    ],
+    "formation": "twenty · 二十",
+    "explanation": "两个十是 twenty。",
+    "assigned": 52
+  },
+  {
+    "id": "basic.child",
+    "word": "child",
+    "meaning": "孩子；儿童",
+    "pronunciation": "tʃaɪld",
+    "example": "The child is asleep.",
+    "translation": "孩子睡着了。",
+    "memoryCue": "一个小孩叫 child。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "孩子",
+      "儿童",
+      "孩子；儿童"
+    ],
+    "formation": "child · 孩子；儿童",
+    "explanation": "一个小孩叫 child。",
+    "assigned": 52
+  },
+  {
+    "id": "basic.children",
+    "word": "children",
+    "meaning": "孩子们",
+    "pronunciation": "ˈtʃɪldrən",
+    "example": "The children are at school.",
+    "translation": "孩子们在学校。",
+    "memoryCue": "不止一个小孩，child 变成 children。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "孩子们"
+    ],
+    "formation": "children · 孩子们",
+    "explanation": "不止一个小孩，child 变成 children。",
+    "assigned": 52
+  },
+  {
+    "id": "basic.wife",
+    "word": "wife",
+    "meaning": "妻子",
+    "pronunciation": "waɪf",
+    "example": "This is my wife.",
+    "translation": "这是我妻子。",
+    "memoryCue": "结了婚的女方，是丈夫的 wife。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "妻子"
+    ],
+    "formation": "wife · 妻子",
+    "explanation": "结了婚的女方，是丈夫的 wife。",
+    "assigned": 52
+  },
+  {
+    "id": "basic.husband",
+    "word": "husband",
+    "meaning": "丈夫",
+    "pronunciation": "ˈhʌzbənd",
+    "example": "My husband is at work.",
+    "translation": "我丈夫在上班。",
+    "memoryCue": "结了婚的男方，是妻子的 husband。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "丈夫"
+    ],
+    "formation": "husband · 丈夫",
+    "explanation": "结了婚的男方，是妻子的 husband。",
+    "assigned": 53
+  },
+  {
+    "id": "basic.doctor",
+    "word": "doctor",
+    "meaning": "医生",
+    "pronunciation": "ˈdɑktɚ",
+    "example": "I need to see a doctor.",
+    "translation": "我需要看医生。",
+    "memoryCue": "看病找 doctor。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "医生"
+    ],
+    "formation": "doctor · 医生",
+    "explanation": "看病找 doctor。",
+    "assigned": 53
+  },
+  {
+    "id": "basic.medicine",
+    "word": "medicine",
+    "meaning": "药",
+    "pronunciation": "ˈmɛdəsən",
+    "example": "Take this medicine after meals.",
+    "translation": "饭后吃这个药。",
+    "memoryCue": "生病吃的药叫 medicine。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "药"
+    ],
+    "formation": "medicine · 药",
+    "explanation": "生病吃的药叫 medicine。",
+    "assigned": 53
+  },
+  {
+    "id": "basic.police",
+    "word": "police",
+    "meaning": "警察",
+    "pronunciation": "pəˈlis",
+    "example": "Please call the police.",
+    "translation": "请叫警察。",
+    "memoryCue": "police 重音在后面，听起来像「泼利斯」。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "警察"
+    ],
+    "formation": "police · 警察",
+    "explanation": "police 重音在后面，听起来像「泼利斯」。",
+    "assigned": 53
+  },
+  {
+    "id": "basic.bank",
+    "word": "bank",
+    "meaning": "银行",
+    "pronunciation": "bæŋk",
+    "example": "Is there a bank near here?",
+    "translation": "这附近有银行吗？",
+    "memoryCue": "存钱取钱的地方叫 bank。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "银行"
+    ],
+    "formation": "bank · 银行",
+    "explanation": "存钱取钱的地方叫 bank。",
+    "assigned": 54
+  },
+  {
+    "id": "basic.supermarket",
+    "word": "supermarket",
+    "meaning": "超市",
+    "pronunciation": "ˈsupɚˌmɑrkət",
+    "example": "The supermarket is open now.",
+    "translation": "超市现在开着。",
+    "memoryCue": "super 是超级，market 是市场。合起来就是超市。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "超市"
+    ],
+    "formation": "supermarket · 超市",
+    "explanation": "super 是超级，market 是市场。合起来就是超市。",
+    "assigned": 54
+  },
+  {
+    "id": "basic.city",
+    "word": "city",
+    "meaning": "城市",
+    "pronunciation": "ˈsɪti",
+    "example": "I like this city.",
+    "translation": "我喜欢这座城市。",
+    "memoryCue": "很多人住的大地方叫 city。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "城市"
+    ],
+    "formation": "city · 城市",
+    "explanation": "很多人住的大地方叫 city。",
+    "assigned": 54
+  },
+  {
+    "id": "basic.job",
+    "word": "job",
+    "meaning": "工作",
+    "pronunciation": "dʒɑb",
+    "example": "I have a new job.",
+    "translation": "我有一份新工作。",
+    "memoryCue": "拿工资做的事叫 job。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "工作"
+    ],
+    "formation": "job · 工作",
+    "explanation": "拿工资做的事叫 job。",
+    "assigned": 54
+  },
+  {
+    "id": "basic.computer",
+    "word": "computer",
+    "meaning": "电脑；计算机",
+    "pronunciation": "kəmˈpjutɚ",
+    "example": "My computer is slow.",
+    "translation": "我的电脑很慢。",
+    "memoryCue": "办公打字用的电脑叫 computer。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "电脑",
+      "计算机",
+      "电脑；计算机"
+    ],
+    "formation": "computer · 电脑；计算机",
+    "explanation": "办公打字用的电脑叫 computer。",
+    "assigned": 55
+  },
+  {
+    "id": "basic.internet",
+    "word": "internet",
+    "meaning": "互联网；网络",
+    "pronunciation": "ˈɪntɚˌnɛt",
+    "example": "Is there internet in the room?",
+    "translation": "房间里有网吗？",
+    "memoryCue": "inter 是相互，net 是网。连在一起的网就是互联网。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "互联网",
+      "网络",
+      "互联网；网络"
+    ],
+    "formation": "internet · 互联网；网络",
+    "explanation": "inter 是相互，net 是网。连在一起的网就是互联网。",
+    "assigned": 55
+  },
+  {
+    "id": "basic.email",
+    "word": "email",
+    "meaning": "电子邮件",
+    "pronunciation": "ˈiˌmeɪl",
+    "example": "Please send me an email.",
+    "translation": "请给我发封邮件。",
+    "memoryCue": "e 表示电子，mail 是邮件。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "电子邮件"
+    ],
+    "formation": "email · 电子邮件",
+    "explanation": "e 表示电子，mail 是邮件。",
+    "assigned": 55
+  },
+  {
+    "id": "basic.message",
+    "word": "message",
+    "meaning": "消息；留言",
+    "pronunciation": "ˈmɛsɪdʒ",
+    "example": "Can I leave a message?",
+    "translation": "我可以留言吗？",
+    "memoryCue": "发给别人的一段话叫 message。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "消息",
+      "留言",
+      "消息；留言"
+    ],
+    "formation": "message · 消息；留言",
+    "explanation": "发给别人的一段话叫 message。",
+    "assigned": 55
+  },
+  {
+    "id": "basic.password",
+    "word": "password",
+    "meaning": "密码",
+    "pronunciation": "ˈpæsˌwɝd",
+    "example": "What is the wifi password?",
+    "translation": "无线网密码是多少？",
+    "memoryCue": "pass 是通过，word 是词。让你通过的那个词就是密码。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "密码"
+    ],
+    "formation": "password · 密码",
+    "explanation": "pass 是通过，word 是词。让你通过的那个词就是密码。",
+    "assigned": 57
+  },
+  {
+    "id": "basic.address",
+    "word": "address",
+    "meaning": "地址",
+    "pronunciation": "ˈæˌdrɛs",
+    "example": "What is your address?",
+    "translation": "你的地址是什么？",
+    "memoryCue": "住在哪条街几号，就是 address。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "地址"
+    ],
+    "formation": "address · 地址",
+    "explanation": "住在哪条街几号，就是 address。",
+    "assigned": 57
+  },
+  {
+    "id": "basic.age",
+    "word": "age",
+    "meaning": "年龄",
+    "pronunciation": "eɪdʒ",
+    "example": "What is your age?",
+    "translation": "你多大年纪？",
+    "memoryCue": "一个人多少岁，就是 age。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "年龄"
+    ],
+    "formation": "age · 年龄",
+    "explanation": "一个人多少岁，就是 age。",
+    "assigned": 57
+  },
+  {
+    "id": "basic.problem",
+    "word": "problem",
+    "meaning": "问题；麻烦",
+    "pronunciation": "ˈprɑbləm",
+    "example": "No problem.",
+    "translation": "没问题。",
+    "memoryCue": "遇到麻烦事，说有个 problem。",
+    "category": "核心高频词",
+    "partOfSpeech": "名词",
+    "acceptedAnswers": [
+      "问题",
+      "麻烦",
+      "问题；麻烦"
+    ],
+    "formation": "problem · 问题；麻烦",
+    "explanation": "遇到麻烦事，说有个 problem。",
+    "assigned": 57
+  },
+  {
+    "id": "basic.hungry",
+    "word": "hungry",
+    "meaning": "饿的",
+    "pronunciation": "ˈhʌŋɡri",
+    "example": "I am hungry.",
+    "translation": "我饿了。",
+    "memoryCue": "肚子空了想吃饭，就是 hungry。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "饿的"
+    ],
+    "formation": "hungry · 饿的",
+    "explanation": "肚子空了想吃饭，就是 hungry。",
+    "assigned": 59
+  },
+  {
+    "id": "basic.thirsty",
+    "word": "thirsty",
+    "meaning": "渴的",
+    "pronunciation": "ˈθɝsti",
+    "example": "Are you thirsty?",
+    "translation": "你渴吗？",
+    "memoryCue": "嘴干想喝水，就是 thirsty。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "渴的"
+    ],
+    "formation": "thirsty · 渴的",
+    "explanation": "嘴干想喝水，就是 thirsty。",
+    "assigned": 59
+  },
+  {
+    "id": "basic.busy",
+    "word": "busy",
+    "meaning": "忙的",
+    "pronunciation": "ˈbɪzi",
+    "example": "I am busy now.",
+    "translation": "我现在很忙。",
+    "memoryCue": "事情多、没空，就是 busy。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "忙的"
+    ],
+    "formation": "busy · 忙的",
+    "explanation": "事情多、没空，就是 busy。",
+    "assigned": 61
+  },
+  {
+    "id": "basic.easy",
+    "word": "easy",
+    "meaning": "容易的；简单的",
+    "pronunciation": "ˈizi",
+    "example": "This word is easy.",
+    "translation": "这个词很简单。",
+    "memoryCue": "不费力就能做到，就是 easy。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "容易的",
+      "简单的",
+      "容易的；简单的"
+    ],
+    "formation": "easy · 容易的；简单的",
+    "explanation": "不费力就能做到，就是 easy。",
+    "assigned": 61
+  },
+  {
+    "id": "basic.difficult",
+    "word": "difficult",
+    "meaning": "难的；困难的",
+    "pronunciation": "ˈdɪfəkəlt",
+    "example": "English is not difficult.",
+    "translation": "英语不难。",
+    "memoryCue": "很费力才能做到，就是 difficult。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "难的",
+      "困难的",
+      "难的；困难的"
+    ],
+    "formation": "difficult · 难的；困难的",
+    "explanation": "很费力才能做到，就是 difficult。",
+    "assigned": 61
+  },
+  {
+    "id": "basic.expensive",
+    "word": "expensive",
+    "meaning": "贵的",
+    "pronunciation": "ɪkˈspɛnsɪv",
+    "example": "This hotel is expensive.",
+    "translation": "这家酒店很贵。",
+    "memoryCue": "要花很多钱，就是 expensive。它的反面是 cheap。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "贵的"
+    ],
+    "formation": "expensive · 贵的",
+    "explanation": "要花很多钱，就是 expensive。它的反面是 cheap。",
+    "assigned": 61
+  },
+  {
+    "id": "basic.fine",
+    "word": "fine",
+    "meaning": "好的；没事的",
+    "pronunciation": "faɪn",
+    "example": "I am fine, thanks.",
+    "translation": "我很好，谢谢。",
+    "memoryCue": "别人问你好不好，回答 I am fine。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "好的",
+      "没事的",
+      "好的；没事的"
+    ],
+    "formation": "fine · 好的；没事的",
+    "explanation": "别人问你好不好，回答 I am fine。",
+    "assigned": 62
+  },
+  {
+    "id": "basic.nice",
+    "word": "nice",
+    "meaning": "好的；友好的",
+    "pronunciation": "naɪs",
+    "example": "Have a nice day.",
+    "translation": "祝你今天愉快。",
+    "memoryCue": "让人舒服、喜欢的，都可以说 nice。",
+    "category": "核心高频词",
+    "partOfSpeech": "形容词",
+    "acceptedAnswers": [
+      "好的",
+      "友好的",
+      "好的；友好的"
+    ],
+    "formation": "nice · 好的；友好的",
+    "explanation": "让人舒服、喜欢的，都可以说 nice。",
+    "assigned": 63
+  },
+  {
+    "id": "basic.really",
+    "word": "really",
+    "meaning": "真的；非常",
+    "pronunciation": "ˈrili",
+    "example": "It is really good.",
+    "translation": "真的很好。",
+    "memoryCue": "想加重语气，加 really。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "真的",
+      "非常",
+      "真的；非常"
+    ],
+    "formation": "really · 真的；非常",
+    "explanation": "想加重语气，加 really。",
+    "assigned": 63
+  },
+  {
+    "id": "basic.maybe",
+    "word": "maybe",
+    "meaning": "也许；可能",
+    "pronunciation": "ˈmeɪbi",
+    "example": "Maybe tomorrow.",
+    "translation": "也许明天吧。",
+    "memoryCue": "拿不准的时候，说 maybe。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "也许",
+      "可能",
+      "也许；可能"
+    ],
+    "formation": "maybe · 也许；可能",
+    "explanation": "拿不准的时候，说 maybe。",
+    "assigned": 63
+  },
+  {
+    "id": "basic.always",
+    "word": "always",
+    "meaning": "总是",
+    "pronunciation": "ˈɔlweɪz",
+    "example": "I always walk to work.",
+    "translation": "我总是走路上班。",
+    "memoryCue": "每一次都这样，用 always。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "总是"
+    ],
+    "formation": "always · 总是",
+    "explanation": "每一次都这样，用 always。",
+    "assigned": 63
+  },
+  {
+    "id": "basic.never",
+    "word": "never",
+    "meaning": "从不",
+    "pronunciation": "ˈnɛvɚ",
+    "example": "I never drink coffee.",
+    "translation": "我从不喝咖啡。",
+    "memoryCue": "一次都没有，用 never。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "从不"
+    ],
+    "formation": "never · 从不",
+    "explanation": "一次都没有，用 never。",
+    "assigned": 64
+  },
+  {
+    "id": "basic.sometimes",
+    "word": "sometimes",
+    "meaning": "有时",
+    "pronunciation": "ˈsʌmˌtaɪmz",
+    "example": "Sometimes I cook at home.",
+    "translation": "我有时在家做饭。",
+    "memoryCue": "some 是一些，time 是次数。有些时候就是 sometimes。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "有时"
+    ],
+    "formation": "sometimes · 有时",
+    "explanation": "some 是一些，time 是次数。有些时候就是 sometimes。",
+    "assigned": 64
+  },
+  {
+    "id": "basic.often",
+    "word": "often",
+    "meaning": "经常",
+    "pronunciation": "ˈɔfən",
+    "example": "I often take the bus.",
+    "translation": "我经常坐公交车。",
+    "memoryCue": "次数很多，用 often。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "经常"
+    ],
+    "formation": "often · 经常",
+    "explanation": "次数很多，用 often。",
+    "assigned": 64
+  },
+  {
+    "id": "basic.usually",
+    "word": "usually",
+    "meaning": "通常",
+    "pronunciation": "ˈjuʒuəli",
+    "example": "I usually get up at seven.",
+    "translation": "我通常七点起床。",
+    "memoryCue": "大多数时候都这样，用 usually。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "通常"
+    ],
+    "formation": "usually · 通常",
+    "explanation": "大多数时候都这样，用 usually。",
+    "assigned": 64
+  },
+  {
+    "id": "basic.just",
+    "word": "just",
+    "meaning": "只是；刚刚",
+    "pronunciation": "dʒʌst",
+    "example": "I just want some water.",
+    "translation": "我只想要点水。",
+    "memoryCue": "只要这一点、不要别的，用 just。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "只是",
+      "刚刚",
+      "只是；刚刚"
+    ],
+    "formation": "just · 只是；刚刚",
+    "explanation": "只要这一点、不要别的，用 just。",
+    "assigned": 65
+  },
+  {
+    "id": "basic.most",
+    "word": "most",
+    "meaning": "大多数；最",
+    "pronunciation": "moʊst",
+    "example": "Most shops are closed.",
+    "translation": "大多数商店都关门了。",
+    "memoryCue": "一大半都是，用 most。",
+    "category": "核心高频词",
+    "partOfSpeech": "限定词",
+    "acceptedAnswers": [
+      "大多数",
+      "最",
+      "大多数；最"
+    ],
+    "formation": "most · 大多数；最",
+    "explanation": "一大半都是，用 most。",
+    "assigned": 65
+  },
+  {
+    "id": "basic.without",
+    "word": "without",
+    "meaning": "没有；不带",
+    "pronunciation": "wɪˈðaʊt",
+    "example": "Coffee without sugar, please.",
+    "translation": "请来一杯不加糖的咖啡。",
+    "memoryCue": "with 是带着，out 是出去。不带着就是 without。",
+    "category": "核心高频词",
+    "partOfSpeech": "介词",
+    "acceptedAnswers": [
+      "没有",
+      "不带",
+      "没有；不带"
+    ],
+    "formation": "without · 没有；不带",
+    "explanation": "with 是带着，out 是出去。不带着就是 without。",
+    "assigned": 65
+  },
+  {
+    "id": "basic.inside",
+    "word": "inside",
+    "meaning": "在里面",
+    "pronunciation": "ˌɪnˈsaɪd",
+    "example": "Let us wait inside.",
+    "translation": "我们在里面等吧。",
+    "memoryCue": "in 是里，side 是边。里边就是 inside。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "在里面"
+    ],
+    "formation": "inside · 在里面",
+    "explanation": "in 是里，side 是边。里边就是 inside。",
+    "assigned": 65
+  },
+  {
+    "id": "basic.outside",
+    "word": "outside",
+    "meaning": "在外面",
+    "pronunciation": "ˌaʊtˈsaɪd",
+    "example": "It is cold outside.",
+    "translation": "外面很冷。",
+    "memoryCue": "out 是外，side 是边。外边就是 outside。",
+    "category": "核心高频词",
+    "partOfSpeech": "副词",
+    "acceptedAnswers": [
+      "在外面"
+    ],
+    "formation": "outside · 在外面",
+    "explanation": "out 是外，side 是边。外边就是 outside。",
+    "assigned": 66
+  },
+  {
+    "id": "basic.drive",
+    "word": "drive",
+    "meaning": "开车；驾驶",
+    "pronunciation": "draɪv",
+    "example": "I drive to work.",
+    "translation": "我开车上班。",
+    "memoryCue": "自己开着车走，用 drive。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "开车",
+      "驾驶",
+      "开车；驾驶"
+    ],
+    "formation": "drive · 开车；驾驶",
+    "explanation": "自己开着车走，用 drive。",
+    "assigned": 67
+  },
+  {
+    "id": "basic.wear",
+    "word": "wear",
+    "meaning": "穿；戴",
+    "pronunciation": "wɛr",
+    "example": "I wear a coat in winter.",
+    "translation": "我冬天穿外套。",
+    "memoryCue": "衣服、帽子在身上，用 wear。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "穿",
+      "戴",
+      "穿；戴"
+    ],
+    "formation": "wear · 穿；戴",
+    "explanation": "衣服、帽子在身上，用 wear。",
+    "assigned": 67
+  },
+  {
+    "id": "basic.choose",
+    "word": "choose",
+    "meaning": "选；选择",
+    "pronunciation": "tʃuz",
+    "example": "Please choose a seat.",
+    "translation": "请选一个座位。",
+    "memoryCue": "从几样里挑一样，用 choose。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "选",
+      "选择",
+      "选；选择"
+    ],
+    "formation": "choose · 选；选择",
+    "explanation": "从几样里挑一样，用 choose。",
+    "assigned": 68
+  },
+  {
+    "id": "basic.study",
+    "word": "study",
+    "meaning": "学习",
+    "pronunciation": "ˈstʌdi",
+    "example": "I study English every day.",
+    "translation": "我每天学英语。",
+    "memoryCue": "花时间看书做练习，用 study。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "学习"
+    ],
+    "formation": "study · 学习",
+    "explanation": "花时间看书做练习，用 study。",
+    "assigned": 68
+  },
+  {
+    "id": "basic.teach",
+    "word": "teach",
+    "meaning": "教",
+    "pronunciation": "titʃ",
+    "example": "Can you teach me?",
+    "translation": "你能教我吗？",
+    "memoryCue": "把会的东西教给别人，用 teach。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "教"
+    ],
+    "formation": "teach · 教",
+    "explanation": "把会的东西教给别人，用 teach。",
+    "assigned": 68
+  },
+  {
+    "id": "basic.welcome",
+    "word": "welcome",
+    "meaning": "欢迎",
+    "pronunciation": "ˈwɛlkəm",
+    "example": "Welcome to our city.",
+    "translation": "欢迎来到我们的城市。",
+    "memoryCue": "有客人来，说 welcome。You are welcome 是「不客气」。",
+    "category": "核心高频词",
+    "partOfSpeech": "感叹词",
+    "acceptedAnswers": [
+      "欢迎"
+    ],
+    "formation": "welcome · 欢迎",
+    "explanation": "有客人来，说 welcome。You are welcome 是「不客气」。",
+    "assigned": 68
+  },
+  {
+    "id": "basic.excuse",
+    "word": "excuse",
+    "meaning": "原谅",
+    "pronunciation": "ɪkˈskjuz",
+    "example": "Excuse me, where is the bank?",
+    "translation": "打扰一下，银行在哪儿？",
+    "memoryCue": "开口问陌生人之前，先说 Excuse me。",
+    "category": "核心高频词",
+    "partOfSpeech": "动词",
+    "acceptedAnswers": [
+      "原谅"
+    ],
+    "formation": "excuse · 原谅",
+    "explanation": "开口问陌生人之前，先说 Excuse me。",
+    "assigned": 69
   }
 ]

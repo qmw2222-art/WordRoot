@@ -111,8 +111,8 @@ struct HomeLearningProgress: View {
         Text("已完成 \(completedDayCount) / \(course.days.count) 天")
             .font(.footnote)
             .accessibilityIdentifier("course.completedCount")
-        let total = lexicon.familySenseIDs.union(lexicon.basicWords.keys).count
-        Text("已学 \(items.count) / \(total) 个用法")
+        let total = Set(course.days.flatMap(\.lessonIDs)).count
+        Text("已学 \(items.count) / \(total) 个词")
             .font(.footnote).accessibilityIdentifier("course.learnedSenses")
         ProgressView(value: Double(completedDayCount), total: Double(course.days.count))
             .tint(MapStyle.accent)
