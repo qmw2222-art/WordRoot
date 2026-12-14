@@ -34,9 +34,54 @@ struct DataSettingsView: View {
     @State private var confirmingRestore = false
     @State private var confirmingDelete = false
     @State private var message: String?
+    @AppStorage(StudyJournal.storageKey) private var journalData = Data()
+    @State private var reminderDenied = false
+
+    private var journal: StudyJournal { StudyJournal.decode(journalData) }
+
+    private func updatePlan(_ change: (inout StudyJournal) -> Void) {
+        var copy = journal
+        change(&copy)
+        journalData = copy.encoded
+        let plan = copy
+        Task {
+            guard plan.reminderEnabled else { StudyReminder.cancel(); return }
+            let allowed = await StudyReminder.schedule(hour: plan.reminderHour, minute: plan.reminderMinute)
+            reminderDenied = !allowed
+            if !allowed {
+                var off = StudyJournal.decode(journalData)
+                off.reminderEnabled = false
+                journalData = off.encoded
+            }
+        }
+    }
+
+    private var reminderTime: Binding<Date> {
+        Binding {
+            Calendar.current.date(from: DateComponents(hour: journal.reminderHour, minute: journal.reminderMinute)) ?? .now
+        } set: { date in
+            let parts = Calendar.current.dateComponents([.hour, .minute], from: date)
+            updatePlan { $0.reminderHour = parts.hour ?? 20; $0.reminderMinute = parts.minute ?? 0 }
+        }
+    }
 
     var body: some View {
         Form {
+            Section {
+                Picker("每天学习", selection: Binding { journal.dailyMinutes } set: { minutes in updatePlan { $0.dailyMinutes = minutes } }) {
+                    ForEach(StudyJournal.minuteChoices, id: \.self) { Text("\($0) 分钟").tag($0) }
+                }.accessibilityIdentifier("settings.dailyMinutes")
+                Toggle("每天提醒我", isOn: Binding { journal.reminderEnabled } set: { on in updatePlan { $0.reminderEnabled = on } })
+                    .accessibilityIdentifier("settings.reminder")
+                if journal.reminderEnabled {
+                    DatePicker("提醒时间", selection: reminderTime, displayedComponents: .hourAndMinute)
+                }
+                if reminderDenied {
+                    Text("系统没有允许通知。请到「设置 › 通知」里为词根地图打开。").font(.footnote).foregroundStyle(MapStyle.secondary)
+                }
+            } header: { Text("学习计划") } footer: {
+                Text("时长决定每天开口说的词数：30 分钟 4 个，45 分钟 6 个，60 分钟 10 个。")
+            }
             Section("英语发音") {
                 Label {
                     VStack(alignment: .leading, spacing: 4) {
@@ -144,6 +189,7 @@ struct DataSettingsView: View {
             try context.save()
             BackupService.replaceFamilyCursors(with: [:], defaults: studyDefaults)
             BackupService.replacePractice(with: [:], defaults: studyDefaults)
+            StudyReminder.cancel()
             clearPreviousNavigation()
             message = "学习进度已重置，可以从第 1 天开始。"
             Task { await subscription.refresh() }

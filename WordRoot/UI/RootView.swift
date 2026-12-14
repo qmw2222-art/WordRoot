@@ -90,10 +90,38 @@ private struct HistoryView: View {
     @Query(sort: \CourseDayRecord.updatedAt, order: .reverse) private var lessons: [CourseDayRecord]
     let lexicon: Lexicon
     let course: DailyCourse?
+    @AppStorage(StudyJournal.storageKey) private var journalData = Data()
+
+    @ViewBuilder private var planSummary: some View {
+        let journal = StudyJournal.decode(journalData)
+        if !journal.studiedOn.isEmpty {
+            Section("本周") {
+                let week = Calendar.current.dateInterval(of: .weekOfYear, for: .now)
+                let logs = journal.days.values
+                let inWeek: (Date?) -> Bool = { date in date.map { week?.contains($0) == true } ?? false }
+                Text("学了 \(journal.studiedThisWeek(at: .now)) 天" + (journal.calendarDay(at: .now).map { " · 开始后的第 \($0) 天" } ?? ""))
+                    .font(.headline).accessibilityIdentifier("history.week")
+                Text("句型 \(logs.filter { inWeek($0.patternDoneAt) }.count) 课 · 听对话 \(logs.filter { inWeek($0.listeningDoneAt) }.count) 段 · 开口说 \(logs.filter { inWeek($0.speakingDoneAt) }.count) 轮")
+                    .font(.subheadline).foregroundStyle(MapStyle.secondary)
+            }.listRowBackground(MapStyle.page)
+        }
+        if !journal.tests.isEmpty {
+            Section("阶段测") {
+                ForEach(journal.tests.sorted { $0.day > $1.day }) { test in
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(test.day >= 100 ? "结业测" : "第 \(test.day) 天").font(.headline)
+                        Text("单词 \(test.wordsCorrect)/\(test.wordsTotal)" + (test.sentencesTotal > 0 ? " · 句子 \(test.sentencesCorrect)/\(test.sentencesTotal)" : "") + " · \(test.takenAt.formatted(date: .abbreviated, time: .omitted))")
+                            .font(.footnote).foregroundStyle(MapStyle.secondary)
+                    }.accessibilityIdentifier("history.test.\(test.day)")
+                }
+            }.listRowBackground(MapStyle.page)
+        }
+    }
 
     var body: some View {
         NavigationStack {
             List {
+                planSummary
                 if let course, !lessons.isEmpty {
                     Section("课程进度") {
                         ForEach(lessons) { record in

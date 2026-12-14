@@ -44,6 +44,25 @@ struct CourseView: View {
         case recentUsage(Int, String, String)
         case phase(CoursePhase)
         case day(Int, fromBeginning: Bool = false)
+        case pattern(Int)
+        case listening(Int)
+        case speaking(Int)
+        case test(Int)
+    }
+
+    private let content = DailyContent.bundled
+    @AppStorage(StudyJournal.storageKey) private var journalData = Data()
+
+    /// The lesson whose pattern and dialogue are next: the last finished one until both are done, then today's.
+    private var planDay: (day: Int, wordsFinished: Bool)? {
+        let journal = StudyJournal.decode(journalData)
+        if let last = completedDays.max() {
+            let log = journal.days[last]
+            let owed = (content.patterns[last] != nil && log?.patternDoneAt == nil)
+                || (content.dialogues[last] != nil && log?.listeningDoneAt == nil)
+            if owed || suggestedDay == nil { return (last, true) }
+        }
+        return suggestedDay.map { ($0.id, false) }
     }
 
     private var completedDays: Set<Int> {
@@ -144,6 +163,22 @@ struct CourseView: View {
                             .id(day.id)
                         }
                     }
+                case .pattern(let number):
+                    if let pattern = content.patterns[number] {
+                        MembershipGate(free: DailyCourse.freeDays.contains(number), context: "学第 \(number) 天的句型") {
+                            PatternLessonView(pattern: pattern)
+                        }
+                    }
+                case .listening(let number):
+                    if let dialogue = content.dialogues[number] {
+                        MembershipGate(free: DailyCourse.freeDays.contains(number), context: "听第 \(number) 天的对话") {
+                            ListeningView(dialogue: dialogue)
+                        }
+                    }
+                case .speaking(let number):
+                    SpeakingRoundView(day: number, lexicon: lexicon)
+                case .test(let stage):
+                    AssessmentView(stage: stage, lexicon: lexicon)
                 }
             }
         }
@@ -295,6 +330,10 @@ struct CourseView: View {
                 Label("100 天课程已完成", systemImage: "checkmark.seal.fill")
                     .font(.title2.weight(.bold))
                 Text("回到下面的课程路线，就能重温任何一组词。")
+            }
+            if let plan = planDay {
+                DailyPlanSection(day: plan.day, wordsFinished: plan.wordsFinished,
+                                 completedDayCount: completedDays.count, content: content)
             }
             Divider().padding(.top, 6)
             TimelineView(.everyMinute) { tick in

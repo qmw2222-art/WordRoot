@@ -182,6 +182,9 @@ enum BackupService {
                 if key == DelayedRecallJournal.storageKey {
                     return (try? JSONDecoder().decode(DelayedRecallJournal.self, from: value)) != nil
                 }
+                if key == StudyJournal.storageKey {
+                    return (try? JSONDecoder().decode(StudyJournal.self, from: value)) != nil
+                }
                 if key == DelayedRecallJournal.baselineKey {
                     return (try? JSONDecoder().decode([String: Bool].self, from: value)) != nil
                 }
@@ -209,6 +212,7 @@ enum BackupService {
         if key == TransferJournal.storageKey { return true }
         if key == DelayedRecallJournal.storageKey { return true }
         if key == DelayedRecallJournal.baselineKey { return true }
+        if key == StudyJournal.storageKey { return true }
         let prefix = "wordroot.talk."
         guard key.hasPrefix(prefix), let unit = Int(key.dropFirst(prefix.count)) else { return false }
         return CourseDay.dayRange.contains(unit) && key == prefix + String(unit)

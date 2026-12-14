@@ -86,6 +86,18 @@ def collect_texts(content, words_only):
                 for example in day.get("examples", []):
                     sentence = " ".join(piece["text"] for piece in example["pieces"])
                     add_example(sentence, example.get("reading"))
+        patterns = content / "patterns.json"
+        if patterns.is_file():
+            for lesson in json.loads(patterns.read_text()):
+                for example in lesson["examples"]:
+                    add_example(example["text"])
+                for drill in lesson["drills"]:
+                    add_example(drill["answer"])
+        listening = content / "listening.json"
+        if listening.is_file():
+            for dialogue in json.loads(listening.read_text()):
+                for line in dialogue["lines"]:
+                    add_example(line["text"])
     return sorted(phrases), readings
 
 
@@ -118,6 +130,9 @@ def coach_texts(content):
             phrases.add(spoken_meaning(word))
             phrases.add(word["memoryCue"])
             phrases.add(word.get("plainCue", word["memoryCue"]))
+    patterns = content / "patterns.json"
+    if patterns.exists():
+        phrases.update(lesson["explain"] for lesson in json.loads(patterns.read_text()))
     return sorted(phrases)
 
 

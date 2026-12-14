@@ -27,6 +27,9 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
 
     static let auditionID = "settings.voice.audition"
 
+    /// Slower playback for listening practice. 1 is the recorded speed.
+    @ObservationIgnored var playbackRate: Float = 1
+
     override init() {
         super.init()
         UserDefaults.standard.removeObject(forKey: "wordroot.englishVoice")
@@ -135,6 +138,8 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         }
         player = next.player
         next.player.volume = Self.runVolume
+        next.player.enableRate = playbackRate != 1
+        next.player.rate = playbackRate
         if recordedIndex == 0, let id = activeID {
             LessonPlaybackTrace.note("output-gain \(id) \(next.player.volume)")
         }

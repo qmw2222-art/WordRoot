@@ -6,6 +6,7 @@ struct CourseLessonView: View {
     @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(SpeechPlayer.self) private var speaker
     @Query private var records: [CourseDayRecord]
+    @AppStorage(StudyJournal.storageKey) private var planData = Data()
     @AppStorage("wordroot.course.autoGuide") private var autoGuide = true
     @State private var step: Int?
     @State private var revealedWordID: String?
@@ -51,6 +52,12 @@ struct CourseLessonView: View {
     private var position: Int { step ?? (fromBeginning ? 0 : record?.position(in: day) ?? 0) }
     private var teachingPosition: Int { day.teachingPosition(for: position) }
     private var finished: Bool { record?.isFinished(in: day) == true }
+    /// Whether this day's pattern or dialogue is still waiting on the home screen.
+    private var planOwed: Bool {
+        let log = StudyJournal.decode(planData).days[day.id], content = DailyContent.bundled
+        return (content.patterns[day.id] != nil && log?.patternDoneAt == nil)
+            || (content.dialogues[day.id] != nil && log?.listeningDoneAt == nil)
+    }
     private var learned: Set<String> { record?.credited(in: day) ?? [] }
     private var words: [Word] { day.words(in: lexicon) }
     private var studiedWords: [Word] { words.filter { learned.contains($0.id) } }
@@ -146,6 +153,8 @@ struct CourseLessonView: View {
         }
         .background(MapStyle.page.ignoresSafeArea()).foregroundStyle(MapStyle.ink)
         .toolbar(.visible, for: .navigationBar).toolbarBackground(MapStyle.page, for: .navigationBar)
+        .toolbar(.hidden, for: .tabBar)
+        .onAppear { planData = StudyJournal.decode(planData).marking(.now).encoded }
         .navigationTitle("第 \(day.id) 天").navigationBarTitleDisplayMode(.inline)
         .toolbar {
             if !studiedFamilyWords.isEmpty {
@@ -396,6 +405,15 @@ struct CourseLessonView: View {
                 .font(.subheadline).frame(minHeight: 44)
                 .accessibilityIdentifier("course.pause")
                 .accessibilityHint("保存进度，回到首页")
+            }
+            if finished, position == day.lastStep, missingFamilyIDs.isEmpty, planOwed {
+                Button("做句型和听力") {
+                    stopAudio()
+                    returnToCourse()
+                }
+                .font(.subheadline).frame(minHeight: 44)
+                .accessibilityIdentifier("course.todayTasks")
+                .accessibilityHint("回到首页，接着做今天的句型和听对话")
             }
             Button {
                 if awaitingMeaning, let word {
