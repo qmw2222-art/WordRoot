@@ -82,6 +82,25 @@ final class DailyPlanTests: XCTestCase {
         XCTAssertEqual(app.buttons["plan.speaking"].value as? String, "已完成")
     }
 
+    func testPlacementCheckIsOfferedOnceAndRecorded() {
+        app.launch()
+        tap("plan.entryTest", timeout: 8)
+        var answered = 0
+        while !app.staticTexts["test.words"].exists {
+            tap("test.option0")
+            tap("test.next")
+            answered += 1
+            XCTAssertLessThanOrEqual(answered, 20)
+        }
+        XCTAssertEqual(answered, 20)
+        XCTAssertTrue(app.staticTexts["test.words"].label.hasPrefix("抽查的 20 个词里认识"))
+        tap("test.done")
+        XCTAssertTrue(app.buttons["plan.pattern"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["plan.entryTest"].exists)
+        app.tabBars.buttons["记录"].tap()
+        XCTAssertTrue(app.staticTexts["入学测"].waitForExistence(timeout: 5))
+    }
+
     func testStudyPlanSettingsKeepTheChosenMinutes() {
         app.launch()
         app.tabBars.buttons["设置"].tap()

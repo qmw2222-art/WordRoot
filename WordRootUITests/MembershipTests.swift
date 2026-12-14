@@ -139,6 +139,7 @@ final class MembershipTests: XCTestCase {
         XCTAssertTrue(due.waitForExistence(timeout: 10))
         due.tap()
         XCTAssertTrue(app.staticTexts["cards.prompt"].waitForExistence(timeout: 8))
+        if app.buttons["cards.showChoices"].waitForExistence(timeout: 8) { app.buttons["cards.showChoices"].tap() }
         let studiedWord = app.buttons["cards.choice.form.form.0"]
         XCTAssertTrue(studiedWord.waitForExistence(timeout: 8))
         studiedWord.tap()
@@ -236,12 +237,21 @@ final class MembershipTests: XCTestCase {
         }
     }
 
+    /// Build 52 hides the tab bar inside an open lesson; step back out to reach the other tabs.
+    private func showTabBar() {
+        for _ in 0..<3 where !app.tabBars.firstMatch.exists {
+            app.navigationBars.buttons.element(boundBy: 0).tap()
+        }
+    }
+
     private func showSettingsOffers() {
+        showTabBar()
         app.tabBars.buttons["设置"].tap()
         if !app.buttons["membership.restore"].exists { tap("settings.membership") }
     }
 
     private func mapSearch(_ term: String) {
+        showTabBar()
         app.tabBars.buttons["地图"].tap()
         while !app.textFields["map.search"].exists {
             let back = app.navigationBars.buttons.element(boundBy: 0)
@@ -256,6 +266,7 @@ final class MembershipTests: XCTestCase {
     }
 
     private func openDay(_ day: Int) {
+        showTabBar()
         app.tabBars.buttons["课程"].tap()
         if !app.buttons["course.phase.daily"].exists {
             app.tabBars.buttons["课程"].tap()
@@ -266,6 +277,14 @@ final class MembershipTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // A derived word asks the learner to work out its meaning before moving on.
+        if ["course.next", "course.practiceFamily"].contains(id), app.buttons["course.revealMeaning"].exists {
+            app.buttons["course.revealMeaning"].tap()
+        }
+        // Meaning recall opens with a free answer; the four choices are a hint the learner asks for.
+        if id.hasPrefix("cards.choice."), !app.buttons[id].exists, app.buttons["cards.showChoices"].waitForExistence(timeout: 6) {
+            app.buttons["cards.showChoices"].tap()
+        }
         let button = app.buttons[id].firstMatch
         for _ in 0..<8 {
             if button.exists && button.isHittable { button.tap(); return }

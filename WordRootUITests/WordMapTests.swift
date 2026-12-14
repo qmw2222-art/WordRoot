@@ -126,6 +126,7 @@ final class WordMapTests: XCTestCase {
         tap("word.practice")
         XCTAssertFalse(app.textFields.firstMatch.exists)
         tap("cards.mode.meaning")
+        tap("cards.showChoices")
         let correct = app.buttons["cards.choice.sense.export.goods"]
         XCTAssertTrue(correct.waitForExistence(timeout: 4)); correct.tap()
         XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("出口"))
@@ -243,7 +244,7 @@ final class WordMapTests: XCTestCase {
         app.launch()
         XCTAssertEqual(app.staticTexts["course.completedCount"].label, "已完成 1 / 100 天")
         XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 2 天")
-        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 17 / 1333 个用法")
+        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 17 / 1333 个词")
     }
 
     func testCourseStagesAndLinkToWordMap() async throws {
@@ -321,6 +322,10 @@ final class WordMapTests: XCTestCase {
     }
 
     private func tap(_ identifier: String, file: StaticString = #filePath, line: UInt = #line) {
+        // Meaning recall opens with a free answer; the four choices are a hint the learner asks for.
+        if identifier.hasPrefix("cards.choice."), !app.buttons[identifier].exists, app.buttons["cards.showChoices"].waitForExistence(timeout: 6) {
+            app.buttons["cards.showChoices"].tap()
+        }
         let button = app.buttons[identifier].firstMatch
         if identifier.hasPrefix("course.related.") {
             let lesson = app.scrollViews.firstMatch

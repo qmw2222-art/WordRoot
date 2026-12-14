@@ -17,6 +17,10 @@ final class NoviceJourneyTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // A derived word asks the learner to work out its meaning before moving on.
+        if ["course.next", "course.practiceFamily"].contains(id), app.buttons["course.revealMeaning"].exists {
+            app.buttons["course.revealMeaning"].tap()
+        }
         if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
         if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
         let button = app.buttons[id].firstMatch
@@ -57,7 +61,9 @@ final class NoviceJourneyTests: XCTestCase {
             tap("cards.choice." + id)
         }
         XCTAssertTrue(app.buttons["cards.close"].waitForExistence(timeout: 5))
-        XCTAssertEqual(app.buttons["cards.close"].label, "继续学 I（我）")
+        // The round opened from the lesson footer closes with the sheet's own "完成";
+        // "继续学 …" belongs to the round opened from the word list.
+        XCTAssertEqual(app.buttons["cards.close"].label, "完成")
         tap("cards.close")
         XCTAssertTrue(app.staticTexts["course.word"].waitForExistence(timeout: 5))
         XCTAssertEqual(app.staticTexts["course.word"].label, "I")
@@ -72,8 +78,10 @@ final class NoviceJourneyTests: XCTestCase {
         app.terminate()
         app.launch()
         let resume = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'home.resumeCards.'")).firstMatch
-        XCTAssertTrue(resume.waitForExistence(timeout: 5))
+        XCTAssertTrue(resume.waitForExistence(timeout: 10))
         for value in ["port", "第 4 张"] { XCTAssertTrue(resume.label.contains(value), resume.label) }
+        // Build 52's daily tasks sit above the saved round, so it can start below the fold.
+        for _ in 0..<4 where !resume.isHittable { app.swipeUp() }
         XCTAssertTrue(resume.isHittable)
         resume.tap()
         XCTAssertTrue(app.staticTexts["第 4 张 · 共 8 张"].waitForExistence(timeout: 5))

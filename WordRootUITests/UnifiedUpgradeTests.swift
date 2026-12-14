@@ -17,6 +17,10 @@ final class UnifiedUpgradeTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // Meaning recall opens with a free answer; the four choices are a hint the learner asks for.
+        if id.hasPrefix("cards.choice."), !app.buttons[id].exists, app.buttons["cards.showChoices"].waitForExistence(timeout: 6) {
+            app.buttons["cards.showChoices"].tap()
+        }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 6), id, file: file, line: line)
         for _ in 0..<4 where !button.isHittable { app.swipeUp() }

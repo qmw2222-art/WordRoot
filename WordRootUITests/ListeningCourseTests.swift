@@ -29,8 +29,11 @@ final class ListeningCourseTests: XCTestCase {
         tap("course.start"); tap("course.family.all")
         for (id, english, chinese) in family {
             let meaning = app.staticTexts["family.meaning"]
-            XCTAssertTrue(meaning.waitForExistence(timeout: 8), english)
+            XCTAssertTrue(app.staticTexts["family.word"].waitForExistence(timeout: 8), english)
             XCTAssertEqual(app.staticTexts["family.word"].label, english)
+            // A word built on one already studied keeps its meaning closed until the learner asks.
+            if app.buttons["family.revealMeaning"].exists { tap("family.revealMeaning") }
+            XCTAssertTrue(meaning.waitForExistence(timeout: 8), english)
             XCTAssertTrue(meaning.label.contains(chinese), meaning.label)
             if id == "port.transportation" {
                 let part = app.descendants(matching: .any).matching(identifier: "family.part.0").firstMatch
@@ -55,6 +58,7 @@ final class ListeningCourseTests: XCTestCase {
             if i == 0 { tap("cards.listen") }
             tap(spelling ? "cards.mode.spelling" : "cards.mode.meaning")
             let answer = app.buttons["cards.choice." + item.0]
+            showChoices()
             XCTAssertTrue(answer.waitForExistence(timeout: 3), item.0)
             XCTAssertTrue(spelling ? answer.label == item.1 : answer.label.contains(item.2), item.0)
             let choices = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).allElementsBoundByIndex
@@ -110,6 +114,7 @@ final class ListeningCourseTests: XCTestCase {
         tap("course.familyRecap.cards")
         for (index,item) in family.enumerated() {
             let answer = app.buttons["cards.choice." + item.0]
+            showChoices()
             XCTAssertTrue(answer.waitForExistence(timeout: 8), item.1)
             XCTAssertEqual(app.staticTexts["cards.family"].label, "port 词族")
             XCTAssertFalse(app.staticTexts["cards.prompt"].label.contains("例句"))
@@ -133,6 +138,8 @@ final class ListeningCourseTests: XCTestCase {
 
     func testReturningLearnerCompletesOnlyMissingFamilyWords() {
         app.terminate()
+        // A fresh store: the fixture only writes its build-11 record (1001) into an empty one.
+        app.launchEnvironment["WORDROOT_UI_TEST_RUN"] = UUID().uuidString
         app.launchEnvironment["WORDROOT_TEST_LEGACY_DAY"] = "completed-v11"
         app.launch()
         XCTAssertTrue(app.staticTexts["course.completedCount"].label.contains("1 / 100"))
@@ -148,7 +155,8 @@ final class ListeningCourseTests: XCTestCase {
         tap("course.familyReview")
         for (id, spelling, meaning) in family { assertRow("course.familyRecap", id, spelling, meaning) }
         tap("course.familyRecap.cards")
-        XCTAssertTrue(app.staticTexts["第 1 张 · 共 8 张"].exists)
+        XCTAssertTrue(app.staticTexts["第 1 张 · 共 8 张"].waitForExistence(timeout: 5))
+        showChoices()
         XCTAssertTrue(app.buttons["cards.choice.sense.import.goods"].waitForExistence(timeout: 5))
         app.terminate(); app.launch()
         XCTAssertTrue(app.staticTexts["course.completedCount"].label.contains("1 / 100"))
@@ -179,7 +187,8 @@ final class ListeningCourseTests: XCTestCase {
         snapshot("dayList")
         tap("course.recapCards")
         tap("cards.mode.meaning")
-        XCTAssertTrue(app.buttons["cards.choice.sense.import.goods"].exists)
+        showChoices()
+        XCTAssertTrue(app.buttons["cards.choice.sense.import.goods"].waitForExistence(timeout: 5))
     }
 
     func testForgottenWordComesBackAndTheHomeQueueUpdates() {
@@ -192,7 +201,7 @@ final class ListeningCourseTests: XCTestCase {
         XCTAssertTrue(due.label.contains("1 个词"), due.label)
         snapshot("dueHome")
         tap("home.due")
-        tap("cards.unknown")
+        tap("cards.skip")
         XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("进口"))
         XCTAssertTrue(app.staticTexts["cards.clue"].exists)
         let date = app.staticTexts["cards.nextDate"].label
@@ -220,7 +229,8 @@ final class ListeningCourseTests: XCTestCase {
         for (id, english, chinese) in family { assertRow("family.recap", id, english, chinese) }
         tap("family.recapCards")
         tap("cards.mode.meaning")
-        XCTAssertTrue(app.buttons["cards.choice.sense.import.goods"].exists)
+        showChoices()
+        XCTAssertTrue(app.buttons["cards.choice.sense.import.goods"].waitForExistence(timeout: 5))
     }
 
     func testFirstLessonAndMapShowEveryWordWithoutScrolling() {
@@ -257,8 +267,9 @@ final class ListeningCourseTests: XCTestCase {
         openListedDay(31)
         let verb = app.buttons["course.branch.duc.conduct"]
         let noun = app.buttons["course.branch.duc.conduct.behavior"]
-        XCTAssertTrue(verb.label.hasPrefix("conduct，"))
-        XCTAssertTrue(noun.label.hasPrefix("conduct，"))
+        XCTAssertTrue(verb.waitForExistence(timeout: 5) && noun.exists)
+        XCTAssertTrue(verb.label.hasPrefix("conduct"), verb.label)
+        XCTAssertTrue(noun.label.hasPrefix("conduct"), noun.label)
         XCTAssertNotEqual(verb.label, noun.label)
     }
 
@@ -298,7 +309,18 @@ final class ListeningCourseTests: XCTestCase {
         add(shot)
     }
 
+    /// Meaning recall starts with an open answer; the four choices are a hint the learner asks for.
+    private func showChoices() {
+        let anyChoice = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'")).firstMatch
+        let hint = app.buttons["cards.showChoices"]
+        if !anyChoice.exists, hint.waitForExistence(timeout: 8) { tap("cards.showChoices") }
+    }
+
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // A derived word asks the learner to work out its meaning first.
+        if id == "course.next", app.staticTexts["course.word"].exists, app.buttons["course.revealMeaning"].exists {
+            app.buttons["course.revealMeaning"].tap()
+        }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 8), id, file: file, line: line)
         if id == "course.family.all" {

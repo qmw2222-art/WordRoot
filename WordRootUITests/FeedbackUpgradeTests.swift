@@ -41,6 +41,7 @@ final class FeedbackUpgradeTests: XCTestCase {
 
     func testDefaultChineseAndManualEnglishAcrossCardsAndHome() {
         tap("home.due")
+        tap("cards.showChoices")
         let choices = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'"))
         XCTAssertTrue(choices.firstMatch.waitForExistence(timeout: 8))
         XCTAssertTrue(choices.allElementsBoundByIndex.allSatisfy { $0.label.range(of: "[一-龥]", options: .regularExpression) != nil })
@@ -58,6 +59,7 @@ final class FeedbackUpgradeTests: XCTestCase {
         tap("course.start")
         tap("course.family.all")
         tap("family.recapCards")
+        tap("cards.showChoices")
         XCTAssertTrue(choices.firstMatch.waitForExistence(timeout: 8))
         XCTAssertTrue(app.staticTexts["cards.prompt"].label.contains("意思"))
         XCTAssertTrue(choices.allElementsBoundByIndex.allSatisfy { $0.label.range(of: "[一-龥]", options: .regularExpression) != nil })
@@ -72,6 +74,7 @@ final class FeedbackUpgradeTests: XCTestCase {
             app.launchArguments = ["-wordroot.course.autoGuide", "NO"]
             app.launch()
             tap("home.due")
+            tap("cards.showChoices")
             let target = app.buttons["cards.choice.basic." + word]
             XCTAssertTrue(target.waitForExistence(timeout: 15))
             XCTAssertTrue(target.label.hasPrefix(meaning), target.label)
@@ -85,7 +88,8 @@ final class FeedbackUpgradeTests: XCTestCase {
             XCTAssertTrue(target.waitForExistence(timeout: 8))
             XCTAssertEqual(target.label, word)
             target.tap()
-            XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("选对了"))
+            let feedback = app.staticTexts["cards.feedback"].label
+            XCTAssertTrue(feedback.hasPrefix("提示后想起来了") || feedback.hasPrefix("选项辨认正确"), feedback)
         }
     }
 
@@ -100,13 +104,20 @@ final class FeedbackUpgradeTests: XCTestCase {
         XCTAssertEqual(root.label, "port")
         let y = root.frame.midY
         app.swipeUp()
-        XCTAssertTrue(root.isHittable)
+        // The pinned bar is opaque, but words scrolled underneath it still answer the accessibility hit test
+        // at the label's centre, so check the bar's own control and its unchanged position.
+        XCTAssertTrue(root.exists)
+        XCTAssertTrue(app.buttons["family.reminder.audio"].isHittable)
         XCTAssertEqual(root.frame.midY, y, accuracy: 4)
         tap("family.next")
         XCTAssertEqual(root.label, "port")
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // Meaning recall opens with a free answer; the four choices are a hint the learner asks for.
+        if id.hasPrefix("cards.choice."), !app.buttons[id].exists, app.buttons["cards.showChoices"].waitForExistence(timeout: 6) {
+            app.buttons["cards.showChoices"].tap()
+        }
         let button = app.buttons[id].firstMatch
         for _ in 0..<6 where !button.isHittable { app.swipeUp() }
         XCTAssertTrue(button.waitForExistence(timeout: 6), id, file: file, line: line)

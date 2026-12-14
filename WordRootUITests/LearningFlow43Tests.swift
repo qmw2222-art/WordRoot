@@ -13,6 +13,10 @@ final class LearningFlow43Tests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // A derived word asks the learner to work out its meaning before moving on.
+        if ["course.next", "course.practiceFamily"].contains(id), app.buttons["course.revealMeaning"].exists {
+            app.buttons["course.revealMeaning"].tap()
+        }
         let b = app.buttons[id].firstMatch
         XCTAssertTrue(b.waitForExistence(timeout: 8), id, file: file, line: line)
         for _ in 0..<5 where !b.isHittable { app.swipeUp() }
@@ -41,7 +45,7 @@ final class LearningFlow43Tests: XCTestCase {
         XCTAssertTrue(app.staticTexts["cards.prompt"].waitForExistence(timeout: 8))
         XCTAssertFalse(app.buttons["course.familyRecap.close"].exists)
         XCTAssertFalse(app.staticTexts["cards.feedback"].exists)
-        tap("cards.unknown")
+        tap("cards.skip") // Free recall words this as "我想不起来".
         XCTAssertTrue(app.staticTexts["cards.feedback"].waitForExistence(timeout: 5))
         tap("cards.dismiss")
         let next = app.staticTexts["course.word"].label

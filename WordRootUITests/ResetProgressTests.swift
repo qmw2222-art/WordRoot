@@ -21,7 +21,7 @@ final class ResetProgressTests: XCTestCase {
         app.buttons["search.basic.bag"].tap()
         XCTAssertEqual(app.staticTexts["word.word"].label, "bag")
         app.tabBars.buttons["设置"].tap()
-        app.buttons["删除本机学习记录"].tap()
+        deleteButton().tap()
         app.alerts.buttons["删除"].tap()
         app.tabBars.buttons["地图"].tap()
         XCTAssertTrue(app.staticTexts["map.title"].waitForExistence(timeout: 5))
@@ -42,20 +42,26 @@ final class ResetProgressTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["course.root"].waitForExistence(timeout: 5))
         app.buttons["course.next"].tap()
         XCTAssertEqual(app.staticTexts["course.word"].label, "import")
+        // Build 52 hides the tab bar inside a lesson, so leave the lesson before opening Settings.
+        XCTAssertFalse(app.tabBars.firstMatch.exists)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        XCTAssertTrue(start.label.contains("import"), start.label)
 
         app.tabBars.buttons["设置"].tap()
-        let delete = app.buttons["删除本机学习记录"]
-        XCTAssertTrue(delete.waitForExistence(timeout: 5))
-        delete.tap()
+        deleteButton().tap()
         let cancel = app.alerts.buttons["取消"]
         XCTAssertTrue(cancel.waitForExistence(timeout: 5))
         cancel.tap()
 
         app.tabBars.buttons["课程"].tap()
+        XCTAssertTrue(start.label.contains("import"), start.label)
+        start.tap()
         XCTAssertEqual(app.staticTexts["course.word"].label, "import")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
 
         app.tabBars.buttons["设置"].tap()
-        app.buttons["删除本机学习记录"].tap()
+        deleteButton().tap()
         let confirmation = app.alerts["删除本机学习记录？"]
         XCTAssertTrue(confirmation.waitForExistence(timeout: 5))
         confirmation.buttons["删除"].tap()
@@ -63,7 +69,8 @@ final class ResetProgressTests: XCTestCase {
         app.tabBars.buttons["课程"].tap()
         XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 1 天")
         XCTAssertEqual(app.staticTexts["course.completedCount"].label, "已完成 0 / 100 天")
-        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1333 个用法")
+        // With no records left the learner is on the build-51 course: 1333 − 178 advanced + 161 core words.
+        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1316 个词")
         XCTAssertTrue(app.buttons["course.start"].label.contains("跟我学第一课"))
 
         app.tabBars.buttons["记录"].tap()
@@ -75,6 +82,14 @@ final class ResetProgressTests: XCTestCase {
         XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 1 天")
         XCTAssertEqual(app.staticTexts["course.currentWord"].label, "drink")
         XCTAssertEqual(app.staticTexts["course.currentGroupName"].label, "drink 词族")
-        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1333 个用法")
+        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1316 个词")
+    }
+
+    /// The delete action is the last row of Settings and sits below the fold since the study-plan rows were added.
+    private func deleteButton(file: StaticString = #filePath, line: UInt = #line) -> XCUIElement {
+        let delete = app.buttons["删除本机学习记录"]
+        for _ in 0..<6 where !(delete.exists && delete.isHittable) { app.swipeUp() }
+        XCTAssertTrue(delete.isHittable, file: file, line: line)
+        return delete
     }
 }

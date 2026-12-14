@@ -10,6 +10,10 @@ final class FirstStepsTests: XCTestCase {
         app.launchArguments = ["-wordroot.course.autoGuide","NO"]
     }
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // Meaning recall opens with a free answer; the four choices are a hint the learner asks for.
+        if id.hasPrefix("cards.choice."), !app.buttons[id].exists, app.buttons["cards.showChoices"].waitForExistence(timeout: 6) {
+            app.buttons["cards.showChoices"].tap()
+        }
         let b = app.buttons[id].firstMatch
         for _ in 0..<8 {
             if b.exists && b.isHittable { b.tap(); return }
@@ -25,7 +29,7 @@ final class FirstStepsTests: XCTestCase {
         tap("course.start")
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.word"].label,"import")
-        XCTAssertTrue(app.staticTexts["course.group"].label.contains("1 / 2"))
+        XCTAssertTrue(app.staticTexts["course.group"].label.contains("1 / 17"), app.staticTexts["course.group"].label)
         XCTAssertFalse(app.buttons["course.pause"].exists)
         XCTAssertEqual(app.staticTexts["course.context.line"].label,"We import tea.")
         tap("course.context.pieces")
@@ -37,7 +41,7 @@ final class FirstStepsTests: XCTestCase {
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.context.line"].label,"We export tea.")
         XCTAssertFalse(app.staticTexts["course.context.piece.0"].exists)
-        XCTAssertTrue(app.staticTexts["course.group"].label.contains("2 / 2"))
+        XCTAssertTrue(app.staticTexts["course.group"].label.contains("2 / 17"), app.staticTexts["course.group"].label)
         tap("course.pause")
         XCTAssertTrue(app.buttons["course.start"].label.contains("transport"))
         XCTAssertTrue(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of:",",with:"").contains("2 / 1333"))
@@ -70,7 +74,8 @@ final class FirstStepsTests: XCTestCase {
         XCTAssertFalse(app.staticTexts["cards.comparison"].exists)
         tap(right)
         XCTAssertFalse(app.staticTexts["cards.comparison"].exists)
-        XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("选对了"))
+        let feedback = app.staticTexts["cards.feedback"].label
+        XCTAssertTrue(feedback.hasPrefix("提示后想起来了") || feedback.hasPrefix("选项辨认正确"), feedback)
         XCTAssertEqual(app.staticTexts["cards.nextDate"].label,due)
     }
 }

@@ -67,11 +67,16 @@ final class DailyStartTests: XCTestCase {
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.word"].label, "drink")
         XCTAssertEqual(app.staticTexts["course.example"].label, "I drink water.")
-        for _ in ids {
+        // The overview grid is lazy, so count the lesson itself: 16 build-50 words plus the core words is, am.
+        var studied = ["drink"]
+        while !app.staticTexts["course.done"].exists && studied.count < 30 {
             if app.buttons["course.revealMeaning"].exists { tap("course.revealMeaning") }
             tap("course.next")
             if app.buttons["course.familyRecap.close"].exists { tap("course.familyRecap.close") }
+            if app.staticTexts["course.word"].exists { studied.append(app.staticTexts["course.word"].label) }
         }
+        XCTAssertEqual(studied.count, 18, studied.joined(separator: " "))
+        XCTAssertEqual(Array(studied.suffix(2)), ["is", "am"])
         startSecondDay()
     }
 

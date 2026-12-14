@@ -137,6 +137,7 @@ final class WordFlowTests: XCTestCase {
         tap("cards.mode.meaning")
         XCTAssertFalse(app.staticTexts["cards.feedback"].exists)
         let choices = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'cards.choice.'"))
+        tap("cards.showChoices")
         XCTAssertGreaterThanOrEqual(choices.count, 3)
         let wrong = choices.allElementsBoundByIndex.first { !$0.label.contains("出口") }!
         wrong.tap()
@@ -145,7 +146,7 @@ final class WordFlowTests: XCTestCase {
         XCTAssertTrue(date.contains("分钟"))
         tap("cards.next")
         tap("cards.mode.meaning")
-        app.buttons["cards.choice.sense.export.goods"].tap()
+        tap("cards.choice.sense.export.goods")
         XCTAssertEqual(app.staticTexts["cards.nextDate"].label, date)
         XCTAssertTrue(app.staticTexts["cards.done"].waitForExistence(timeout: 5))
         app.terminate(); app.launch()
@@ -162,9 +163,14 @@ final class WordFlowTests: XCTestCase {
         }
         tap("course.recapCards")
         tap("cards.mode.meaning")
-        let answers = app.buttons.matching(identifier: "cards.choice.sense.import.goods")
-        XCTAssertTrue(answers.firstMatch.waitForExistence(timeout: 4))
-        answers.firstMatch.tap()
+        // An unaided answer earns the long interval; asking for the choices would count as a hint.
+        let recall = app.textFields["cards.recallAnswer"]
+        XCTAssertTrue(recall.waitForExistence(timeout: 4))
+        recall.tap()
+        recall.typeText("进口")
+        tap("cards.recallSubmit")
+        XCTAssertTrue(app.staticTexts["cards.feedback"].waitForExistence(timeout: 4))
+        XCTAssertTrue(app.staticTexts["cards.feedback"].label.hasPrefix("独立回忆正确"), app.staticTexts["cards.feedback"].label)
         XCTAssertTrue(app.staticTexts["cards.nextDate"].label.contains("天"))
         app.terminate(); app.launch()
         XCTAssertEqual(app.buttons["home.due"].value as? String, "共有16个词到期")
@@ -191,6 +197,14 @@ final class WordFlowTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // A derived word asks the learner to work out its meaning before moving on.
+        if ["course.next", "course.practiceFamily"].contains(id), app.buttons["course.revealMeaning"].exists {
+            app.buttons["course.revealMeaning"].tap()
+        }
+        // Meaning recall opens with a free answer; the four choices are a hint the learner asks for.
+        if id.hasPrefix("cards.choice."), !app.buttons[id].exists, app.buttons["cards.showChoices"].waitForExistence(timeout: 6) {
+            app.buttons["cards.showChoices"].tap()
+        }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 4), id, file: file, line: line)
         if id.hasPrefix("course.branch.") || id.hasPrefix("course.context.") || id=="word.practice" {

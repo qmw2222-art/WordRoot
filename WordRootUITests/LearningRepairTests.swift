@@ -16,6 +16,10 @@ final class LearningRepairTests: XCTestCase {
     }
 
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        // A derived word asks the learner to work out its meaning before moving on.
+        if ["course.next", "course.practiceFamily"].contains(id), app.buttons["course.revealMeaning"].exists {
+            app.buttons["course.revealMeaning"].tap()
+        }
         if id.hasPrefix("cards.choice.") && !app.buttons[id].exists { tap("cards.showChoices", file: file, line: line) }
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 8), id, file: file, line: line)
@@ -96,6 +100,7 @@ final class LearningRepairTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["cards.feedback"].label.contains("进口"))
         tap("cards.next")
         XCTAssertTrue(second.waitForExistence(timeout: 5))
+        tap("cards.showChoices")
         XCTAssertTrue(app.buttons["cards.choice." + port[1]].waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons["cards.next"].exists)
     }

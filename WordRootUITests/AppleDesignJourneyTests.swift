@@ -100,6 +100,10 @@ final class AppleDesignJourneyTests: XCTestCase {
         let prompt = app.staticTexts["cards.prompt"]
         XCTAssertTrue(prompt.waitForExistence(timeout: 8))
         XCTAssertEqual(prompt.label, "听到的词是什么意思？")
+        // Meaning recall opens with a free answer; the four choices are a hint the learner asks for.
+        let hint = app.buttons["cards.showChoices"]
+        XCTAssertTrue(hint.waitForExistence(timeout: 8))
+        hint.tap()
         let correct = app.buttons["cards.choice.basic.like"]
         XCTAssertTrue(correct.waitForExistence(timeout: 12))
         correct.tap()
