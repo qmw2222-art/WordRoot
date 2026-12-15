@@ -2,7 +2,11 @@ import XCTest
 
 @MainActor
 final class ReplayExistingProgressTests: XCTestCase {
-    func testContinueExistingThirdDayWithoutCreditingOrConsumingAWord() {
+    func testContinueExistingThirdDayWithoutCreditingOrConsumingAWord() throws {
+        // This replays one phone's saved third day. It reads the app's own store, not a test store,
+        // so it only means something after a copy of that data is put into the simulator by hand.
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["WORDROOT_REPLAY_PHONE_DATA"] == "1",
+                          "需要先把一份停在第 3 天的真机学习数据放进模拟器，再带 TEST_RUNNER_WORDROOT_REPLAY_PHONE_DATA=1 运行")
         continueAfterFailure = false
         let app = XCUIApplication()
         app.launchEnvironment["WORDROOT_UI_TEST_RUN"] = "$id"

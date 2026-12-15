@@ -328,14 +328,8 @@ final class WordMapTests: XCTestCase {
         }
         let button = app.buttons[identifier].firstMatch
         if identifier.hasPrefix("course.related.") {
-            let lesson = app.scrollViews.firstMatch
+            // The link is pinned under the word card; wait for the card instead of swiping for it.
             XCTAssertTrue(button.waitForExistence(timeout: 6), identifier, file: file, line: line)
-            // This link belongs to the lesson scroll view above the pinned practice controls.
-            for _ in 0..<5 {
-                let point = CGPoint(x: button.frame.midX, y: button.frame.midY)
-                if lesson.frame.insetBy(dx: 0, dy: 8).contains(point) { break }
-                if point.y > lesson.frame.midY { lesson.swipeUp() } else { lesson.swipeDown() }
-            }
         }
         for _ in 0..<12 where !button.isHittable {
             if button.exists && button.frame.midY < app.frame.midY {

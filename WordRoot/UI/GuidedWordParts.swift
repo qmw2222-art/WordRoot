@@ -44,8 +44,6 @@ struct WordPartsView: View {
         VStack(alignment: .leading, spacing: 4) {
             Text(parts.map(\.text).joined(separator: "  +  ")).font(.system(.title3, design: .serif, weight: .semibold))
                 .foregroundStyle(MapStyle.pine).accessibilityLabel(formation).accessibilityIdentifier(prefix + ".formation")
-            Text("点喇叭，先听整词，再听亮起的部分。")
-                .font(.caption).foregroundStyle(MapStyle.secondary)
             ForEach(parts.indices, id: \.self) { index in
                 let part = parts[index]
                 HStack(spacing: 6) {
@@ -82,45 +80,105 @@ struct SentenceInStudy: View {
     let soundID: String
     let open: (String) -> Void
     var pieces: [LessonPhrase.Piece] = []
+    /// A word card shows its sentence on the page itself; the lesson overview keeps the panel.
+    var framed = true
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var showingPieces = false
 
+    /// The phrase-by-phrase switch gets a line of its own in the panel and at the largest text sizes.
+    private var togglesOnOwnLine: Bool { framed || typeSize.isAccessibilitySize }
+
     var body: some View {
-        MapPanel {
-            VStack(alignment: .leading, spacing: 6) {
-                IllustratedSentence(text: text, imageID: "course.context.scene") {
-                    HStack(alignment: .firstTextBaseline) {
-                        Text(text).font(.system(.title3, design: .serif, weight: .medium))
-                            .accessibilityIdentifier("course.context.line")
-                        Spacer(minLength: 2)
-                        SpeechButton(id: soundID, text: text, label: "听这句话", identifier: "course.context.audio")
-                            .labelStyle(.iconOnly)
-                    }
-                    Text(translation).font(.subheadline).foregroundStyle(MapStyle.secondary)
+        if framed {
+            MapPanel { lines }
+        } else {
+            lines.padding(.top, 10)
+                .overlay(alignment: .top) { Rectangle().fill(MapStyle.line).frame(height: 1) }
+        }
+    }
+
+    private var piecesToggle: some View {
+        Button { showingPieces.toggle() } label: {
+            Label("逐段看意思", systemImage: showingPieces ? "chevron.up" : "chevron.down")
+                .font(.subheadline).fixedSize().frame(minHeight: 44)
+        }
+        .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
+        .accessibilityIdentifier("course.context.pieces")
+        .accessibilityValue(showingPieces ? "已展开" : "已收起")
+    }
+
+    private var translationText: some View {
+        Text(translation).font(.subheadline).foregroundStyle(MapStyle.secondary)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    private var others: [Word] { neighbors.filter { $0.id != current } }
+
+    private var lines: some View {
+        VStack(alignment: .leading, spacing: framed ? 6 : 2) {
+            if togglesOnOwnLine || pieces.isEmpty || others.isEmpty {
+                arrangement(switchBesideLinks: false)
+            } else {
+                // On a word card the phrase-by-phrase switch shares the line of links to the
+                // sentence's other words when they leave it room, and the translation's line otherwise.
+                ViewThatFits(in: .horizontal) {
+                    VStack(alignment: .leading, spacing: 2) { arrangement(switchBesideLinks: true) }
+                    VStack(alignment: .leading, spacing: 2) { arrangement(switchBesideLinks: false) }
                 }
-                if !pieces.isEmpty {
-                    Button { showingPieces.toggle() } label: {
-                        Label("逐段看意思", systemImage: showingPieces ? "chevron.up" : "chevron.down")
-                            .font(.subheadline).frame(minHeight: 44)
-                    }
-                    .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
-                    .accessibilityIdentifier("course.context.pieces")
-                    .accessibilityValue(showingPieces ? "已展开" : "已收起")
-                    if showingPieces {
-                        ForEach(pieces.indices, id: \.self) { index in
-                            let piece = pieces[index]
-                            Text(piece.text.trimmingCharacters(in: CharacterSet(charactersIn: ".,?!")) + " · " + piece.meaning)
-                                .font(.subheadline).accessibilityIdentifier("course.context.piece.\(index)")
-                        }
-                    }
+            }
+        }.frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    @ViewBuilder private func arrangement(switchBesideLinks: Bool) -> some View {
+        let sentence = IllustratedSentence(text: text, imageID: "course.context.scene") {
+            HStack(alignment: .firstTextBaseline) {
+                Text(text).font(.system(.title3, design: .serif, weight: .medium))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("course.context.line")
+                Spacer(minLength: 2)
+                SpeechButton(id: soundID, text: text, label: "听这句话", identifier: "course.context.audio")
+                    .labelStyle(.iconOnly)
+            }
+            if togglesOnOwnLine || pieces.isEmpty || switchBesideLinks {
+                translationText
+            } else {
+                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                    translationText
+                    Spacer(minLength: 4)
+                    piecesToggle
                 }
-                let others = neighbors.filter { $0.id != current }
-                if !others.isEmpty {
-                    ViewThatFits(in: .horizontal) {
-                        HStack(spacing: 7) { wordLinks(others) }
-                        VStack(alignment: .leading, spacing: 3) { wordLinks(others) }
-                    }
+            }
+        }
+        if switchBesideLinks {
+            // Wrapping text asks for no width here, so only the line of links and the switch
+            // decides whether this arrangement fits.
+            sentence.frame(idealWidth: 0, maxWidth: .infinity, alignment: .leading)
+            HStack(spacing: 7) {
+                wordLinks(others)
+                Spacer(minLength: 4)
+                piecesToggle
+            }
+            pieceLines.frame(idealWidth: 0, maxWidth: .infinity, alignment: .leading)
+        } else {
+            sentence
+            if !pieces.isEmpty, togglesOnOwnLine { piecesToggle }
+            pieceLines
+            if !others.isEmpty {
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 7) { wordLinks(others) }
+                    VStack(alignment: .leading, spacing: 3) { wordLinks(others) }
                 }
-            }.frame(maxWidth: .infinity, alignment: .leading)
+            }
+        }
+    }
+
+    @ViewBuilder private var pieceLines: some View {
+        if showingPieces {
+            ForEach(pieces.indices, id: \.self) { index in
+                let piece = pieces[index]
+                Text(piece.text.trimmingCharacters(in: CharacterSet(charactersIn: ".,?!")) + " · " + piece.meaning)
+                    .font(.subheadline).accessibilityIdentifier("course.context.piece.\(index)")
+            }
         }
     }
 

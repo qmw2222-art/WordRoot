@@ -91,7 +91,7 @@ struct CourseLessonView: View {
                 LessonRootReminder(family: family, prefix: "course", soundID: sound + ".reminder")
             }
             ScrollView {
-                VStack(alignment: .leading, spacing: 15) {
+                VStack(alignment: .leading, spacing: 12) {
                     if position == 0 { opening }
                     else if let word {
                         if !family.words.contains(where: { $0.id == word.id }) {
@@ -118,23 +118,17 @@ struct CourseLessonView: View {
                                 courseWordHeader(word)
                             }
                         }
-                        if !awaitingMeaning, !earlierWords.isEmpty {
-                            Button {
-                                stopAudio()
-                                earlierRound = ReviewRound(words: earlierWords)
-                            } label: {
-                                Label("回想前面学过的词", systemImage: "ear").frame(minHeight: 44)
-                            }.accessibilityIdentifier("course.recallEarlier")
+                        if typeSize.isAccessibilitySize, !awaitingMeaning {
+                            // Large text keeps the full labels, one under another, in the scrolling page.
+                            if !earlierWords.isEmpty {
+                                Button(action: recallEarlier) {
+                                    Label("回想前面学过的词", systemImage: "ear").frame(minHeight: 44)
+                                }.accessibilityIdentifier("course.recallEarlier")
+                            }
+                            if !word.example.isEmpty { tryNewSentenceButton(for: word) }
                         }
-                        if (typeSize.isAccessibilitySize || justLearnedFamily), !awaitingMeaning, !word.example.isEmpty {
-                            tryNewSentenceButton(for: word)
-                        }
-                        if day.dailyStart == true, day.id > DailyCourse.freeDays.upperBound,
-                           let focus = day.starterExamples?.first,
-                           focus.ids.first(where: { day.studyBasicIDs.contains($0) }) == word.id {
-                            talkLink
-                        }
-                        if !awaitingMeaning, lexicon.entry(id: word.id) != nil {
+                        if typeSize.isAccessibilitySize, offersTalk(after: word) { talkLink }
+                        if typeSize.isAccessibilitySize, !awaitingMeaning, lexicon.entry(id: word.id) != nil {
                             Button { openWord(word.id) } label: {
                                 Label("沿 \(word.word) 看关联词", systemImage: "point.3.connected.trianglepath.dotted")
                                     .frame(minHeight: 44)
@@ -143,19 +137,22 @@ struct CourseLessonView: View {
                     } else { recap }
                 }
                 .padding(.horizontal, word == nil ? 16 : 20)
-                .padding(.top, word == nil ? 8 : 20).padding(.bottom, 20)
+                .padding(.top, word == nil ? 8 : 12).padding(.bottom, word == nil ? 20 : 8)
                 .frame(maxWidth: 620, alignment: .leading).frame(maxWidth: .infinity)
             }
+            .scrollBounceBehavior(.basedOnSize)
             .id(position)
-            if justLearnedFamily && !awaitingMeaning {
-                Button { advance(practiceFamily: true) } label: {
-                    Label("先不看词表，练听音", systemImage: "ear")
-                        .font(.headline).frame(maxWidth: .infinity, minHeight: 44)
+            if typeSize.isAccessibilitySize {
+                if justLearnedFamily && !awaitingMeaning {
+                    Button { advance(practiceFamily: true) } label: {
+                        Label("先不看词表，练听音", systemImage: "ear")
+                            .font(.headline).frame(maxWidth: .infinity, minHeight: 44)
+                    }
+                    .foregroundStyle(MapStyle.pine)
+                    .accessibilityIdentifier("course.practiceFamily")
                 }
-                .foregroundStyle(MapStyle.pine)
-                .accessibilityIdentifier("course.practiceFamily")
-            } else if !typeSize.isAccessibilitySize, !awaitingMeaning, let word, !word.example.isEmpty {
-                tryNewSentenceButton(for: word)
+            } else if !awaitingMeaning, let word {
+                sidePathRow(sidePaths(for: word))
             }
             controls
         }
@@ -232,13 +229,108 @@ struct CourseLessonView: View {
         }.accessibilityIdentifier("course.family.all")
     }
 
+    private func tryNewSentenceTitle(for word: Word) -> String {
+        word.id == "drink.drinkable" ? "换一句试试" : "在句子里试试"
+    }
+
+    private func tryNewSentence() {
+        stopAudio()
+        checkingWordMeaning = true
+    }
+
+    private func recallEarlier() {
+        stopAudio()
+        earlierRound = ReviewRound(words: earlierWords)
+    }
+
     private func tryNewSentenceButton(for word: Word) -> some View {
-        Button { stopAudio(); checkingWordMeaning = true } label: {
-            Text(word.id == "drink.drinkable" ? "合上词卡，换一句试试" : "合上词卡，在句子里试试")
+        Button(action: tryNewSentence) {
+            Text("合上词卡，" + tryNewSentenceTitle(for: word))
                 .font(.subheadline.weight(.semibold))
                 .frame(maxWidth: .infinity, minHeight: 44).contentShape(Rectangle())
         }.buttonStyle(.plain).foregroundStyle(MapStyle.pine)
             .accessibilityIdentifier("course.tryNewSentence")
+    }
+
+    /// Something a learner may do from a word card besides going on to the next word.
+    private struct SidePath: Identifiable {
+        enum Target {
+            case action(() -> Void)
+            case speaking
+        }
+
+        let id: String
+        let title: String
+        let spoken: String
+        var icon: String? = nil
+        let target: Target
+    }
+
+    /// The day's first everyday word, from day 11 on, leads to saying today's words aloud.
+    private func offersTalk(after word: Word) -> Bool {
+        guard day.dailyStart == true, day.id > DailyCourse.freeDays.upperBound,
+              let focus = day.starterExamples?.first else { return false }
+        return focus.ids.first(where: { day.studyBasicIDs.contains($0) }) == word.id
+    }
+
+    private func sidePaths(for word: Word) -> [SidePath] {
+        let sentence = tryNewSentenceTitle(for: word)
+        let paths: [SidePath?] = [
+            word.example.isEmpty ? nil : SidePath(id: "course.tryNewSentence", title: sentence,
+                                                  spoken: "合上词卡，" + sentence, target: .action(tryNewSentence)),
+            earlierWords.isEmpty ? nil : SidePath(id: "course.recallEarlier", title: "回想学过的词",
+                                                  spoken: "回想前面学过的词", target: .action(recallEarlier)),
+            offersTalk(after: word) ? SidePath(id: "course.talk", title: "开口说", spoken: "用今天的词开口",
+                                               target: .speaking) : nil,
+            lexicon.entry(id: word.id) == nil ? nil : SidePath(id: "course.related.\(word.id)", title: "关联词",
+                                                               spoken: "沿 \(word.word) 看关联词",
+                                                               target: .action { openWord(word.id) }),
+            justLearnedFamily ? SidePath(id: "course.practiceFamily", title: "练听音", spoken: "先不看词表，练听音",
+                                         icon: "ear", target: .action { advance(practiceFamily: true) }) : nil,
+        ]
+        return paths.compactMap { $0 }
+    }
+
+    /// The side paths on one line above the main button, so the card itself needs no scrolling.
+    /// When the titles do not fit on one line they take two, at full size.
+    private func sidePathRow(_ paths: [SidePath]) -> some View {
+        let firstLine = (paths.count + 1) / 2
+        return ViewThatFits(in: .horizontal) {
+            sidePathLine(paths)
+            VStack(spacing: 0) {
+                sidePathLine(Array(paths.prefix(firstLine)))
+                sidePathLine(Array(paths.dropFirst(firstLine)))
+            }
+        }
+        .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
+        .padding(.horizontal, 20)
+    }
+
+    private func sidePathLine(_ paths: [SidePath]) -> some View {
+        HStack(spacing: 0) {
+            ForEach(Array(paths.enumerated()), id: \.element.id) { index, path in
+                if index > 0 { Spacer(minLength: 12) }
+                Group {
+                    switch path.target {
+                    case .action(let action): Button(action: action) { sidePathTitle(path) }
+                    case .speaking: NavigationLink { DailySpeakingView(day: day) } label: { sidePathTitle(path) }
+                    }
+                }
+                // Voice Control hears the short title on screen as well as the fuller spoken label.
+                .accessibilityLabel(path.spoken).accessibilityInputLabels([path.title, path.spoken])
+                .accessibilityIdentifier(path.id)
+            }
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    private func sidePathTitle(_ path: SidePath) -> some View {
+        HStack(spacing: 4) {
+            if let icon = path.icon { Image(systemName: icon).accessibilityHidden(true) }
+            Text(path.title).lineLimit(1).fixedSize()
+        }
+        .font(.subheadline.weight(.semibold))
+        .frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
     }
 
     private var talkLink: some View {
@@ -247,8 +339,12 @@ struct CourseLessonView: View {
         }.accessibilityIdentifier("course.talk")
     }
 
-    private func overviewGrid(_ entries: [Word]) -> some View {
-        WordOverviewGrid(words: entries, prefix: "course.branch.", learned: learned, concealNewDerivatives: true) { word in
+    /// The rows of two-column words that a lesson's two lists can show on one screen of the largest phones.
+    private static let twoColumnOverviewRows = 11
+
+    private func overviewGrid(_ entries: [Word], dense: Bool = false) -> some View {
+        WordOverviewGrid(words: entries, prefix: "course.branch.", learned: learned, concealNewDerivatives: true,
+                         dense: dense) { word in
             if let index = day.lessonIDs.firstIndex(of: word.id) { go(index + 1) }
         }
     }
@@ -278,15 +374,17 @@ struct CourseLessonView: View {
                 Text(day.firstBoundRoot ? WordFamily.firstIntroduction : family.rootIntro).font(.subheadline)
                 overviewGrid(words)
             } else {
+                // Past what two columns can show on one screen, both lists use three.
+                let dense = (related.count + 1) / 2 + (other.count + 1) / 2 > Self.twoColumnOverviewRows
                 if day.firstBoundRoot { Text(WordFamily.firstIntroduction).font(.subheadline) }
                 if !related.isEmpty {
                     Text("\(family.root) 词族").font(.headline)
                         .accessibilityIdentifier("course.overview.family")
-                    overviewGrid(related)
+                    overviewGrid(related, dense: dense)
                 }
                 Text("本课还会用到").font(.headline)
                     .accessibilityIdentifier("course.overview.other")
-                overviewGrid(other)
+                overviewGrid(other, dense: dense)
             }
             VStack(alignment: .leading, spacing: 6) {
                 Text(day.guide).accessibilityIdentifier("course.guide")
@@ -347,21 +445,23 @@ struct CourseLessonView: View {
                     let line = day.dialogue[index]
                     SentenceInStudy(text: line.text, translation: line.translation,
                         neighbors: index == 0 ? [] : everyday.filter { $0.id == "basic.bag" },
-                        current: word.id, soundID: sound + (index == 0 ? ".question" : ".reply"), open: openContextWord)
+                        current: word.id, soundID: sound + (index == 0 ? ".question" : ".reply"), open: openContextWord,
+                        framed: overview)
                 }
             }
         } else if let example = day.starterExample(for: word.id) {
             SentenceInStudy(text: example.text, translation: example.translation,
                             neighbors: example.ids.compactMap { lexicon.word(id: $0) },
                             current: overview ? nil : word.id, soundID: sound + ".use",
-                            open: openContextWord, pieces: example.pieces)
+                            open: openContextWord, pieces: example.pieces, framed: overview)
         } else if word.id == day.bridge.familyID, let neighbor = lexicon.word(id: day.bridge.basicID) {
             SentenceInStudy(text: day.bridge.text, translation: day.bridge.translation, neighbors: [neighbor],
-                            current: word.id, soundID: sound + ".use", open: openContextWord)
+                            current: word.id, soundID: sound + ".use", open: openContextWord, framed: overview)
         } else {
             SentenceInStudy(text: word.example, translation: word.translation,
                             neighbors: everyday.filter { $0.example == word.example && $0.translation == word.translation },
-                            current: overview ? nil : word.id, soundID: sound + ".use", open: openContextWord)
+                            current: overview ? nil : word.id, soundID: sound + ".use", open: openContextWord,
+                            framed: overview)
         }
     }
 

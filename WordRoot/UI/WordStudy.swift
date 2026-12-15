@@ -1,34 +1,73 @@
 import SwiftData
 import SwiftUI
 
+/// The sound of a word on one line: IPA, its speaker, the part of speech and the reading aid.
 struct WordPronunciationRow: View {
+    @Environment(\.dynamicTypeSize) private var typeSize
     let word: Word
     let prefix: String
     let audioID: String
+    var note: String? = nil
     @State private var hintOpen = false
 
     var body: some View {
+        let hint = WordReadingAid.lookup(word.word, ipa: word.pronunciation)
         VStack(alignment: .leading, spacing: 2) {
-            HStack(spacing: 6) {
-                Text(verbatim: "/\(word.pronunciation ?? "")/")
-                    .font(.system(.title3, design: .serif)).foregroundStyle(MapStyle.secondary)
-                    .accessibilityIdentifier(prefix + ".ipa")
-                SpeechButton(id: audioID, text: word.word, pronunciation: word.pronunciation,
-                             label: "听发音", identifier: prefix + ".audio.word")
+            if typeSize.isAccessibilitySize {
+                sound
+                if let note { noteText(note) }
+                if hint != nil { hintToggle }
+            } else {
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 6) {
+                        sound
+                        if let note { noteText(note) }
+                        Spacer(minLength: 4)
+                        if hint != nil { hintToggle }
+                    }
+                    VStack(alignment: .leading, spacing: 0) {
+                        HStack(spacing: 6) {
+                            sound
+                            Spacer(minLength: 4)
+                            if hint != nil { hintToggle }
+                        }
+                        if let note { noteText(note) }
+                    }
+                }
             }
-            if let hint = WordReadingAid.lookup(word.word, ipa: word.pronunciation) {
-                Button { hintOpen.toggle() } label: {
-                    Label("中文谐音", systemImage: hintOpen ? "chevron.up" : "chevron.down")
-                        .font(.subheadline).frame(minHeight: 44)
-                }
-                .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
-                .accessibilityIdentifier(prefix + ".readingAid")
-                if hintOpen {
-                    Text(hint.sound).font(.headline).accessibilityIdentifier(prefix + ".readingSound")
-                    Text(hint.tip).font(.footnote).foregroundStyle(MapStyle.secondary)
-                }
+            if let hint, hintOpen {
+                Text(hint.sound).font(.headline).accessibilityIdentifier(prefix + ".readingSound")
+                Text(hint.tip).font(.footnote).foregroundStyle(MapStyle.secondary)
             }
         }
+    }
+
+    private var sound: some View {
+        HStack(spacing: 6) {
+            Text(verbatim: "/\(word.pronunciation ?? "")/")
+                .font(.system(.title3, design: .serif)).foregroundStyle(MapStyle.secondary)
+                .accessibilityIdentifier(prefix + ".ipa")
+            listen
+        }
+    }
+
+    @ViewBuilder private var listen: some View {
+        let button = SpeechButton(id: audioID, text: word.word, pronunciation: word.pronunciation,
+                                  label: "听发音", identifier: prefix + ".audio.word")
+        if typeSize.isAccessibilitySize { button } else { button.labelStyle(.iconOnly) }
+    }
+
+    private func noteText(_ note: String) -> some View {
+        Text(note).font(.subheadline).foregroundStyle(MapStyle.secondary)
+    }
+
+    private var hintToggle: some View {
+        Button { hintOpen.toggle() } label: {
+            Label("中文谐音", systemImage: hintOpen ? "chevron.up" : "chevron.down")
+                .font(.subheadline).fixedSize().frame(minHeight: 44)
+        }
+        .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
+        .accessibilityIdentifier(prefix + ".readingAid")
     }
 }
 
@@ -149,28 +188,76 @@ struct StudyCard<Usage: View>: View {
     }
 
     @ViewBuilder private var exampleText: some View {
-        Text(word.example).font(.system(.title3, design: .serif, weight: .medium))
-            .foregroundStyle(MapStyle.ink).fixedSize(horizontal: false, vertical: true)
-            .accessibilityIdentifier(prefix + ".example")
+        HStack(alignment: .firstTextBaseline, spacing: 4) {
+            Text(word.example).font(.system(.title3, design: .serif, weight: .medium))
+                .foregroundStyle(MapStyle.ink).fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier(prefix + ".example")
+            Spacer(minLength: 2)
+            SpeechButton(id: soundID + ".example", text: word.example, label: "听例句",
+                         identifier: prefix + ".audio.example")
+                .labelStyle(.iconOnly)
+        }
         Text(word.translation).font(.body).foregroundStyle(MapStyle.secondary)
             .fixedSize(horizontal: false, vertical: true)
     }
 
-    private var teaching: some View {
-        VStack(alignment: .leading, spacing: 18) {
-            VStack(alignment: .leading, spacing: 8) {
-                Text(word.word).font(.system(.largeTitle, design: .serif, weight: .bold))
-                    .foregroundStyle(MapStyle.ink).accessibilityIdentifier(prefix + ".word")
-                HStack(alignment: .center, spacing: 10) {
-                    Text(word.meaning).font(.title2.weight(.semibold)).foregroundStyle(MapStyle.ink)
-                        .accessibilityIdentifier(prefix + ".meaning")
+    private var partOfSpeechNote: String? {
+        let shown = !word.id.hasPrefix("basic.") || ["名词", "动词", "介词", "形容词", "副词"].contains(word.partOfSpeech)
+        return shown ? word.partOfSpeech : nil
+    }
+
+    private var guideButton: some View {
+        let active = speaker.activeID == soundID
+        // Voice Control hears the words on screen as well as the fuller spoken label.
+        let spokenNames: [String] = active ? ["停止", "停止讲解"] : ["讲解", "听老师讲记法"]
+        return Button {
+            failed = !speaker.toggleGuide(id: soundID, lines: word.studyNarration)
+        } label: {
+            Label(active ? "停止" : "讲解", systemImage: active ? "pause.circle.fill" : "play.circle.fill")
+                .font(.subheadline.weight(.semibold)).fixedSize().frame(minHeight: 44)
+        }
+        .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
+        .accessibilityLabel(active ? "停止讲解" : "听老师讲记法")
+        .accessibilityInputLabels(spokenNames)
+        .accessibilityIdentifier(prefix + ".demo")
+        .accessibilityValue(active ? "带读中" : "可播放")
+    }
+
+    private var spelling: some View {
+        Text(word.word).font(.system(.largeTitle, design: .serif, weight: .bold))
+            .foregroundStyle(MapStyle.ink).accessibilityIdentifier(prefix + ".word")
+    }
+
+    /// The guide button sits beside the word. A word too long for that keeps its size and the button drops below.
+    @ViewBuilder private var wordLine: some View {
+        let stacked = VStack(alignment: .leading, spacing: 0) {
+            spelling.fixedSize(horizontal: false, vertical: true)
+            guideButton
+        }
+        if typeSize.isAccessibilitySize {
+            stacked
+        } else {
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .firstTextBaseline, spacing: 8) {
+                    spelling.lineLimit(1)
                     Spacer(minLength: 4)
+                    guideButton
                 }
-                if !word.id.hasPrefix("basic.") || ["名词", "动词", "介词", "形容词", "副词"].contains(word.partOfSpeech) {
-                    Text("词性 · \(word.partOfSpeech)").font(.subheadline).foregroundStyle(MapStyle.secondary)
-                }
+                stacked
             }
-            WordPronunciationRow(word: word, prefix: prefix, audioID: soundID + ".word")
+        }
+    }
+
+    /// Word, sound and meaning first, then how it is built and one sentence: all on one screen.
+    private var teaching: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            VStack(alignment: .leading, spacing: 0) {
+                wordLine
+                WordPronunciationRow(word: word, prefix: prefix, audioID: soundID + ".word", note: partOfSpeechNote)
+                Text(word.meaning).font(.title2.weight(.semibold)).foregroundStyle(MapStyle.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier(prefix + ".meaning")
+            }
             meaningPicture
             if let parts = word.parts, let combined = word.combined {
                 WordPartsView(word: word, parts: parts, combined: combined, formation: word.formation, soundID: soundID, prefix: prefix)
@@ -180,32 +267,17 @@ struct StudyCard<Usage: View>: View {
                     .accessibilityIdentifier(prefix + ".formation")
             }
             if word.parts == nil {
-                Text(word.plainCue ?? word.memoryCue).accessibilityIdentifier(prefix + ".coach.word")
+                Text(word.plainCue ?? word.memoryCue).fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier(prefix + ".coach.word")
             }
-            Button {
-                failed = !speaker.toggleGuide(id: soundID, lines: word.studyNarration)
-            } label: {
-                Label(speaker.activeID == soundID ? "停止讲解" : "听老师讲记法",
-                      systemImage: speaker.activeID == soundID ? "pause.circle.fill" : "play.circle.fill")
-                    .font(.headline).frame(minHeight: 44)
-            }
-            .buttonStyle(.plain).foregroundStyle(MapStyle.pine)
-            .accessibilityIdentifier(prefix + ".demo")
-            .accessibilityValue(speaker.activeID == soundID ? "带读中" : "可播放")
             if failed { Text("声音暂时无法播放，请再点一次。").font(.footnote) }
             usage
-            if showsExample {
-                VStack(alignment: .leading, spacing: 12) {
-                    HStack {
-                        Text("放进一句话").font(.headline).foregroundStyle(MapStyle.secondary)
-                        Spacer(minLength: 8)
-                        SpeechButton(id: soundID + ".example", text: word.example, label: "听例句",
-                                     identifier: prefix + ".audio.example")
-                    }
+            if showsExample, !word.example.isEmpty {
+                VStack(alignment: .leading, spacing: 4) {
                     IllustratedSentence(text: word.example, imageID: prefix + ".exampleScene") { exampleText }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.vertical, 13)
+                .padding(.top, 10)
                 .overlay(alignment: .top) { Rectangle().fill(MapStyle.line).frame(height: 1) }
             }
         }
@@ -219,11 +291,13 @@ struct WordOverviewGrid: View {
     let prefix: String
     var learned: Set<String> = []
     var concealNewDerivatives = false
+    /// Three columns even for a short list, when it shares a full screen with another list.
+    var dense = false
     let select: (Word) -> Void
 
     private var columnCount: Int {
         if typeSize.isAccessibilitySize { return 1 }
-        return words.count > 18 && typeSize <= .large ? 3 : 2
+        return (dense || words.count > 18) && typeSize <= .large ? 3 : 2
     }
 
     var body: some View {

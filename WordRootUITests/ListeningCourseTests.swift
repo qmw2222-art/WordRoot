@@ -246,13 +246,18 @@ final class ListeningCourseTests: XCTestCase {
         snapshot("entire-port-map")
     }
 
-    func testLargestLessonShowsAll28UsesWithoutScrolling() async throws {
-        try await usePurchasedCourse()
+    func testLateLessonShowsEveryUseWithoutScrolling() async throws {
+        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.other")
         openListedDay(90)
         XCTAssertTrue(app.buttons["course.next"].waitForExistence(timeout: 5))
-        let count = 25
-        assertVisibleWords(prefix: "course.branch.", count: count, bottom: app.buttons["course.next"].frame.minY)
+        // The number of uses follows the course content; the lesson and its recap must list the same ones.
+        let count = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "course.branch.")).count
+        // In the earlier plan this lesson has more uses than two columns can show, so its lists take three.
+        XCTAssertGreaterThan(count, 22, "旧方案的第 90 天应当是一节两列放不下的大课")
+        // The page ends where its scrolling part does, a little above the main button.
+        let pageEnd = min(app.scrollViews.firstMatch.frame.maxY, app.buttons["course.next"].frame.minY)
+        assertVisibleWords(prefix: "course.branch.", count: count, bottom: pageEnd)
         snapshot("entire-largest-lesson")
         tap("course.lessonAutoVoice")
         tap("course.next")
@@ -266,7 +271,7 @@ final class ListeningCourseTests: XCTestCase {
     }
 
     func testConductShowsBothMeaningsInTheNewSequence() async throws {
-        try await usePurchasedCourse()
+        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.daily")
         openListedDay(31)
         let verb = app.buttons["course.branch.duc.conduct"]

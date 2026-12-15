@@ -23,7 +23,8 @@ final class MnemonicCourseTests: XCTestCase {
             XCTAssertTrue(tip.contains(clue), clue)
         }
         XCTAssertTrue(app.buttons["course.audio.word"].exists)
-        XCTAssertFalse(app.buttons["course.audio.example"].isHittable)
+        // From build 54 the example sentence and its speaker are on the card's first screen.
+        XCTAssertTrue(app.buttons["course.audio.example"].isHittable)
         tap("course.related.sense.export.goods")
         XCTAssertEqual(app.staticTexts["word.ipa"].label, "/ɛkˈspɔrt/")
         assertSoundBesideIPA("word")
