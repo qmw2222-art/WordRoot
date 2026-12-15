@@ -13,8 +13,8 @@
       "formation": "play 表示玩或参加游戏",
       "rootRelation": "同一个 play，换到球场上是打球，换到屏幕上是播放。",
       "explanation": "例句中的 play 取“玩”这个意思。",
-      "example": "Let's play a game.",
-      "translation": "我们玩个游戏吧。",
+      "example": "We play here.",
+      "translation": "我们在这儿玩。",
       "acceptedAnswers": [
         "玩"
       ],
@@ -29,8 +29,8 @@
       "formation": "play（参加比赛）+ er（人）= 选手",
       "rootRelation": "同一个 play，换到球场上是打球，换到屏幕上是播放。",
       "explanation": "例句中的 player 取“选手”这个意思。",
-      "example": "She's a tennis player.",
-      "translation": "她是网球选手。",
+      "example": "You are a good player.",
+      "translation": "你是个好选手。",
       "acceptedAnswers": [
         "选手"
       ],
@@ -58,8 +58,8 @@
       "formation": "re（再一次）+ play（播放）= 重播",
       "rootRelation": "同一个 play，换到球场上是打球，换到屏幕上是播放。",
       "explanation": "例句中的 replay 取“重播”这个意思。",
-      "example": "Can you replay that part?",
-      "translation": "你能把那段重放一遍吗？",
+      "example": "Can you replay it?",
+      "translation": "你能重放一遍吗？",
       "acceptedAnswers": [
         "重播"
       ],

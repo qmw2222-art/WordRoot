@@ -1,66 +1,61 @@
 [
  {
   "day": 1,
-  "title": "买一瓶凉水",
-  "scene": "你在公园的小卖部前，想买点凉水喝。",
+  "title": "哪边的水能喝",
+  "scene": "你在公园的饮水处，不确定哪边的水能喝，就问旁边的人。",
   "lines": [
    {
     "speaker": "A",
-    "text": "May I have some water, please?",
-    "translation": "请给我来点水，好吗？"
+    "text": "Is this water drinkable?",
+    "translation": "这水能喝吗？"
    },
    {
     "speaker": "B",
-    "text": "Yes. Cold water?",
-    "translation": "好的。要凉的吗？"
+    "text": "No. This is not drinking water.",
+    "translation": "不能，这不是饮用水。"
    },
    {
     "speaker": "A",
-    "text": "Yes, please. Cold, with ice.",
-    "translation": "要凉的，加冰。"
+    "text": "Is this drinking water?",
+    "translation": "那这个是饮用水吗？"
    },
    {
     "speaker": "B",
-    "text": "No ice. I am out of ice.",
-    "translation": "没冰了，冰用完了。"
+    "text": "Yes. This is drinking water.",
+    "translation": "是的，这是饮用水。"
    },
    {
     "speaker": "A",
-    "text": "OK. No ice.",
-    "translation": "行，那就不加冰。"
+    "text": "Is this drinkable?",
+    "translation": "这个能喝？"
    },
    {
     "speaker": "B",
-    "text": "A glass or a bottle?",
-    "translation": "要一杯还是一瓶？"
+    "text": "Yes. Drink this.",
+    "translation": "能喝，喝这个吧。"
    },
    {
     "speaker": "A",
-    "text": "A bottle, please.",
-    "translation": "来一瓶吧。"
-   },
-   {
-    "speaker": "B",
-    "text": "OK. A bottle of cold water.",
-    "translation": "好，一瓶凉水。"
+    "text": "OK. I drink this water.",
+    "translation": "好，我喝这个水。"
    }
   ],
   "questions": [
    {
-    "question": "这个人最后拿到了什么？",
+    "question": "哪一边的水可以喝？",
     "options": [
-     "一瓶凉水",
-     "一杯热水",
-     "一杯加冰的水"
+     "标着饮用水的那边",
+     "两边都可以",
+     "两边都不可以"
     ],
     "answer": 0
    },
    {
-    "question": "为什么水里没有加冰？",
+    "question": "这个人最后怎么做的？",
     "options": [
-     "天气太冷了",
-     "他不喜欢冰",
-     "店里的冰用完了"
+     "去买了一瓶水",
+     "没有喝水",
+     "喝了饮用水"
     ],
     "answer": 2
    }
@@ -68,68 +63,68 @@
  },
  {
   "day": 2,
-  "title": "邻居帮忙搬箱子",
-  "scene": "你要把一个箱子搬出去，邻居正好路过，过来搭把手。",
+  "title": "请邻居帮忙搬箱子",
+  "scene": "你要搬一个箱子，邻居正好路过，过来搭把手。",
   "lines": [
    {
     "speaker": "A",
-    "text": "I need a little help, please.",
-    "translation": "能帮我个小忙吗？"
+    "text": "I need help.",
+    "translation": "我需要帮忙。"
    },
    {
     "speaker": "B",
-    "text": "OK. Is it the box?",
-    "translation": "行。是这个箱子吗？"
+    "text": "Yes? Is this the box?",
+    "translation": "怎么了？是这个箱子吗？"
    },
    {
     "speaker": "A",
-    "text": "Yes. It needs to go out.",
-    "translation": "对，得把它搬出去。"
+    "text": "Yes. I need a helper.",
+    "translation": "对。我需要一个帮手。"
    },
    {
     "speaker": "B",
-    "text": "Let me help.",
-    "translation": "我来帮你。"
+    "text": "OK. I'll help you.",
+    "translation": "好，我来帮你。"
    },
    {
     "speaker": "A",
-    "text": "Thanks. Is it out?",
-    "translation": "谢谢。搬出去了吗？"
+    "text": "Thanks. This is helpful.",
+    "translation": "谢谢，帮大忙了。"
    },
    {
     "speaker": "B",
-    "text": "It is out. Need help again?",
-    "translation": "搬出去了。还要帮忙吗？"
+    "text": "You need water. Drink this.",
+    "translation": "你该喝点水了。喝这个。"
    },
    {
     "speaker": "A",
-    "text": "No, thanks. Have some cold water.",
-    "translation": "不用了，谢谢。喝点凉水吧。"
+    "text": "Is this drinking water?",
+    "translation": "这是饮用水吗？"
    },
    {
     "speaker": "B",
-    "text": "Yes, please. I need a drink!",
-    "translation": "好啊，我正想喝点东西！"
+    "text": "Yes. This is drinking water.",
+    "translation": "是的，这是饮用水。"
    }
   ],
   "questions": [
    {
-    "question": "箱子要搬到哪儿去？",
+    "question": "这个人请邻居帮什么忙？",
     "options": [
-     "搬进屋里",
-     "搬到楼上",
-     "搬到外面"
-    ],
-    "answer": 2
-   },
-   {
-    "question": "搬完以后，邻居喝了什么？",
-    "options": [
-     "果汁",
-     "凉水",
-     "热茶"
+     "找饮用水",
+     "搬箱子",
+     "找服务台"
     ],
     "answer": 1
+   },
+   {
+    "question": "搬完以后，邻居递过来什么？",
+    "options": [
+     "饮用水",
+     "一个箱子",
+     "一本自助书"
+    ],
+    "answer": 0
    }
   ]
  },

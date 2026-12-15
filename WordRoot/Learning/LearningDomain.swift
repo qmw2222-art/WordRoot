@@ -18,6 +18,8 @@ enum AnswerOutcome: String {
 
 enum ReviewGrade: String, Codable {
     case again
+    // Right, but with help: a choice, a hint or a corrected answer. The next interval is shorter.
+    case hard
     case good
 }
 

@@ -12,9 +12,9 @@ private enum SentenceScene: String {
         case "A glass of cold water with ice, please.": self = .ice
         case "Is this bottle full?": self = .fullBottle
         case "This bottle is empty.": self = .emptyBottle
-        case "May I have some water?": self = .requestWater
-        case "Can you help me?", "I need a little help.": self = .askingHelp
-        case "Help me lift this box.": self = .liftingBox
+        case "May I have some water?", "Can I have some water?", "Water, please.": self = .requestWater
+        case "Can you help me?", "I need a little help.", "I need some help.": self = .askingHelp
+        case "Help me lift this box.", "I help you.": self = .liftingBox
         default: return nil
         }
     }

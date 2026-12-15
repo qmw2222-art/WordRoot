@@ -13,8 +13,8 @@
       "formation": "pay 表示付钱",
       "rootRelation": "先记结账时的 pay。预先付和事后还，差别就在 pay 前面。",
       "explanation": "例句中的 pay 取“付款”这个意思。",
-      "example": "Can I pay by card?",
-      "translation": "我能刷卡吗？",
+      "example": "Can I pay here?",
+      "translation": "我能在这儿付款吗？",
       "acceptedAnswers": [
         "付款"
       ],
@@ -29,8 +29,8 @@
       "formation": "pay（付钱）+ ment（行为或结果）= 付款",
       "rootRelation": "先记结账时的 pay。预先付和事后还，差别就在 pay 前面。",
       "explanation": "例句中的 payment 取“付款”这个意思。",
-      "example": "Your payment went through.",
-      "translation": "你的付款成功了。",
+      "example": "Thanks. I have your payment.",
+      "translation": "谢谢，你的付款我收到了。",
       "acceptedAnswers": [
         "付款"
       ],
@@ -58,8 +58,8 @@
       "formation": "pay（工资）+ day（日子）= 发薪日",
       "rootRelation": "先记结账时的 pay。预先付和事后还，差别就在 pay 前面。",
       "explanation": "例句中的 payday 取“发薪日”这个意思。",
-      "example": "Friday is payday.",
-      "translation": "星期五发工资。",
+      "example": "It is payday.",
+      "translation": "今天发工资。",
       "acceptedAnswers": [
         "发薪日"
       ],
@@ -87,8 +87,8 @@
       "formation": "pre（事先）+ pay（付）= 预付",
       "rootRelation": "先记结账时的 pay。预先付和事后还，差别就在 pay 前面。",
       "explanation": "例句中的 prepay 取“预付”这个意思。",
-      "example": "We can prepay for breakfast.",
-      "translation": "我们可以预付早餐费。",
+      "example": "You can prepay here.",
+      "translation": "你可以在这儿预付。",
       "acceptedAnswers": [
         "预付"
       ],
@@ -116,7 +116,7 @@
       "formation": "pre（事先）+ paid（已经付过）= 预付费的",
       "rootRelation": "先记结账时的 pay。预先付和事后还，差别就在 pay 前面。",
       "explanation": "例句中的 prepaid 取“预付费的”这个意思。",
-      "example": "I'd like a prepaid card.",
+      "example": "I want a prepaid card.",
       "translation": "我想要一张预付卡。",
       "acceptedAnswers": [
         "预付费的"
@@ -145,8 +145,8 @@
       "formation": "re（回）+ pay（付钱）= 把钱还回去",
       "rootRelation": "先记结账时的 pay。预先付和事后还，差别就在 pay 前面。",
       "explanation": "例句中的 repay 取“偿还”这个意思。",
-      "example": "I'll repay you tomorrow.",
-      "translation": "我明天还你钱。",
+      "example": "I can repay you.",
+      "translation": "我可以还你钱。",
       "acceptedAnswers": [
         "偿还"
       ],

@@ -1,0 +1,128 @@
+# The example sentence of every word taught on days 1-10, in teaching order.
+# A sentence may only use words taught on that day or earlier (validate_content.py examples).
+# day | word id | translation | piece=gloss / piece=gloss
+1 | drink.drink | 我喝水。 | I=我 / drink=喝 / water.=水
+1 | drink.drinkable | 这水能喝吗？ | Is this water=这水 / drinkable?=能喝吗
+1 | drink.drinking-water | 这是饮用水。 | This is=这是 / drinking water.=饮用水
+1 | basic.water | 这是水。 | This is=这是 / water.=水
+1 | basic.i | 我喝这个。 | I=我 / drink this.=喝这个
+1 | basic.this | 这个能喝吗？ | Is this=这个 / drinkable?=能喝吗
+1 | basic.is | 这水是能喝的。 | This water=这水 / is=是 / drinkable.=能喝的
+1 | basic.yes | 对，这是饮用水。 | Yes,=对 / this is=这是 / drinking water.=饮用水
+
+2 | help.help | 我帮你。 | I=我 / help=帮 / you.=你
+2 | help.helper | 我需要一个帮手。 | I need=我需要 / a helper.=一个帮手
+2 | help.helpful | 谢谢，这很有帮助。 | Thanks,=谢谢 / this is=这是 / helpful.=有帮助的
+2 | help.helpless | 这个帮手很无助。 | The helper=这个帮手 / is helpless.=很无助
+2 | help.help-desk | 这是服务台。 | This is=这是 / the help desk.=服务台
+2 | help.self-help | 这是一个自助服务台。 | This is=这是 / a self-help desk.=一个自助服务台
+2 | basic.box | 我需要一个箱子。 | I need=我需要 / a box.=一个箱子
+2 | basic.you | 你需要帮助。 | You=你 / need help.=需要帮助
+2 | basic.a | 这是一个箱子。 | This is=这是 / a box.=一个箱子
+2 | basic.the | 是这个箱子吗？ | Is this=这是 / the box?=那个箱子吗
+2 | basic.thanks | 好的，谢谢。 | Yes,=好的 / thanks.=谢谢
+2 | basic.need | 我需要饮用水。 | I need=我需要 / drinking water.=饮用水
+
+3 | eat.eat | 我吃米饭。 | I=我 / eat=吃 / rice.=米饭
+3 | eat.eater | 我需要的是帮手，不是来吃饭的人。 | I need=我需要 / a helper,=一个帮手 / not an eater.=不是吃饭的人
+3 | eat.eat-out | 我和你出去吃。 | You and I=你和我 / eat out.=出去吃饭
+3 | basic.rice | 米饭在这儿。 | The rice=米饭 / is here.=在这儿
+3 | basic.please | 请给我水。 | Water,=水 / please.=麻烦了
+3 | basic.go | 去吃饭吧。 | Go=去 / and eat.=吃饭
+3 | basic.it | 我需要它。 | I need=我需要 / it.=它
+3 | basic.here | 服务台在这儿。 | The help desk=服务台 / is here.=在这儿
+3 | basic.not | 这不是汤。 | This=这 / is not=不是 / soup.=汤
+3 | basic.and | 请给我米饭和鱼。 | Rice=米饭 / and fish,=和鱼 / please.=麻烦了
+3 | basic.fish | 我吃鱼。 | I eat=我吃 / fish.=鱼
+3 | basic.soup | 喝汤吧。 | Drink=喝 / the soup.=汤
+
+4 | shop.shop | 我在这儿买东西。 | I shop=我买东西 / here.=在这儿
+4 | shop.shopper | 你很会买东西。 | You are=你是 / a good shopper.=一个会买东西的人
+4 | shop.shopping-bag | 我有一个购物袋。 | I have=我有 / a shopping bag.=一个购物袋
+4 | basic.market | 市场不在这儿。 | The market=市场 / is not here.=不在这儿
+4 | basic.no | 不要米饭，谢谢。 | No rice,=不要米饭 / thanks.=谢谢
+4 | basic.some | 我有一些米饭。 | I have=我有 / some rice.=一些米饭
+4 | basic.have | 你有个好帮手。 | You have=你有 / a good helper.=一个好帮手
+4 | basic.help | 我需要一些帮助。 | I need=我需要 / some help.=一些帮助
+4 | basic.are | 你在哪儿？ | Where=哪儿 / are you?=你在
+4 | basic.good | 汤很好喝。 | The soup=汤 / is good.=很好喝
+4 | basic.where | 市场在哪里？ | Where is=在哪里 / the market?=市场
+4 | basic.apple | 我吃一个苹果。 | I eat=我吃 / an apple.=一个苹果
+
+5 | pay.pay | 我能在这儿付款吗？ | Can I=我能 / pay here?=在这儿付款吗
+5 | pay.payment | 谢谢，你的付款我收到了。 | Thanks.=谢谢 / I have=我收到了 / your payment.=你的付款
+5 | pay.repay | 我可以还你钱。 | I can=我可以 / repay you.=还你钱
+5 | pay.payday | 今天发工资。 | It is=今天是 / payday.=发薪日
+5 | pay.prepay | 你可以在这儿预付。 | You can=你可以 / prepay here.=在这儿预付
+5 | pay.prepaid | 我想要一张预付卡。 | I want=我想要 / a prepaid card.=一张预付卡
+5 | basic.card | 我有一张卡。 | I have=我有 / a card.=一张卡
+5 | basic.to | 我去市场。 | I go=我去 / to the market.=到市场
+5 | basic.your | 这是你的卡吗？ | Is this=这是 / your card?=你的卡吗
+5 | basic.can | 能给我一些水吗？ | Can I have=我可以要 / some water?=一些水吗
+5 | basic.receipt | 这是你的收据。 | Here is=这是 / your receipt.=你的收据
+5 | basic.want | 我想出去吃。 | I want=我想 / to eat out.=出去吃饭
+
+6 | cook.cook | 我会做米饭。 | I can=我会 / cook rice.=做米饭
+6 | cook.cooker | 米饭在锅里。 | The rice=米饭 / is in the cooker.=在锅里
+6 | cook.cookbook | 我有一本好食谱。 | I have=我有 / a good cookbook.=一本好食谱
+6 | basic.egg | 把鸡蛋放进汤里。 | Put the egg=把鸡蛋放 / in the soup.=进汤里
+6 | basic.what | 这是什么？ | What=什么 / is this?=这是
+6 | basic.do | 我能做什么？ | What=什么 / can I do?=我能做
+6 | basic.we | 我们有米饭和鱼。 | We have=我们有 / rice and fish.=米饭和鱼
+6 | basic.in | 鸡蛋在盒子里。 | The egg=鸡蛋 / is in the box.=在盒子里
+6 | basic.put | 把它放这儿。 | Put it=把它放 / here.=在这儿
+6 | basic.cook | 你是个好厨师。 | You are=你是 / a good cook.=一个好厨师
+6 | basic.make | 我们可以做面包。 | We can=我们可以 / make bread.=做面包
+6 | basic.bread | 我想要一些面包。 | I want=我想要 / some bread.=一些面包
+
+7 | wash.wash | 把苹果洗一洗。 | Wash=洗 / the apple.=苹果
+7 | wash.washer | 把它放进洗衣机。 | Put it=把它放 / in the washer.=进洗衣机
+7 | wash.dishwasher | 我们有一台洗碗机。 | We have=我们有 / a dishwasher.=一台洗碗机
+7 | basic.soap | 我需要一些肥皂。 | I need=我需要 / some soap.=一些肥皂
+7 | basic.get | 我在哪儿能拿到水？ | Where can I=我在哪儿能 / get water?=拿到水
+7 | basic.cold | 水是凉的。 | The water=水 / is cold.=是凉的
+7 | basic.my | 这是我的卡。 | This is=这是 / my card.=我的卡
+7 | basic.store | 我在这家店买东西。 | I shop=我买东西 / in this store.=在这家店
+7 | basic.with | 用肥皂洗它。 | Wash it=洗它 / with soap.=用肥皂
+7 | basic.sorry | 抱歉，我们没有米饭了。 | Sorry,=抱歉 / we have=我们有 / no rice.=没有米饭
+7 | basic.okay | 好的，我能做。 | Okay,=好的 / I can do it.=我能做这件事
+7 | basic.one | 我想要一个鸡蛋。 | I want=我想要 / one egg.=一个鸡蛋
+
+8 | read.read | 这个我能读。 | I can=我能 / read this.=读这个
+8 | read.reader | 我读得慢。 | I am=我是 / a slow reader.=读得慢的人
+8 | read.reread | 请把这一页再读一遍。 | Please reread=请再读一遍 / this page.=这一页
+8 | basic.book | 这是我的书。 | This is=这是 / my book.=我的书
+8 | basic.am | 我在这儿。 | I am=我在 / here.=这儿
+8 | basic.again | 请再说一遍。 | Please say it=请把它说出来 / again.=再一次
+8 | basic.say | 你能说出来吗？ | Can you=你能 / say it?=把它说出来吗
+8 | basic.page | 读第一页。 | Read=读 / page one.=第一页
+8 | basic.about | 这是一本讲鱼的书。 | It is=这是 / a book=一本书 / about fish.=关于鱼的
+8 | basic.slow | 抱歉，我比较慢。 | Sorry,=抱歉 / I am slow.=我很慢
+8 | basic.two | 我有两本书。 | I have=我有 / two books.=两本书
+8 | basic.three | 我们需要三个鸡蛋。 | We need=我们需要 / three eggs.=三个鸡蛋
+
+9 | play.play | 我们在这儿玩。 | We play=我们玩 / here.=在这儿
+9 | play.player | 你是个好选手。 | You are=你是 / a good player.=一名好选手
+9 | play.replay | 你能重放一遍吗？ | Can you=你能 / replay it?=把它重放一遍吗
+9 | basic.music | 音乐很好听。 | The music=音乐 / is good.=很好听
+9 | basic.little | 我需要一点帮助。 | I need=我需要 / a little help.=一点帮助
+9 | basic.play | 我们看一出戏。 | We see=我们看 / a play.=一出戏
+9 | basic.see | 我能看见你。 | I can=我能 / see you.=看见你
+9 | basic.so | 这儿真冷。 | It is=天气 / so cold=这么冷 / here.=在这儿
+9 | basic.bad | 这汤不好喝。 | This soup=这汤 / is bad.=很差
+9 | basic.together | 我们一起做饭。 | We cook=我们做饭 / together.=一起
+9 | basic.know | 我不知道。 | I do not=我不 / know.=知道
+9 | basic.they | 他们在一起。 | They are=他们在 / together.=一起
+
+10 | sense.import.goods | 我们进口大米。 | We import=我们进口 / rice.=大米
+10 | sense.export.goods | 他们出口苹果。 | They export=他们出口 / apples.=苹果
+10 | sense.transport.carry | 他们把箱子运到商店。 | They transport=他们运送 / the boxes=这些箱子 / to the store.=到商店
+10 | sense.portable.easy-carry | 这个锅又小又便携。 | This cooker=这个锅 / is small=很小 / and portable.=而且便携
+10 | basic.small | 我想要一个小包。 | I want=我想要 / a small bag.=一个小包
+10 | basic.or | 米饭还是面包？ | Rice=米饭 / or bread?=还是面包
+10 | basic.near | 商店就在附近。 | The store=商店 / is near here.=离这儿很近
+10 | basic.how | 这个你是怎么做的？ | How=怎样 / do you make it?=你做它
+10 | basic.much | 这本书多少钱？ | How much=多少钱 / is this book?=这本书
+10 | basic.hello | 你好，你好吗？ | Hello,=你好 / how are you?=你好吗
+10 | basic.take | 面包你可以拿走。 | You can=你可以 / take the bread.=把面包拿走
+10 | basic.bag | 把它放进我的包里。 | Put it=把它放 / in my bag.=进我的包里

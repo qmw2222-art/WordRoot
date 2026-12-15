@@ -25,8 +25,8 @@
     "word": "get",
     "meaning": "得到；领取",
     "pronunciation": "ɡɛt",
-    "example": "Can I get my room key now?",
-    "translation": "我现在可以领房卡吗？",
+    "example": "Where can I get water?",
+    "translation": "我在哪儿能拿到水？",
     "memoryCue": "东西到了自己手上，就想 get。到前台领钥匙可以说 get my key。",
     "category": "常用小词",
     "assigned": 45,
@@ -68,8 +68,8 @@
     "word": "go",
     "meaning": "去",
     "pronunciation": "ɡoʊ",
-    "example": "How do I go from the hotel to the station?",
-    "translation": "从酒店怎么去车站？",
+    "example": "Go and eat.",
+    "translation": "去吃饭吧。",
     "memoryCue": "从所在的地方动身去别处，用 go。go home 就是回家。",
     "category": "常用小词",
     "assigned": 42,
@@ -130,8 +130,8 @@
     "word": "make",
     "meaning": "做出；制作",
     "pronunciation": "meɪk",
-    "example": "Can we make bread in this oven?",
-    "translation": "我们能用这个烤箱做面包吗？",
+    "example": "We can make bread.",
+    "translation": "我们可以做面包。",
     "memoryCue": "想到从材料到成品：把面粉做成面包，就说 make bread。",
     "category": "常用小词",
     "assigned": 2,
@@ -153,8 +153,8 @@
     "word": "put",
     "meaning": "放",
     "pronunciation": "pʊt",
-    "example": "Put an egg in the pot.",
-    "translation": "把一个鸡蛋放进锅里。",
+    "example": "Put it here.",
+    "translation": "把它放这儿。",
     "memoryCue": "先说 put，再说放什么、放哪儿。put it here 就是把它放这儿。",
     "category": "常用小词",
     "assigned": 2,
@@ -195,8 +195,8 @@
     "word": "take",
     "meaning": "拿；带走",
     "pronunciation": "teɪk",
-    "example": "Can I take this portable lamp in my bag?",
-    "translation": "我可以把这盏便携灯装在包里带走吗？",
+    "example": "You can take the bread.",
+    "translation": "面包你可以拿走。",
     "memoryCue": "从这里把一样东西带走，用 take。拿着包走就是 take this bag。",
     "category": "常用小词",
     "assigned": 1,
@@ -241,9 +241,9 @@
     "word": "do",
     "meaning": "做",
     "pronunciation": "du",
-    "example": "What should I do first, right now?",
-    "translation": "我现在应该先做什么？",
-    "memoryCue": "do 指做一件事。问「我该做什么」就说 What should I do?",
+    "example": "What can I do?",
+    "translation": "我能做什么？",
+    "memoryCue": "do 指做一件事。问「我能做什么」就说 What can I do?",
     "category": "常用小词",
     "assigned": 12,
     "relatedIDs": [
@@ -255,16 +255,16 @@
       "做"
     ],
     "formation": "do · 做",
-    "explanation": "do 指做一件事。问「我该做什么」就说 What should I do?"
+    "explanation": "do 指做一件事。问「我能做什么」就说 What can I do?"
   },
   {
     "id": "basic.have",
     "word": "have",
     "meaning": "有；吃喝",
     "pronunciation": "hæv",
-    "example": "May I have some water?",
-    "translation": "能给我一点水吗？",
-    "memoryCue": "have 可以说手里有什么。点餐时说 have some water，就是喝点水。",
+    "example": "You have a good helper.",
+    "translation": "你有个好帮手。",
+    "memoryCue": "have 可以说手里有什么。I have a box 就是「我有一个箱子」。",
     "category": "常用小词",
     "assigned": 4,
     "relatedIDs": [
@@ -279,15 +279,15 @@
       "有；吃喝"
     ],
     "formation": "have · 有；吃喝",
-    "explanation": "have 可以说手里有什么。点餐时说 have some water，就是喝点水。"
+    "explanation": "have 可以说手里有什么。I have a box 就是「我有一个箱子」。"
   },
   {
     "id": "basic.say",
     "word": "say",
     "meaning": "说",
     "pronunciation": "seɪ",
-    "example": "Can you say that word again?",
-    "translation": "你能把那个词再说一遍吗？",
+    "example": "Can you say it?",
+    "translation": "你能说出来吗？",
     "memoryCue": "关注说出口的那句话，用 say。say it again 就是再说一遍。",
     "category": "常用小词",
     "assigned": 6,
@@ -307,8 +307,8 @@
     "word": "see",
     "meaning": "看见",
     "pronunciation": "si",
-    "example": "Can you see the picture on the screen?",
-    "translation": "你能看见屏幕上的图吗？",
+    "example": "I can see you.",
+    "translation": "我能看见你。",
     "memoryCue": "眼睛看见了什么，用 see。I see it 就是「我看见了」。",
     "category": "常用小词",
     "assigned": 7,
@@ -393,9 +393,9 @@
     "word": "about",
     "meaning": "关于",
     "pronunciation": "əˈbaʊt",
-    "example": "Does the library have a book about birds?",
-    "translation": "图书馆有讲鸟类的书吗？",
-    "memoryCue": "「关于」用 about。图书馆有讲鸟类的书吗？",
+    "example": "It is a book about fish.",
+    "translation": "这是一本讲鱼的书。",
+    "memoryCue": "「关于」用 about。这是一本讲鱼的书。",
     "category": "常用小词",
     "assigned": 6,
     "relatedIDs": [
@@ -406,7 +406,7 @@
       "关于"
     ],
     "formation": "about · 关于",
-    "explanation": "「关于」用 about。图书馆有讲鸟类的书吗？"
+    "explanation": "「关于」用 about。这是一本讲鱼的书。"
   },
   {
     "id": "basic.across",
@@ -623,8 +623,8 @@
     "word": "in",
     "meaning": "在……里面",
     "pronunciation": "ɪn",
-    "example": "Put an egg in the pot.",
-    "translation": "把一个鸡蛋放进锅里。",
+    "example": "The egg is in the box.",
+    "translation": "鸡蛋在盒子里。",
     "memoryCue": "把东西放进有边界的空间，用 in。in the bag 就是在包里。",
     "category": "常用小词",
     "assigned": 2,
@@ -733,8 +733,8 @@
     "word": "to",
     "meaning": "到；向",
     "pronunciation": "tu",
-    "example": "How do I go from the hotel to the station?",
-    "translation": "从酒店怎么去车站？",
+    "example": "I go to the market.",
+    "translation": "我去市场。",
     "memoryCue": "to 指向目的地。to the station 就是去车站。",
     "category": "常用小词",
     "assigned": 42,
@@ -798,8 +798,8 @@
     "word": "with",
     "meaning": "和；用",
     "pronunciation": "wɪð",
-    "example": "Wash your hands with soap.",
-    "translation": "用肥皂洗手。",
+    "example": "Wash it with soap.",
+    "translation": "用肥皂洗它。",
     "memoryCue": "跟谁一起，或手里用什么，可以用 with。with soap 在这儿是用肥皂。",
     "category": "常用小词",
     "assigned": 3,
@@ -928,13 +928,12 @@
   },
   {
     "id": "basic.a",
-    "exampleForm": "an",
     "word": "a",
     "meaning": "一个",
     "pronunciation": "eɪ",
-    "example": "Put an egg in the pot.",
-    "translation": "把一个鸡蛋放进锅里。",
-    "memoryCue": "a 和 an 都可以指一个。egg 开头是元音，所以说 an egg。",
+    "example": "This is a box.",
+    "translation": "这是一个箱子。",
+    "memoryCue": "a 指一个，a box 就是「一个箱子」。后面的词以元音开头时改用 an，比如 an apple。",
     "category": "常用小词",
     "assigned": 2,
     "relatedIDs": [
@@ -948,16 +947,16 @@
       "一个"
     ],
     "formation": "a · 一个",
-    "explanation": "a 和 an 都可以指一个。egg 开头是元音，所以说 an egg。"
+    "explanation": "a 指一个，a box 就是「一个箱子」。后面的词以元音开头时改用 an，比如 an apple。"
   },
   {
     "id": "basic.the",
     "word": "the",
     "meaning": "指双方都知道的人或事物",
     "pronunciation": "ðə",
-    "example": "Open the book to page ten.",
-    "translation": "把这本书翻到第十页。",
-    "memoryCue": "双方都知道说的是谁或哪样东西时，可以用 the。Turn the page. 就是「请翻页」。",
+    "example": "Is this the box?",
+    "translation": "是这个箱子吗？",
+    "memoryCue": "双方都知道说的是哪一个时，用 the。the box 就是「那个箱子」。",
     "category": "常用小词",
     "assigned": 6,
     "relatedIDs": [
@@ -1063,9 +1062,9 @@
     "word": "much",
     "meaning": "多少",
     "pronunciation": "mʌtʃ",
-    "example": "How much money do I need?",
-    "translation": "我需要多少钱？",
-    "memoryCue": "「多少」用 much。我需要多少钱？",
+    "example": "How much is this book?",
+    "translation": "这本书多少钱？",
+    "memoryCue": "「多少」用 much。这本书多少钱？",
     "category": "常用小词",
     "assigned": 10,
     "relatedIDs": [
@@ -1077,16 +1076,16 @@
       "多少"
     ],
     "formation": "much · 多少",
-    "explanation": "「多少」用 much。我需要多少钱？"
+    "explanation": "「多少」用 much。这本书多少钱？"
   },
   {
     "id": "basic.no",
     "word": "no",
     "meaning": "不；没有",
     "pronunciation": "noʊ",
-    "example": "No milk, thanks. Are you out of water?",
-    "translation": "不用牛奶，谢谢。水用完了吗？",
-    "memoryCue": "拒绝别人加牛奶时可以说 No milk, thanks。no 放在需要拒绝的东西前。",
+    "example": "No rice, thanks.",
+    "translation": "不要米饭，谢谢。",
+    "memoryCue": "不想要米饭时可以说 No rice, thanks。no 放在不要的东西前。",
     "category": "常用小词",
     "assigned": 4,
     "relatedIDs": [
@@ -1099,7 +1098,7 @@
       "不；没有"
     ],
     "formation": "no · 不；没有",
-    "explanation": "拒绝别人加牛奶时可以说 No milk, thanks。no 放在需要拒绝的东西前。"
+    "explanation": "不想要米饭时可以说 No rice, thanks。no 放在不要的东西前。"
   },
   {
     "id": "basic.other",
@@ -1127,9 +1126,9 @@
     "word": "some",
     "meaning": "一些",
     "pronunciation": "sʌm",
-    "example": "May I have some water?",
-    "translation": "能给我一点水吗？",
-    "memoryCue": "「一些」用 some。能给我一点水吗？",
+    "example": "I have some rice.",
+    "translation": "我有一些米饭。",
+    "memoryCue": "「一些」用 some。我有一些米饭。",
     "category": "常用小词",
     "assigned": 4,
     "relatedIDs": [
@@ -1142,7 +1141,7 @@
       "一些"
     ],
     "formation": "some · 一些",
-    "explanation": "「一些」用 some。能给我一点水吗？"
+    "explanation": "「一些」用 some。我有一些米饭。"
   },
   {
     "id": "basic.such",
@@ -1189,9 +1188,9 @@
     "word": "this",
     "meaning": "这个",
     "pronunciation": "ðɪs",
-    "example": "Can I take this portable lamp in my bag?",
-    "translation": "我可以把这盏便携灯装在包里带走吗？",
-    "memoryCue": "用手指着身边的一个东西说 this。this bag 就是「这个包」。",
+    "example": "Is this drinkable?",
+    "translation": "这个能喝吗？",
+    "memoryCue": "用手指着身边的一个东西说 this。this water 就是「这水」。",
     "category": "常用小词",
     "assigned": 1,
     "relatedIDs": [
@@ -1204,15 +1203,15 @@
       "这个"
     ],
     "formation": "this · 这个",
-    "explanation": "用手指着身边的一个东西说 this。this bag 就是「这个包」。"
+    "explanation": "用手指着身边的一个东西说 this。this water 就是「这水」。"
   },
   {
     "id": "basic.i",
     "word": "I",
     "meaning": "我",
     "pronunciation": "aɪ",
-    "example": "Can I take this portable lamp in my bag?",
-    "translation": "我可以把这盏便携灯装在包里带走吗？",
+    "example": "I drink this.",
+    "translation": "我喝这个。",
     "memoryCue": "指着自己说 I。英语里，就算它在句子中间，也要写成大写。",
     "category": "常用小词",
     "assigned": 1,
@@ -1254,8 +1253,8 @@
     "word": "you",
     "meaning": "你；你们",
     "pronunciation": "ju",
-    "example": "Could you give me a bag for this portable lamp, please?",
-    "translation": "请给我一个袋子装这盏便携灯，好吗？",
+    "example": "You need help.",
+    "translation": "你需要帮助。",
     "memoryCue": "面对谁说话，you 指的就是谁；和一个人或几个人说都可以。",
     "category": "常用小词",
     "assigned": 1,
@@ -1298,8 +1297,8 @@
     "word": "and",
     "meaning": "和",
     "pronunciation": "ænd",
-    "example": "I'd like rice and fish.",
-    "translation": "我想要米饭和鱼。",
+    "example": "Rice and fish, please.",
+    "translation": "请给我米饭和鱼。",
     "memoryCue": "and 把两个都要的东西连起来。rice and fish 是米饭和鱼。",
     "category": "常用小词",
     "assigned": 5,
@@ -1359,8 +1358,8 @@
     "word": "or",
     "meaning": "或者",
     "pronunciation": "ɔr",
-    "example": "Would you like meat or soup?",
-    "translation": "你想要肉还是汤？",
+    "example": "Rice or bread?",
+    "translation": "米饭还是面包？",
     "memoryCue": "给出两个选择时用 or。tea or coffee 是茶还是咖啡。",
     "category": "常用小词",
     "assigned": 5,
@@ -1440,8 +1439,8 @@
     "word": "how",
     "meaning": "怎样；多少",
     "pronunciation": "haʊ",
-    "example": "How much money do I need?",
-    "translation": "我需要多少钱？",
+    "example": "How do you make it?",
+    "translation": "这个你是怎么做的？",
     "memoryCue": "how 用来问怎样。后面放 much，就变成问多少钱或有多少。",
     "category": "常用小词",
     "assigned": 10,
@@ -1484,8 +1483,8 @@
     "word": "where",
     "meaning": "哪里",
     "pronunciation": "wɛr",
-    "example": "Is it far from where you're standing to there?",
-    "translation": "从你站的地方到那里远吗？",
+    "example": "Where is the market?",
+    "translation": "市场在哪里？",
     "memoryCue": "想找地点，用 where 开头。Where is it? 就是「它在哪里？」",
     "category": "常用小词",
     "assigned": 20,
@@ -1525,9 +1524,9 @@
     "word": "again",
     "meaning": "再一次",
     "pronunciation": "əˈɡɛn",
-    "example": "Can you say that word again?",
-    "translation": "你能把那个词再说一遍吗？",
-    "memoryCue": "「再一次」用 again。你能把那个词再说一遍吗？",
+    "example": "Please say it again.",
+    "translation": "请再说一遍。",
+    "memoryCue": "「再一次」用 again。请再说一遍。",
     "category": "常用小词",
     "assigned": 95,
     "relatedIDs": [
@@ -1539,7 +1538,7 @@
       "再一次"
     ],
     "formation": "again · 再一次",
-    "explanation": "「再一次」用 again。你能把那个词再说一遍吗？"
+    "explanation": "「再一次」用 again。请再说一遍。"
   },
   {
     "id": "basic.ever",
@@ -1612,9 +1611,9 @@
     "word": "here",
     "meaning": "在这里",
     "pronunciation": "hir",
-    "example": "The food here is good.",
-    "translation": "这里的饭菜很好吃。",
-    "memoryCue": "「在这里」用 here。这里的饭菜很好吃。",
+    "example": "The help desk is here.",
+    "translation": "服务台在这儿。",
+    "memoryCue": "「在这里」用 here。服务台在这儿。",
     "category": "常用小词",
     "assigned": 5,
     "relatedIDs": [
@@ -1626,16 +1625,16 @@
       "在这里"
     ],
     "formation": "here · 在这里",
-    "explanation": "「在这里」用 here。这里的饭菜很好吃。"
+    "explanation": "「在这里」用 here。服务台在这儿。"
   },
   {
     "id": "basic.near",
     "word": "near",
     "meaning": "在附近",
     "pronunciation": "nɪr",
-    "example": "Is there a store near the market?",
-    "translation": "市场附近有商店吗？",
-    "memoryCue": "「在附近」用 near。市场附近有商店吗？",
+    "example": "The store is near here.",
+    "translation": "商店就在附近。",
+    "memoryCue": "「在附近」用 near。商店就在附近。",
     "category": "常用小词",
     "assigned": 9,
     "relatedIDs": [
@@ -1647,7 +1646,7 @@
       "在附近"
     ],
     "formation": "near · 在附近",
-    "explanation": "「在附近」用 near。市场附近有商店吗？"
+    "explanation": "「在附近」用 near。商店就在附近。"
   },
   {
     "id": "basic.now",
@@ -1763,9 +1762,9 @@
     "word": "together",
     "meaning": "一起",
     "pronunciation": "təˈɡɛðɚ",
-    "example": "Yes, we can do it together.",
-    "translation": "好，我们可以一起做。",
-    "memoryCue": "「一起」用 together。好，我们可以一起做。",
+    "example": "We cook together.",
+    "translation": "我们一起做饭。",
+    "memoryCue": "「一起」用 together。我们一起做饭。",
     "category": "常用小词",
     "assigned": 8,
     "relatedIDs": [
@@ -1776,7 +1775,7 @@
       "一起"
     ],
     "formation": "together · 一起",
-    "explanation": "「一起」用 together。好，我们可以一起做。"
+    "explanation": "「一起」用 together。我们一起做饭。"
   },
   {
     "id": "basic.well",
@@ -1866,9 +1865,9 @@
     "word": "not",
     "meaning": "不",
     "pronunciation": "nɑt",
-    "example": "I do not agree with that part.",
-    "translation": "我不同意那一部分。",
-    "memoryCue": "「不」用 not。我不同意那一部分。",
+    "example": "This is not soup.",
+    "translation": "这不是汤。",
+    "memoryCue": "「不」用 not。这不是汤。",
     "category": "常用小词",
     "assigned": 81,
     "relatedIDs": [
@@ -1880,7 +1879,7 @@
       "不"
     ],
     "formation": "not · 不",
-    "explanation": "「不」用 not。我不同意那一部分。"
+    "explanation": "「不」用 not。这不是汤。"
   },
   {
     "id": "basic.only",
@@ -1927,9 +1926,9 @@
     "word": "so",
     "meaning": "如此",
     "pronunciation": "soʊ",
-    "example": "Is the sound really so bad?",
-    "translation": "声音真的那么差吗？",
-    "memoryCue": "「如此」用 so。声音真的那么差吗？",
+    "example": "It is so cold here.",
+    "translation": "这儿真冷。",
+    "memoryCue": "「如此」用 so。这儿真冷。",
     "category": "常用小词",
     "assigned": 7,
     "relatedIDs": [
@@ -1940,7 +1939,7 @@
       "如此"
     ],
     "formation": "so · 如此",
-    "explanation": "「如此」用 so。声音真的那么差吗？"
+    "explanation": "「如此」用 so。这儿真冷。"
   },
   {
     "id": "basic.very",
@@ -2109,8 +2108,8 @@
     "word": "please",
     "meaning": "请",
     "pronunciation": "pliz",
-    "example": "Could you give me a bag for this portable lamp, please?",
-    "translation": "请给我一个袋子装这盏便携灯，好吗？",
+    "example": "Water, please.",
+    "translation": "请给我水。",
     "memoryCue": "请人帮忙时，句尾加个 please，语气会更客气。",
     "category": "常用小词",
     "assigned": 1,
@@ -2130,9 +2129,9 @@
     "word": "yes",
     "meaning": "是；好的",
     "pronunciation": "jɛs",
-    "example": "Yes, we can do it together.",
-    "translation": "好，我们可以一起做。",
-    "memoryCue": "「是」用 yes。好，我们可以一起做。",
+    "example": "Yes, this is drinking water.",
+    "translation": "对，这是饮用水。",
+    "memoryCue": "「是」用 yes。对，这是饮用水。",
     "category": "常用小词",
     "assigned": 8,
     "relatedIDs": [
@@ -2145,7 +2144,7 @@
       "是；好的"
     ],
     "formation": "yes · 是；好的",
-    "explanation": "「是」用 yes。好，我们可以一起做。"
+    "explanation": "「是」用 yes。对，这是饮用水。"
   },
   {
     "id": "basic.account",
@@ -2813,9 +2812,9 @@
     "word": "bread",
     "meaning": "面包",
     "pronunciation": "brɛd",
-    "example": "Can we make bread in this oven?",
-    "translation": "我们能用这个烤箱做面包吗？",
-    "memoryCue": "「面包」用 bread。我们能用这个烤箱做面包吗？",
+    "example": "I want some bread.",
+    "translation": "我想要一些面包。",
+    "memoryCue": "「面包」用 bread。我想要一些面包。",
     "category": "事物和动作",
     "assigned": 2,
     "relatedIDs": [
@@ -2827,7 +2826,7 @@
       "面包"
     ],
     "formation": "bread · 面包",
-    "explanation": "「面包」用 bread。我们能用这个烤箱做面包吗？"
+    "explanation": "「面包」用 bread。我想要一些面包。"
   },
   {
     "id": "basic.breath",
@@ -3321,8 +3320,8 @@
     "word": "cook",
     "meaning": "厨师",
     "pronunciation": "kʊk",
-    "example": "My brother is a cook.",
-    "translation": "我哥哥是一名厨师。",
+    "example": "You are a good cook.",
+    "translation": "你是个好厨师。",
     "memoryCue": "把 cook 和 cooker 区分开来。a cook 是做饭的人，a cooker 是炊具。",
     "category": "事物和动作",
     "assigned": 2,
@@ -5154,9 +5153,9 @@
     "word": "help",
     "meaning": "帮助",
     "pronunciation": "hɛlp",
-    "example": "I need a little help.",
-    "translation": "我需要一点帮助。",
-    "memoryCue": "「帮助」用 help。我需要一点帮助。",
+    "example": "I need some help.",
+    "translation": "我需要一些帮助。",
+    "memoryCue": "「帮助」用 help。我需要一些帮助。",
     "category": "事物和动作",
     "assigned": 8,
     "relatedIDs": [
@@ -5168,7 +5167,7 @@
       "帮助"
     ],
     "formation": "help · 帮助",
-    "explanation": "「帮助」用 help。我需要一点帮助。"
+    "explanation": "「帮助」用 help。我需要一些帮助。"
   },
   {
     "id": "basic.history",
@@ -6154,9 +6153,9 @@
     "word": "market",
     "meaning": "市场",
     "pronunciation": "ˈmɑrkət",
-    "example": "Is there a store near the market?",
-    "translation": "市场附近有商店吗？",
-    "memoryCue": "「市场」用 market。市场附近有商店吗？",
+    "example": "The market is not here.",
+    "translation": "市场不在这儿。",
+    "memoryCue": "「市场」用 market。市场不在这儿。",
     "category": "事物和动作",
     "assigned": 9,
     "relatedIDs": [
@@ -6168,7 +6167,7 @@
       "市场"
     ],
     "formation": "market · 市场",
-    "explanation": "「市场」用 market。市场附近有商店吗？"
+    "explanation": "「市场」用 market。市场不在这儿。"
   },
   {
     "id": "basic.mass",
@@ -6593,9 +6592,9 @@
     "word": "music",
     "meaning": "音乐",
     "pronunciation": "ˈmjuzɪk",
-    "example": "The music in the play is lovely.",
-    "translation": "这出戏里的音乐很好听。",
-    "memoryCue": "「音乐」用 music。这出戏里的音乐很好听。",
+    "example": "The music is good.",
+    "translation": "音乐很好听。",
+    "memoryCue": "「音乐」用 music。音乐很好听。",
     "category": "事物和动作",
     "assigned": 7,
     "relatedIDs": [
@@ -6606,7 +6605,7 @@
       "音乐"
     ],
     "formation": "music · 音乐",
-    "explanation": "「音乐」用 music。这出戏里的音乐很好听。"
+    "explanation": "「音乐」用 music。音乐很好听。"
   },
   {
     "id": "basic.name",
@@ -6657,9 +6656,9 @@
     "word": "need",
     "meaning": "需要",
     "pronunciation": "nid",
-    "example": "I need a little help.",
-    "translation": "我需要一点帮助。",
-    "memoryCue": "I need a little help 是「我需要一点帮助」。",
+    "example": "I need drinking water.",
+    "translation": "我需要饮用水。",
+    "memoryCue": "I need water 是「我需要水」。",
     "category": "事物和动作",
     "assigned": 8,
     "relatedIDs": [
@@ -6671,7 +6670,7 @@
       "需要"
     ],
     "formation": "need · 需要",
-    "explanation": "I need a little help 是「我需要一点帮助」。",
+    "explanation": "I need water 是「我需要水」。",
     "otherMeanings": [
       "需要的东西"
     ]
@@ -6967,9 +6966,9 @@
     "word": "page",
     "meaning": "页",
     "pronunciation": "peɪdʒ",
-    "example": "Open the book to page ten.",
-    "translation": "把这本书翻到第十页。",
-    "memoryCue": "「页」用 page。把这本书翻到第十页。",
+    "example": "Read page one.",
+    "translation": "读第一页。",
+    "memoryCue": "「页」用 page。读第一页。",
     "category": "事物和动作",
     "assigned": 6,
     "relatedIDs": [
@@ -6981,7 +6980,7 @@
       "页"
     ],
     "formation": "page · 页",
-    "explanation": "「页」用 page。把这本书翻到第十页。"
+    "explanation": "「页」用 page。读第一页。"
   },
   {
     "id": "basic.pain",
@@ -7091,8 +7090,8 @@
     "word": "payment",
     "meaning": "付款",
     "pronunciation": "ˈpeɪmənt",
-    "example": "Can I make the payment by card?",
-    "translation": "我可以刷卡付款吗？",
+    "example": "Thanks. I have your payment.",
+    "translation": "谢谢，你的付款我收到了。",
     "memoryCue": "pay 是付，-ment 把动作变成一件事或一笔款。合起来就是付款。",
     "category": "事物和动作",
     "assigned": 10,
@@ -7195,9 +7194,9 @@
     "word": "play",
     "meaning": "游戏；戏剧",
     "pronunciation": "pleɪ",
-    "example": "The music in the play is lovely.",
-    "translation": "这出戏里的音乐很好听。",
-    "memoryCue": "「游戏」用 play。这出戏里的音乐很好听。",
+    "example": "We see a play.",
+    "translation": "我们看一出戏。",
+    "memoryCue": "「游戏」用 play。我们看一出戏。",
     "category": "事物和动作",
     "assigned": 7,
     "relatedIDs": [
@@ -7210,7 +7209,7 @@
       "游戏；戏剧"
     ],
     "formation": "play · 游戏；戏剧",
-    "explanation": "「游戏」用 play。这出戏里的音乐很好听。"
+    "explanation": "「游戏」用 play。我们看一出戏。"
   },
   {
     "id": "basic.pleasure",
@@ -8026,9 +8025,9 @@
     "word": "rice",
     "meaning": "米饭",
     "pronunciation": "raɪs",
-    "example": "I'd like rice and fish.",
-    "translation": "我想要米饭和鱼。",
-    "memoryCue": "「米饭」用 rice。我想要米饭和鱼。",
+    "example": "The rice is here.",
+    "translation": "米饭在这儿。",
+    "memoryCue": "「米饭」用 rice。米饭在这儿。",
     "category": "事物和动作",
     "assigned": 5,
     "relatedIDs": [
@@ -8040,7 +8039,7 @@
       "米饭"
     ],
     "formation": "rice · 米饭",
-    "explanation": "「米饭」用 rice。我想要米饭和鱼。"
+    "explanation": "「米饭」用 rice。米饭在这儿。"
   },
   {
     "id": "basic.river",
@@ -8853,9 +8852,9 @@
     "word": "soap",
     "meaning": "肥皂",
     "pronunciation": "soʊp",
-    "example": "Wash your hands with soap.",
-    "translation": "用肥皂洗手。",
-    "memoryCue": "「肥皂」用 soap。用肥皂洗手。",
+    "example": "I need some soap.",
+    "translation": "我需要一些肥皂。",
+    "memoryCue": "「肥皂」用 soap。我需要一些肥皂。",
     "category": "事物和动作",
     "assigned": 3,
     "relatedIDs": [
@@ -8868,7 +8867,7 @@
       "肥皂"
     ],
     "formation": "soap · 肥皂",
-    "explanation": "「肥皂」用 soap。用肥皂洗手。"
+    "explanation": "「肥皂」用 soap。我需要一些肥皂。"
   },
   {
     "id": "basic.society",
@@ -8978,9 +8977,9 @@
     "word": "soup",
     "meaning": "汤",
     "pronunciation": "sup",
-    "example": "Would you like meat or soup?",
-    "translation": "你想要肉还是汤？",
-    "memoryCue": "「汤」用 soup。你想要肉还是汤？",
+    "example": "Drink the soup.",
+    "translation": "喝汤吧。",
+    "memoryCue": "「汤」用 soup。喝汤吧。",
     "category": "事物和动作",
     "assigned": 5,
     "relatedIDs": [
@@ -8992,7 +8991,7 @@
       "汤"
     ],
     "formation": "soup · 汤",
-    "explanation": "「汤」用 soup。你想要肉还是汤？"
+    "explanation": "「汤」用 soup。喝汤吧。"
   },
   {
     "id": "basic.space",
@@ -10076,9 +10075,9 @@
     "word": "water",
     "meaning": "水",
     "pronunciation": "ˈwɔtɚ",
-    "example": "May I have some water?",
-    "translation": "能给我一点水吗？",
-    "memoryCue": "「水」用 water。能给我一点水吗？",
+    "example": "This is water.",
+    "translation": "这是水。",
+    "memoryCue": "「水」用 water。这是水。",
     "category": "事物和动作",
     "assigned": 4,
     "relatedIDs": [
@@ -10091,7 +10090,7 @@
       "水"
     ],
     "formation": "water · 水",
-    "explanation": "「水」用 water。能给我一点水吗？"
+    "explanation": "「水」用 water。这是水。"
   },
   {
     "id": "basic.wave",
@@ -10492,9 +10491,9 @@
     "word": "apple",
     "meaning": "苹果",
     "pronunciation": "ˈæpəl",
-    "example": "Put the apples and oranges in the basket.",
-    "translation": "把苹果和橙子放进篮子里。",
-    "memoryCue": "「苹果」用 apple。把苹果和橙子放进篮子里。",
+    "example": "I eat an apple.",
+    "translation": "我吃一个苹果。",
+    "memoryCue": "「苹果」用 apple。我吃一个苹果。",
     "category": "身边的事物",
     "assigned": 9,
     "relatedIDs": [
@@ -10506,7 +10505,7 @@
       "苹果"
     ],
     "formation": "apple · 苹果",
-    "explanation": "「苹果」用 apple。把苹果和橙子放进篮子里。"
+    "explanation": "「苹果」用 apple。我吃一个苹果。"
   },
   {
     "id": "basic.arch",
@@ -10595,8 +10594,8 @@
     "word": "bag",
     "meaning": "包；袋子",
     "pronunciation": "bæɡ",
-    "example": "Can I take this portable lamp in my bag?",
-    "translation": "我可以把这盏便携灯装在包里带走吗？",
+    "example": "Put it in my bag.",
+    "translation": "把它放进我的包里。",
     "memoryCue": "把 bag 和手里的包连起来记。my bag 就是「我的包」。",
     "category": "身边的事物",
     "assigned": 1,
@@ -10909,8 +10908,8 @@
     "word": "book",
     "meaning": "书",
     "pronunciation": "bʊk",
-    "example": "Open the book to page ten.",
-    "translation": "把这本书翻到第十页。",
+    "example": "This is my book.",
+    "translation": "这是我的书。",
     "memoryCue": "这里 book 是手里能翻的书。动作 book a room 才是预订房间。",
     "category": "身边的事物",
     "assigned": 6,
@@ -10971,9 +10970,9 @@
     "word": "box",
     "meaning": "箱子",
     "pronunciation": "bɑks",
-    "example": "Could you lift this box up?",
-    "translation": "你能把这个箱子抬起来吗？",
-    "memoryCue": "「箱子」用 box。你能把这个箱子抬起来吗？",
+    "example": "I need a box.",
+    "translation": "我需要一个箱子。",
+    "memoryCue": "「箱子」用 box。我需要一个箱子。",
     "category": "身边的事物",
     "assigned": 8,
     "relatedIDs": [
@@ -10985,7 +10984,7 @@
       "箱子"
     ],
     "formation": "box · 箱子",
-    "explanation": "「箱子」用 box。你能把这个箱子抬起来吗？"
+    "explanation": "「箱子」用 box。我需要一个箱子。"
   },
   {
     "id": "basic.boy",
@@ -11242,9 +11241,9 @@
     "word": "card",
     "meaning": "卡片",
     "pronunciation": "kɑrd",
-    "example": "Can I make the payment by card?",
-    "translation": "我可以刷卡付款吗？",
-    "memoryCue": "「卡片」用 card。我可以刷卡付款吗？",
+    "example": "I have a card.",
+    "translation": "我有一张卡。",
+    "memoryCue": "「卡片」用 card。我有一张卡。",
     "category": "身边的事物",
     "assigned": 10,
     "relatedIDs": [
@@ -11255,7 +11254,7 @@
       "卡片"
     ],
     "formation": "card · 卡片",
-    "explanation": "「卡片」用 card。我可以刷卡付款吗？"
+    "explanation": "「卡片」用 card。我有一张卡。"
   },
   {
     "id": "basic.cart",
@@ -11800,9 +11799,9 @@
     "word": "egg",
     "meaning": "鸡蛋",
     "pronunciation": "ɛɡ",
-    "example": "Put an egg in the pot.",
-    "translation": "把一个鸡蛋放进锅里。",
-    "memoryCue": "「鸡蛋」用 egg。把一个鸡蛋放进锅里。",
+    "example": "Put the egg in the soup.",
+    "translation": "把鸡蛋放进汤里。",
+    "memoryCue": "「鸡蛋」用 egg。把鸡蛋放进汤里。",
     "category": "身边的事物",
     "assigned": 2,
     "relatedIDs": [
@@ -11815,7 +11814,7 @@
       "鸡蛋"
     ],
     "formation": "egg · 鸡蛋",
-    "explanation": "「鸡蛋」用 egg。把一个鸡蛋放进锅里。"
+    "explanation": "「鸡蛋」用 egg。把鸡蛋放进汤里。"
   },
   {
     "id": "basic.engine",
@@ -11946,9 +11945,9 @@
     "word": "fish",
     "meaning": "鱼",
     "pronunciation": "fɪʃ",
-    "example": "I'd like rice and fish.",
-    "translation": "我想要米饭和鱼。",
-    "memoryCue": "「鱼」用 fish。我想要米饭和鱼。",
+    "example": "I eat fish.",
+    "translation": "我吃鱼。",
+    "memoryCue": "「鱼」用 fish。我吃鱼。",
     "category": "身边的事物",
     "assigned": 5,
     "relatedIDs": [
@@ -11960,7 +11959,7 @@
       "鱼"
     ],
     "formation": "fish · 鱼",
-    "explanation": "「鱼」用 fish。我想要米饭和鱼。"
+    "explanation": "「鱼」用 fish。我吃鱼。"
   },
   {
     "id": "basic.flag",
@@ -13415,8 +13414,8 @@
     "word": "receipt",
     "meaning": "收据",
     "pronunciation": "rɪˈsit",
-    "example": "Keep the receipt and the change.",
-    "translation": "收好收据和找回的零钱。",
+    "example": "Here is your receipt.",
+    "translation": "这是你的收据。",
     "memoryCue": "付款后拿到的凭据叫 receipt，里面的 p 不发音。",
     "category": "身边的事物",
     "assigned": 10,
@@ -14061,9 +14060,9 @@
     "word": "store",
     "meaning": "商店",
     "pronunciation": "stɔr",
-    "example": "Is there a store near the market?",
-    "translation": "市场附近有商店吗？",
-    "memoryCue": "「商店」用 store。市场附近有商店吗？",
+    "example": "I shop in this store.",
+    "translation": "我在这家店买东西。",
+    "memoryCue": "「商店」用 store。我在这家店买东西。",
     "category": "身边的事物",
     "assigned": 9,
     "relatedIDs": [
@@ -14075,7 +14074,7 @@
       "商店"
     ],
     "formation": "store · 商店",
-    "explanation": "「商店」用 store。市场附近有商店吗？"
+    "explanation": "「商店」用 store。我在这家店买东西。"
   },
   {
     "id": "basic.street",
@@ -15335,9 +15334,9 @@
     "word": "good",
     "meaning": "好的",
     "pronunciation": "ɡʊd",
-    "example": "The food here is good.",
-    "translation": "这里的饭菜很好吃。",
-    "memoryCue": "「好的」用 good。这里的饭菜很好吃。",
+    "example": "The soup is good.",
+    "translation": "汤很好喝。",
+    "memoryCue": "「好的」用 good。汤很好喝。",
     "category": "性质",
     "assigned": 5,
     "relatedIDs": [
@@ -15349,7 +15348,7 @@
       "好的"
     ],
     "formation": "good · 好的",
-    "explanation": "「好的」用 good。这里的饭菜很好吃。"
+    "explanation": "「好的」用 good。汤很好喝。"
   },
   {
     "id": "basic.great",
@@ -16759,9 +16758,9 @@
     "word": "bad",
     "meaning": "差的",
     "pronunciation": "bæd",
-    "example": "Is the sound really so bad?",
-    "translation": "声音真的那么差吗？",
-    "memoryCue": "「差的」用 bad。声音真的那么差吗？",
+    "example": "This soup is bad.",
+    "translation": "这汤不好喝。",
+    "memoryCue": "「差的」用 bad。这汤不好喝。",
     "category": "相对性质",
     "assigned": 7,
     "relatedIDs": [
@@ -16772,7 +16771,7 @@
       "差的"
     ],
     "formation": "bad · 差的",
-    "explanation": "「差的」用 bad。声音真的那么差吗？"
+    "explanation": "「差的」用 bad。这汤不好喝。"
   },
   {
     "id": "basic.bent",
@@ -16867,9 +16866,9 @@
     "word": "cold",
     "meaning": "冷的",
     "pronunciation": "koʊld",
-    "example": "A glass of cold water with ice, please.",
-    "translation": "请给我一杯加冰的凉水。",
-    "memoryCue": "「冷的」用 cold。请给我一杯加冰的凉水。",
+    "example": "The water is cold.",
+    "translation": "水是凉的。",
+    "memoryCue": "「冷的」用 cold。水是凉的。",
     "category": "相对性质",
     "assigned": 4,
     "relatedIDs": [
@@ -16881,7 +16880,7 @@
       "冷的"
     ],
     "formation": "cold · 冷的",
-    "explanation": "「冷的」用 cold。请给我一杯加冰的凉水。"
+    "explanation": "「冷的」用 cold。水是凉的。"
   },
   {
     "id": "basic.complete",
@@ -17598,9 +17597,9 @@
     "word": "slow",
     "meaning": "慢的",
     "pronunciation": "sloʊ",
-    "example": "Was that slow enough to follow?",
-    "translation": "刚才讲得够慢，能听懂吗？",
-    "memoryCue": "「慢的」用 slow。刚才讲得够慢，能听懂吗？",
+    "example": "Sorry, I am slow.",
+    "translation": "抱歉，我比较慢。",
+    "memoryCue": "「慢的」用 slow。抱歉，我比较慢。",
     "category": "相对性质",
     "assigned": 22,
     "relatedIDs": [
@@ -17611,16 +17610,16 @@
       "慢的"
     ],
     "formation": "slow · 慢的",
-    "explanation": "「慢的」用 slow。刚才讲得够慢，能听懂吗？"
+    "explanation": "「慢的」用 slow。抱歉，我比较慢。"
   },
   {
     "id": "basic.small",
     "word": "small",
     "meaning": "小的",
     "pronunciation": "smɔl",
-    "example": "Is this small bag one of yours?",
-    "translation": "这个小包是你的吗？",
-    "memoryCue": "「小的」用 small。这个小包是你的吗？",
+    "example": "I want a small bag.",
+    "translation": "我想要一个小包。",
+    "memoryCue": "「小的」用 small。我想要一个小包。",
     "category": "相对性质",
     "assigned": 1,
     "relatedIDs": [
@@ -17631,7 +17630,7 @@
       "小的"
     ],
     "formation": "small · 小的",
-    "explanation": "「小的」用 small。这个小包是你的吗？"
+    "explanation": "「小的」用 small。我想要一个小包。"
   },
   {
     "id": "basic.soft",
@@ -17783,8 +17782,8 @@
     "word": "is",
     "meaning": "是",
     "pronunciation": "ɪz",
-    "example": "This is my bag.",
-    "translation": "这是我的包。",
+    "example": "This water is drinkable.",
+    "translation": "这水是能喝的。",
     "memoryCue": "说一个人或一样东西「是」什么，用 is。This is 就是「这是」。",
     "category": "核心高频词",
     "partOfSpeech": "动词形式",
@@ -17817,8 +17816,8 @@
     "word": "are",
     "meaning": "是",
     "pronunciation": "ɑr",
-    "example": "You are right.",
-    "translation": "你说得对。",
+    "example": "Where are you?",
+    "translation": "你在哪儿？",
     "memoryCue": "you、we、they 后面的「是」用 are。",
     "category": "核心高频词",
     "partOfSpeech": "动词形式",
@@ -17834,8 +17833,8 @@
     "word": "it",
     "meaning": "它",
     "pronunciation": "ɪt",
-    "example": "It is cold today.",
-    "translation": "今天很冷。",
+    "example": "I need it.",
+    "translation": "我需要它。",
     "memoryCue": "不说名字、指一样东西或一件事，用 it。说天气也用 it 开头。",
     "category": "核心高频词",
     "partOfSpeech": "代词",
@@ -17851,8 +17850,8 @@
     "word": "my",
     "meaning": "我的",
     "pronunciation": "maɪ",
-    "example": "This is my room key.",
-    "translation": "这是我的房间钥匙。",
+    "example": "This is my card.",
+    "translation": "这是我的卡。",
     "memoryCue": "东西是自己的，前面加 my。my bag 就是「我的包」。",
     "category": "核心高频词",
     "partOfSpeech": "限定词",
@@ -17868,8 +17867,8 @@
     "word": "your",
     "meaning": "你的；你们的",
     "pronunciation": "jʊr",
-    "example": "Is this your bag?",
-    "translation": "这是你的包吗？",
+    "example": "Is this your card?",
+    "translation": "这是你的卡吗？",
     "memoryCue": "东西是对方的，前面加 your。",
     "category": "核心高频词",
     "partOfSpeech": "限定词",
@@ -17904,8 +17903,8 @@
     "word": "can",
     "meaning": "能；可以；会",
     "pronunciation": "kæn",
-    "example": "Can I sit here?",
-    "translation": "我可以坐这儿吗？",
+    "example": "Can I have some water?",
+    "translation": "能给我一些水吗？",
     "memoryCue": "问行不行、说会不会，都用 can。Can I 就是「我可以……吗」。",
     "category": "核心高频词",
     "partOfSpeech": "情态动词",
@@ -17924,8 +17923,8 @@
     "word": "want",
     "meaning": "想要",
     "pronunciation": "wɑnt",
-    "example": "I want some water.",
-    "translation": "我想要点水。",
+    "example": "I want to eat out.",
+    "translation": "我想出去吃。",
     "memoryCue": "心里想要一样东西，用 want。",
     "category": "核心高频词",
     "partOfSpeech": "动词",
@@ -17941,8 +17940,8 @@
     "word": "we",
     "meaning": "我们",
     "pronunciation": "wi",
-    "example": "We are friends.",
-    "translation": "我们是朋友。",
+    "example": "We have rice and fish.",
+    "translation": "我们有米饭和鱼。",
     "memoryCue": "说话的人加上别人，一起叫 we。",
     "category": "核心高频词",
     "partOfSpeech": "代词",
@@ -17958,8 +17957,8 @@
     "word": "hello",
     "meaning": "你好",
     "pronunciation": "həˈloʊ",
-    "example": "Hello, my name is Li.",
-    "translation": "你好，我姓李。",
+    "example": "Hello, how are you?",
+    "translation": "你好，你好吗？",
     "memoryCue": "见面打招呼，说 hello。",
     "category": "核心高频词",
     "partOfSpeech": "感叹词",
@@ -17975,8 +17974,8 @@
     "word": "thanks",
     "meaning": "谢谢",
     "pronunciation": "θæŋks",
-    "example": "Thanks for your help.",
-    "translation": "谢谢你帮忙。",
+    "example": "Yes, thanks.",
+    "translation": "好的，谢谢。",
     "memoryCue": "「谢谢」随口就说 thanks。",
     "category": "核心高频词",
     "partOfSpeech": "感叹词",
@@ -17992,8 +17991,8 @@
     "word": "sorry",
     "meaning": "对不起；抱歉",
     "pronunciation": "ˈsɑri",
-    "example": "Sorry, I am late.",
-    "translation": "对不起，我迟到了。",
+    "example": "Sorry, we have no rice.",
+    "translation": "抱歉，我们没有米饭了。",
     "memoryCue": "做错了事或打扰了别人，先说 sorry。",
     "category": "核心高频词",
     "partOfSpeech": "形容词",
@@ -18011,8 +18010,8 @@
     "word": "okay",
     "meaning": "好的；行",
     "pronunciation": "ˌoʊˈkeɪ",
-    "example": "Okay, see you at six.",
-    "translation": "好的，六点见。",
+    "example": "Okay, I can do it.",
+    "translation": "好的，我能做。",
     "memoryCue": "同意对方的话，说 okay。",
     "category": "核心高频词",
     "partOfSpeech": "感叹词",
@@ -18030,8 +18029,8 @@
     "word": "one",
     "meaning": "一",
     "pronunciation": "wʌn",
-    "example": "One coffee, please.",
-    "translation": "请来一杯咖啡。",
+    "example": "I want one egg.",
+    "translation": "我想要一个鸡蛋。",
     "memoryCue": "数数从 one 开始。",
     "category": "核心高频词",
     "partOfSpeech": "数词",
@@ -18047,8 +18046,8 @@
     "word": "two",
     "meaning": "二",
     "pronunciation": "tu",
-    "example": "We need two tickets.",
-    "translation": "我们需要两张票。",
+    "example": "I have two books.",
+    "translation": "我有两本书。",
     "memoryCue": "one 后面是 two。",
     "category": "核心高频词",
     "partOfSpeech": "数词",
@@ -18064,8 +18063,8 @@
     "word": "three",
     "meaning": "三",
     "pronunciation": "θri",
-    "example": "I have three bags.",
-    "translation": "我有三个包。",
+    "example": "We need three eggs.",
+    "translation": "我们需要三个鸡蛋。",
     "memoryCue": "two 后面是 three。",
     "category": "核心高频词",
     "partOfSpeech": "数词",
@@ -18081,8 +18080,8 @@
     "word": "know",
     "meaning": "知道；认识",
     "pronunciation": "noʊ",
-    "example": "I know the way.",
-    "translation": "我认识路。",
+    "example": "I do not know.",
+    "translation": "我不知道。",
     "memoryCue": "心里清楚一件事，用 know。开头的 k 不发音。",
     "category": "核心高频词",
     "partOfSpeech": "动词",
@@ -18100,8 +18099,8 @@
     "word": "they",
     "meaning": "他们；她们；它们",
     "pronunciation": "ðeɪ",
-    "example": "They are at the station.",
-    "translation": "他们在车站。",
+    "example": "They are together.",
+    "translation": "他们在一起。",
     "memoryCue": "说别的几个人或几样东西，用 they。",
     "category": "核心高频词",
     "partOfSpeech": "代词",

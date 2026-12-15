@@ -8,6 +8,7 @@ struct CourseLessonView: View {
     @Query private var records: [CourseDayRecord]
     @AppStorage(StudyJournal.storageKey) private var planData = Data()
     @AppStorage("wordroot.course.autoGuide") private var autoGuide = true
+    @AppStorage(ReviewLoad.newWordsKey) private var newWordsToday = ""
     @State private var step: Int?
     @State private var revealedWordID: String?
     @State private var entered = false
@@ -22,6 +23,10 @@ struct CourseLessonView: View {
     let day: CourseDay
     let fromBeginning: Bool
     let isCurrentLesson: () -> Bool
+    /// While many reviews are waiting, the lesson stops after this many new words a day.
+    let newWordLimit: Int?
+    /// Words this lesson teaches for the first time; words it only uses again do not count as new.
+    let newWordIDs: Set<String>
     let nextFamily: WordFamily?
     let family: WordFamily
     let lexicon: Lexicon
@@ -37,11 +42,14 @@ struct CourseLessonView: View {
         var returnHome = false
     }
 
-    init(day: CourseDay, fromBeginning: Bool, isCurrentLesson: @escaping () -> Bool, nextFamily: WordFamily?, family: WordFamily,
+    init(day: CourseDay, fromBeginning: Bool, isCurrentLesson: @escaping () -> Bool, newWordLimit: Int? = nil,
+         newWordIDs: Set<String>, nextFamily: WordFamily?, family: WordFamily,
          lexicon: Lexicon, openWord: @escaping (String) -> Void,
          returnToCourse: @escaping () -> Void, nextDay: @escaping () -> Void) {
         self.day = day; self.fromBeginning = fromBeginning; self.nextFamily = nextFamily
         self.isCurrentLesson = isCurrentLesson
+        self.newWordLimit = newWordLimit
+        self.newWordIDs = newWordIDs
         self.family = family; self.lexicon = lexicon
         self.openWord = openWord; self.returnToCourse = returnToCourse; self.nextDay = nextDay
         let id = day.recordID
@@ -301,19 +309,26 @@ struct CourseLessonView: View {
         }
     }
 
+    // The first port lesson shows its dialogue, unless the lesson has a beginner sentence for the word.
+    private func showsPortDialogue(for word: Word) -> Bool {
+        day.unitID == 1 && word.id == "sense.portable.easy-carry"
+            && !(day.pacedEdition == true && day.starterExample(for: word.id) != nil)
+    }
+
     // Keep the course translation and its interactive phrases when only the translation differs.
     private func repeatsCourseSentence(for word: Word) -> Bool {
         guard let example = day.starterExample(for: word.id) else { return false }
-        return example.text == word.example && example.translation != word.translation
+        // From build 53 a lesson sentence also shows its glossed phrases, so it replaces the plain one.
+        return example.text == word.example && (example.translation != word.translation || day.pacedEdition == true)
     }
 
     /// An authored example is shared only by senses explicitly taught with that same sentence.
     private func hasDistinctCourseExample(for word: Word) -> Bool {
-        if day.unitID == 1 && word.id == "sense.portable.easy-carry" {
+        if showsPortDialogue(for: word) {
             return day.dialogue.contains { $0.text != word.example || $0.translation != word.translation }
         }
         if let example = day.starterExample(for: word.id) {
-            return example.text != word.example || example.translation != word.translation
+            return example.text != word.example || example.translation != word.translation || day.pacedEdition == true
         }
         if word.id == day.bridge.familyID {
             return day.bridge.text != word.example || day.bridge.translation != word.translation
@@ -324,7 +339,7 @@ struct CourseLessonView: View {
     /// An authored example is shared only by senses explicitly taught with that same sentence.
     @ViewBuilder private func sentence(for word: Word, overview: Bool = false) -> some View {
         let everyday = day.studyBasicIDs.compactMap { lexicon.word(id: $0) }
-        if day.unitID == 1 && word.id == "sense.portable.easy-carry" {
+        if showsPortDialogue(for: word) {
             VStack(alignment: .leading, spacing: 5) {
                 ForEach(day.dialogue.indices.filter {
                     day.dialogue[$0].text != word.example || day.dialogue[$0].translation != word.translation
@@ -432,7 +447,16 @@ struct CourseLessonView: View {
         }.buttonStyle(.plain).foregroundStyle(MapStyle.pine).padding(.horizontal, 20).padding(.vertical, 8).background(MapStyle.page)
     }
 
+    /// The word on screen is the last new one for today; the rest of the lesson waits on the home screen.
+    private var pausesForReviews: Bool {
+        guard let newWordLimit, let word, !finished, !learned.contains(word.id), newWordIDs.contains(word.id),
+              nextPosition != day.lastStep else { return false }
+        // Only the word that reaches the limit pauses the lesson; one opened again from the lesson list goes on.
+        return ReviewLoad.newWords(in: newWordsToday) + 1 == newWordLimit
+    }
+
     private var controlsTitle: String {
+        if pausesForReviews { return "今天的新词先学到这里" }
         guard position == day.lastStep else { return nextTitle }
         if !missingFamilyIDs.isEmpty { return supplementTitle }
         return nextTitle
@@ -512,6 +536,10 @@ struct CourseLessonView: View {
         if position == day.lastStep && finished { nextDay(); return }
         let next = nextPosition
         stopAudio()
+        if pausesForReviews {
+            save(PendingSave(target: next, add: word?.id, complete: false, returnHome: true))
+            return
+        }
         save(PendingSave(target: next, add: word?.id, complete: next == day.lastStep, reviewFamily: practiceFamily && justLearnedFamily))
     }
 
@@ -532,7 +560,7 @@ struct CourseLessonView: View {
         let row = record ?? CourseDayRecord(day: day.recordID)
         let alreadyFinished = row.isFinished(in: day)
         var covered = row.credited(in: day)
-        if let add = pending.add { covered.insert(add) }
+        let addsNewWord = pending.add.map { covered.insert($0).inserted && newWordIDs.contains($0) } ?? false
         if row.modelContext == nil { context.insert(row) }
         row.studiedIDs = day.lessonIDs.filter(covered.contains)
         row.step = day.storedStep(for: pending.target)
@@ -544,6 +572,7 @@ struct CourseLessonView: View {
                 _ = try CourseReview.seed(id, in: context)
             }
             try context.save()
+            if addsNewWord { newWordsToday = ReviewLoad.addingNewWord(to: newWordsToday) }
             step = pending.target
             if pending.reviewFamily { stopAudio(); showingCards = true }
             retry = nil

@@ -216,6 +216,155 @@
     "coreIDs": [
       "basic.is",
       "basic.am"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "drink.drink"
+        ],
+        "translation": "我喝水。",
+        "pieces": [
+          {
+            "text": "I",
+            "meaning": "我"
+          },
+          {
+            "text": "drink",
+            "meaning": "喝"
+          },
+          {
+            "text": "water.",
+            "meaning": "水"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "drink.drinkable"
+        ],
+        "translation": "这水能喝吗？",
+        "pieces": [
+          {
+            "text": "Is this water",
+            "meaning": "这水"
+          },
+          {
+            "text": "drinkable?",
+            "meaning": "能喝吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "drink.drinking-water"
+        ],
+        "translation": "这是饮用水。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这是"
+          },
+          {
+            "text": "drinking water.",
+            "meaning": "饮用水"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.water"
+        ],
+        "translation": "这是水。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这是"
+          },
+          {
+            "text": "water.",
+            "meaning": "水"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.i"
+        ],
+        "translation": "我喝这个。",
+        "pieces": [
+          {
+            "text": "I",
+            "meaning": "我"
+          },
+          {
+            "text": "drink this.",
+            "meaning": "喝这个"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.this"
+        ],
+        "translation": "这个能喝吗？",
+        "pieces": [
+          {
+            "text": "Is this",
+            "meaning": "这个"
+          },
+          {
+            "text": "drinkable?",
+            "meaning": "能喝吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.is"
+        ],
+        "translation": "这水是能喝的。",
+        "pieces": [
+          {
+            "text": "This water",
+            "meaning": "这水"
+          },
+          {
+            "text": "is",
+            "meaning": "是"
+          },
+          {
+            "text": "drinkable.",
+            "meaning": "能喝的"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.yes"
+        ],
+        "translation": "对，这是饮用水。",
+        "pieces": [
+          {
+            "text": "Yes,",
+            "meaning": "对"
+          },
+          {
+            "text": "this is",
+            "meaning": "这是"
+          },
+          {
+            "text": "drinking water.",
+            "meaning": "饮用水"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.water",
+      "basic.i",
+      "basic.this",
+      "basic.is",
+      "basic.yes"
     ]
   },
   {
@@ -402,6 +551,216 @@
     "coreIDs": [
       "basic.are",
       "basic.it"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "help.help"
+        ],
+        "translation": "我帮你。",
+        "pieces": [
+          {
+            "text": "I",
+            "meaning": "我"
+          },
+          {
+            "text": "help",
+            "meaning": "帮"
+          },
+          {
+            "text": "you.",
+            "meaning": "你"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "help.helper"
+        ],
+        "translation": "我需要一个帮手。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "a helper.",
+            "meaning": "一个帮手"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "help.helpful"
+        ],
+        "translation": "谢谢，这很有帮助。",
+        "pieces": [
+          {
+            "text": "Thanks,",
+            "meaning": "谢谢"
+          },
+          {
+            "text": "this is",
+            "meaning": "这是"
+          },
+          {
+            "text": "helpful.",
+            "meaning": "有帮助的"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "help.helpless"
+        ],
+        "translation": "这个帮手很无助。",
+        "pieces": [
+          {
+            "text": "The helper",
+            "meaning": "这个帮手"
+          },
+          {
+            "text": "is helpless.",
+            "meaning": "很无助"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "help.help-desk"
+        ],
+        "translation": "这是服务台。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这是"
+          },
+          {
+            "text": "the help desk.",
+            "meaning": "服务台"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "help.self-help"
+        ],
+        "translation": "这是一个自助服务台。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这是"
+          },
+          {
+            "text": "a self-help desk.",
+            "meaning": "一个自助服务台"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.box"
+        ],
+        "translation": "我需要一个箱子。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "a box.",
+            "meaning": "一个箱子"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.you"
+        ],
+        "translation": "你需要帮助。",
+        "pieces": [
+          {
+            "text": "You",
+            "meaning": "你"
+          },
+          {
+            "text": "need help.",
+            "meaning": "需要帮助"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.a"
+        ],
+        "translation": "这是一个箱子。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这是"
+          },
+          {
+            "text": "a box.",
+            "meaning": "一个箱子"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.the"
+        ],
+        "translation": "是这个箱子吗？",
+        "pieces": [
+          {
+            "text": "Is this",
+            "meaning": "这是"
+          },
+          {
+            "text": "the box?",
+            "meaning": "那个箱子吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.thanks"
+        ],
+        "translation": "好的，谢谢。",
+        "pieces": [
+          {
+            "text": "Yes,",
+            "meaning": "好的"
+          },
+          {
+            "text": "thanks.",
+            "meaning": "谢谢"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.need"
+        ],
+        "translation": "我需要饮用水。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "drinking water.",
+            "meaning": "饮用水"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.box",
+      "basic.you",
+      "basic.a",
+      "basic.the",
+      "basic.thanks",
+      "basic.need"
     ]
   },
   {
@@ -598,6 +957,227 @@
     "coreIDs": [
       "basic.my",
       "basic.your"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "eat.eat"
+        ],
+        "translation": "我吃米饭。",
+        "pieces": [
+          {
+            "text": "I",
+            "meaning": "我"
+          },
+          {
+            "text": "eat",
+            "meaning": "吃"
+          },
+          {
+            "text": "rice.",
+            "meaning": "米饭"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "eat.eater"
+        ],
+        "translation": "我需要的是帮手，不是来吃饭的人。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "a helper,",
+            "meaning": "一个帮手"
+          },
+          {
+            "text": "not an eater.",
+            "meaning": "不是吃饭的人"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "eat.eat-out"
+        ],
+        "translation": "我和你出去吃。",
+        "pieces": [
+          {
+            "text": "You and I",
+            "meaning": "你和我"
+          },
+          {
+            "text": "eat out.",
+            "meaning": "出去吃饭"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.rice"
+        ],
+        "translation": "米饭在这儿。",
+        "pieces": [
+          {
+            "text": "The rice",
+            "meaning": "米饭"
+          },
+          {
+            "text": "is here.",
+            "meaning": "在这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.please"
+        ],
+        "translation": "请给我水。",
+        "pieces": [
+          {
+            "text": "Water,",
+            "meaning": "水"
+          },
+          {
+            "text": "please.",
+            "meaning": "麻烦了"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.go"
+        ],
+        "translation": "去吃饭吧。",
+        "pieces": [
+          {
+            "text": "Go",
+            "meaning": "去"
+          },
+          {
+            "text": "and eat.",
+            "meaning": "吃饭"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.it"
+        ],
+        "translation": "我需要它。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "it.",
+            "meaning": "它"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.here"
+        ],
+        "translation": "服务台在这儿。",
+        "pieces": [
+          {
+            "text": "The help desk",
+            "meaning": "服务台"
+          },
+          {
+            "text": "is here.",
+            "meaning": "在这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.not"
+        ],
+        "translation": "这不是汤。",
+        "pieces": [
+          {
+            "text": "This",
+            "meaning": "这"
+          },
+          {
+            "text": "is not",
+            "meaning": "不是"
+          },
+          {
+            "text": "soup.",
+            "meaning": "汤"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.and"
+        ],
+        "translation": "请给我米饭和鱼。",
+        "pieces": [
+          {
+            "text": "Rice",
+            "meaning": "米饭"
+          },
+          {
+            "text": "and fish,",
+            "meaning": "和鱼"
+          },
+          {
+            "text": "please.",
+            "meaning": "麻烦了"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.fish"
+        ],
+        "translation": "我吃鱼。",
+        "pieces": [
+          {
+            "text": "I eat",
+            "meaning": "我吃"
+          },
+          {
+            "text": "fish.",
+            "meaning": "鱼"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.soup"
+        ],
+        "translation": "喝汤吧。",
+        "pieces": [
+          {
+            "text": "Drink",
+            "meaning": "喝"
+          },
+          {
+            "text": "the soup.",
+            "meaning": "汤"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.rice",
+      "basic.please",
+      "basic.go",
+      "basic.it",
+      "basic.here",
+      "basic.not",
+      "basic.and",
+      "basic.fish",
+      "basic.soup"
     ]
   },
   {
@@ -806,6 +1386,211 @@
     "coreIDs": [
       "basic.what",
       "basic.can"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "shop.shop"
+        ],
+        "translation": "我在这儿买东西。",
+        "pieces": [
+          {
+            "text": "I shop",
+            "meaning": "我买东西"
+          },
+          {
+            "text": "here.",
+            "meaning": "在这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "shop.shopper"
+        ],
+        "translation": "你很会买东西。",
+        "pieces": [
+          {
+            "text": "You are",
+            "meaning": "你是"
+          },
+          {
+            "text": "a good shopper.",
+            "meaning": "一个会买东西的人"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "shop.shopping-bag"
+        ],
+        "translation": "我有一个购物袋。",
+        "pieces": [
+          {
+            "text": "I have",
+            "meaning": "我有"
+          },
+          {
+            "text": "a shopping bag.",
+            "meaning": "一个购物袋"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.market"
+        ],
+        "translation": "市场不在这儿。",
+        "pieces": [
+          {
+            "text": "The market",
+            "meaning": "市场"
+          },
+          {
+            "text": "is not here.",
+            "meaning": "不在这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.no"
+        ],
+        "translation": "不要米饭，谢谢。",
+        "pieces": [
+          {
+            "text": "No rice,",
+            "meaning": "不要米饭"
+          },
+          {
+            "text": "thanks.",
+            "meaning": "谢谢"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.some"
+        ],
+        "translation": "我有一些米饭。",
+        "pieces": [
+          {
+            "text": "I have",
+            "meaning": "我有"
+          },
+          {
+            "text": "some rice.",
+            "meaning": "一些米饭"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.have"
+        ],
+        "translation": "你有个好帮手。",
+        "pieces": [
+          {
+            "text": "You have",
+            "meaning": "你有"
+          },
+          {
+            "text": "a good helper.",
+            "meaning": "一个好帮手"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.help"
+        ],
+        "translation": "我需要一些帮助。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "some help.",
+            "meaning": "一些帮助"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.are"
+        ],
+        "translation": "你在哪儿？",
+        "pieces": [
+          {
+            "text": "Where",
+            "meaning": "哪儿"
+          },
+          {
+            "text": "are you?",
+            "meaning": "你在"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.good"
+        ],
+        "translation": "汤很好喝。",
+        "pieces": [
+          {
+            "text": "The soup",
+            "meaning": "汤"
+          },
+          {
+            "text": "is good.",
+            "meaning": "很好喝"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.where"
+        ],
+        "translation": "市场在哪里？",
+        "pieces": [
+          {
+            "text": "Where is",
+            "meaning": "在哪里"
+          },
+          {
+            "text": "the market?",
+            "meaning": "市场"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.apple"
+        ],
+        "translation": "我吃一个苹果。",
+        "pieces": [
+          {
+            "text": "I eat",
+            "meaning": "我吃"
+          },
+          {
+            "text": "an apple.",
+            "meaning": "一个苹果"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.market",
+      "basic.no",
+      "basic.some",
+      "basic.have",
+      "basic.help",
+      "basic.are",
+      "basic.good",
+      "basic.where",
+      "basic.apple"
     ]
   },
   {
@@ -1001,6 +1786,212 @@
     "coreIDs": [
       "basic.want",
       "basic.we"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "pay.pay"
+        ],
+        "translation": "我能在这儿付款吗？",
+        "pieces": [
+          {
+            "text": "Can I",
+            "meaning": "我能"
+          },
+          {
+            "text": "pay here?",
+            "meaning": "在这儿付款吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "pay.payment"
+        ],
+        "translation": "谢谢，你的付款我收到了。",
+        "pieces": [
+          {
+            "text": "Thanks.",
+            "meaning": "谢谢"
+          },
+          {
+            "text": "I have",
+            "meaning": "我收到了"
+          },
+          {
+            "text": "your payment.",
+            "meaning": "你的付款"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "pay.repay"
+        ],
+        "translation": "我可以还你钱。",
+        "pieces": [
+          {
+            "text": "I can",
+            "meaning": "我可以"
+          },
+          {
+            "text": "repay you.",
+            "meaning": "还你钱"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "pay.payday"
+        ],
+        "translation": "今天发工资。",
+        "pieces": [
+          {
+            "text": "It is",
+            "meaning": "今天是"
+          },
+          {
+            "text": "payday.",
+            "meaning": "发薪日"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "pay.prepay"
+        ],
+        "translation": "你可以在这儿预付。",
+        "pieces": [
+          {
+            "text": "You can",
+            "meaning": "你可以"
+          },
+          {
+            "text": "prepay here.",
+            "meaning": "在这儿预付"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "pay.prepaid"
+        ],
+        "translation": "我想要一张预付卡。",
+        "pieces": [
+          {
+            "text": "I want",
+            "meaning": "我想要"
+          },
+          {
+            "text": "a prepaid card.",
+            "meaning": "一张预付卡"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.card"
+        ],
+        "translation": "我有一张卡。",
+        "pieces": [
+          {
+            "text": "I have",
+            "meaning": "我有"
+          },
+          {
+            "text": "a card.",
+            "meaning": "一张卡"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.to"
+        ],
+        "translation": "我去市场。",
+        "pieces": [
+          {
+            "text": "I go",
+            "meaning": "我去"
+          },
+          {
+            "text": "to the market.",
+            "meaning": "到市场"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.your"
+        ],
+        "translation": "这是你的卡吗？",
+        "pieces": [
+          {
+            "text": "Is this",
+            "meaning": "这是"
+          },
+          {
+            "text": "your card?",
+            "meaning": "你的卡吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.can"
+        ],
+        "translation": "能给我一些水吗？",
+        "pieces": [
+          {
+            "text": "Can I have",
+            "meaning": "我可以要"
+          },
+          {
+            "text": "some water?",
+            "meaning": "一些水吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.receipt"
+        ],
+        "translation": "这是你的收据。",
+        "pieces": [
+          {
+            "text": "Here is",
+            "meaning": "这是"
+          },
+          {
+            "text": "your receipt.",
+            "meaning": "你的收据"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.want"
+        ],
+        "translation": "我想出去吃。",
+        "pieces": [
+          {
+            "text": "I want",
+            "meaning": "我想"
+          },
+          {
+            "text": "to eat out.",
+            "meaning": "出去吃饭"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.card",
+      "basic.to",
+      "basic.your",
+      "basic.can",
+      "basic.receipt",
+      "basic.want"
     ]
   },
   {
@@ -1183,6 +2174,211 @@
     "coreIDs": [
       "basic.hello",
       "basic.thanks"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "cook.cook"
+        ],
+        "translation": "我会做米饭。",
+        "pieces": [
+          {
+            "text": "I can",
+            "meaning": "我会"
+          },
+          {
+            "text": "cook rice.",
+            "meaning": "做米饭"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "cook.cooker"
+        ],
+        "translation": "米饭在锅里。",
+        "pieces": [
+          {
+            "text": "The rice",
+            "meaning": "米饭"
+          },
+          {
+            "text": "is in the cooker.",
+            "meaning": "在锅里"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "cook.cookbook"
+        ],
+        "translation": "我有一本好食谱。",
+        "pieces": [
+          {
+            "text": "I have",
+            "meaning": "我有"
+          },
+          {
+            "text": "a good cookbook.",
+            "meaning": "一本好食谱"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.egg"
+        ],
+        "translation": "把鸡蛋放进汤里。",
+        "pieces": [
+          {
+            "text": "Put the egg",
+            "meaning": "把鸡蛋放"
+          },
+          {
+            "text": "in the soup.",
+            "meaning": "进汤里"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.what"
+        ],
+        "translation": "这是什么？",
+        "pieces": [
+          {
+            "text": "What",
+            "meaning": "什么"
+          },
+          {
+            "text": "is this?",
+            "meaning": "这是"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.do"
+        ],
+        "translation": "我能做什么？",
+        "pieces": [
+          {
+            "text": "What",
+            "meaning": "什么"
+          },
+          {
+            "text": "can I do?",
+            "meaning": "我能做"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.we"
+        ],
+        "translation": "我们有米饭和鱼。",
+        "pieces": [
+          {
+            "text": "We have",
+            "meaning": "我们有"
+          },
+          {
+            "text": "rice and fish.",
+            "meaning": "米饭和鱼"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.in"
+        ],
+        "translation": "鸡蛋在盒子里。",
+        "pieces": [
+          {
+            "text": "The egg",
+            "meaning": "鸡蛋"
+          },
+          {
+            "text": "is in the box.",
+            "meaning": "在盒子里"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.put"
+        ],
+        "translation": "把它放这儿。",
+        "pieces": [
+          {
+            "text": "Put it",
+            "meaning": "把它放"
+          },
+          {
+            "text": "here.",
+            "meaning": "在这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.cook"
+        ],
+        "translation": "你是个好厨师。",
+        "pieces": [
+          {
+            "text": "You are",
+            "meaning": "你是"
+          },
+          {
+            "text": "a good cook.",
+            "meaning": "一个好厨师"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.make"
+        ],
+        "translation": "我们可以做面包。",
+        "pieces": [
+          {
+            "text": "We can",
+            "meaning": "我们可以"
+          },
+          {
+            "text": "make bread.",
+            "meaning": "做面包"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.bread"
+        ],
+        "translation": "我想要一些面包。",
+        "pieces": [
+          {
+            "text": "I want",
+            "meaning": "我想要"
+          },
+          {
+            "text": "some bread.",
+            "meaning": "一些面包"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.egg",
+      "basic.what",
+      "basic.do",
+      "basic.we",
+      "basic.in",
+      "basic.put",
+      "basic.cook",
+      "basic.make",
+      "basic.bread"
     ]
   },
   {
@@ -1326,6 +2522,215 @@
     ],
     "previousDay": 8,
     "coreIDs": [
+      "basic.sorry",
+      "basic.okay",
+      "basic.one"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "wash.wash"
+        ],
+        "translation": "把苹果洗一洗。",
+        "pieces": [
+          {
+            "text": "Wash",
+            "meaning": "洗"
+          },
+          {
+            "text": "the apple.",
+            "meaning": "苹果"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "wash.washer"
+        ],
+        "translation": "把它放进洗衣机。",
+        "pieces": [
+          {
+            "text": "Put it",
+            "meaning": "把它放"
+          },
+          {
+            "text": "in the washer.",
+            "meaning": "进洗衣机"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "wash.dishwasher"
+        ],
+        "translation": "我们有一台洗碗机。",
+        "pieces": [
+          {
+            "text": "We have",
+            "meaning": "我们有"
+          },
+          {
+            "text": "a dishwasher.",
+            "meaning": "一台洗碗机"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.soap"
+        ],
+        "translation": "我需要一些肥皂。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "some soap.",
+            "meaning": "一些肥皂"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.get"
+        ],
+        "translation": "我在哪儿能拿到水？",
+        "pieces": [
+          {
+            "text": "Where can I",
+            "meaning": "我在哪儿能"
+          },
+          {
+            "text": "get water?",
+            "meaning": "拿到水"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.cold"
+        ],
+        "translation": "水是凉的。",
+        "pieces": [
+          {
+            "text": "The water",
+            "meaning": "水"
+          },
+          {
+            "text": "is cold.",
+            "meaning": "是凉的"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.my"
+        ],
+        "translation": "这是我的卡。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这是"
+          },
+          {
+            "text": "my card.",
+            "meaning": "我的卡"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.store"
+        ],
+        "translation": "我在这家店买东西。",
+        "pieces": [
+          {
+            "text": "I shop",
+            "meaning": "我买东西"
+          },
+          {
+            "text": "in this store.",
+            "meaning": "在这家店"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.with"
+        ],
+        "translation": "用肥皂洗它。",
+        "pieces": [
+          {
+            "text": "Wash it",
+            "meaning": "洗它"
+          },
+          {
+            "text": "with soap.",
+            "meaning": "用肥皂"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.sorry"
+        ],
+        "translation": "抱歉，我们没有米饭了。",
+        "pieces": [
+          {
+            "text": "Sorry,",
+            "meaning": "抱歉"
+          },
+          {
+            "text": "we have",
+            "meaning": "我们有"
+          },
+          {
+            "text": "no rice.",
+            "meaning": "没有米饭"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.okay"
+        ],
+        "translation": "好的，我能做。",
+        "pieces": [
+          {
+            "text": "Okay,",
+            "meaning": "好的"
+          },
+          {
+            "text": "I can do it.",
+            "meaning": "我能做这件事"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.one"
+        ],
+        "translation": "我想要一个鸡蛋。",
+        "pieces": [
+          {
+            "text": "I want",
+            "meaning": "我想要"
+          },
+          {
+            "text": "one egg.",
+            "meaning": "一个鸡蛋"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.soap",
+      "basic.get",
+      "basic.cold",
+      "basic.my",
+      "basic.store",
+      "basic.with",
       "basic.sorry",
       "basic.okay",
       "basic.one"
@@ -1535,6 +2940,215 @@
     "coreIDs": [
       "basic.two",
       "basic.three"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "read.read"
+        ],
+        "translation": "这个我能读。",
+        "pieces": [
+          {
+            "text": "I can",
+            "meaning": "我能"
+          },
+          {
+            "text": "read this.",
+            "meaning": "读这个"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "read.reader"
+        ],
+        "translation": "我读得慢。",
+        "pieces": [
+          {
+            "text": "I am",
+            "meaning": "我是"
+          },
+          {
+            "text": "a slow reader.",
+            "meaning": "读得慢的人"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "read.reread"
+        ],
+        "translation": "请把这一页再读一遍。",
+        "pieces": [
+          {
+            "text": "Please reread",
+            "meaning": "请再读一遍"
+          },
+          {
+            "text": "this page.",
+            "meaning": "这一页"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.book"
+        ],
+        "translation": "这是我的书。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这是"
+          },
+          {
+            "text": "my book.",
+            "meaning": "我的书"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.am"
+        ],
+        "translation": "我在这儿。",
+        "pieces": [
+          {
+            "text": "I am",
+            "meaning": "我在"
+          },
+          {
+            "text": "here.",
+            "meaning": "这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.again"
+        ],
+        "translation": "请再说一遍。",
+        "pieces": [
+          {
+            "text": "Please say it",
+            "meaning": "请把它说出来"
+          },
+          {
+            "text": "again.",
+            "meaning": "再一次"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.say"
+        ],
+        "translation": "你能说出来吗？",
+        "pieces": [
+          {
+            "text": "Can you",
+            "meaning": "你能"
+          },
+          {
+            "text": "say it?",
+            "meaning": "把它说出来吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.page"
+        ],
+        "translation": "读第一页。",
+        "pieces": [
+          {
+            "text": "Read",
+            "meaning": "读"
+          },
+          {
+            "text": "page one.",
+            "meaning": "第一页"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.about"
+        ],
+        "translation": "这是一本讲鱼的书。",
+        "pieces": [
+          {
+            "text": "It is",
+            "meaning": "这是"
+          },
+          {
+            "text": "a book",
+            "meaning": "一本书"
+          },
+          {
+            "text": "about fish.",
+            "meaning": "关于鱼的"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.slow"
+        ],
+        "translation": "抱歉，我比较慢。",
+        "pieces": [
+          {
+            "text": "Sorry,",
+            "meaning": "抱歉"
+          },
+          {
+            "text": "I am slow.",
+            "meaning": "我很慢"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.two"
+        ],
+        "translation": "我有两本书。",
+        "pieces": [
+          {
+            "text": "I have",
+            "meaning": "我有"
+          },
+          {
+            "text": "two books.",
+            "meaning": "两本书"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.three"
+        ],
+        "translation": "我们需要三个鸡蛋。",
+        "pieces": [
+          {
+            "text": "We need",
+            "meaning": "我们需要"
+          },
+          {
+            "text": "three eggs.",
+            "meaning": "三个鸡蛋"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.book",
+      "basic.am",
+      "basic.again",
+      "basic.say",
+      "basic.page",
+      "basic.about",
+      "basic.slow",
+      "basic.two",
+      "basic.three"
     ]
   },
   {
@@ -1730,6 +3344,215 @@
     "coreIDs": [
       "basic.know",
       "basic.they"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "play.play"
+        ],
+        "translation": "我们在这儿玩。",
+        "pieces": [
+          {
+            "text": "We play",
+            "meaning": "我们玩"
+          },
+          {
+            "text": "here.",
+            "meaning": "在这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "play.player"
+        ],
+        "translation": "你是个好选手。",
+        "pieces": [
+          {
+            "text": "You are",
+            "meaning": "你是"
+          },
+          {
+            "text": "a good player.",
+            "meaning": "一名好选手"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "play.replay"
+        ],
+        "translation": "你能重放一遍吗？",
+        "pieces": [
+          {
+            "text": "Can you",
+            "meaning": "你能"
+          },
+          {
+            "text": "replay it?",
+            "meaning": "把它重放一遍吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.music"
+        ],
+        "translation": "音乐很好听。",
+        "pieces": [
+          {
+            "text": "The music",
+            "meaning": "音乐"
+          },
+          {
+            "text": "is good.",
+            "meaning": "很好听"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.little"
+        ],
+        "translation": "我需要一点帮助。",
+        "pieces": [
+          {
+            "text": "I need",
+            "meaning": "我需要"
+          },
+          {
+            "text": "a little help.",
+            "meaning": "一点帮助"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.play"
+        ],
+        "translation": "我们看一出戏。",
+        "pieces": [
+          {
+            "text": "We see",
+            "meaning": "我们看"
+          },
+          {
+            "text": "a play.",
+            "meaning": "一出戏"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.see"
+        ],
+        "translation": "我能看见你。",
+        "pieces": [
+          {
+            "text": "I can",
+            "meaning": "我能"
+          },
+          {
+            "text": "see you.",
+            "meaning": "看见你"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.so"
+        ],
+        "translation": "这儿真冷。",
+        "pieces": [
+          {
+            "text": "It is",
+            "meaning": "天气"
+          },
+          {
+            "text": "so cold",
+            "meaning": "这么冷"
+          },
+          {
+            "text": "here.",
+            "meaning": "在这儿"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.bad"
+        ],
+        "translation": "这汤不好喝。",
+        "pieces": [
+          {
+            "text": "This soup",
+            "meaning": "这汤"
+          },
+          {
+            "text": "is bad.",
+            "meaning": "很差"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.together"
+        ],
+        "translation": "我们一起做饭。",
+        "pieces": [
+          {
+            "text": "We cook",
+            "meaning": "我们做饭"
+          },
+          {
+            "text": "together.",
+            "meaning": "一起"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.know"
+        ],
+        "translation": "我不知道。",
+        "pieces": [
+          {
+            "text": "I do not",
+            "meaning": "我不"
+          },
+          {
+            "text": "know.",
+            "meaning": "知道"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.they"
+        ],
+        "translation": "他们在一起。",
+        "pieces": [
+          {
+            "text": "They are",
+            "meaning": "他们在"
+          },
+          {
+            "text": "together.",
+            "meaning": "一起"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.music",
+      "basic.little",
+      "basic.play",
+      "basic.see",
+      "basic.so",
+      "basic.bad",
+      "basic.together",
+      "basic.know",
+      "basic.they"
     ]
   },
   {
@@ -1916,6 +3739,218 @@
       "basic.me",
       "basic.these",
       "basic.those"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "sense.import.goods"
+        ],
+        "translation": "我们进口大米。",
+        "pieces": [
+          {
+            "text": "We import",
+            "meaning": "我们进口"
+          },
+          {
+            "text": "rice.",
+            "meaning": "大米"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "sense.export.goods"
+        ],
+        "translation": "他们出口苹果。",
+        "pieces": [
+          {
+            "text": "They export",
+            "meaning": "他们出口"
+          },
+          {
+            "text": "apples.",
+            "meaning": "苹果"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "sense.transport.carry"
+        ],
+        "translation": "他们把箱子运到商店。",
+        "pieces": [
+          {
+            "text": "They transport",
+            "meaning": "他们运送"
+          },
+          {
+            "text": "the boxes",
+            "meaning": "这些箱子"
+          },
+          {
+            "text": "to the store.",
+            "meaning": "到商店"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "sense.portable.easy-carry"
+        ],
+        "translation": "这个锅又小又便携。",
+        "pieces": [
+          {
+            "text": "This cooker",
+            "meaning": "这个锅"
+          },
+          {
+            "text": "is small",
+            "meaning": "很小"
+          },
+          {
+            "text": "and portable.",
+            "meaning": "而且便携"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.small"
+        ],
+        "translation": "我想要一个小包。",
+        "pieces": [
+          {
+            "text": "I want",
+            "meaning": "我想要"
+          },
+          {
+            "text": "a small bag.",
+            "meaning": "一个小包"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.or"
+        ],
+        "translation": "米饭还是面包？",
+        "pieces": [
+          {
+            "text": "Rice",
+            "meaning": "米饭"
+          },
+          {
+            "text": "or bread?",
+            "meaning": "还是面包"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.near"
+        ],
+        "translation": "商店就在附近。",
+        "pieces": [
+          {
+            "text": "The store",
+            "meaning": "商店"
+          },
+          {
+            "text": "is near here.",
+            "meaning": "离这儿很近"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.how"
+        ],
+        "translation": "这个你是怎么做的？",
+        "pieces": [
+          {
+            "text": "How",
+            "meaning": "怎样"
+          },
+          {
+            "text": "do you make it?",
+            "meaning": "你做它"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.much"
+        ],
+        "translation": "这本书多少钱？",
+        "pieces": [
+          {
+            "text": "How much",
+            "meaning": "多少钱"
+          },
+          {
+            "text": "is this book?",
+            "meaning": "这本书"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.hello"
+        ],
+        "translation": "你好，你好吗？",
+        "pieces": [
+          {
+            "text": "Hello,",
+            "meaning": "你好"
+          },
+          {
+            "text": "how are you?",
+            "meaning": "你好吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.take"
+        ],
+        "translation": "面包你可以拿走。",
+        "pieces": [
+          {
+            "text": "You can",
+            "meaning": "你可以"
+          },
+          {
+            "text": "take the bread.",
+            "meaning": "把面包拿走"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.bag"
+        ],
+        "translation": "把它放进我的包里。",
+        "pieces": [
+          {
+            "text": "Put it",
+            "meaning": "把它放"
+          },
+          {
+            "text": "in my bag.",
+            "meaning": "进我的包里"
+          }
+        ]
+      }
+    ],
+    "pacedIDs": [
+      "basic.small",
+      "basic.or",
+      "basic.near",
+      "basic.how",
+      "basic.much",
+      "basic.hello",
+      "basic.take",
+      "basic.bag"
     ]
   },
   {
@@ -1979,6 +4014,12 @@
     "coreIDs": [
       "basic.today",
       "basic.think"
+    ],
+    "pacedIDs": [
+      "basic.name",
+      "basic.of",
+      "basic.first",
+      "basic.number"
     ]
   },
   {
@@ -2017,6 +4058,17 @@
     "coreIDs": [
       "basic.four",
       "basic.five"
+    ],
+    "pacedIDs": [
+      "basic.pencil",
+      "basic.may",
+      "basic.out",
+      "basic.on",
+      "basic.give",
+      "basic.me",
+      "basic.these",
+      "basic.those",
+      "basic.four"
     ]
   },
   {
@@ -2060,6 +4112,17 @@
     "coreIDs": [
       "basic.six",
       "basic.seven"
+    ],
+    "pacedIDs": [
+      "basic.family",
+      "basic.from",
+      "basic.she",
+      "basic.mother",
+      "basic.father",
+      "basic.brother",
+      "basic.sister",
+      "basic.five",
+      "basic.six"
     ]
   },
   {
@@ -2101,6 +4164,17 @@
     "coreIDs": [
       "basic.eight",
       "basic.nine"
+    ],
+    "pacedIDs": [
+      "basic.bed",
+      "basic.food",
+      "basic.money",
+      "basic.keep",
+      "basic.be",
+      "basic.why",
+      "basic.today",
+      "basic.seven",
+      "basic.eight"
     ]
   },
   {
@@ -2143,6 +4217,17 @@
       }
     ],
     "coreIDs": [
+      "basic.ten",
+      "basic.hi"
+    ],
+    "pacedIDs": [
+      "basic.floor",
+      "basic.think",
+      "basic.nine",
+      "basic.house",
+      "basic.boy",
+      "basic.girl",
+      "basic.cloth",
       "basic.ten",
       "basic.hi"
     ]
@@ -4740,6 +6825,107 @@
         ],
         "translation": "我可以参加小组活动吗？"
       }
+    ],
+    "pacedIDs": [
+      "basic.join",
+      "basic.agreement",
+      "basic.discussion",
+      "basic.same",
+      "basic.ice",
+      "basic.pot",
+      "basic.library",
+      "basic.oven",
+      "basic.level",
+      "basic.dirty",
+      "basic.cat",
+      "basic.paste"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "act.activity",
+          "basic.join"
+        ],
+        "pieces": [
+          {
+            "text": "Can I join",
+            "meaning": "我可以参加吗"
+          },
+          {
+            "text": "the group activity?",
+            "meaning": "这个小组活动"
+          }
+        ],
+        "translation": "我可以参加小组活动吗？"
+      },
+      {
+        "ids": [
+          "basic.ice"
+        ],
+        "translation": "我可以拿些冰块吗？",
+        "pieces": [
+          {
+            "text": "Can I get",
+            "meaning": "我可以拿"
+          },
+          {
+            "text": "some ice?",
+            "meaning": "一些冰块吗"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.pot"
+        ],
+        "translation": "把一个鸡蛋放进锅里。",
+        "pieces": [
+          {
+            "text": "Put",
+            "meaning": "放"
+          },
+          {
+            "text": "an egg",
+            "meaning": "一个鸡蛋"
+          },
+          {
+            "text": "in the pot.",
+            "meaning": "进锅里"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.oven"
+        ],
+        "translation": "烤箱热了。",
+        "pieces": [
+          {
+            "text": "The oven",
+            "meaning": "烤箱"
+          },
+          {
+            "text": "is hot.",
+            "meaning": "热了"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.library"
+        ],
+        "translation": "图书馆在哪里？",
+        "pieces": [
+          {
+            "text": "Where is",
+            "meaning": "在哪里"
+          },
+          {
+            "text": "the library?",
+            "meaning": "图书馆"
+          }
+        ]
+      }
     ]
   },
   {
@@ -4768,6 +6954,71 @@
           }
         ],
         "translation": "这些信息里有那个细节吗？"
+      }
+    ],
+    "pacedIDs": [
+      "basic.news",
+      "basic.detail",
+      "basic.statement",
+      "basic.current",
+      "basic.connection",
+      "basic.letter",
+      "basic.shelf",
+      "basic.quiet",
+      "basic.brush",
+      "basic.paper",
+      "basic.dear",
+      "basic.sticky"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "form.information",
+          "basic.detail"
+        ],
+        "pieces": [
+          {
+            "text": "Does the information",
+            "meaning": "这些信息"
+          },
+          {
+            "text": "include that detail?",
+            "meaning": "包括那个细节吗"
+          }
+        ],
+        "translation": "这些信息里有那个细节吗？"
+      },
+      {
+        "ids": [
+          "basic.brush"
+        ],
+        "translation": "用这把刷子。",
+        "pieces": [
+          {
+            "text": "Use",
+            "meaning": "用"
+          },
+          {
+            "text": "this brush.",
+            "meaning": "这把刷子"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.paper"
+        ],
+        "pieces": [
+          {
+            "text": "Use this format",
+            "meaning": "用这个格式"
+          },
+          {
+            "text": "on paper.",
+            "meaning": "填写纸质表格"
+          }
+        ],
+        "translation": "填纸质表格时请用这种格式。"
       }
     ]
   },
@@ -4803,6 +7054,20 @@
         ],
         "translation": "我们能预测这场雨会有什么影响吗？"
       }
+    ],
+    "pacedIDs": [
+      "basic.effect",
+      "basic.probable",
+      "basic.certain",
+      "basic.test",
+      "basic.observation",
+      "basic.existence",
+      "basic.low",
+      "basic.high",
+      "basic.enough",
+      "basic.then",
+      "basic.dust",
+      "basic.scissors"
     ]
   },
   {
@@ -4836,6 +7101,55 @@
         ],
         "translation": "让我来介绍我们的新同事。"
       }
+    ],
+    "pacedIDs": [
+      "basic.school",
+      "basic.learning",
+      "basic.new",
+      "basic.education",
+      "basic.teaching",
+      "basic.knowledge",
+      "basic.experience",
+      "basic.young",
+      "basic.note",
+      "basic.orange",
+      "basic.polish",
+      "basic.such"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "duc.introduce",
+          "basic.new"
+        ],
+        "pieces": [
+          {
+            "text": "Let me introduce",
+            "meaning": "让我来介绍"
+          },
+          {
+            "text": "our new colleague.",
+            "meaning": "我们的新同事"
+          }
+        ],
+        "translation": "让我来介绍我们的新同事。"
+      },
+      {
+        "ids": [
+          "basic.orange"
+        ],
+        "translation": "请给我一个橙子。",
+        "pieces": [
+          {
+            "text": "One orange,",
+            "meaning": "一个橙子"
+          },
+          {
+            "text": "please.",
+            "meaning": "麻烦了"
+          }
+        ]
+      }
     ]
   },
   {
@@ -4867,6 +7181,72 @@
           }
         ],
         "translation": "我可以提交这份材料申请批准吗？"
+      }
+    ],
+    "pacedIDs": [
+      "basic.approval",
+      "basic.decision",
+      "basic.responsible",
+      "basic.authority",
+      "basic.division",
+      "basic.copy",
+      "basic.send",
+      "basic.letter",
+      "basic.end",
+      "basic.kettle",
+      "basic.drop",
+      "basic.wax",
+      "basic.delicate"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "mit.submit",
+          "basic.approval"
+        ],
+        "pieces": [
+          {
+            "text": "Can I submit this",
+            "meaning": "我能提交这个吗"
+          },
+          {
+            "text": "for approval?",
+            "meaning": "用来申请批准"
+          }
+        ],
+        "translation": "我可以提交这份材料申请批准吗？"
+      },
+      {
+        "ids": [
+          "basic.kettle"
+        ],
+        "translation": "水壶热了。",
+        "pieces": [
+          {
+            "text": "The kettle",
+            "meaning": "水壶"
+          },
+          {
+            "text": "is hot.",
+            "meaning": "热了"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.end"
+        ],
+        "translation": "这就是结尾。",
+        "pieces": [
+          {
+            "text": "This is",
+            "meaning": "这就是"
+          },
+          {
+            "text": "the end.",
+            "meaning": "结尾"
+          }
+        ]
       }
     ]
   },
@@ -4902,6 +7282,20 @@
         ],
         "translation": "我对这一点有异议。"
       }
+    ],
+    "pacedIDs": [
+      "basic.point",
+      "basic.argument",
+      "basic.protest",
+      "basic.respect",
+      "basic.peace",
+      "basic.war",
+      "basic.government",
+      "basic.political",
+      "basic.relation",
+      "basic.opinion",
+      "basic.smell",
+      "basic.chalk"
     ]
   },
   {
@@ -4945,6 +7339,67 @@
         ],
         "translation": "我很同情我的朋友。"
       }
+    ],
+    "pacedIDs": [
+      "basic.sad",
+      "basic.angry",
+      "basic.friend",
+      "basic.wet",
+      "basic.berry",
+      "basic.cushion",
+      "basic.drain",
+      "basic.general"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "path.sympathy.1",
+          "basic.friend"
+        ],
+        "pieces": [
+          {
+            "text": "I feel sympathy",
+            "meaning": "我感到同情"
+          },
+          {
+            "text": "for my friend.",
+            "meaning": "对我的朋友"
+          }
+        ],
+        "translation": "我很同情我的朋友。"
+      },
+      {
+        "ids": [
+          "basic.berry"
+        ],
+        "translation": "这颗浆果很甜。",
+        "pieces": [
+          {
+            "text": "This berry",
+            "meaning": "这颗浆果"
+          },
+          {
+            "text": "is sweet.",
+            "meaning": "很甜"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.wet"
+        ],
+        "translation": "我的手湿了。",
+        "pieces": [
+          {
+            "text": "My hands",
+            "meaning": "我的手"
+          },
+          {
+            "text": "are wet.",
+            "meaning": "湿了"
+          }
+        ]
+      }
     ]
   },
   {
@@ -4974,6 +7429,75 @@
           }
         ],
         "translation": "这项订阅包含小说吗？"
+      }
+    ],
+    "pacedIDs": [
+      "basic.advertisement",
+      "basic.frequent",
+      "basic.selection",
+      "basic.fiction",
+      "basic.trick",
+      "basic.writing",
+      "basic.basin",
+      "basic.potato",
+      "basic.pen",
+      "basic.linen",
+      "basic.rub",
+      "basic.degree"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "scrib.subscription",
+          "basic.fiction"
+        ],
+        "pieces": [
+          {
+            "text": "Does the subscription",
+            "meaning": "这项订阅"
+          },
+          {
+            "text": "include fiction?",
+            "meaning": "包含小说吗"
+          }
+        ],
+        "translation": "这项订阅包含小说吗？"
+      },
+      {
+        "ids": [
+          "basic.potato"
+        ],
+        "translation": "请给我一个土豆。",
+        "pieces": [
+          {
+            "text": "One potato,",
+            "meaning": "一个土豆"
+          },
+          {
+            "text": "please.",
+            "meaning": "麻烦了"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.basin"
+        ],
+        "translation": "肥皂在洗手盆下面。",
+        "pieces": [
+          {
+            "text": "The soap",
+            "meaning": "肥皂"
+          },
+          {
+            "text": "is under",
+            "meaning": "在……下面"
+          },
+          {
+            "text": "the basin.",
+            "meaning": "洗手盆"
+          }
+        ]
       }
     ]
   },
@@ -5042,6 +7566,95 @@
         ],
         "translation": "这些事实来自可靠的来源吗？"
       }
+    ],
+    "pacedIDs": [
+      "basic.fact",
+      "basic.doubt",
+      "basic.belief",
+      "basic.true",
+      "basic.false",
+      "basic.record",
+      "basic.sex",
+      "basic.bath",
+      "basic.under",
+      "basic.heat",
+      "basic.liquid",
+      "basic.ever"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "cred.credible",
+          "basic.fact"
+        ],
+        "pieces": [
+          {
+            "text": "Are these facts",
+            "meaning": "这些事实"
+          },
+          {
+            "text": "from a credible source?",
+            "meaning": "来自可靠来源吗"
+          }
+        ],
+        "translation": "这些事实来自可靠的来源吗？"
+      },
+      {
+        "ids": [
+          "basic.heat"
+        ],
+        "translation": "火会散发热量。",
+        "pieces": [
+          {
+            "text": "Fire",
+            "meaning": "火"
+          },
+          {
+            "text": "gives off",
+            "meaning": "散发"
+          },
+          {
+            "text": "heat.",
+            "meaning": "热量"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.under"
+        ],
+        "translation": "肥皂在洗手盆下面。",
+        "pieces": [
+          {
+            "text": "The soap",
+            "meaning": "肥皂"
+          },
+          {
+            "text": "is under",
+            "meaning": "在……下面"
+          },
+          {
+            "text": "the basin.",
+            "meaning": "洗手盆"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.ever"
+        ],
+        "translation": "你玩过吗？",
+        "pieces": [
+          {
+            "text": "Have you ever",
+            "meaning": "你曾经"
+          },
+          {
+            "text": "played?",
+            "meaning": "玩过吗"
+          }
+        ]
+      }
     ]
   },
   {
@@ -5076,6 +7689,55 @@
         ],
         "translation": "请按这个顺序操作。"
       }
+    ],
+    "pacedIDs": [
+      "basic.order",
+      "basic.attempt",
+      "basic.quick",
+      "basic.apparatus",
+      "basic.instrument",
+      "basic.expert",
+      "basic.servant",
+      "basic.force",
+      "basic.stiff",
+      "basic.smash",
+      "basic.curtain",
+      "basic.seem"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "struct.instruction",
+          "basic.order"
+        ],
+        "pieces": [
+          {
+            "text": "Follow the instructions",
+            "meaning": "按照说明做"
+          },
+          {
+            "text": "in this order.",
+            "meaning": "用这个顺序"
+          }
+        ],
+        "translation": "请按这个顺序操作。"
+      },
+      {
+        "ids": [
+          "basic.seem"
+        ],
+        "translation": "你看起来很开心。",
+        "pieces": [
+          {
+            "text": "You seem",
+            "meaning": "你看起来"
+          },
+          {
+            "text": "happy.",
+            "meaning": "很开心"
+          }
+        ]
+      }
     ]
   },
   {
@@ -5106,6 +7768,70 @@
           }
         ],
         "translation": "你能解释合同的这一部分吗？"
+      }
+    ],
+    "pacedIDs": [
+      "basic.trade",
+      "basic.law",
+      "basic.property",
+      "basic.owner",
+      "basic.part",
+      "basic.profit",
+      "basic.increase",
+      "basic.wrong",
+      "basic.cheap",
+      "basic.basket",
+      "basic.match"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "tract.contract.agreement",
+          "basic.part"
+        ],
+        "pieces": [
+          {
+            "text": "Can you explain",
+            "meaning": "你能解释一下吗"
+          },
+          {
+            "text": "this part of the contract?",
+            "meaning": "合同的这一部分"
+          }
+        ],
+        "translation": "你能解释合同的这一部分吗？"
+      },
+      {
+        "ids": [
+          "basic.cheap"
+        ],
+        "translation": "这个很便宜。",
+        "pieces": [
+          {
+            "text": "This one",
+            "meaning": "这个"
+          },
+          {
+            "text": "is cheap.",
+            "meaning": "很便宜"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.basket"
+        ],
+        "translation": "拿个篮子吧。",
+        "pieces": [
+          {
+            "text": "Take",
+            "meaning": "拿"
+          },
+          {
+            "text": "a basket.",
+            "meaning": "一个篮子"
+          }
+        ]
       }
     ]
   },
@@ -5169,6 +7895,70 @@
           }
         ],
         "translation": "请不要打断发言。"
+      }
+    ],
+    "pacedIDs": [
+      "basic.talk",
+      "basic.surprise",
+      "basic.shock",
+      "basic.impulse",
+      "basic.mouth",
+      "basic.attack",
+      "basic.violent",
+      "basic.rest",
+      "basic.price",
+      "basic.bottle",
+      "basic.flame"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "rupt.interrupt",
+          "basic.talk"
+        ],
+        "pieces": [
+          {
+            "text": "Please don't interrupt",
+            "meaning": "请不要打断"
+          },
+          {
+            "text": "the talk.",
+            "meaning": "这段发言"
+          }
+        ],
+        "translation": "请不要打断发言。"
+      },
+      {
+        "ids": [
+          "basic.bottle"
+        ],
+        "translation": "这个瓶子空了。",
+        "pieces": [
+          {
+            "text": "This bottle",
+            "meaning": "这个瓶子"
+          },
+          {
+            "text": "is empty.",
+            "meaning": "是空的"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.price"
+        ],
+        "translation": "价格很高。",
+        "pieces": [
+          {
+            "text": "The price",
+            "meaning": "价格"
+          },
+          {
+            "text": "is high.",
+            "meaning": "很高"
+          }
+        ]
       }
     ]
   },
@@ -5244,6 +8034,75 @@
         ],
         "translation": "我们来对一下表。"
       }
+    ],
+    "pacedIDs": [
+      "basic.watch",
+      "basic.equal",
+      "basic.unit",
+      "basic.second",
+      "basic.future",
+      "basic.year",
+      "basic.event",
+      "basic.regular",
+      "basic.dry",
+      "basic.ball",
+      "basic.dark",
+      "basic.fire"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "chron.synchronize.5",
+          "basic.watch"
+        ],
+        "pieces": [
+          {
+            "text": "Let's synchronize",
+            "meaning": "我们来校准一下"
+          },
+          {
+            "text": "our watches.",
+            "meaning": "我们的手表"
+          }
+        ],
+        "translation": "我们来对一下表。"
+      },
+      {
+        "ids": [
+          "basic.dry"
+        ],
+        "translation": "我的手干了。",
+        "pieces": [
+          {
+            "text": "My hands",
+            "meaning": "我的手"
+          },
+          {
+            "text": "are dry.",
+            "meaning": "干了"
+          }
+        ]
+      },
+      {
+        "ids": [
+          "basic.ball"
+        ],
+        "translation": "球在桌子上。",
+        "pieces": [
+          {
+            "text": "The ball",
+            "meaning": "球"
+          },
+          {
+            "text": "is on",
+            "meaning": "在……上"
+          },
+          {
+            "text": "the table.",
+            "meaning": "桌子"
+          }
+        ]
+      }
     ]
   },
   {
@@ -5316,6 +8175,20 @@
         ],
         "translation": "你们提供职业培训吗？"
       }
+    ],
+    "pacedIDs": [
+      "basic.work",
+      "basic.business",
+      "basic.offer",
+      "basic.secretary",
+      "basic.representative",
+      "basic.organization",
+      "basic.purpose",
+      "basic.important",
+      "basic.industry",
+      "basic.chief",
+      "basic.prison",
+      "basic.smoke"
     ]
   },
   {
@@ -5349,6 +8222,55 @@
           }
         ],
         "translation": "这个词和 sea 同音吗？"
+      }
+    ],
+    "pacedIDs": [
+      "basic.sound",
+      "basic.word",
+      "basic.common",
+      "basic.comparison",
+      "basic.sort",
+      "basic.nose",
+      "basic.sneeze",
+      "basic.blow",
+      "basic.horn",
+      "basic.lip",
+      "basic.reading",
+      "basic.burn"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "phon.homophone.extra6",
+          "basic.word"
+        ],
+        "pieces": [
+          {
+            "text": "Is this word",
+            "meaning": "这个词"
+          },
+          {
+            "text": "a homophone of “sea”?",
+            "meaning": "和 sea 同音吗"
+          }
+        ],
+        "translation": "这个词和 sea 同音吗？"
+      },
+      {
+        "ids": [
+          "basic.reading"
+        ],
+        "translation": "我喜欢阅读。",
+        "pieces": [
+          {
+            "text": "I like",
+            "meaning": "我喜欢"
+          },
+          {
+            "text": "reading.",
+            "meaning": "阅读"
+          }
+        ]
       }
     ]
   },
@@ -5462,6 +8384,20 @@
         ],
         "translation": "在段落之间留一个空行。"
       }
+    ],
+    "pacedIDs": [
+      "basic.writing",
+      "basic.print",
+      "basic.prose",
+      "basic.space",
+      "basic.ink",
+      "basic.black",
+      "basic.white",
+      "basic.paint",
+      "basic.gray",
+      "basic.stick",
+      "basic.dog",
+      "basic.living"
     ]
   },
   {
@@ -5495,6 +8431,56 @@
           }
         ],
         "translation": "我会按你的建议修改文字。"
+      }
+    ],
+    "pacedIDs": [
+      "basic.suggestion",
+      "basic.addition",
+      "basic.error",
+      "basic.wise",
+      "basic.foolish",
+      "basic.almost",
+      "basic.round",
+      "basic.flat",
+      "basic.new",
+      "basic.look",
+      "basic.meat",
+      "basic.rough",
+      "basic.tail"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "vis.revise.extra1",
+          "basic.suggestion"
+        ],
+        "pieces": [
+          {
+            "text": "I'll revise the text",
+            "meaning": "我会修改文字"
+          },
+          {
+            "text": "using your suggestion.",
+            "meaning": "按照你的建议"
+          }
+        ],
+        "translation": "我会按你的建议修改文字。"
+      },
+      {
+        "ids": [
+          "basic.meat"
+        ],
+        "translation": "我不吃肉。",
+        "pieces": [
+          {
+            "text": "I don't eat",
+            "meaning": "我不吃"
+          },
+          {
+            "text": "meat.",
+            "meaning": "肉"
+          }
+        ]
       }
     ]
   },
@@ -5530,6 +8516,19 @@
         ],
         "translation": "她给人留下了很好的第一印象。"
       }
+    ],
+    "pacedIDs": [
+      "basic.great",
+      "basic.memory",
+      "basic.pleasure",
+      "basic.special",
+      "basic.even",
+      "basic.smile",
+      "basic.happy",
+      "basic.love",
+      "basic.hope",
+      "basic.hate",
+      "basic.kiss"
     ]
   },
   {
@@ -5556,6 +8555,51 @@
           }
         ],
         "translation": "这台便携收音机在你的包裹里吗？"
+      }
+    ],
+    "pacedIDs": [
+      "basic.parcel",
+      "basic.porter",
+      "basic.vessel",
+      "basic.bucket",
+      "basic.sponge",
+      "basic.glass",
+      "basic.pipe",
+      "basic.hair"
+    ],
+    "pacedExamples": [
+      {
+        "ids": [
+          "sense.portable.easy-carry",
+          "basic.parcel"
+        ],
+        "pieces": [
+          {
+            "text": "Is this portable radio",
+            "meaning": "这台便携收音机"
+          },
+          {
+            "text": "in your parcel?",
+            "meaning": "在你的包裹里吗"
+          }
+        ],
+        "translation": "这台便携收音机在你的包裹里吗？"
+      },
+      {
+        "ids": [
+          "basic.glass"
+        ],
+        "translation": "请给我一个玻璃杯。",
+        "pieces": [
+          {
+            "text": "A glass,",
+            "meaning": "一个玻璃杯"
+          },
+          {
+            "text": "please.",
+            "meaning": "麻烦了"
+          }
+        ]
       }
     ]
   }

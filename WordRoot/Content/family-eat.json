@@ -13,8 +13,8 @@
       "formation": "eat 表示吃东西",
       "rootRelation": "从“吃”出发，先说谁在吃，再说去哪里吃。",
       "explanation": "例句中的 eat 取“吃”这个意思。",
-      "example": "Let's eat here.",
-      "translation": "我们在这儿吃吧。",
+      "example": "I eat rice.",
+      "translation": "我吃米饭。",
       "acceptedAnswers": [
         "吃"
       ],
@@ -29,8 +29,8 @@
       "formation": "eat（吃）+ er（人）= 吃东西的人",
       "rootRelation": "从“吃”出发，先说谁在吃，再说去哪里吃。",
       "explanation": "例句中的 eater 取“吃东西的人”这个意思。",
-      "example": "I'm a slow eater.",
-      "translation": "我吃饭慢。",
+      "example": "I need a helper, not an eater.",
+      "translation": "我需要的是帮手，不是来吃饭的人。",
       "acceptedAnswers": [
         "吃东西的人"
       ],
@@ -58,8 +58,8 @@
       "formation": "eat（吃）+ out（在外面）= 外出吃饭",
       "rootRelation": "从“吃”出发，先说谁在吃，再说去哪里吃。",
       "explanation": "例句中的 eat out 取“外出吃饭”这个意思。",
-      "example": "We eat out on Fridays.",
-      "translation": "我们周五在外面吃饭。",
+      "example": "You and I eat out.",
+      "translation": "我和你出去吃。",
       "acceptedAnswers": [
         "外出吃饭"
       ],

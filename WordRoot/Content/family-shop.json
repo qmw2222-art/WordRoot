@@ -13,8 +13,8 @@
       "formation": "shop 可以指逛店买东西",
       "rootRelation": "想一想进店的人手里拿着什么。顾客、购物袋和购物这件事都有 shop。",
       "explanation": "例句中的 shop 取“购物”这个意思。",
-      "example": "I shop here every week.",
-      "translation": "我每周都来这里买东西。",
+      "example": "I shop here.",
+      "translation": "我在这儿买东西。",
       "acceptedAnswers": [
         "购物"
       ],
@@ -29,8 +29,8 @@
       "formation": "shop（购物）+ er（人），双写 p，成为 shopper",
       "rootRelation": "想一想进店的人手里拿着什么。顾客、购物袋和购物这件事都有 shop。",
       "explanation": "例句中的 shopper 取“购物者”这个意思。",
-      "example": "The shopper picked up a basket.",
-      "translation": "这位顾客拿起了一个篮子。",
+      "example": "You are a good shopper.",
+      "translation": "你很会买东西。",
       "acceptedAnswers": [
         "购物者"
       ],
@@ -58,8 +58,8 @@
       "formation": "shopping（购物）+ bag（袋子）= 购物袋",
       "rootRelation": "想一想进店的人手里拿着什么。顾客、购物袋和购物这件事都有 shop。",
       "explanation": "例句中的 shopping bag 取“购物袋”这个意思。",
-      "example": "I brought my shopping bag.",
-      "translation": "我带了自己的购物袋。",
+      "example": "I have a shopping bag.",
+      "translation": "我有一个购物袋。",
       "acceptedAnswers": [
         "购物袋"
       ],

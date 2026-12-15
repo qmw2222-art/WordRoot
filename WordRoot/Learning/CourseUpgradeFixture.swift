@@ -109,7 +109,9 @@ enum CourseUpgradeFixture {
         }
         guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
         if name == "resume-please" {
-            guard let day = course[2], let index = day.lessonIDs.firstIndex(of: "basic.please") else { throw BackupError.invalidSnapshot }
+            // Build 53 teaches please on day 3.
+            guard let day = course.days.first(where: { $0.lessonIDs.contains("basic.please") }),
+                  let index = day.lessonIDs.firstIndex(of: "basic.please") else { throw BackupError.invalidSnapshot }
             let row = CourseDayRecord(day: day.recordID, step: day.storedStep(for: index + 1))
             row.studiedIDs = Array(day.lessonIDs.prefix(index))
             context.insert(row)
@@ -117,7 +119,33 @@ enum CourseUpgradeFixture {
             return
         }
         if name == "alias-backup" {
-            try exerciseMigration(context: context, course: course, defaults: defaults)
+            // The backup comes from build 50, whose wash lesson (unit 3) was stored as record 3003.
+            try exerciseMigration(context: context, course: course.preservingLegacyRecords([3003]), defaults: defaults)
+            return
+        }
+        if name.hasPrefix("core52-") {
+            // A learner who finished the first lessons in build 51/52, before the first two weeks were evened out.
+            guard let count = Int(name.dropFirst("core52-".count)), (1...CourseDay.dayRange.count).contains(count) else {
+                throw BackupError.invalidSnapshot
+            }
+            let records = Set(course.days.prefix(count).map { 4000 + $0.unitID })
+            let earlier = course.preservingLegacyRecords(records)
+            for day in earlier.days.prefix(count) {
+                guard CourseDay.coreRecords.contains(day.recordID) else { throw BackupError.invalidSnapshot }
+                let finished = Calendar.current.date(byAdding: .hour, value: -(count - day.id + 1), to: .now)!
+                let row = CourseDayRecord(day: day.recordID, step: day.storedStep(for: day.lastStep),
+                                          updatedAt: finished, completedAt: finished)
+                row.studiedIDs = day.lessonIDs
+                context.insert(row)
+                for id in day.lessonIDs { _ = try CourseReview.seed(id, in: context, now: finished.addingTimeInterval(86_400)) }
+            }
+            // Every word of the course is still taught by some lesson, and no kept lesson changed.
+            let upgraded = course.preservingLegacyRecords(records)
+            guard Set(upgraded.days.flatMap(\.lessonIDs)).isSuperset(of: course.days.flatMap(\.lessonIDs)),
+                  upgraded.days.dropFirst(count).allSatisfy({ CourseDay.pacedRecords.contains($0.recordID) }) else {
+                throw BackupError.invalidSnapshot
+            }
+            try context.save()
             return
         }
         let parts = name.split(separator: "-")

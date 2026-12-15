@@ -17,7 +17,7 @@ final class AppleDesignJourneyTests: XCTestCase {
 
         let start = app.buttons["course.start"]
         XCTAssertTrue(start.waitForExistence(timeout: 10))
-        XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 2 天")
+        XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 3 天")
         XCTAssertTrue(app.staticTexts["course.currentWord"].label.contains("please"))
         attach("课程首页 · 续学 please")
 
@@ -38,7 +38,7 @@ final class AppleDesignJourneyTests: XCTestCase {
 
         app.terminate()
         app.launch()
-        XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 2 天")
+        XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 3 天")
         XCTAssertTrue(start.label.localizedCaseInsensitiveContains("please"))
         start.tap()
         XCTAssertTrue(word.waitForExistence(timeout: 8))

@@ -26,7 +26,12 @@ enum ReviewScheduler {
         now: Date = .now
     ) throws -> ReviewScheduleState {
         guard state.lastAttemptID != attemptID else { return state }
-        let rating: Rating = grade == .again ? .again : .good
+        let rating: Rating
+        switch grade {
+        case .again: rating = .again
+        case .hard: rating = .hard
+        case .good: rating = .good
+        }
         let result = try scheduler.next(card: state.card, now: now, grade: rating)
         return ReviewScheduleState(
             card: result.card,

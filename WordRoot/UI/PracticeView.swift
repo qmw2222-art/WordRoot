@@ -107,8 +107,8 @@ struct MemoryCardsView: View {
     private var question: ListeningQuestion? { queue.indices.contains(index) ? queue[index] : nil }
     private var feedbackPrefix: String {
         if feedbackKind == "otherSense" { return "你听出了另一个意思。下面的例句用的是本卡的意思。 " }
-        if feedbackKind == "selfMatched" { return "已记录你自评意思相同，稍后再练。 " }
-        if feedbackKind == "revised" { return "订正后答对了，已安排近期再练。 " }
+        if feedbackKind == "selfMatched" { return "已按你的自评记为想对了。 " }
+        if feedbackKind == "revised" { return "订正后答对了，下次复习会来得早一些。 " }
         if unsure { return "你这次选择了不确定，已安排近期复习。 " }
         guard let answerCorrect else { return "" }
         if !answerCorrect { return "这次没答对，再记一下。 " }
@@ -183,43 +183,38 @@ struct MemoryCardsView: View {
                                         if pendingRecall && nextDue == nil { pendingRecall = false }
                                     }
                                 if pendingRecall {
-                                    Text("这个说法和标准释义不完全一致；请判断它是否表达了同一个意思。")
+                                    // Think first, then see the answer and judge it yourself.
+                                    Text("答案：" + word.meaning).font(.title3.bold())
+                                        .accessibilityIdentifier("cards.revealedAnswer")
+                                    Text("对照一下：你刚才想的是这个意思吗？")
                                         .font(.subheadline).foregroundStyle(MapStyle.secondary)
-                                    Button("我认为意思相同，记为自评") {
+                                    Button("我想对了") {
                                         submitUncertain(for: q, answer: recallAnswer, kind: "selfMatched")
-                                    }.accessibilityIdentifier("cards.selfMatched")
-                                    Button("不确定，安排近期再复习") {
-                                        pendingRecall = false
-                                        submitUncertain(for: q, answer: recallAnswer)
-                                    }.accessibilityIdentifier("cards.recallUnsure")
-                                    Button("我答错了") {
+                                    }.buttonStyle(.borderedProminent).tint(MapStyle.accent).foregroundStyle(MapStyle.onAccent)
+                                        .accessibilityIdentifier("cards.selfMatched")
+                                    Button("没想对") {
                                         pendingRecall = false
                                         submitUnknown(for: q, answer: recallAnswer)
-                                    }.accessibilityIdentifier("cards.recallWrong")
-                                    Button("给我选项提示") {
-                                        pendingRecall = false
-                                        showChoices = true
-                                        usedHint = true
-                                        usedChoiceHint = true
-                                        persistCurrentProgress()
-                                    }.accessibilityIdentifier("cards.recallHint")
+                                    }.buttonStyle(.bordered).accessibilityIdentifier("cards.recallWrong")
                                 } else {
                                     Button("检查我的回答") { submitRecall(recallAnswer, for: q) }
                                         .disabled(recallAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
                                         .accessibilityIdentifier("cards.recallSubmit")
+                                    Button("想好了，看答案") { revealAnswer(for: q) }
+                                        .accessibilityIdentifier("cards.reveal")
+                                    Button(showChoices ? "收起选项" : "给我选项") {
+                                        showChoices.toggle()
+                                        usedHint = true
+                                        usedChoiceHint = true
+                                        persistCurrentProgress()
+                                    }.accessibilityIdentifier("cards.showChoices")
+                                    Button(showStructureHint ? "收起拼写提示" : "看拼写 / 构词提示") {
+                                        showStructureHint.toggle()
+                                        usedHint = true
+                                        usedStructureHint = true
+                                        persistCurrentProgress()
+                                    }.accessibilityIdentifier("cards.structureHint")
                                 }
-                                Button(showChoices ? "收起选项" : "给我选项") {
-                                    showChoices.toggle()
-                                    usedHint = true
-                                    usedChoiceHint = true
-                                    persistCurrentProgress()
-                                }.accessibilityIdentifier("cards.showChoices")
-                                Button(showStructureHint ? "收起拼写提示" : "看拼写 / 构词提示") {
-                                    showStructureHint.toggle()
-                                    usedHint = true
-                                    usedStructureHint = true
-                                    persistCurrentProgress()
-                                }.accessibilityIdentifier("cards.structureHint")
                                 if showStructureHint {
                                     Text(word.word).font(.title3.bold()).accessibilityIdentifier("cards.spellingHint")
                                     if let parts = word.parts, !parts.isEmpty {
@@ -235,7 +230,7 @@ struct MemoryCardsView: View {
                                         .accessibilityIdentifier("cards.skip")
                                 }
                             }
-                            if !usesFreeRecall || showChoices {
+                            if !usesFreeRecall || (showChoices && !pendingRecall) {
                                 ForEach(q.options.compactMap { lexicon.word(id: $0) }) { option in
                                     choice(option, for: q, mode: mode)
                                 }
@@ -500,14 +495,35 @@ struct MemoryCardsView: View {
     }
 
     private func submitUnknown(for q: ListeningQuestion, answer: String = "想不起来") {
-        persistAnswer(correct: false, answer: answer, q: q, independent: false, chosenID: nil)
+        let given = answer.trimmingCharacters(in: .whitespacesAndNewlines)
+        persistAnswer(correct: false, answer: given.isEmpty ? "想不起来" : given, q: q, independent: false, chosenID: nil)
     }
 
-    private func submitUncertain(for q: ListeningQuestion, answer: String = "不确定", kind: String? = nil) {
+    // Typing is optional: the learner may think of the meaning, look at the answer and judge it.
+    private func revealAnswer(for q: ListeningQuestion) {
         guard heard, nextDue == nil, question?.id == q.id else { return }
+        let typed = recallAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
+        if firstSubmitted == nil { firstSubmitted = typed.isEmpty ? Self.selfCheckAnswer : typed }
+        pendingRecall = true
+        persistCurrentProgress()
+    }
+    private static let selfCheckAnswer = "看答案后自评"
+
+    private func submitUncertain(for q: ListeningQuestion, answer rawAnswer: String = "不确定", kind: String? = nil) {
+        guard heard, nextDue == nil, question?.id == q.id else { return }
+        let typed = rawAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
+        let answer = typed.isEmpty ? Self.selfCheckAnswer : typed
         do {
-            // Self-report is not recorded as a wrong answer, but it schedules a short-term revisit.
-            let due = try q.retryDate ?? CourseReview.revisitWithoutGrade(q.wordID, attemptID: q.id, in: context)
+            let due: Date
+            if let retry = q.retryDate {
+                due = retry
+            } else if kind == "selfMatched" {
+                // Judged right against the shown answer: the schedule moves on, sooner if a hint was used.
+                due = try CourseReview.grade(q.wordID, as: usedHint ? .hard : .good, attemptID: q.id, in: context)
+            } else {
+                // Unsure is not recorded as a wrong answer, but it schedules a short-term revisit.
+                due = try CourseReview.revisitWithoutGrade(q.wordID, attemptID: q.id, in: context)
+            }
             let helpKind: String
             switch (usedStructureHint, usedChoiceHint) {
             case (true, true): helpKind = "structure+choices"
@@ -550,7 +566,8 @@ struct MemoryCardsView: View {
         do {
             let date: Date
             if let original = q.retryDate { date = original }
-            else if correct && !independent { date = try CourseReview.revisitWithoutGrade(q.wordID, attemptID: q.id, in: context) }
+            // Right with a choice, a hint or after a correction still moves the schedule on, by a shorter step.
+            else if correct && !independent { date = try CourseReview.grade(q.wordID, as: .hard, attemptID: q.id, in: context) }
             else { date = try CourseReview.grade(q.wordID, as: correct ? .good : .again, attemptID: q.id, in: context) }
             let assisted = q.retryDate != nil
             let revised = firstSubmitted != nil && correct

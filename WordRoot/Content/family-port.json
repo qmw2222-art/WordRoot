@@ -11,8 +11,8 @@
       "partOfSpeech": "动词",
       "meaning": "进口；从国外购入",
       "explanation": "从另一个国家把商品带入本国或本地区。",
-      "example": "The shop imports olive oil from Greece.",
-      "translation": "这家商店从希腊进口橄榄油。",
+      "example": "We import rice.",
+      "translation": "我们进口大米。",
       "rootRelation": "port（携带）与 im-/in-（向内）的构词联系。",
       "acceptedAnswers": [
         "进口",
@@ -42,8 +42,8 @@
       "partOfSpeech": "动词",
       "meaning": "出口；向国外销售",
       "explanation": "把商品运往另一个国家或地区销售。",
-      "example": "The company exports tea to Japan.",
-      "translation": "这家公司向日本出口茶叶。",
+      "example": "They export apples.",
+      "translation": "他们出口苹果。",
       "rootRelation": "port（携带）与 ex-（向外）的构词联系。",
       "acceptedAnswers": [
         "出口",
@@ -68,8 +68,7 @@
           "meaning": "携带、运送"
         }
       ],
-      "combined": "import 的 im- 是向内，把货从国外运进来叫进口。换成 ex- 就是向外，把货运到国外去卖，export 就是出口。",
-      "exampleReading": "The company [exports](/ɛkspˈɔɹts/) tea to Japan."
+      "combined": "import 的 im- 是向内，把货从国外运进来叫进口。换成 ex- 就是向外，把货运到国外去卖，export 就是出口。"
     },
     {
       "id": "sense.transport.carry",
@@ -77,8 +76,8 @@
       "partOfSpeech": "动词",
       "meaning": "运输；运送",
       "explanation": "把人或物从一个地点运到另一处，不一定跨越国界。",
-      "example": "Small trucks transport fresh bread to nearby cafés.",
-      "translation": "小卡车把新鲜面包运到附近的咖啡馆。",
+      "example": "They transport the boxes to the store.",
+      "translation": "他们把箱子运到商店。",
       "rootRelation": "port（携带）与 trans-（穿过）的构词联系。",
       "acceptedAnswers": [
         "运输",
@@ -107,8 +106,8 @@
       "partOfSpeech": "形容词",
       "meaning": "便于携带的；便携的",
       "explanation": "形容容易拿着带走或方便移动的物品。",
-      "example": "The portable lamp fits in the side pocket of my bag.",
-      "translation": "这盏便携灯可以放进我包侧边的口袋。",
+      "example": "This cooker is small and portable.",
+      "translation": "这个锅又小又便携。",
       "rootRelation": "port（携带）加 -able。",
       "acceptedAnswers": [
         "便携",

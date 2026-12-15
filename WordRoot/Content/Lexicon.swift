@@ -202,8 +202,15 @@ struct Word: Decodable, Identifiable {
         return !key.isEmpty && (otherMeanings ?? []).contains { Self.normalizeMeaning($0) == key }
     }
     func acceptsMeaning(_ answer: String) -> Bool {
-        let candidate = Self.normalizeMeaning(answer)
-        return !candidate.isEmpty && meaningAliases.contains { Self.normalizeMeaning($0) == candidate }
+        let candidate = Self.looseMeaning(answer)
+        return !candidate.isEmpty && meaningAliases.contains { Self.looseMeaning($0) == candidate }
+    }
+    // 「便携的」 and 「便携」, 「喝水」 and 「喝水了」 count as the same answer.
+    private static func looseMeaning(_ answer: String) -> String {
+        let key = normalizeMeaning(answer)
+        // One particle, and never down to a single character: 「目的」 is not 「目」.
+        guard key.count > 2, let last = key.last, "的地了".contains(last) else { return key }
+        return String(key.dropLast())
     }
     private static let commonParaphrases: [String: [String]] = [
         "drink.drinkable": ["能喝的", "可以喝的", "能喝", "可以喝", "可以饮用的", "可饮用"],

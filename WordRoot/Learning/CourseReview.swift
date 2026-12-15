@@ -53,7 +53,8 @@ enum CourseReview {
         }
         card.stateData = try JSONEncoder().encode(scheduled)
         card.updatedAt = now
-        card.isWeakCard = grade == .again
+        // An assisted answer moves the schedule on but does not yet clear a weak card.
+        if grade != .hard { card.isWeakCard = grade == .again }
         return scheduled.card.due
     }
 

@@ -13,8 +13,8 @@
       "formation": "read 表示读文字。这里是动词原形",
       "rootRelation": "把书翻开是 read；读书的人和读第二遍都用得到它。",
       "explanation": "例句中的 read 取“阅读”这个意思。",
-      "example": "I read after dinner.",
-      "translation": "我晚饭后看书。",
+      "example": "I can read this.",
+      "translation": "这个我能读。",
       "acceptedAnswers": [
         "阅读"
       ],
@@ -29,8 +29,8 @@
       "formation": "read（读）+ er（人）= 读者",
       "rootRelation": "把书翻开是 read；读书的人和读第二遍都用得到它。",
       "explanation": "例句中的 reader 取“读者”这个意思。",
-      "example": "My sister is a keen reader.",
-      "translation": "我妹妹很爱读书。",
+      "example": "I am a slow reader.",
+      "translation": "我读得慢。",
       "acceptedAnswers": [
         "读者"
       ],
@@ -58,8 +58,8 @@
       "formation": "re（再次）+ read（读）= 重读",
       "rootRelation": "把书翻开是 read；读书的人和读第二遍都用得到它。",
       "explanation": "例句中的 reread 取“重读”这个意思。",
-      "example": "Please reread this line.",
-      "translation": "请再读一遍这一行。",
+      "example": "Please reread this page.",
+      "translation": "请把这一页再读一遍。",
       "acceptedAnswers": [
         "重读"
       ],

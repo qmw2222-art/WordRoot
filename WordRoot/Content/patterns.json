@@ -1,70 +1,63 @@
 [
  {
   "day": 1,
-  "pattern": "I have …",
-  "meaning": "我有……",
-  "explain": "想说自己有什么，就用 I have，后面直接接东西。把 water 换成 ice 或者 a glass，就是一句新的话。",
+  "pattern": "This is …",
+  "meaning": "这是……",
+  "explain": "指着眼前的东西说它是什么，就用 This is，后面直接接东西。把 water 换成 drinking water，就是一句新的话。",
   "examples": [
    {
-    "text": "I have water.",
-    "translation": "我有水。"
+    "text": "This is water.",
+    "translation": "这是水。"
    },
    {
-    "text": "I have some water.",
-    "translation": "我有一些水。"
+    "text": "This is drinking water.",
+    "translation": "这是饮用水。"
    },
    {
-    "text": "I have ice.",
-    "translation": "我有冰。"
+    "text": "This is drinkable.",
+    "translation": "这个能喝。"
    },
    {
-    "text": "I have a glass.",
-    "translation": "我有一个杯子。"
+    "text": "This water is drinkable.",
+    "translation": "这水能喝。"
    },
    {
-    "text": "I have a bottle.",
-    "translation": "我有一个瓶子。"
+    "text": "This is drinkable water.",
+    "translation": "这是能喝的水。"
    },
    {
-    "text": "I have a glass of water.",
-    "translation": "我有一杯水。"
+    "text": "Yes, this is water.",
+    "translation": "对，这是水。"
    },
    {
-    "text": "I have cold water.",
-    "translation": "我有凉水。"
+    "text": "Yes, this is drinkable.",
+    "translation": "对，这个能喝。"
    },
    {
-    "text": "I have no ice.",
-    "translation": "我没有冰。"
+    "text": "This is drinking water. I drink this.",
+    "translation": "这是饮用水。我喝这个。"
    }
   ],
   "drills": [
    {
-    "prompt": "我有一瓶水。",
-    "answer": "I have a bottle of water.",
+    "prompt": "对，这是饮用水。",
+    "answer": "Yes, this is drinking water.",
     "accept": []
    },
    {
-    "prompt": "我有一些冰。",
-    "answer": "I have some ice.",
+    "prompt": "这水是饮用水。",
+    "answer": "This water is drinking water.",
     "accept": []
    },
    {
-    "prompt": "我没有水。",
-    "answer": "I have no water.",
-    "accept": [
-     "I don't have water.",
-     "I don't have any water.",
-     "I do not have water.",
-     "I do not have any water."
-    ]
+    "prompt": "对，这水能喝。",
+    "answer": "Yes, this water is drinkable.",
+    "accept": []
    },
    {
-    "prompt": "我有一杯冰水。",
-    "answer": "I have a glass of cold water.",
-    "accept": [
-     "I have a glass of ice water."
-    ]
+    "prompt": "对，这是能喝的水。",
+    "answer": "Yes, this is drinkable water.",
+    "accept": []
    }
   ]
  },
@@ -209,67 +202,68 @@
  },
  {
   "day": 4,
-  "pattern": "This is …",
-  "meaning": "这是……",
-  "explain": "指着眼前的东西介绍它，就用 This is。后面可以接东西，也可以接 cheap、good 这样的词。",
+  "pattern": "I have …",
+  "meaning": "我有……",
+  "explain": "想说自己有什么，就用 I have，后面直接接东西。把 an apple 换成 a shopping bag 或者 some rice，就是一句新的话。",
   "examples": [
    {
-    "text": "This is my bag.",
-    "translation": "这是我的包。"
+    "text": "I have an apple.",
+    "translation": "我有一个苹果。"
    },
    {
-    "text": "This is an apple.",
-    "translation": "这是一个苹果。"
+    "text": "I have a shopping bag.",
+    "translation": "我有一个购物袋。"
    },
    {
-    "text": "This is a good store.",
-    "translation": "这家店不错。"
+    "text": "I have some rice.",
+    "translation": "我有一些米饭。"
    },
    {
-    "text": "This is cheap.",
-    "translation": "这个便宜。"
+    "text": "I have some water.",
+    "translation": "我有一些水。"
    },
    {
-    "text": "This is your basket.",
-    "translation": "这是你的篮子。"
+    "text": "I have a box.",
+    "translation": "我有一个箱子。"
    },
    {
-    "text": "This is the price.",
-    "translation": "这是价格。"
+    "text": "I have fish and soup.",
+    "translation": "我有鱼和汤。"
    },
    {
-    "text": "This is not my bag.",
-    "translation": "这不是我的包。"
+    "text": "I have no rice.",
+    "translation": "我没有米饭。"
    },
    {
-    "text": "This is a good price.",
-    "translation": "这个价钱很划算。"
+    "text": "I have a good helper.",
+    "translation": "我有一个好帮手。"
    }
   ],
   "drills": [
    {
-    "prompt": "这是一个橙子。",
-    "answer": "This is an orange.",
+    "prompt": "我有一些苹果。",
+    "answer": "I have some apples.",
     "accept": []
    },
    {
-    "prompt": "这是我的篮子。",
-    "answer": "This is my basket.",
+    "prompt": "我有一个箱子和一个购物袋。",
+    "answer": "I have a box and a shopping bag.",
     "accept": []
    },
    {
-    "prompt": "这不是你的包。",
-    "answer": "This is not your bag.",
+    "prompt": "我没有水。",
+    "answer": "I have no water.",
     "accept": [
-     "This isn't your bag."
+     "I don't have water.",
+     "I don't have any water.",
+     "I do not have water.",
+     "I do not have any water."
     ]
    },
    {
-    "prompt": "这是一家便宜的店。",
-    "answer": "This is a cheap store.",
-    "accept": [
-     "This is a cheap shop."
-    ]
+    "prompt": "我有一些好吃的鱼。",
+    "answer": "I have some good fish.",
+    "accept": []
    }
   ]
  },

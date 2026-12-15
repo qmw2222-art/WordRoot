@@ -37,7 +37,9 @@ final class JourneyReviewTests: XCTestCase {
         XCTAssertTrue(due.waitForExistence(timeout: 5))
         let total = Int((due.value as? String ?? "").filter(\.isNumber)) ?? 0
         XCTAssertGreaterThan(total, 10)
-        XCTAssertTrue(due.label.contains("本轮") && due.label.contains("10") && due.label.contains(String(total)), due.label)
+        // Build 53: one round holds up to 20 cards, so these all fit in it.
+        XCTAssertLessThanOrEqual(total, 20)
+        XCTAssertTrue(due.label.contains(String(total)) && !due.label.contains("本轮"), due.label)
         tap("course.phase.daily"); tap("course.day.1"); tap("course.recapCards")
         tap("cards.choice.sense.import.goods")
         XCTAssertTrue(app.staticTexts["第 2 张 · 共 8 张"].waitForExistence(timeout: 5))

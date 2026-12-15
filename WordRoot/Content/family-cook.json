@@ -13,8 +13,8 @@
       "formation": "cook 表示把食物做熟",
       "rootRelation": "在厨房里想三个画面：动手做菜、煮饭的锅、翻开的食谱。",
       "explanation": "例句中的 cook 取“做饭”这个意思。",
-      "example": "I cook at home.",
-      "translation": "我在家做饭。",
+      "example": "I can cook rice.",
+      "translation": "我会做米饭。",
       "acceptedAnswers": [
         "做饭"
       ],
@@ -29,8 +29,8 @@
       "formation": "cook（做饭）+ er（器具）= 炊具。做饭的人也可以直接叫 cook",
       "rootRelation": "在厨房里想三个画面：动手做菜、煮饭的锅、翻开的食谱。",
       "explanation": "例句中的 cooker 取“炊具”这个意思。",
-      "example": "This rice cooker is small.",
-      "translation": "这个电饭锅很小。",
+      "example": "The rice is in the cooker.",
+      "translation": "米饭在锅里。",
       "acceptedAnswers": [
         "炊具"
       ],
@@ -58,8 +58,8 @@
       "formation": "cook（做饭）+ book（书）= 食谱书",
       "rootRelation": "在厨房里想三个画面：动手做菜、煮饭的锅、翻开的食谱。",
       "explanation": "例句中的 cookbook 取“食谱书”这个意思。",
-      "example": "Open the cookbook.",
-      "translation": "翻开食谱书。",
+      "example": "I have a good cookbook.",
+      "translation": "我有一本好食谱。",
       "acceptedAnswers": [
         "食谱书"
       ],

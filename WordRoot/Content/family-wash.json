@@ -13,8 +13,8 @@
       "formation": "wash 就是用水洗",
       "rootRelation": "先记手上“洗”的动作，再看看水里洗的是衣服还是盘子。",
       "explanation": "例句中的 wash 取“洗”这个意思。",
-      "example": "Wash your hands.",
-      "translation": "洗洗手。",
+      "example": "Wash the apple.",
+      "translation": "把苹果洗一洗。",
       "acceptedAnswers": [
         "洗"
       ],
@@ -29,8 +29,8 @@
       "formation": "wash（洗）+ er（机器）= 洗衣机",
       "rootRelation": "先记手上“洗”的动作，再看看水里洗的是衣服还是盘子。",
       "explanation": "例句中的 washer 取“洗衣机”这个意思。",
-      "example": "The towels are in the washer.",
-      "translation": "毛巾在洗衣机里。",
+      "example": "Put it in the washer.",
+      "translation": "把它放进洗衣机。",
       "acceptedAnswers": [
         "洗衣机"
       ],
@@ -58,8 +58,8 @@
       "formation": "dish（盘子）+ washer（洗的机器）= 洗碗机",
       "rootRelation": "先记手上“洗”的动作，再看看水里洗的是衣服还是盘子。",
       "explanation": "例句中的 dishwasher 取“洗碗机”这个意思。",
-      "example": "Put the cups in the dishwasher.",
-      "translation": "把杯子放进洗碗机。",
+      "example": "We have a dishwasher.",
+      "translation": "我们有一台洗碗机。",
       "acceptedAnswers": [
         "洗碗机"
       ],

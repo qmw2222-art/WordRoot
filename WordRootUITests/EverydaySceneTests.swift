@@ -7,8 +7,10 @@ final class EverydaySceneTests: XCTestCase {
         continueAfterFailure = false
     }
 
-    func testIceMatchesTheIllustratedSentence() {
-        let app = openWord("basic.ice")
+    // Build 53 moved ice and bottle out of the first lesson; they keep their sentences on their new days.
+    func testIceMatchesTheIllustratedSentence() async throws {
+        try await usePurchasedCourse()
+        let app = openWord("basic.ice", day: 76)
         XCTAssertEqual(app.staticTexts["course.word"].label, "ice")
         XCTAssertEqual(app.staticTexts["course.context.line"].label, "Can I get some ice?")
         XCTAssertEqual(app.staticTexts["course.example"].label, "A glass of cold water with ice, please.")
@@ -18,8 +20,9 @@ final class EverydaySceneTests: XCTestCase {
         XCTAssertFalse(app.images["course.context.scene"].exists)
     }
 
-    func testBottleIllustratesEmptyAndFullInTheirOwnSentences() {
-        let app = openWord("basic.bottle")
+    func testBottleIllustratesEmptyAndFullInTheirOwnSentences() async throws {
+        try await usePurchasedCourse()
+        let app = openWord("basic.bottle", day: 89)
         XCTAssertEqual(app.staticTexts["course.context.line"].label, "This bottle is empty.")
         XCTAssertTrue(app.images["course.context.scene"].label.contains("空"))
         XCTAssertEqual(app.staticTexts["course.example"].label, "Is this bottle full?")
@@ -28,28 +31,27 @@ final class EverydaySceneTests: XCTestCase {
     }
 
     func testUnillustratedNegativeDoesNotShowIceOrWater() {
-        let app = openWord("basic.no")
-        XCTAssertEqual(app.staticTexts["course.context.line"].label, "No ice, please.")
+        let app = openWord("basic.no", day: 4)
+        XCTAssertEqual(app.staticTexts["course.context.line"].label, "No rice, thanks.")
         XCTAssertFalse(app.images["course.context.scene"].exists)
         XCTAssertFalse(app.images["course.exampleScene"].exists)
     }
 
     func testRequestWaterKeepsOneSentenceAndItsPhraseButton() {
-        let app = openWord("basic.some")
-        XCTAssertEqual(app.staticTexts["course.context.line"].label, "May I have some water?")
+        let app = openWord("basic.can", day: 5)
+        XCTAssertEqual(app.staticTexts["course.context.line"].label, "Can I have some water?")
         XCTAssertTrue(app.images["course.context.scene"].label.contains("递来一杯水"))
-        XCTAssertEqual(app.staticTexts.matching(NSPredicate(format: "label == %@", "May I have some water?")).count, 1)
+        XCTAssertEqual(app.staticTexts.matching(NSPredicate(format: "label == %@", "Can I have some water?")).count, 1)
         XCTAssertTrue(app.buttons["course.context.pieces"].exists)
         XCTAssertFalse(app.images["course.exampleScene"].exists)
-        attach(app, "some")
+        attach(app, "can")
     }
 
-    func testSecondDayDistinguishesLiftingFromAskingDirections() {
+    func testSecondDayShowsHelpingWithTheBox() {
         let app = openWord("help.help", day: 2)
-        XCTAssertEqual(app.staticTexts["course.context.line"].label, "Help me lift this box.")
+        XCTAssertEqual(app.staticTexts["course.context.line"].label, "I help you.")
         XCTAssertTrue(app.images["course.context.scene"].label.contains("抬起一个箱子"))
-        XCTAssertEqual(app.staticTexts["course.example"].label, "Can you help me?")
-        XCTAssertTrue(app.images["course.exampleScene"].label.contains("求助"))
+        XCTAssertFalse(app.images["course.exampleScene"].exists)
         attach(app, "help")
     }
 
@@ -60,13 +62,14 @@ final class EverydaySceneTests: XCTestCase {
         app.launch()
         func tap(_ id: String) {
             let button = app.buttons[id].firstMatch
-            XCTAssertTrue(button.waitForExistence(timeout: 8), id)
-            for _ in 0..<6 where !button.isHittable { app.swipeUp() }
+            // Rows far down a lesson list are created as the list scrolls.
+            if !id.hasPrefix("course.day.") { XCTAssertTrue(button.waitForExistence(timeout: 8), id) }
+            for _ in 0..<16 where !button.isHittable { app.swipeUp() }
             XCTAssertTrue(button.isHittable, id)
             button.tap()
         }
         if day == 1 { tap("course.start") }
-        else { tap("course.phase.daily"); tap("course.day.\(day)") }
+        else { tap("course.phase." + (day <= 40 ? "daily" : day <= 75 ? "travel" : "other")); tap("course.day.\(day)") }
         tap("course.branch." + id)
         XCTAssertTrue(app.staticTexts["course.word"].waitForExistence(timeout: 5))
         return app

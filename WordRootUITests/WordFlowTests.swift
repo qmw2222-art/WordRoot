@@ -34,7 +34,7 @@ final class WordFlowTests: XCTestCase {
         tap("course.next")
         XCTAssertTrue(app.staticTexts["course.word"].waitForExistence(timeout: 6))
         XCTAssertEqual(app.staticTexts["course.word"].label, "I")
-        XCTAssertEqual(app.staticTexts["course.example"].label, "Can I take this portable lamp in my bag?")
+        XCTAssertEqual(app.staticTexts["course.example"].label, "I drink this.")
         // The sentence with tappable neighbours sits on the family word it was written for: portable.
         for _ in 0..<5 { tap("course.previous") }
         XCTAssertEqual(app.staticTexts["course.word"].label, "portable")
@@ -52,7 +52,7 @@ final class WordFlowTests: XCTestCase {
         app.launchArguments = ["-wordroot.course.autoGuide", "NO"]
         app.launch()
         tap("course.start")
-        tap("course.context.basic.i")
+        tap("course.branch.basic.i")
         XCTAssertEqual(app.staticTexts["course.word"].label, "I")
         tap("course.demo")
         let guide = app.buttons["course.demo"]

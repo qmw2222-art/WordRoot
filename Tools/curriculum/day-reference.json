@@ -21,64 +21,24 @@
     "meaning": "饮用水"
    },
    {
-    "word": "I",
-    "meaning": "我"
-   },
-   {
     "word": "water",
     "meaning": "水"
    },
    {
-    "word": "no",
-    "meaning": "不；没有"
+    "word": "I",
+    "meaning": "我"
    },
    {
-    "word": "some",
-    "meaning": "一些"
-   },
-   {
-    "word": "have",
-    "meaning": "有；吃喝"
-   },
-   {
-    "word": "get",
-    "meaning": "得到；领取"
-   },
-   {
-    "word": "ice",
-    "meaning": "冰"
-   },
-   {
-    "word": "cold",
-    "meaning": "冷的"
-   },
-   {
-    "word": "may",
-    "meaning": "可以"
-   },
-   {
-    "word": "glass",
-    "meaning": "玻璃杯"
-   },
-   {
-    "word": "bottle",
-    "meaning": "瓶子"
-   },
-   {
-    "word": "out",
-    "meaning": "用完了；没有了"
-   },
-   {
-    "word": "please",
-    "meaning": "请"
+    "word": "this",
+    "meaning": "这个"
    },
    {
     "word": "is",
     "meaning": "是"
    },
    {
-    "word": "am",
-    "meaning": "是"
+    "word": "yes",
+    "meaning": "是；好的"
    }
   ]
  },
@@ -116,44 +76,28 @@
     "meaning": "自助的"
    },
    {
-    "word": "need",
-    "meaning": "需要"
-   },
-   {
-    "word": "yes",
-    "meaning": "是；好的"
-   },
-   {
-    "word": "go",
-    "meaning": "去"
-   },
-   {
-    "word": "to",
-    "meaning": "到；向"
-   },
-   {
-    "word": "again",
-    "meaning": "再一次"
-   },
-   {
-    "word": "little",
-    "meaning": "一点"
-   },
-   {
     "word": "box",
     "meaning": "箱子"
    },
    {
-    "word": "help",
-    "meaning": "帮助"
+    "word": "you",
+    "meaning": "你；你们"
    },
    {
-    "word": "are",
-    "meaning": "是"
+    "word": "a",
+    "meaning": "一个"
    },
    {
-    "word": "it",
-    "meaning": "它"
+    "word": "the",
+    "meaning": "指双方都知道的人或事物"
+   },
+   {
+    "word": "thanks",
+    "meaning": "谢谢"
+   },
+   {
+    "word": "need",
+    "meaning": "需要"
    }
   ]
  },
@@ -179,12 +123,20 @@
     "meaning": "外出吃饭"
    },
    {
-    "word": "food",
-    "meaning": "食物"
-   },
-   {
     "word": "rice",
     "meaning": "米饭"
+   },
+   {
+    "word": "please",
+    "meaning": "请"
+   },
+   {
+    "word": "go",
+    "meaning": "去"
+   },
+   {
+    "word": "it",
+    "meaning": "它"
    },
    {
     "word": "here",
@@ -195,40 +147,16 @@
     "meaning": "不"
    },
    {
-    "word": "good",
-    "meaning": "好的"
-   },
-   {
     "word": "and",
     "meaning": "和"
-   },
-   {
-    "word": "or",
-    "meaning": "或者"
    },
    {
     "word": "fish",
     "meaning": "鱼"
    },
    {
-    "word": "meat",
-    "meaning": "肉"
-   },
-   {
     "word": "soup",
     "meaning": "汤"
-   },
-   {
-    "word": "potato",
-    "meaning": "土豆"
-   },
-   {
-    "word": "my",
-    "meaning": "我的"
-   },
-   {
-    "word": "your",
-    "meaning": "你的；你们的"
    }
   ]
  },
@@ -254,60 +182,40 @@
     "meaning": "购物袋"
    },
    {
-    "word": "where",
-    "meaning": "哪里"
-   },
-   {
     "word": "market",
     "meaning": "市场"
    },
    {
-    "word": "store",
-    "meaning": "商店"
+    "word": "no",
+    "meaning": "不；没有"
    },
    {
-    "word": "near",
-    "meaning": "在附近"
+    "word": "some",
+    "meaning": "一些"
    },
    {
-    "word": "from",
-    "meaning": "从；来自"
+    "word": "have",
+    "meaning": "有；吃喝"
    },
    {
-    "word": "price",
-    "meaning": "价格"
+    "word": "help",
+    "meaning": "帮助"
    },
    {
-    "word": "cheap",
-    "meaning": "便宜的"
+    "word": "are",
+    "meaning": "是"
+   },
+   {
+    "word": "good",
+    "meaning": "好的"
+   },
+   {
+    "word": "where",
+    "meaning": "哪里"
    },
    {
     "word": "apple",
     "meaning": "苹果"
-   },
-   {
-    "word": "orange",
-    "meaning": "橙子"
-   },
-   {
-    "word": "basket",
-    "meaning": "篮子"
-   },
-   {
-    "word": "berry",
-    "meaning": "浆果"
-   },
-   {
-    "word": "this",
-    "meaning": "这个"
-   },
-   {
-    "word": "what",
-    "meaning": "什么"
-   },
-   {
-    "word": "can",
-    "meaning": "能；可以；会"
    }
   ]
  },
@@ -345,40 +253,28 @@
     "meaning": "预付费的"
    },
    {
-    "word": "how",
-    "meaning": "怎样；多少"
-   },
-   {
-    "word": "much",
-    "meaning": "多少"
-   },
-   {
-    "word": "money",
-    "meaning": "钱"
-   },
-   {
     "word": "card",
     "meaning": "卡片"
    },
    {
-    "word": "do",
-    "meaning": "做"
+    "word": "to",
+    "meaning": "到；向"
+   },
+   {
+    "word": "your",
+    "meaning": "你的；你们的"
+   },
+   {
+    "word": "can",
+    "meaning": "能；可以；会"
    },
    {
     "word": "receipt",
     "meaning": "收据"
    },
    {
-    "word": "keep",
-    "meaning": "保留"
-   },
-   {
     "word": "want",
     "meaning": "想要"
-   },
-   {
-    "word": "we",
-    "meaning": "我们"
    }
   ]
  },
@@ -408,8 +304,16 @@
     "meaning": "鸡蛋"
    },
    {
-    "word": "a",
-    "meaning": "一个"
+    "word": "what",
+    "meaning": "什么"
+   },
+   {
+    "word": "do",
+    "meaning": "做"
+   },
+   {
+    "word": "we",
+    "meaning": "我们"
    },
    {
     "word": "in",
@@ -428,36 +332,8 @@
     "meaning": "做出；制作"
    },
    {
-    "word": "pot",
-    "meaning": "锅"
-   },
-   {
     "word": "bread",
     "meaning": "面包"
-   },
-   {
-    "word": "oven",
-    "meaning": "烤箱"
-   },
-   {
-    "word": "heat",
-    "meaning": "热量"
-   },
-   {
-    "word": "kettle",
-    "meaning": "水壶"
-   },
-   {
-    "word": "be",
-    "meaning": "是；处于"
-   },
-   {
-    "word": "hello",
-    "meaning": "你好"
-   },
-   {
-    "word": "thanks",
-    "meaning": "谢谢"
    }
   ]
  },
@@ -483,36 +359,28 @@
     "meaning": "洗碗机"
    },
    {
-    "word": "wash",
-    "meaning": "洗；清洗"
-   },
-   {
     "word": "soap",
     "meaning": "肥皂"
    },
    {
+    "word": "get",
+    "meaning": "得到；领取"
+   },
+   {
+    "word": "cold",
+    "meaning": "冷的"
+   },
+   {
+    "word": "my",
+    "meaning": "我的"
+   },
+   {
+    "word": "store",
+    "meaning": "商店"
+   },
+   {
     "word": "with",
     "meaning": "和；用"
-   },
-   {
-    "word": "under",
-    "meaning": "在下方"
-   },
-   {
-    "word": "basin",
-    "meaning": "洗手盆"
-   },
-   {
-    "word": "brush",
-    "meaning": "刷子"
-   },
-   {
-    "word": "dry",
-    "meaning": "干的"
-   },
-   {
-    "word": "wet",
-    "meaning": "湿的"
    },
    {
     "word": "sorry",
@@ -554,36 +422,24 @@
     "meaning": "书"
    },
    {
-    "word": "the",
-    "meaning": "指双方都知道的人或事物"
+    "word": "am",
+    "meaning": "是"
+   },
+   {
+    "word": "again",
+    "meaning": "再一次"
    },
    {
     "word": "say",
     "meaning": "说"
    },
    {
-    "word": "reading",
-    "meaning": "阅读"
-   },
-   {
     "word": "page",
     "meaning": "页"
    },
    {
-    "word": "library",
-    "meaning": "图书馆"
-   },
-   {
     "word": "about",
     "meaning": "关于"
-   },
-   {
-    "word": "why",
-    "meaning": "为什么"
-   },
-   {
-    "word": "end",
-    "meaning": "结尾"
    },
    {
     "word": "slow",
@@ -621,28 +477,20 @@
     "meaning": "重播"
    },
    {
-    "word": "play",
-    "meaning": "游戏；戏剧"
-   },
-   {
     "word": "music",
     "meaning": "音乐"
    },
    {
-    "word": "on",
-    "meaning": "在……上面"
+    "word": "little",
+    "meaning": "一点"
+   },
+   {
+    "word": "play",
+    "meaning": "游戏；戏剧"
    },
    {
     "word": "see",
     "meaning": "看见"
-   },
-   {
-    "word": "ever",
-    "meaning": "曾经"
-   },
-   {
-    "word": "seem",
-    "meaning": "似乎"
    },
    {
     "word": "so",
@@ -655,10 +503,6 @@
    {
     "word": "together",
     "meaning": "一起"
-   },
-   {
-    "word": "ball",
-    "meaning": "球"
    },
    {
     "word": "know",
@@ -696,44 +540,36 @@
     "meaning": "便于携带的；便携的"
    },
    {
+    "word": "small",
+    "meaning": "小的"
+   },
+   {
+    "word": "or",
+    "meaning": "或者"
+   },
+   {
+    "word": "near",
+    "meaning": "在附近"
+   },
+   {
+    "word": "how",
+    "meaning": "怎样；多少"
+   },
+   {
+    "word": "much",
+    "meaning": "多少"
+   },
+   {
+    "word": "hello",
+    "meaning": "你好"
+   },
+   {
     "word": "take",
     "meaning": "拿；带走"
    },
    {
     "word": "bag",
     "meaning": "包；袋子"
-   },
-   {
-    "word": "you",
-    "meaning": "你；你们"
-   },
-   {
-    "word": "give",
-    "meaning": "给"
-   },
-   {
-    "word": "of",
-    "meaning": "……的；……中的"
-   },
-   {
-    "word": "small",
-    "meaning": "小的"
-   },
-   {
-    "word": "she",
-    "meaning": "她"
-   },
-   {
-    "word": "me",
-    "meaning": "我"
-   },
-   {
-    "word": "these",
-    "meaning": "这些"
-   },
-   {
-    "word": "those",
-    "meaning": "那些"
    }
   ]
  },
@@ -783,40 +619,16 @@
     "meaning": "姓名"
    },
    {
+    "word": "of",
+    "meaning": "……的；……中的"
+   },
+   {
     "word": "first",
     "meaning": "首先；先"
    },
    {
-    "word": "pen",
-    "meaning": "钢笔"
-   },
-   {
     "word": "number",
     "meaning": "号码"
-   },
-   {
-    "word": "paper",
-    "meaning": "纸"
-   },
-   {
-    "word": "level",
-    "meaning": "水平"
-   },
-   {
-    "word": "general",
-    "meaning": "一般的"
-   },
-   {
-    "word": "degree",
-    "meaning": "学位"
-   },
-   {
-    "word": "today",
-    "meaning": "今天"
-   },
-   {
-    "word": "think",
-    "meaning": "想；认为"
    }
   ]
  },
@@ -842,52 +654,40 @@
     "meaning": "重写"
    },
    {
-    "word": "letter",
-    "meaning": "字母"
-   },
-   {
     "word": "pencil",
     "meaning": "铅笔"
    },
    {
-    "word": "wrong",
-    "meaning": "错的"
+    "word": "may",
+    "meaning": "可以"
    },
    {
-    "word": "same",
-    "meaning": "相同的"
+    "word": "out",
+    "meaning": "用完了；没有了"
    },
    {
-    "word": "paste",
-    "meaning": "糨糊"
+    "word": "on",
+    "meaning": "在……上面"
    },
    {
-    "word": "sticky",
-    "meaning": "黏的"
+    "word": "give",
+    "meaning": "给"
    },
    {
-    "word": "scissors",
-    "meaning": "剪刀"
+    "word": "me",
+    "meaning": "我"
    },
    {
-    "word": "such",
-    "meaning": "这样的"
+    "word": "these",
+    "meaning": "这些"
    },
    {
-    "word": "delicate",
-    "meaning": "精细的"
-   },
-   {
-    "word": "chalk",
-    "meaning": "粉笔"
+    "word": "those",
+    "meaning": "那些"
    },
    {
     "word": "four",
     "meaning": "四"
-   },
-   {
-    "word": "five",
-    "meaning": "五"
    }
   ]
  },
@@ -913,12 +713,16 @@
     "meaning": "家庭作业"
    },
    {
-    "word": "house",
-    "meaning": "房子"
-   },
-   {
     "word": "family",
     "meaning": "家人"
+   },
+   {
+    "word": "from",
+    "meaning": "从；来自"
+   },
+   {
+    "word": "she",
+    "meaning": "她"
    },
    {
     "word": "mother",
@@ -929,10 +733,6 @@
     "meaning": "父亲"
    },
    {
-    "word": "living",
-    "meaning": "正在居住"
-   },
-   {
     "word": "brother",
     "meaning": "兄弟"
    },
@@ -941,44 +741,12 @@
     "meaning": "姐妹"
    },
    {
-    "word": "cat",
-    "meaning": "猫"
-   },
-   {
-    "word": "dog",
-    "meaning": "狗"
-   },
-   {
-    "word": "tail",
-    "meaning": "尾巴"
-   },
-   {
-    "word": "boy",
-    "meaning": "男孩"
-   },
-   {
-    "word": "girl",
-    "meaning": "女孩"
-   },
-   {
-    "word": "kiss",
-    "meaning": "吻"
-   },
-   {
-    "word": "hair",
-    "meaning": "头发"
-   },
-   {
-    "word": "dear",
-    "meaning": "亲爱的"
+    "word": "five",
+    "meaning": "五"
    },
    {
     "word": "six",
     "meaning": "六"
-   },
-   {
-    "word": "seven",
-    "meaning": "七"
    }
   ]
  },
@@ -1008,60 +776,36 @@
     "meaning": "床"
    },
    {
-    "word": "bath",
-    "meaning": "洗澡"
+    "word": "food",
+    "meaning": "食物"
    },
    {
-    "word": "quiet",
-    "meaning": "安静的"
+    "word": "money",
+    "meaning": "钱"
    },
    {
-    "word": "curtain",
-    "meaning": "窗帘"
+    "word": "keep",
+    "meaning": "保留"
    },
    {
-    "word": "cushion",
-    "meaning": "靠垫"
+    "word": "be",
+    "meaning": "是；处于"
    },
    {
-    "word": "linen",
-    "meaning": "亚麻布；床品"
+    "word": "why",
+    "meaning": "为什么"
    },
    {
-    "word": "match",
-    "meaning": "火柴"
+    "word": "today",
+    "meaning": "今天"
    },
    {
-    "word": "flame",
-    "meaning": "火焰"
-   },
-   {
-    "word": "fire",
-    "meaning": "火"
-   },
-   {
-    "word": "smoke",
-    "meaning": "烟"
-   },
-   {
-    "word": "burn",
-    "meaning": "烫伤"
-   },
-   {
-    "word": "rest",
-    "meaning": "休息"
-   },
-   {
-    "word": "dark",
-    "meaning": "黑暗的"
+    "word": "seven",
+    "meaning": "七"
    },
    {
     "word": "eight",
     "meaning": "八"
-   },
-   {
-    "word": "nine",
-    "meaning": "九"
    }
   ]
  },
@@ -1087,68 +831,32 @@
     "meaning": "收拾干净"
    },
    {
-    "word": "dirty",
-    "meaning": "脏的"
-   },
-   {
     "word": "floor",
     "meaning": "地板"
    },
    {
-    "word": "bucket",
-    "meaning": "水桶"
+    "word": "think",
+    "meaning": "想；认为"
    },
    {
-    "word": "sponge",
-    "meaning": "海绵"
+    "word": "nine",
+    "meaning": "九"
    },
    {
-    "word": "dust",
-    "meaning": "灰尘"
+    "word": "house",
+    "meaning": "房子"
+   },
+   {
+    "word": "boy",
+    "meaning": "男孩"
+   },
+   {
+    "word": "girl",
+    "meaning": "女孩"
    },
    {
     "word": "cloth",
     "meaning": "布"
-   },
-   {
-    "word": "shelf",
-    "meaning": "架子"
-   },
-   {
-    "word": "polish",
-    "meaning": "上光剂"
-   },
-   {
-    "word": "wax",
-    "meaning": "蜡"
-   },
-   {
-    "word": "smell",
-    "meaning": "气味"
-   },
-   {
-    "word": "drain",
-    "meaning": "排水管"
-   },
-   {
-    "word": "pipe",
-    "meaning": "管子"
-   },
-   {
-    "word": "rub",
-    "meaning": "揉搓"
-   },
-   {
-    "word": "rough",
-    "meaning": "粗糙的"
-   },
-   {
-    "word": "drop",
-    "meaning": "水滴"
-   },
-   {
-    "word": "liquid",
-    "meaning": "液体"
    },
    {
     "word": "ten",
@@ -2794,6 +2502,10 @@
    {
     "word": "step",
     "meaning": "一步"
+   },
+   {
+    "word": "ball",
+    "meaning": "球"
    },
    {
     "word": "jump",
@@ -5176,6 +4888,42 @@
    {
     "word": "discussion",
     "meaning": "讨论"
+   },
+   {
+    "word": "same",
+    "meaning": "相同的"
+   },
+   {
+    "word": "ice",
+    "meaning": "冰"
+   },
+   {
+    "word": "pot",
+    "meaning": "锅"
+   },
+   {
+    "word": "library",
+    "meaning": "图书馆"
+   },
+   {
+    "word": "oven",
+    "meaning": "烤箱"
+   },
+   {
+    "word": "level",
+    "meaning": "水平"
+   },
+   {
+    "word": "dirty",
+    "meaning": "脏的"
+   },
+   {
+    "word": "cat",
+    "meaning": "猫"
+   },
+   {
+    "word": "paste",
+    "meaning": "糨糊"
    }
   ]
  },
@@ -5207,6 +4955,34 @@
    {
     "word": "connection",
     "meaning": "连接"
+   },
+   {
+    "word": "letter",
+    "meaning": "字母"
+   },
+   {
+    "word": "shelf",
+    "meaning": "架子"
+   },
+   {
+    "word": "quiet",
+    "meaning": "安静的"
+   },
+   {
+    "word": "brush",
+    "meaning": "刷子"
+   },
+   {
+    "word": "paper",
+    "meaning": "纸"
+   },
+   {
+    "word": "dear",
+    "meaning": "亲爱的"
+   },
+   {
+    "word": "sticky",
+    "meaning": "黏的"
    }
   ]
  },
@@ -5258,6 +5034,14 @@
    {
     "word": "then",
     "meaning": "那时"
+   },
+   {
+    "word": "dust",
+    "meaning": "灰尘"
+   },
+   {
+    "word": "scissors",
+    "meaning": "剪刀"
    }
   ]
  },
@@ -5305,6 +5089,18 @@
    {
     "word": "note",
     "meaning": "便条"
+   },
+   {
+    "word": "orange",
+    "meaning": "橙子"
+   },
+   {
+    "word": "polish",
+    "meaning": "上光剂"
+   },
+   {
+    "word": "such",
+    "meaning": "这样的"
    }
   ]
  },
@@ -5344,6 +5140,26 @@
    {
     "word": "send",
     "meaning": "寄；发送"
+   },
+   {
+    "word": "end",
+    "meaning": "结尾"
+   },
+   {
+    "word": "kettle",
+    "meaning": "水壶"
+   },
+   {
+    "word": "drop",
+    "meaning": "水滴"
+   },
+   {
+    "word": "wax",
+    "meaning": "蜡"
+   },
+   {
+    "word": "delicate",
+    "meaning": "精细的"
    }
   ]
  },
@@ -5395,6 +5211,14 @@
    {
     "word": "opinion",
     "meaning": "意见"
+   },
+   {
+    "word": "smell",
+    "meaning": "气味"
+   },
+   {
+    "word": "chalk",
+    "meaning": "粉笔"
    }
   ]
  },
@@ -5434,6 +5258,26 @@
    {
     "word": "friend",
     "meaning": "朋友"
+   },
+   {
+    "word": "wet",
+    "meaning": "湿的"
+   },
+   {
+    "word": "berry",
+    "meaning": "浆果"
+   },
+   {
+    "word": "cushion",
+    "meaning": "靠垫"
+   },
+   {
+    "word": "drain",
+    "meaning": "排水管"
+   },
+   {
+    "word": "general",
+    "meaning": "一般的"
    }
   ]
  },
@@ -5469,6 +5313,30 @@
    {
     "word": "writing",
     "meaning": "书写"
+   },
+   {
+    "word": "basin",
+    "meaning": "洗手盆"
+   },
+   {
+    "word": "potato",
+    "meaning": "土豆"
+   },
+   {
+    "word": "pen",
+    "meaning": "钢笔"
+   },
+   {
+    "word": "linen",
+    "meaning": "亚麻布；床品"
+   },
+   {
+    "word": "rub",
+    "meaning": "揉搓"
+   },
+   {
+    "word": "degree",
+    "meaning": "学位"
    }
   ]
  },
@@ -5567,6 +5435,26 @@
    {
     "word": "sex",
     "meaning": "性别"
+   },
+   {
+    "word": "bath",
+    "meaning": "洗澡"
+   },
+   {
+    "word": "under",
+    "meaning": "在下方"
+   },
+   {
+    "word": "heat",
+    "meaning": "热量"
+   },
+   {
+    "word": "liquid",
+    "meaning": "液体"
+   },
+   {
+    "word": "ever",
+    "meaning": "曾经"
    }
   ]
  },
@@ -5618,6 +5506,14 @@
    {
     "word": "smash",
     "meaning": "撞碎"
+   },
+   {
+    "word": "curtain",
+    "meaning": "窗帘"
+   },
+   {
+    "word": "seem",
+    "meaning": "似乎"
    }
   ]
  },
@@ -5657,6 +5553,22 @@
    {
     "word": "increase",
     "meaning": "增长；增加"
+   },
+   {
+    "word": "wrong",
+    "meaning": "错的"
+   },
+   {
+    "word": "cheap",
+    "meaning": "便宜的"
+   },
+   {
+    "word": "basket",
+    "meaning": "篮子"
+   },
+   {
+    "word": "match",
+    "meaning": "火柴"
    }
   ]
  },
@@ -5759,6 +5671,22 @@
    {
     "word": "violent",
     "meaning": "猛烈的"
+   },
+   {
+    "word": "rest",
+    "meaning": "休息"
+   },
+   {
+    "word": "price",
+    "meaning": "价格"
+   },
+   {
+    "word": "bottle",
+    "meaning": "瓶子"
+   },
+   {
+    "word": "flame",
+    "meaning": "火焰"
    }
   ]
  },
@@ -5881,6 +5809,18 @@
    {
     "word": "regular",
     "meaning": "平常的"
+   },
+   {
+    "word": "dry",
+    "meaning": "干的"
+   },
+   {
+    "word": "dark",
+    "meaning": "黑暗的"
+   },
+   {
+    "word": "fire",
+    "meaning": "火"
    }
   ]
  },
@@ -6003,6 +5943,10 @@
    {
     "word": "prison",
     "meaning": "监狱"
+   },
+   {
+    "word": "smoke",
+    "meaning": "烟"
    }
   ]
  },
@@ -6050,6 +5994,14 @@
    {
     "word": "lip",
     "meaning": "嘴唇"
+   },
+   {
+    "word": "reading",
+    "meaning": "阅读"
+   },
+   {
+    "word": "burn",
+    "meaning": "烫伤"
    }
   ]
  },
@@ -6239,6 +6191,14 @@
    {
     "word": "stick",
     "meaning": "手杖"
+   },
+   {
+    "word": "dog",
+    "meaning": "狗"
+   },
+   {
+    "word": "living",
+    "meaning": "正在居住"
    }
   ]
  },
@@ -6282,6 +6242,18 @@
    {
     "word": "flat",
     "meaning": "平的"
+   },
+   {
+    "word": "meat",
+    "meaning": "肉"
+   },
+   {
+    "word": "rough",
+    "meaning": "粗糙的"
+   },
+   {
+    "word": "tail",
+    "meaning": "尾巴"
    }
   ]
  },
@@ -6333,6 +6305,10 @@
    {
     "word": "hate",
     "meaning": "厌恶"
+   },
+   {
+    "word": "kiss",
+    "meaning": "吻"
    }
   ]
  },
@@ -6368,6 +6344,26 @@
    {
     "word": "vessel",
     "meaning": "容器"
+   },
+   {
+    "word": "bucket",
+    "meaning": "水桶"
+   },
+   {
+    "word": "sponge",
+    "meaning": "海绵"
+   },
+   {
+    "word": "glass",
+    "meaning": "玻璃杯"
+   },
+   {
+    "word": "pipe",
+    "meaning": "管子"
+   },
+   {
+    "word": "hair",
+    "meaning": "头发"
    }
   ]
  }

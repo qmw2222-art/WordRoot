@@ -19,7 +19,7 @@ struct ListeningQuestion: Codable, Identifiable {
 
 struct FamilyPracticeProgress: Codable {
     static let homeReviewKey = "home.due"
-    static let homeRoundLimit = 10
+    static let homeRoundLimit = 20
 
     let questions: [ListeningQuestion]
     let nextIndex: Int

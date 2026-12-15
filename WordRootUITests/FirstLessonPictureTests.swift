@@ -3,11 +3,13 @@ import XCTest
 final class FirstLessonPictureTests: XCTestCase {
     func testFirstLessonDrinkExampleShowsSceneImageWithoutLeakingIntoRecall() {
         let app = openFirstCard()
-        let example = app.staticTexts["course.example"]
+        // Build 53 shows the lesson sentence with its glossed phrases in place of the plain example.
+        let example = app.staticTexts["course.context.line"]
         XCTAssertTrue(example.waitForExistence(timeout: 8))
         XCTAssertEqual(example.label, "I drink water.")
+        XCTAssertFalse(app.staticTexts["course.example"].exists)
 
-        let scene = app.images["course.exampleScene"]
+        let scene = app.images["course.context.scene"]
         XCTAssertTrue(scene.waitForExistence(timeout: 5))
         XCTAssertTrue(scene.isHittable)
         XCTAssertTrue(example.isHittable)
@@ -23,12 +25,13 @@ final class FirstLessonPictureTests: XCTestCase {
         XCTAssertTrue(app.buttons["course.revealMeaning"].waitForExistence(timeout: 4))
         XCTAssertEqual(app.staticTexts["course.word"].label, "drinkable")
         XCTAssertFalse(app.images["course.exampleScene"].exists)
+        XCTAssertFalse(app.images["course.context.scene"].exists)
         XCTAssertFalse(app.staticTexts["course.meaning"].exists)
     }
     func testAccessibilityTextPlacesPictureBelowSentence() {
         let app = openFirstCard(arguments: ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"])
-        let example = app.staticTexts["course.example"]
-        let scene = app.images["course.exampleScene"]
+        let example = app.staticTexts["course.context.line"]
+        let scene = app.images["course.context.scene"]
         for _ in 0..<12 where !scene.isHittable { app.swipeUp() }
         XCTAssertTrue(scene.isHittable)
         XCTAssertEqual(example.label, "I drink water.")

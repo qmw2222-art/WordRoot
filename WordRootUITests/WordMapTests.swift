@@ -30,8 +30,8 @@ final class WordMapTests: XCTestCase {
         assertWord("export")
         XCTAssertTrue(app.staticTexts["word.meaning"].label.contains("出口"))
         XCTAssertEqual(app.staticTexts["word.formation"].label, formations["sense.export.goods"])
-        XCTAssertTrue(app.staticTexts["word.example"].label.contains("exports tea"))
-        XCTAssertTrue(app.staticTexts["word.translation"].label.contains("茶叶"))
+        XCTAssertTrue(app.staticTexts["word.example"].label.contains("export apples"))
+        XCTAssertTrue(app.staticTexts["word.translation"].label.contains("苹果"))
         tap("word.audio.word")
         tap("word.audio.example")
         let speechStarted = XCTNSPredicateExpectation(

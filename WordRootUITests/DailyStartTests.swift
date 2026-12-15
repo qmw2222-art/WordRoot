@@ -66,8 +66,8 @@ final class DailyStartTests: XCTestCase {
         XCTAssertTrue(ids.contains { $0.identifier == "course.branch.basic.i" })
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.word"].label, "drink")
-        XCTAssertEqual(app.staticTexts["course.example"].label, "I drink water.")
-        // The overview grid is lazy, so count the lesson itself: 16 build-50 words plus the core words is, am.
+        XCTAssertEqual(app.staticTexts["course.context.line"].label, "I drink water.")
+        // Build 53 starts with eight words: the drink family, then water, I, this, is, yes.
         var studied = ["drink"]
         while !app.staticTexts["course.done"].exists && studied.count < 30 {
             if app.buttons["course.revealMeaning"].exists { tap("course.revealMeaning") }
@@ -75,8 +75,8 @@ final class DailyStartTests: XCTestCase {
             if app.buttons["course.familyRecap.close"].exists { tap("course.familyRecap.close") }
             if app.staticTexts["course.word"].exists { studied.append(app.staticTexts["course.word"].label) }
         }
-        XCTAssertEqual(studied.count, 18, studied.joined(separator: " "))
-        XCTAssertEqual(Array(studied.suffix(2)), ["is", "am"])
+        XCTAssertEqual(studied.count, 8, studied.joined(separator: " "))
+        XCTAssertEqual(Array(studied.suffix(2)), ["is", "yes"])
         startSecondDay()
     }
 

@@ -1,9 +1,13 @@
 """Validate patterns.json and listening.json: shape, counts, and that sentences stay within taught vocabulary.
 
 Usage: python3 Tools/curriculum/validate_content.py [patterns|listening] [path]
+       python3 Tools/curriculum/validate_content.py examples   word examples of days 1-10 use taught words only
+       python3 Tools/curriculum/validate_content.py curve      new words per day stay within the early limits
 A sentence word counts as known when it (or a simple inflection of it) was taught on or before
 that day, or is in ALWAYS_KNOWN. Each day may use a few unknown words; the report lists them.
+The `examples` check is strict: no unknown word at all, and ALWAYS_KNOWN does not apply.
 """
+import glob
 import json
 import re
 import sys
@@ -109,7 +113,89 @@ def check(kind, file):
     return not problems
 
 
+STRICT_DAYS = 10
+FIRST_DAY_LIMIT, DAILY_LIMIT, PACED_DAYS = 8, 12, 15
+# Forms a beginner meets together with the taught word.
+STRICT_FORMS = {"an": "a"}
+
+
+def strict_stems(token):
+    yield token
+    if token in STRICT_FORMS:
+        yield STRICT_FORMS[token]
+    for suffix in ("es", "s"):
+        if token.endswith(suffix) and len(token) - len(suffix) >= 2:
+            yield token[: len(token) - len(suffix)]
+
+
+def spelled(text):
+    return re.findall(r"[a-z]+", text.lower())
+
+
+def check_examples():
+    """Every word of days 1-10 has its own sentence, built only from words taught so far."""
+    path = json.loads((CONTENT / "learning-path.json").read_text())
+    words = {w["id"]: w for w in json.loads((CONTENT / "basic-850.json").read_text())}
+    for file in glob.glob(str(CONTENT / "family-*.json")):
+        words.update({w["id"]: w for w in json.loads(Path(file).read_text())["words"]})
+    known, problems, checked = set(), [], 0
+    for day in load_days()[:STRICT_DAYS]:
+        number = day["day"]
+        for word_id in day["newIDs"]:
+            known.update(spelled(words[word_id]["word"]))
+        phrases = {i: p for p in path[number - 1].get("pacedExamples", []) for i in p["ids"]}
+        for word_id in day["newIDs"]:
+            word, where = words[word_id], f"day {number} {words[word_id]['word']} ({word_id})"
+            phrase = phrases.get(word_id)
+            if not phrase:
+                problems.append(f"{where}: no example in pacedExamples")
+                continue
+            text = " ".join(piece["text"] for piece in phrase["pieces"])
+            if len(phrase["pieces"]) < 2 or any(not p["text"] or not p["meaning"] for p in phrase["pieces"]):
+                problems.append(f"{where}: needs at least two glossed pieces")
+            if (word["example"], word["translation"]) != (text, phrase["translation"]):
+                problems.append(f"{where}: the lexicon example differs from the lesson example")
+            tokens = spelled(text)
+            missing = sorted({t for t in tokens if not any(stem in known for stem in strict_stems(t))})
+            if missing:
+                problems.append(f"{where}: \"{text}\" uses words not yet taught: {missing}")
+            target = spelled(word["word"])
+            if not any([s for t in tokens[i:i + len(target)] for s in strict_stems(t) if s in target] and
+                       all(any(s == want for s in strict_stems(t)) for t, want in zip(tokens[i:i + len(target)], target))
+                       for i in range(len(tokens) - len(target) + 1)):
+                problems.append(f"{where}: \"{text}\" does not use the word")
+            checked += 1
+    sentences = [" ".join(p["text"] for p in e["pieces"]) for entry in path[:STRICT_DAYS] for e in entry.get("pacedExamples", [])]
+    for text in sorted({s for s in sentences if sentences.count(s) > 1}):
+        problems.append(f"\"{text}\" is the example of more than one word")
+    print(f"examples: {checked} words of days 1-{STRICT_DAYS}, {len(problems)} problems")
+    for line in problems:
+        print(" -", line)
+    return not problems
+
+
+def check_curve():
+    """Day 1 teaches at most 8 new words, days 2-15 at most 12, and no day gains words beyond 12."""
+    path = json.loads((CONTENT / "learning-path.json").read_text())
+    days, problems = load_days(), []
+    loads = [len(day["newIDs"]) for day in days]
+    for number, count in enumerate(loads, start=1):
+        limit = FIRST_DAY_LIMIT if number == 1 else DAILY_LIMIT
+        moved_here = number > PACED_DAYS and "pacedIDs" in path[number - 1]
+        if (number <= PACED_DAYS or moved_here) and count > limit:
+            problems.append(f"day {number}: {count} new words, limit {limit}")
+    print(f"curve: days 1-{PACED_DAYS} {loads[:PACED_DAYS]}, {sum(loads)} words in all, {len(problems)} problems")
+    over = [(n, c) for n, c in enumerate(loads, start=1) if c > DAILY_LIMIT]
+    if over:
+        print(f" note: {len(over)} later days still teach more than {DAILY_LIMIT} new words (not moved by the plan): {over}")
+    for line in problems:
+        print(" -", line)
+    return not problems
+
+
 if __name__ == "__main__":
     kind = sys.argv[1]
+    if kind in ("examples", "curve"):
+        sys.exit(0 if (check_examples() if kind == "examples" else check_curve()) else 1)
     default = CONTENT / ("patterns.json" if kind == "patterns" else "listening.json")
     sys.exit(0 if check(kind, sys.argv[2] if len(sys.argv) > 2 else default) else 1)

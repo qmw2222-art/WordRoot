@@ -13,8 +13,8 @@
       "formation": "help 表示帮人做事",
       "rootRelation": "有人伸手帮忙是 help；结尾变一下，就能说谁帮了忙、东西有没有用。",
       "explanation": "例句中的 help 取“帮助”这个意思。",
-      "example": "Can you help me?",
-      "translation": "你能帮帮我吗？",
+      "example": "I help you.",
+      "translation": "我帮你。",
       "acceptedAnswers": [
         "帮助"
       ],
@@ -29,8 +29,8 @@
       "formation": "help（帮忙）+ er（人）= 帮手",
       "rootRelation": "有人伸手帮忙是 help；结尾变一下，就能说谁帮了忙、东西有没有用。",
       "explanation": "例句中的 helper 取“帮手”这个意思。",
-      "example": "We need one more helper.",
-      "translation": "我们还需要一个帮手。",
+      "example": "I need a helper.",
+      "translation": "我需要一个帮手。",
       "acceptedAnswers": [
         "帮手"
       ],
@@ -58,8 +58,8 @@
       "formation": "help（帮助）+ ful（有这种性质）= 有帮助的",
       "rootRelation": "有人伸手帮忙是 help；结尾变一下，就能说谁帮了忙、东西有没有用。",
       "explanation": "例句中的 helpful 取“有帮助的”这个意思。",
-      "example": "That map is helpful.",
-      "translation": "那张地图很有用。",
+      "example": "Thanks, this is helpful.",
+      "translation": "谢谢，这很有帮助。",
       "acceptedAnswers": [
         "有帮助的"
       ],
@@ -87,8 +87,8 @@
       "formation": "help（帮助）+ less（没有）= 无助的",
       "rootRelation": "有人伸手帮忙是 help；结尾变一下，就能说谁帮了忙、东西有没有用。",
       "explanation": "例句中的 helpless 取“无助的”这个意思。",
-      "example": "I felt helpless without my phone.",
-      "translation": "手机不在身边，我觉得很无助。",
+      "example": "The helper is helpless.",
+      "translation": "这个帮手很无助。",
       "acceptedAnswers": [
         "无助的"
       ],
@@ -116,8 +116,8 @@
       "formation": "help（帮助）+ desk（柜台）= 提供帮助的柜台",
       "rootRelation": "有人伸手帮忙是 help；结尾变一下，就能说谁帮了忙、东西有没有用。",
       "explanation": "例句中的 help desk 取“服务台”这个意思。",
-      "example": "The help desk is over there.",
-      "translation": "服务台在那边。",
+      "example": "This is the help desk.",
+      "translation": "这是服务台。",
       "acceptedAnswers": [
         "服务台"
       ],
@@ -145,8 +145,8 @@
       "formation": "self（自己）+ help（帮助）= 自助的",
       "rootRelation": "有人伸手帮忙是 help；结尾变一下，就能说谁帮了忙、东西有没有用。",
       "explanation": "例句中的 self-help 取“自助的”这个意思。",
-      "example": "I bought a self-help book.",
-      "translation": "我买了一本自助类书籍。",
+      "example": "This is a self-help desk.",
+      "translation": "这是一个自助服务台。",
       "acceptedAnswers": [
         "自助的"
       ],

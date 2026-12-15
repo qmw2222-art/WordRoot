@@ -17,7 +17,11 @@ struct HomeLearningProgress: View {
     let studyDefaults: UserDefaults
     let completedDayCount: Int
     let pendingReview: FamilyPracticeProgress?
+    /// Due cards sit above the new lesson; the totals stay below it.
+    var part = Part.progress
     let start: ([Word]) -> Void
+
+    enum Part { case due, progress }
 
     private struct Item {
         let word: Word
@@ -78,6 +82,10 @@ struct HomeLearningProgress: View {
     var body: some View {
         let items = scheduledWords
         let now = Date.now
+        if part == .due { dueCards(items, now: now) } else { progress(items, now: now) }
+    }
+
+    @ViewBuilder private func dueCards(_ items: [Item], now: Date) -> some View {
         let dueDates = Set(items.map(\.due).filter { $0 > now })
         TimelineView(.explicit([now] + dueDates.sorted())) { clock in
             let due = items.filter { $0.due <= clock.date }
@@ -99,6 +107,9 @@ struct HomeLearningProgress: View {
                     .accessibilityValue("共有\(due.count)个词到期")
             }
         }
+    }
+
+    @ViewBuilder private func progress(_ items: [Item], now: Date) -> some View {
         WeeklyTransferLink(lessons: lessons, course: course, lexicon: lexicon)
         if let word = expressionWord(on: now) {
             Button {

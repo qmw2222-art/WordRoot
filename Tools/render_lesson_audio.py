@@ -83,7 +83,7 @@ def collect_texts(content, words_only):
         path = content / "learning-path.json"
         if path.is_file():
             for day in json.loads(path.read_text()):
-                for example in day.get("examples", []):
+                for example in day.get("examples", []) + day.get("pacedExamples", []):
                     sentence = " ".join(piece["text"] for piece in example["pieces"])
                     add_example(sentence, example.get("reading"))
         patterns = content / "patterns.json"

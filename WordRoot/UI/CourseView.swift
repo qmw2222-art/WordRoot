@@ -15,6 +15,9 @@ struct CourseView: View {
     @Query(sort: \CourseDayRecord.updatedAt, order: .reverse) private var storedLessons: [CourseDayRecord]
     private var records: [CourseDayRecord] { storedLessons.filter { course.day(forRecord: $0.day) != nil } }
     @Query(sort: \FamilyPracticeRecord.key) private var familyPractice: [FamilyPracticeRecord]
+    @Query private var reviewCards: [ReviewCardRecord]
+    @AppStorage(ReviewLoad.recoveryKey) private var recoveryDay = ""
+    @AppStorage(ReviewLoad.newWordsKey) private var newWordsToday = ""
     @Environment(SubscriptionService.self) private var subscription
     @Binding var path: [Route]
     @ScaledMetric(relativeTo: .largeTitle) private var headlineSize: CGFloat = 48
@@ -73,6 +76,26 @@ struct CourseView: View {
     }
 
     private var suggestedDay: CourseDay? { course.nextStudyDay(in: records) }
+
+    private func dueCount(at date: Date) -> Int {
+        // Only cards the review round can show: a card left by a word that is no longer in the course must not hold lessons back.
+        Set(reviewCards.filter { $0.ability == .meaningRecall && ($0.state?.card.due ?? .distantPast) <= date }
+            .map { WordSense.canonical($0.senseID) }).filter { lexicon.word(id: $0) != nil }.count
+    }
+
+    /// Reviews come first: a backlog trims the new words, and the first day back has none.
+    private func reviewLoad(at date: Date = .now) -> ReviewLoad {
+        ReviewLoad.current(dueCount: dueCount(at: date), journal: StudyJournal.decode(journalData),
+                           recoveryDay: recoveryDay, now: date)
+    }
+
+    private func startReview(_ words: [Word]) {
+        let journal = StudyJournal.decode(journalData)
+        // Reviewing counts as studying. The day the learner comes back stays a review day.
+        if reviewLoad() == .reviewOnly { recoveryDay = ReviewLoad.stamp(.now) }
+        journalData = journal.marking(.now).encoded
+        review = ReviewRound(words: words)
+    }
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -144,6 +167,8 @@ struct CourseView: View {
                         MembershipGate(free: DailyCourse.freeDays.contains(number), context: "接着学第 \(number) 天 · \(family.root)") {
                             CourseLessonView(
                                 day: day, fromBeginning: fromBeginning, isCurrentLesson: { path.last == route },
+                                newWordLimit: reviewLoad() == .lighter ? ReviewLoad.lighterNewWords : nil,
+                                newWordIDs: Set(day.lessonIDs.filter { course.firstDayBySense[$0] == day.id }),
                                 nextFamily: course[number + 1].flatMap { lexicon.family(id: $0.familyID) },
                                 family: family, lexicon: lexicon,
                                 openWord: openWord, returnToCourse: { path.removeAll() },
@@ -270,6 +295,10 @@ struct CourseView: View {
 
     private var today: some View {
         VStack(alignment: .leading, spacing: 12) {
+            // Cards that are due come before the new lesson.
+            HomeLearningProgress(lexicon: lexicon, course: course, lessons: records,
+                                 studyDefaults: studyDefaults, completedDayCount: completedDays.count,
+                                 pendingReview: pendingReview, part: .due, start: startReview)
             if let day = suggestedDay, let family = lexicon.family(id: day.familyID) {
                 let words = day.words(in: lexicon)
                 let step = records.first { $0.day == day.recordID }?.position(in: day) ?? 0
@@ -309,23 +338,37 @@ struct CourseView: View {
                 } else {
                     Text(course.loadDescription(for: day)).font(.subheadline)
                 }
-                NavigationLink(value: Route.day(day.id)) {
-                    HStack {
-                        Text(startTitle(day: day, words: words, step: step))
-                        Spacer(minLength: 8)
-                        Image(systemName: "arrow.right").accessibilityHidden(true)
+                let load = finishedWords ? ReviewLoad.normal : reviewLoad()
+                let learnedToday = ReviewLoad.newWords(in: newWordsToday)
+                if load == .reviewOnly {
+                    Text("隔了几天没学。今天只复习到期的词，新课明天接着学。")
+                        .font(.subheadline).accessibilityIdentifier("home.reviewOnly")
+                } else if load == .lighter, learnedToday >= ReviewLoad.lighterNewWords {
+                    Text("到期的词还有不少。今天的 \(ReviewLoad.lighterNewWords) 个新词学完了，先把上面到期的词复习掉，再学新的。")
+                        .font(.subheadline).accessibilityIdentifier("home.newWordsPaused")
+                } else {
+                    if load == .lighter {
+                        Text("到期的词比较多，今天新词先学 \(ReviewLoad.lighterNewWords - learnedToday) 个。")
+                            .font(.subheadline).accessibilityIdentifier("home.lighter")
                     }
-                    .font(.headline)
-                    .foregroundStyle(MapStyle.onAccent)
-                    .padding(.horizontal, 15)
-                    .frame(minHeight: 48)
-                    .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 10))
-                }
-                .buttonStyle(.plain)
-                .accessibilityIdentifier("course.start")
-                ViewThatFits(in: .horizontal) {
-                    HStack(spacing: 16) { lessonOptions(day: day, step: step) }.fixedSize(horizontal: true, vertical: false)
-                    VStack(alignment: .leading, spacing: 2) { lessonOptions(day: day, step: step) }
+                    NavigationLink(value: Route.day(day.id)) {
+                        HStack {
+                            Text(startTitle(day: day, words: words, step: step))
+                            Spacer(minLength: 8)
+                            Image(systemName: "arrow.right").accessibilityHidden(true)
+                        }
+                        .font(.headline)
+                        .foregroundStyle(MapStyle.onAccent)
+                        .padding(.horizontal, 15)
+                        .frame(minHeight: 48)
+                        .background(MapStyle.accent, in: RoundedRectangle(cornerRadius: 10))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("course.start")
+                    ViewThatFits(in: .horizontal) {
+                        HStack(spacing: 16) { lessonOptions(day: day, step: step) }.fixedSize(horizontal: true, vertical: false)
+                        VStack(alignment: .leading, spacing: 2) { lessonOptions(day: day, step: step) }
+                    }
                 }
             } else {
                 Label("100 天课程已完成", systemImage: "checkmark.seal.fill")
@@ -347,9 +390,7 @@ struct CourseView: View {
             }
             HomeLearningProgress(lexicon: lexicon, course: course, lessons: records,
                                  studyDefaults: studyDefaults, completedDayCount: completedDays.count,
-                                 pendingReview: pendingReview) { words in
-                review = ReviewRound(words: words)
-            }
+                                 pendingReview: pendingReview, start: startReview)
             ForEach(familyPractice.filter { $0.key != FamilyPracticeProgress.homeReviewKey }, id: \.key) { saved in
                 if let progress = try? saved.progress(in: lexicon),
                    let first = progress.targetIDs.first, let family = lexicon.entry(id: first)?.family {
