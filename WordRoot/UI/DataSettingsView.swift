@@ -36,6 +36,7 @@ struct DataSettingsView: View {
     @State private var message: String?
     @AppStorage(StudyJournal.storageKey) private var journalData = Data()
     @State private var reminderDenied = false
+    @AppStorage(SpeechPace.storageKey) private var pace = SpeechPace.standard
 
     private var journal: StudyJournal { StudyJournal.decode(journalData) }
 
@@ -93,6 +94,9 @@ struct DataSettingsView: View {
                     Image(systemName: "waveform").foregroundStyle(MapStyle.accent)
                 }.padding(.vertical, 5)
                 NavigationLink("朗读声音") { WordAudioSources() }
+                Picker("朗读语速", selection: $pace) {
+                    ForEach(SpeechPace.allCases) { Text($0.label).tag($0) }
+                }.accessibilityIdentifier("settings.pace")
                 SpeechButton(id: SpeechPlayer.auditionID,
                              text: "Hello. It’s nice to meet you. How are you today?",
                              label: "试听声音", identifier: SpeechPlayer.auditionID)
@@ -111,6 +115,7 @@ struct DataSettingsView: View {
         .scrollContentBackground(.hidden)
         .background(MapStyle.page)
         .navigationTitle("设置")
+        .onChange(of: pace) { speaker.stop(id: SpeechPlayer.auditionID) }
         .onDisappear { speaker.stop(id: SpeechPlayer.auditionID) }
         .fileExporter(isPresented: $exporting, document: document, contentType: .json, defaultFilename: "WordRoot-Backup") { result in
             message = switch result {

@@ -4,7 +4,7 @@ import SwiftUI
 struct RootView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(SubscriptionService.self) private var subscription
-    @State private var speaker = SpeechPlayer()
+    @State private var speaker: SpeechPlayer
     @Environment(\.modelContext) private var context
     @State private var migrationFailed = false
     @State private var tab: Tab = .course
@@ -15,6 +15,11 @@ struct RootView: View {
     @Query(sort: \CourseDayRecord.updatedAt, order: .reverse) private var courseRecords: [CourseDayRecord]
 
     let studyDefaults: UserDefaults
+
+    init(studyDefaults: UserDefaults) {
+        self.studyDefaults = studyDefaults
+        _speaker = State(initialValue: SpeechPlayer(defaults: studyDefaults))
+    }
 
     private func mergeEarlierRecords() {
         do {

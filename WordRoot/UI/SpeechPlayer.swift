@@ -2,12 +2,32 @@ import AVFoundation
 import CryptoKit
 import Observation
 
+/// How fast English recordings play. The library itself runs at about 190 words a minute.
+enum SpeechPace: Int, CaseIterable, Identifiable {
+    case slowest = 70, slower = 80, slow = 90, recorded = 100
+
+    static let storageKey = "wordroot.speechPace"
+    static let standard = SpeechPace.slower
+
+    var id: Int { rawValue }
+    var rate: Float { Float(rawValue) / 100 }
+    var label: String {
+        switch self {
+        case .slowest: "很慢"
+        case .slower: "较慢"
+        case .slow: "稍慢"
+        case .recorded: "原速"
+        }
+    }
+}
+
 @MainActor
 @Observable
 final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
     @ObservationIgnored private let recordings = LessonAudio()
     @ObservationIgnored private var player: AVAudioPlayer?
-    @ObservationIgnored private var remaining: ArraySlice<(player: AVAudioPlayer, pauseBefore: TimeInterval)> = []
+    @ObservationIgnored private var remaining: ArraySlice<(player: AVAudioPlayer, pauseBefore: TimeInterval, rate: Float)> = []
+    @ObservationIgnored private let defaults: UserDefaults
     @ObservationIgnored private var usesPlaybackSession = false
     private(set) var activeID: String?
     private(set) var speakingID: String?
@@ -27,10 +47,15 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
 
     static let auditionID = "settings.voice.audition"
 
-    /// Slower playback for listening practice. 1 is the recorded speed.
-    @ObservationIgnored var playbackRate: Float = 1
+    /// Listening practice picks its own speed. nil follows the learner's setting.
+    @ObservationIgnored var rateOverride: Float?
 
-    override init() {
+    private var englishRate: Float {
+        rateOverride ?? (SpeechPace(rawValue: defaults.integer(forKey: SpeechPace.storageKey)) ?? .standard).rate
+    }
+
+    init(defaults: UserDefaults = .standard) {
+        self.defaults = defaults
         super.init()
         UserDefaults.standard.removeObject(forKey: "wordroot.englishVoice")
         NotificationCenter.default.addObserver(self, selector: #selector(interrupted(_:)),
@@ -82,10 +107,13 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         if activeID == id { stop(id: id); return true }
         guard !lines.isEmpty else { return false }
         var clips: [Data] = []
+        var mandarin: Set<Int> = []
         for (index, line) in lines.enumerated() {
             let clip: Data?
             switch line {
-            case .mandarin(let text): clip = recordings.mandarin(text)
+            case .mandarin(let text):
+                clip = recordings.mandarin(text)
+                mandarin.insert(index)
             case let .wordPart(wordID, position):
                 clip = recordings.wordPart(wordID: wordID, index: position)?.excerpt
             case let .english(text, ipa, _):
@@ -96,7 +124,7 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
             guard let clip else { return false }
             clips.append(clip)
         }
-        return startRecordings(id: id, data: clips, pauses: lines.map(\.pauseBefore))
+        return startRecordings(id: id, data: clips, pauses: lines.map(\.pauseBefore), recordedSpeed: mandarin)
     }
 
     func stop(id: String) {
@@ -108,7 +136,9 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         releaseSession()
     }
 
-    private func startRecordings(id: String, data: [Data], pauses: [TimeInterval] = []) -> Bool {
+    /// English clips follow the learner's pace. `recordedSpeed` lists the clips, such as Mandarin coaching, that do not.
+    private func startRecordings(id: String, data: [Data], pauses: [TimeInterval] = [],
+                                 recordedSpeed: Set<Int> = []) -> Bool {
         if let activeID { stop(id: activeID) }
         do {
             let players = try data.map { try AVAudioPlayer(data: $0) }
@@ -116,8 +146,9 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
             try session.setCategory(.playback, mode: .spokenAudio, options: [.mixWithOthers])
             try session.setActive(true)
             usesPlaybackSession = true
+            let rate = englishRate
             remaining = players.enumerated().map { index, player in
-                (player, pauses.isEmpty ? 0 : pauses[index])
+                (player, pauses.isEmpty ? 0 : pauses[index], recordedSpeed.contains(index) ? 1 : rate)
             }[...]
             lastCompletedID = nil
             activeID = id
@@ -138,8 +169,8 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         }
         player = next.player
         next.player.volume = Self.runVolume
-        next.player.enableRate = playbackRate != 1
-        next.player.rate = playbackRate
+        next.player.enableRate = next.rate != 1
+        next.player.rate = next.rate
         if recordedIndex == 0, let id = activeID {
             LessonPlaybackTrace.note("output-gain \(id) \(next.player.volume)")
         }

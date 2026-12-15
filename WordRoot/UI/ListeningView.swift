@@ -7,6 +7,7 @@ struct ListeningView: View {
     @Environment(SpeechPlayer.self) private var speaker
     @Environment(\.dismiss) private var dismiss
     @AppStorage(StudyJournal.storageKey) private var journalData = Data()
+    @AppStorage(SpeechPace.storageKey) private var pace = SpeechPace.standard
     @State private var slow = true
     @State private var heardOnce = false
     @State private var choices: [Int: Int] = [:]
@@ -14,6 +15,8 @@ struct ListeningView: View {
     @State private var audioFailed = false
 
     private static let slowRate: Float = 0.8
+    /// "常速" is the recorded speed. "慢速" is never faster than the learner's own setting.
+    private var rate: Float { slow ? min(Self.slowRate, pace.rate) : 1 }
     private var playing: Bool { speaker.activeID == "listening.all" }
     private var correctCount: Int { dialogue.questions.indices.filter { choices[$0] == dialogue.questions[$0].answer }.count }
 
@@ -48,7 +51,7 @@ struct ListeningView: View {
         .onChange(of: speaker.lastCompletedID) { _, id in if id == "listening.all" { heardOnce = true } }
         .onDisappear {
             if let id = speaker.activeID, id.hasPrefix("listening.") { speaker.stop(id: id) }
-            speaker.playbackRate = 1
+            speaker.rateOverride = nil
         }
     }
 
@@ -101,7 +104,7 @@ struct ListeningView: View {
                     }
                     Spacer(minLength: 0)
                     Button {
-                        speaker.playbackRate = slow ? Self.slowRate : 1
+                        speaker.rateOverride = rate
                         audioFailed = !speaker.toggle(id: "listening.line.\(index)", text: line.text)
                     } label: {
                         Image(systemName: speaker.activeID == "listening.line.\(index)" ? "stop.circle.fill" : "speaker.wave.2.circle.fill")
@@ -119,7 +122,7 @@ struct ListeningView: View {
     }
 
     private func playAll() {
-        speaker.playbackRate = slow ? Self.slowRate : 1
+        speaker.rateOverride = rate
         audioFailed = !speaker.toggle(id: "listening.all", dialogue: dialogue.lines.map(\.text))
         // Without sound the learner can still read the text and answer.
         if audioFailed { heardOnce = true }
