@@ -3,7 +3,7 @@
  "title": "建造和保护",
  "words": [
   {"word": "build", "pos": "动词", "meaning": "建造", "ipa": "bɪld", "example": "They are building a new school.", "translation": "他们正在建一所新学校。", "cue": "学过的 building 去掉 ing 就是动词。u 不发音。过去式是 built。", "answers": ["修建", "盖"]},
-  {"word": "create", "pos": "动词", "meaning": "创造；创建", "ipa": "kriˈeɪt", "example": "She created a website for her shop.", "translation": "她给自己的店建了一个网站。", "cue": "学过的 creative 是「有创造力的」，动词 create 是从无到有地做出来。", "answers": ["创作"]},
+  {"word": "create", "pos": "动词", "meaning": "创造；创建", "ipa": "kriˈeɪt", "example": "She created a website for her store.", "translation": "她给自己的店建了一个网站。", "cue": "学过的 creative 是「有创造力的」，动词 create 是从无到有地做出来。", "answers": ["创作"]},
   {"word": "develop", "pos": "动词", "meaning": "发展；开发", "ipa": "dɪˈvɛləp", "example": "The company is developing a new app.", "translation": "这家公司正在开发一款新应用。", "cue": "学过的 development 去掉 ment 就是动词。结尾没有 e，重音在 vel 上。"},
   {"word": "invent", "pos": "动词", "meaning": "发明", "ipa": "ɪnˈvɛnt", "example": "Who invented the telephone?", "translation": "电话是谁发明的？", "cue": "学过的 invention 是名词。invent 是造出世上原来没有的东西。"},
   {"word": "discover", "pos": "动词", "meaning": "发现", "ipa": "dɪˈskʌvɚ", "example": "Scientists discovered a new planet.", "translation": "科学家发现了一颗新行星。", "cue": "dis 加 cover，把盖子揭开就发现了。指找到本来就存在的东西。"},

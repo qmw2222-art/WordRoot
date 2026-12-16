@@ -7,7 +7,7 @@
   {"word": "have to", "pos": "短语", "meaning": "不得不；必须", "ipa": "ˈhæf tu", "example": "I have to go to work now.", "translation": "我现在得去上班了。", "cue": "have to 是不得不、必须，后面跟动词原形。主语是他或她时用 has to。", "answers": ["得", "只好"]},
   {"word": "used to", "pos": "短语", "meaning": "过去常常", "ipa": "ˈjus tu", "example": "I used to live in a small town.", "translation": "我以前住在一个小镇上。", "cue": "used to 说的是过去常做、现在不做了的事，后面跟动词原形。", "answers": ["以前常常", "曾经"]},
   {"word": "cannot", "pos": "情态动词", "meaning": "不能", "ipa": "ˈkænɑt", "example": "You cannot smoke in here.", "translation": "这里面不能抽烟。", "cue": "cannot 是 can 和 not 连写成一个词，口语里常缩成 can't。", "answers": ["不会", "不可以"]},
-  {"word": "any more", "pos": "短语", "meaning": "（不）再", "ipa": "ˌɛni ˈmɔr", "example": "She doesn't live here any more.", "translation": "她不住在这里了。", "cue": "any more 放在否定句末尾，not any more 就是不再。", "answers": ["不再", "再也"]},
+  {"word": "anymore", "pos": "短语", "meaning": "（不）再", "ipa": "ˌɛniˈmɔr", "example": "She doesn't live here anymore.", "translation": "她不住在这里了。", "cue": "anymore 放在否定句末尾，not anymore 就是不再。美国连着写成一个词。", "answers": ["不再", "再也"]},
   {"word": "all right", "pos": "短语", "meaning": "好的；没事", "ipa": "ˌɔl ˈraɪt", "example": "Don't cry. Everything will be all right.", "translation": "别哭，一切都会好的。", "cue": "all right 是好的、没问题，也可以问人有没有事，和 okay 差不多。", "answers": ["好吧", "没问题", "还好"]},
   {"word": "ah", "pos": "感叹词", "meaning": "啊", "ipa": "ɑ", "example": "Ah, now I understand.", "translation": "啊，现在我明白了。", "cue": "ah 是忽然明白或者感到满意时发出的声音，就像中文的啊。", "answers": ["哦"]},
   {"word": "hey", "pos": "感叹词", "meaning": "嘿；喂", "ipa": "heɪ", "example": "Hey, wait for me!", "translation": "嘿，等等我！", "cue": "hey 用来叫住熟人或引起注意，比 hello 随便，对陌生人少用。", "answers": ["嗨"]},

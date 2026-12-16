@@ -3,8 +3,8 @@
  "title": "球类运动",
  "words": [
   {"word": "sport", "pos": "名词", "meaning": "体育运动", "ipa": "spɔrt", "example": "Do you play any sports?", "translation": "你平时做什么体育运动吗？", "cue": "各种球类、跑步、游泳都算 sport。问别人可以说 Do you play any sports。", "answers": ["运动", "体育"]},
-  {"word": "football", "pos": "名词", "meaning": "足球；美式橄榄球", "ipa": "ˈfʊtˌbɔl", "example": "The boys play football after school.", "translation": "男孩们放学后踢足球。", "cue": "foot 加 ball。在英国是足球，在美国是美式橄榄球，美国人管足球叫 soccer。", "answers": ["橄榄球"]},
-  {"word": "soccer", "pos": "名词", "meaning": "足球", "ipa": "ˈsɑkɚ", "example": "My daughter plays soccer on Saturdays.", "translation": "我女儿星期六踢足球。", "cue": "soccer 是美国人对足球的叫法。中间两个 c 读 k 的音。", "answers": ["英式足球"]},
+  {"word": "football", "pos": "名词", "meaning": "美式橄榄球；橄榄球", "ipa": "ˈfʊtˌbɔl", "example": "The boys play football after school.", "translation": "男孩们放学后打橄榄球。", "cue": "foot 加 ball。在美国 football 是抱着球跑的美式橄榄球，用脚踢的足球叫 soccer。", "answers": ["足球"]},
+  {"word": "soccer", "pos": "名词", "meaning": "足球", "ipa": "ˈsɑkɚ", "example": "My daughter plays soccer on Saturdays.", "translation": "我女儿星期六踢足球。", "cue": "用脚踢的足球，美国叫 soccer。中间两个 c 读 k 的音。", "answers": ["英式足球"]},
   {"word": "basketball", "pos": "名词", "meaning": "篮球", "ipa": "ˈbæskətˌbɔl", "example": "He is tall and good at basketball.", "translation": "他个子高，篮球打得好。", "cue": "basket 是篮子，加 ball，把球投进篮子里就是篮球。"},
   {"word": "baseball", "pos": "名词", "meaning": "棒球", "ipa": "ˈbeɪsˌbɔl", "example": "My dad taught me to play baseball.", "translation": "我爸爸教会了我打棒球。", "cue": "base 是垒，加 ball 就是棒球。在美国非常流行。"},
   {"word": "tennis", "pos": "名词", "meaning": "网球", "ipa": "ˈtɛnɪs", "example": "Do you want to play tennis this afternoon?", "translation": "今天下午想打网球吗？", "cue": "tennis 中间两个 n。球类运动都用 play，而且球名前不加 the。"},

@@ -4,7 +4,7 @@
  "words": [
   {"word": "document", "pos": "名词", "meaning": "文件；文档", "ipa": "ˈdɑkjəmənt", "example": "Please print this document for me.", "translation": "请帮我把这份文件打印出来。", "cue": "document 是正式的文件，纸的、电脑里的都算。口语里简称 doc。"},
   {"word": "mail", "pos": "名词", "meaning": "邮件；信件", "ipa": "meɪl", "example": "Is there any mail for me today?", "translation": "今天有我的信吗？", "cue": "美国把信和包裹都叫 mail。电子的就是 email。和 male 读音一样。", "answers": ["信", "邮寄"]},
-  {"word": "post", "pos": "动词", "meaning": "发布；邮寄", "ipa": "poʊst", "example": "She posts photos online every day.", "translation": "她每天都在网上发照片。", "cue": "在网上发东西叫 post。英国也用 post 表示寄信，美国寄信说 mail。", "answers": ["发帖", "帖子", "寄"]},
+  {"word": "post", "pos": "动词", "meaning": "发布；帖子", "ipa": "poʊst", "example": "She posts photos online every day.", "translation": "她每天都在网上发照片。", "cue": "在网上发东西叫 post，发出来的那一条也叫 post。寄信不用它，用已学的 mail。", "answers": ["发帖", "发表", "张贴"]},
   {"word": "code", "pos": "名词", "meaning": "密码；代码", "ipa": "koʊd", "example": "What is the code for the door?", "translation": "这扇门的密码是多少？", "cue": "code 是一串有特别意思的数字或字母，比如开门的密码，电脑的代码。", "answers": ["编码", "代号"]},
   {"word": "blank", "pos": "形容词", "meaning": "空白的", "ipa": "blæŋk", "example": "Write your name in the blank space.", "translation": "把你的名字写在空白处。", "cue": "blank 是上面什么都没写的。和 black 只差一个字母，别看错。", "answers": ["空的", "空白"]},
   {"word": "tool", "pos": "名词", "meaning": "工具", "ipa": "tul", "example": "A hammer is a useful tool.", "translation": "锤子是一种有用的工具。", "cue": "tool 是干活用的工具。oo 读长音，和 school、cool 一样。"},

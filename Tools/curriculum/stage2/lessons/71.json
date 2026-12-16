@@ -5,7 +5,7 @@
   {"word": "figure", "pos": "名词", "meaning": "数字；人物", "ipa": "ˈfɪɡjɚ", "example": "The sales figures are good this month.", "translation": "这个月的销售数字不错。", "cue": "figure 在报告里指统计出来的数字，比 number 正式。也可以指一个人物。"},
   {"word": "quantity", "pos": "名词", "meaning": "数量", "ipa": "ˈkwɑntəti", "example": "We only need a small quantity of sugar.", "translation": "我们只需要少量的糖。", "cue": "quantity 是数量，quality 是质量，两个词只差中间几个字母，别看错。"},
   {"word": "average", "pos": "形容词", "meaning": "平均的；平均数", "ipa": "ˈævrɪdʒ", "example": "The average age of the class is twenty.", "translation": "这个班的平均年龄是二十岁。", "cue": "average 是平均。中间的 e 不读，只读两个音节。on average 是「平均来说」。"},
-  {"word": "variety", "pos": "名词", "meaning": "多样；种类", "ipa": "vəˈraɪəti", "example": "The shop sells a variety of fruit.", "translation": "这家店卖各种各样的水果。", "cue": "a variety of 是「各种各样的」。重音在 ri 上，这里的 i 读得和 I 一样。"},
+  {"word": "variety", "pos": "名词", "meaning": "多样；种类", "ipa": "vəˈraɪəti", "example": "The store sells a variety of fruit.", "translation": "这家店卖各种各样的水果。", "cue": "a variety of 是「各种各样的」。重音在 ri 上，这里的 i 读得和 I 一样。"},
   {"word": "type", "pos": "名词", "meaning": "类型；种类", "ipa": "taɪp", "example": "What type of music do you like?", "translation": "你喜欢哪种类型的音乐？", "cue": "type 和 kind 意思差不多，问种类用 what type of。当动词是打字。"},
   {"word": "chart", "pos": "名词", "meaning": "图表", "ipa": "tʃɑrt", "example": "This chart shows the weather for the week.", "translation": "这张图表显示了这一周的天气。", "cue": "chart 是用线条和方块表示数字的图表。和 art、start 押韵。"},
   {"word": "per", "pos": "介词", "meaning": "每", "ipa": "pɝ", "example": "The room costs fifty dollars per night.", "translation": "这个房间每晚五十美元。", "cue": "per 是「每一」，后面直接跟单位，不加 a。per night 是每晚，per person 是每人。"},

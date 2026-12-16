@@ -13,7 +13,7 @@
   {"word": "chef", "pos": "名词", "meaning": "厨师；主厨", "ipa": "ʃɛf", "example": "He is a chef at a hotel.", "translation": "他是一家酒店的厨师。", "cue": "从法语来的词，ch 读得和 she 的开头一样。chef 是职业厨师，cook 是任何做饭的人。", "answers": ["厨师长", "大厨"]},
   {"word": "delicious", "pos": "形容词", "meaning": "美味的", "ipa": "dɪˈlɪʃəs", "example": "This soup is delicious.", "translation": "这汤真好喝。", "cue": "夸东西好吃就用它。它本身已经是「非常好吃」，前面一般不再加 very。", "answers": ["好吃的", "可口的", "好吃", "好喝的"]},
   {"word": "fresh", "pos": "形容词", "meaning": "新鲜的", "ipa": "frɛʃ", "example": "I buy fresh bread every morning.", "translation": "我每天早上买新鲜面包。", "cue": "fresh fruit 是新鲜水果，fresh air 是新鲜空气。结尾和 fish 一样。", "answers": ["新鲜"]},
-  {"word": "bin", "pos": "名词", "meaning": "垃圾桶", "ipa": "bɪn", "example": "Put it in the bin, please.", "translation": "请把它扔进垃圾桶。", "cue": "英国把垃圾桶叫 bin，美国叫 trash can。元音读得短，读长了就成了 bean。", "answers": ["垃圾箱"]}
+  {"word": "trash", "pos": "名词", "meaning": "垃圾", "ipa": "træʃ", "example": "Put it in the trash, please.", "translation": "请把它扔进垃圾桶。", "cue": "trash 是垃圾，垃圾桶叫 trash can。put it in the trash 就是扔掉。", "answers": ["垃圾桶", "废物"]}
  ],
  "dialogue": {
   "title": "一起做晚饭",

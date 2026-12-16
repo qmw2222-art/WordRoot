@@ -38,6 +38,14 @@ ALIASES = {"OK": "okay", "colour": "color", "grey": "gray", "behaviour": "behavi
 AMERICAN = {"centre": "center", "favourite": "favorite", "jewellery": "jewelry", "kilometre": "kilometer",
             "metre": "meter", "neighbour": "neighbor", "theatre": "theater", "maths": "math", "mum": "mom",
             "per cent": "percent"}
+# British words in the Oxford list. The course teaches American English, so each one gives way to the
+# American word, or (None) is left out because the gap already teaches the American word.
+BRITISH = {"biscuit": "cookie", "cinema": "movie theater", "rubbish": "garbage", "bin": "trash",
+           "trainer": "sneaker", "mobile": "cell phone", "term": "semester", "railway": "railroad",
+           "underground": "subway", "towards": "toward", "any more": "anymore", "washing": "laundry",
+           "lorry": None, "petrol": None, "pub": None}
+# American words the Oxford list has no entry for.
+AMERICAN_ONLY = ("fries",)
 LESSON_SIZES = (11, 12)
 LINE_COUNTS = range(6, 9)
 MAX_CUE_LENGTH = 60
@@ -86,8 +94,13 @@ def gap_words():
         if word in ALIASES:
             dropped.append(word)
             continue
+        if word in BRITISH:
+            if BRITISH[word] is None:
+                dropped.append(word)
+                continue
+            word = BRITISH[word]
         gap.append(AMERICAN.get(word, word))
-    return gap, dropped
+    return gap + list(AMERICAN_ONLY), dropped
 
 
 def read_plan():
@@ -226,7 +239,7 @@ def main():
     gap, dropped = gap_words()
     plan = read_plan()
     if args.gap:
-        print(f"{len(gap)} gap words, {len(dropped)} dropped as aliases: {', '.join(dropped)}")
+        print(f"{len(gap)} gap words, {len(dropped)} dropped as aliases or British words: {', '.join(dropped)}")
         print(", ".join(gap))
         return 0
 

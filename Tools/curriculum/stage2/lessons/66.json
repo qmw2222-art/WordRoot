@@ -11,7 +11,7 @@
   {"word": "case", "pos": "名词", "meaning": "案件；情况；盒子", "ipa": "keɪs", "example": "The police are working on the case.", "translation": "警方正在办这个案子。", "cue": "case 可以是一个案子，也可以是一种情况。in that case 是「那样的话」。"},
   {"word": "missing", "pos": "形容词", "meaning": "失踪的；丢失的", "ipa": "ˈmɪsɪŋ", "example": "Two pages are missing from this book.", "translation": "这本书少了两页。", "cue": "miss 加 ing，表示本来该在的人或东西不见了，找不到了。"},
   {"word": "lost", "pos": "形容词", "meaning": "迷路的；丢失的", "ipa": "lɔst", "example": "We got lost in the old town.", "translation": "我们在老城区迷路了。", "cue": "lost 是 lose 的过去式，也当形容词用。get lost 是迷路，lost keys 是丢了的钥匙。"},
-  {"word": "crowd", "pos": "名词", "meaning": "人群", "ipa": "kraʊd", "example": "A crowd stood outside the shop.", "translation": "一群人站在商店外面。", "cue": "crowd 是挤在一起的一大群人。ow 读音和 now 里的一样。"},
+  {"word": "crowd", "pos": "名词", "meaning": "人群", "ipa": "kraʊd", "example": "A crowd stood outside the store.", "translation": "一群人站在商店外面。", "cue": "crowd 是挤在一起的一大群人。ow 读音和 now 里的一样。"},
   {"word": "unfortunately", "pos": "副词", "meaning": "不幸地；遗憾的是", "ipa": "ʌnˈfɔrtʃənətli", "example": "Unfortunately, I can't come tonight.", "translation": "很遗憾，我今晚来不了。", "cue": "开头的 un 表示「不」，整个词是不走运。常放在句子开头，用来说坏消息。"}
  ],
  "dialogue": {

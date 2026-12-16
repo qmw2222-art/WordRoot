@@ -9,7 +9,7 @@
   {"word": "below", "pos": "介词", "meaning": "在…下方；低于", "ipa": "bɪˈloʊ", "example": "The temperature is below zero today.", "translation": "今天气温在零度以下。", "cue": "be 加 low，在低处。零下说 below zero。反义词是 above。", "answers": ["在下面"]},
   {"word": "behind", "pos": "介词", "meaning": "在…后面", "ipa": "bɪˈhaɪnd", "example": "There is a small garden behind the house.", "translation": "房子后面有一个小花园。", "cue": "behind 是在后面，被挡住的那一边。反义词是 in front of。", "answers": ["在后面", "后面"]},
   {"word": "next to", "pos": "短语", "meaning": "紧挨着；在…旁边", "ipa": "ˈnɛkst tu", "example": "Come and sit next to me.", "translation": "过来坐我旁边。", "cue": "next 是「下一个」，next to 就是紧挨着、在旁边。to 不能丢。", "answers": ["在旁边", "旁边"]},
-  {"word": "towards", "pos": "介词", "meaning": "朝；向", "ipa": "təˈwɔrdz", "example": "He is walking towards us.", "translation": "他正朝我们走过来。", "cue": "towards 是朝着某个方向，不一定到达。美国更常写成 toward，不带 s。", "answers": ["朝着", "向着"]},
+  {"word": "toward", "pos": "介词", "meaning": "朝；向", "ipa": "tɔrd", "example": "He is walking toward us.", "translation": "他正朝我们走过来。", "cue": "toward 是朝着某个方向，不一定到达。读成一个音节，和 board 押韵。", "answers": ["朝着", "向着"]},
   {"word": "along", "pos": "介词", "meaning": "沿着", "ipa": "əˈlɔŋ", "example": "We walked along the river.", "translation": "我们沿着河边走。", "cue": "a 加 long，顺着一条长长的东西走，比如路、河、海边。", "answers": ["顺着"]},
   {"word": "around", "pos": "介词", "meaning": "在…周围；大约", "ipa": "əˈraʊnd", "example": "We sat around the table.", "translation": "我们围着桌子坐下。", "cue": "a 加 round，绕着一圈。也表示「大约」，比如 around ten，十点左右。", "answers": ["围绕", "到处", "周围"]},
   {"word": "away", "pos": "副词", "meaning": "离开；远离", "ipa": "əˈweɪ", "example": "The station is two kilometers away.", "translation": "车站在两公里以外。", "cue": "a 加 way，离开了这里。说距离时放在后面，比如 two miles away。", "answers": ["在远处", "离"]},
@@ -20,7 +20,7 @@
   "scene": "你在街上找火车站，向路人问路。",
   "lines": [
    {"speaker": "A", "text": "Excuse me, where is the train station?", "translation": "打扰一下，火车站在哪儿？"},
-   {"speaker": "B", "text": "Walk along this street, towards the river.", "translation": "沿着这条街走，朝河的方向。"},
+   {"speaker": "B", "text": "Walk along this street, toward the river.", "translation": "沿着这条街走，朝河的方向。"},
    {"speaker": "A", "text": "Is it far away?", "translation": "离这儿远吗？"},
    {"speaker": "B", "text": "No. It's about five hundred meters.", "translation": "不远。大概五百米。"},
    {"speaker": "A", "text": "Is it next to the big hotel?", "translation": "是在那家大酒店旁边吗？"},

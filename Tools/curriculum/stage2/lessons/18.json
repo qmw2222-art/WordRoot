@@ -13,7 +13,7 @@
   {"word": "tie", "pos": "名词", "meaning": "领带；系", "ipa": "taɪ", "example": "I do not like wearing a tie.", "translation": "我不喜欢打领带。", "cue": "读音和 die 押韵。当名词是领带，当动词是「系」，tie your shoes 是系鞋带。", "answers": ["打结", "绑", "系上"]},
   {"word": "belt", "pos": "名词", "meaning": "腰带；皮带", "ipa": "bɛlt", "example": "I need a belt for these jeans.", "translation": "我需要一条腰带配这条牛仔裤。", "cue": "系在腰上的带子。坐车、坐飞机要系的安全带叫 seat belt。", "answers": ["带子", "裤带"]},
   {"word": "uniform", "pos": "名词", "meaning": "制服；校服", "ipa": "ˈjunəˌfɔrm", "example": "All the kids wear a uniform at school.", "translation": "所有孩子在学校都穿校服。", "cue": "uni 是「一」，form 是「样式」，大家穿成一个样子。开头读 you，前面用 a 不用 an。", "answers": ["工作服"]},
-  {"word": "trainer", "pos": "名词", "meaning": "运动鞋；教练", "ipa": "ˈtreɪnɚ", "example": "I need new trainers for running.", "translation": "我需要一双新的跑步鞋。", "cue": "英国把运动鞋叫 trainers，美国叫 sneakers。在美国 trainer 多指健身教练。", "answers": ["跑鞋", "球鞋", "教员", "训练员"]}
+  {"word": "sneaker", "pos": "名词", "meaning": "运动鞋", "ipa": "ˈsnikɚ", "example": "I need new sneakers for running.", "translation": "我需要一双新的跑步鞋。", "cue": "sneaker 是软底的运动鞋，一般用复数 sneakers。ea 读长音，和 eat 一样。", "answers": ["跑鞋", "球鞋", "跑步鞋"]}
  ],
  "dialogue": {
   "title": "买上班穿的衣服",

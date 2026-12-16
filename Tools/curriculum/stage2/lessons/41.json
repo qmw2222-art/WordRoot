@@ -12,7 +12,7 @@
   {"word": "soldier", "pos": "名词", "meaning": "士兵；军人", "ipa": "ˈsoʊldʒɚ", "example": "Her grandfather was a soldier.", "translation": "她爷爷当过兵。", "cue": "中间的 di 读成 j 的音，听起来像 sol-jer。", "answers": ["战士"]},
   {"word": "detective", "pos": "名词", "meaning": "侦探", "ipa": "dɪˈtɛktɪv", "example": "The detective asked us some questions.", "translation": "侦探问了我们几个问题。", "cue": "detective 是查案子的人，侦探。侦探小说是 detective novel。", "answers": ["警探"]},
   {"word": "businessman", "pos": "名词", "meaning": "商人", "ipa": "ˈbɪznəsˌmæn", "example": "Her father is a busy businessman.", "translation": "她爸爸是个很忙的商人。", "cue": "business 加 man，做生意的人。女的说 businesswoman。", "answers": ["生意人"]},
-  {"word": "assistant", "pos": "名词", "meaning": "助理；助手", "ipa": "əˈsɪstənt", "example": "Ask my assistant for the report.", "translation": "找我的助理要那份报告。", "cue": "assist 是帮助，加 ant 就是帮忙的人。shop assistant 是店员。"},
+  {"word": "assistant", "pos": "名词", "meaning": "助理；助手", "ipa": "əˈsɪstənt", "example": "Ask my assistant for the report.", "translation": "找我的助理要那份报告。", "cue": "assist 是帮助，加 ant 就是帮忙的人。sales assistant 是店员。"},
   {"word": "boss", "pos": "名词", "meaning": "老板", "ipa": "bɔs", "example": "My boss is in a meeting now.", "translation": "我老板现在在开会。", "cue": "boss 是工作上管你的人，老板、上司。结尾两个 s。", "answers": ["上司", "领导"]}
  ],
  "dialogue": {

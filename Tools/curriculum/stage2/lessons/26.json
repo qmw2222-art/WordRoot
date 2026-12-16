@@ -9,9 +9,8 @@
   {"word": "pollution", "pos": "名词", "meaning": "污染", "ipa": "pəˈluʃən", "example": "Air pollution is a serious problem in big cities.", "translation": "空气污染是大城市里的一个严重问题。", "cue": "结尾的 tion 读得像 shun。空气污染是 air pollution。"},
   {"word": "recycle", "pos": "动词", "meaning": "回收利用", "ipa": "ˌriˈsaɪkəl", "example": "We recycle paper and glass at home.", "translation": "我们在家把纸和玻璃分出来回收。", "cue": "开头的 re 表示再一次，cycle 是循环，让东西再用一次就是 recycle。", "answers": ["回收", "循环利用"]},
   {"word": "plastic", "pos": "名词", "meaning": "塑料", "ipa": "ˈplæstɪk", "example": "Please don't use plastic bags.", "translation": "请不要用塑料袋。", "cue": "plastic 也能当形容词用，塑料袋是 plastic bag，塑料瓶是 plastic bottle。", "answers": ["塑料的"]},
-  {"word": "rubbish", "pos": "名词", "meaning": "垃圾", "ipa": "ˈrʌbɪʃ", "example": "Put the rubbish in the bin.", "translation": "把垃圾扔进垃圾桶。", "cue": "rubbish 是英国的说法，美国人说 garbage 或者 trash。中间两个 b。", "answers": ["废物"]},
-  {"word": "gas", "pos": "名词", "meaning": "燃气；气体；汽油", "ipa": "ɡæs", "example": "We cook with gas at home.", "translation": "我们在家用燃气做饭。", "cue": "gas 是气体，也是做饭的燃气。美国人说给车加的汽油也是 gas。", "answers": ["煤气", "天然气"]},
-  {"word": "petrol", "pos": "名词", "meaning": "汽油", "ipa": "ˈpɛtrəl", "example": "The car needs more petrol.", "translation": "这辆车该加油了。", "cue": "petrol 是英国的说法，美国人说 gas。加油站在美国叫 gas station。"},
+  {"word": "garbage", "pos": "名词", "meaning": "垃圾", "ipa": "ˈɡɑrbɪdʒ", "example": "Put the garbage in the trash.", "translation": "把垃圾扔进垃圾桶。", "cue": "garbage 和已学的 trash 都是垃圾。结尾的 age 读得很轻，像 ij。", "answers": ["废物", "垃圾桶"]},
+  {"word": "gas", "pos": "名词", "meaning": "汽油；燃气；气体", "ipa": "ɡæs", "example": "We cook with gas at home.", "translation": "我们在家用燃气做饭。", "cue": "gas 是气体，也是做饭的燃气。给车加的汽油也叫 gas，加油站是 gas station。", "answers": ["煤气", "天然气"]},
   {"word": "electricity", "pos": "名词", "meaning": "电", "ipa": "ɪˌlɛkˈtrɪsəti", "example": "This car runs on electricity.", "translation": "这辆车是用电的。", "cue": "electric 是用电的，加 ity 变成名词电。重音移到 tri 上，c 读 s 的音。", "answers": ["电力"]},
   {"word": "planet", "pos": "名词", "meaning": "行星；地球", "ipa": "ˈplænət", "example": "We have only one planet to live on.", "translation": "我们只有一个星球可以住。", "cue": "Earth 是一颗 planet。说 the planet 常常就是指我们的地球。", "answers": ["星球"]}
  ],

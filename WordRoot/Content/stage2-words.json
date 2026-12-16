@@ -633,7 +633,7 @@
   "pronunciation": "ˈɔtəm",
   "example": "The trees are beautiful in autumn.",
   "translation": "秋天的树很美。",
-  "memoryCue": "autumn 是秋天，结尾的 n 不发音。美国人更常说 fall。",
+  "memoryCue": "autumn 是秋天，结尾的 n 不发音。美国人口头上更常用已学的 fall 表示秋天。",
   "category": "第二阶段常用词",
   "lesson": 4,
   "partOfSpeech": "名词",
@@ -642,7 +642,7 @@
    "秋季"
   ],
   "formation": "autumn · 秋天",
-  "explanation": "autumn 是秋天，结尾的 n 不发音。美国人更常说 fall。"
+  "explanation": "autumn 是秋天，结尾的 n 不发音。美国人口头上更常用已学的 fall 表示秋天。"
  },
  {
   "id": "stage2.date",
@@ -2074,13 +2074,13 @@
   "explanation": "cannot 是 can 和 not 连写成一个词，口语里常缩成 can't。"
  },
  {
-  "id": "stage2.any-more",
-  "word": "any more",
+  "id": "stage2.anymore",
+  "word": "anymore",
   "meaning": "（不）再",
-  "pronunciation": "ˌɛni ˈmɔr",
-  "example": "She doesn't live here any more.",
+  "pronunciation": "ˌɛniˈmɔr",
+  "example": "She doesn't live here anymore.",
   "translation": "她不住在这里了。",
-  "memoryCue": "any more 放在否定句末尾，not any more 就是不再。",
+  "memoryCue": "anymore 放在否定句末尾，not anymore 就是不再。美国连着写成一个词。",
   "category": "第二阶段常用词",
   "lesson": 10,
   "partOfSpeech": "短语",
@@ -2089,8 +2089,8 @@
    "不再",
    "再也"
   ],
-  "formation": "any more · （不）再",
-  "explanation": "any more 放在否定句末尾，not any more 就是不再。"
+  "formation": "anymore · （不）再",
+  "explanation": "anymore 放在否定句末尾，not anymore 就是不再。美国连着写成一个词。"
  },
  {
   "id": "stage2.all-right",
@@ -2314,25 +2314,26 @@
   "explanation": "常和 up 连用，wake up 就是醒来。过去式是 woke。和已学的 awake 是一家。"
  },
  {
-  "id": "stage2.washing",
-  "word": "washing",
-  "meaning": "洗衣服；要洗的衣物",
-  "pronunciation": "ˈwɑʃɪŋ",
-  "example": "I do the washing on Sunday.",
+  "id": "stage2.laundry",
+  "word": "laundry",
+  "meaning": "要洗的衣物；洗衣服",
+  "pronunciation": "ˈlɔndri",
+  "example": "I do the laundry on Sunday.",
   "translation": "我星期天洗衣服。",
-  "memoryCue": "wash 加 ing。do the washing 是洗衣服，美国更常说 do the laundry。",
+  "memoryCue": "laundry 是要洗或刚洗好的衣服。do the laundry 就是洗衣服。",
   "category": "第二阶段常用词",
   "lesson": 11,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
-   "洗衣服",
    "要洗的衣物",
+   "洗衣服",
    "洗衣",
-   "洗涤",
-   "洗衣服；要洗的衣物"
+   "脏衣服",
+   "洗衣店",
+   "要洗的衣物；洗衣服"
   ],
-  "formation": "washing · 洗衣服；要洗的衣物",
-  "explanation": "wash 加 ing。do the washing 是洗衣服，美国更常说 do the laundry。"
+  "formation": "laundry · 要洗的衣物；洗衣服",
+  "explanation": "laundry 是要洗或刚洗好的衣服。do the laundry 就是洗衣服。"
  },
  {
   "id": "stage2.tidy",
@@ -2362,7 +2363,7 @@
   "pronunciation": "ˈʃɑpɪŋ",
   "example": "We go shopping every Saturday.",
   "translation": "我们每个星期六都去购物。",
-  "memoryCue": "shop 双写 p 再加 ing。go shopping 是去逛街购物，do the shopping 是去采购。",
+  "memoryCue": "shop 双写 p 再加 ing。go shopping 是去逛街购物，online shopping 是网购。",
   "category": "第二阶段常用词",
   "lesson": 11,
   "partOfSpeech": "名词",
@@ -2373,7 +2374,7 @@
    "购物；买的东西"
   ],
   "formation": "shopping · 购物；买的东西",
-  "explanation": "shop 双写 p 再加 ing。go shopping 是去逛街购物，do the shopping 是去采购。"
+  "explanation": "shop 双写 p 再加 ing。go shopping 是去逛街购物，online shopping 是网购。"
  },
  {
   "id": "stage2.enjoy",
@@ -3170,22 +3171,23 @@
   "explanation": "fresh fruit 是新鲜水果，fresh air 是新鲜空气。结尾和 fish 一样。"
  },
  {
-  "id": "stage2.bin",
-  "word": "bin",
-  "meaning": "垃圾桶",
-  "pronunciation": "bɪn",
-  "example": "Put it in the bin, please.",
+  "id": "stage2.trash",
+  "word": "trash",
+  "meaning": "垃圾",
+  "pronunciation": "træʃ",
+  "example": "Put it in the trash, please.",
   "translation": "请把它扔进垃圾桶。",
-  "memoryCue": "英国把垃圾桶叫 bin，美国叫 trash can。元音读得短，读长了就成了 bean。",
+  "memoryCue": "trash 是垃圾，垃圾桶叫 trash can。put it in the trash 就是扔掉。",
   "category": "第二阶段常用词",
   "lesson": 14,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
+   "垃圾",
    "垃圾桶",
-   "垃圾箱"
+   "废物"
   ],
-  "formation": "bin · 垃圾桶",
-  "explanation": "英国把垃圾桶叫 bin，美国叫 trash can。元音读得短，读长了就成了 bean。"
+  "formation": "trash · 垃圾",
+  "explanation": "trash 是垃圾，垃圾桶叫 trash can。put it in the trash 就是扔掉。"
  },
  {
   "id": "stage2.banana",
@@ -3483,45 +3485,45 @@
   "explanation": "「巧克力」是音译。口语只读两个音节，中间的 o 不读，结尾不读成 late。"
  },
  {
-  "id": "stage2.biscuit",
-  "word": "biscuit",
-  "meaning": "饼干",
-  "pronunciation": "ˈbɪskət",
-  "example": "I had a biscuit with my tea.",
-  "translation": "我喝茶的时候吃了一块饼干。",
-  "memoryCue": "英国的 biscuit 是饼干，美国叫 cookie。字母 u 不发音，结尾读得像 kit。",
+  "id": "stage2.cookie",
+  "word": "cookie",
+  "meaning": "饼干；曲奇",
+  "pronunciation": "ˈkʊki",
+  "example": "I had a cookie with my milk.",
+  "translation": "我喝牛奶的时候吃了一块饼干。",
+  "memoryCue": "「曲奇」就是 cookie 的音译。oo 读短音，和 book、cook 里的一样。",
   "category": "第二阶段常用词",
   "lesson": 16,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
    "饼干",
-   "小圆饼",
-   "曲奇"
+   "曲奇",
+   "小甜饼",
+   "曲奇饼",
+   "饼干；曲奇"
   ],
-  "formation": "biscuit · 饼干",
-  "explanation": "英国的 biscuit 是饼干，美国叫 cookie。字母 u 不发音，结尾读得像 kit。"
+  "formation": "cookie · 饼干；曲奇",
+  "explanation": "「曲奇」就是 cookie 的音译。oo 读短音，和 book、cook 里的一样。"
  },
  {
   "id": "stage2.chip",
   "word": "chip",
-  "meaning": "薯片；薯条",
+  "meaning": "薯片",
   "pronunciation": "tʃɪp",
-  "example": "We had fish and chips by the sea.",
-  "translation": "我们在海边吃了炸鱼薯条。",
-  "memoryCue": "英国的 chips 是炸薯条，美国的 chips 是薯片，薯条在美国叫 fries。",
+  "example": "He ate a big bag of chips.",
+  "translation": "他吃了一大袋薯片。",
+  "memoryCue": "美国的 chips 是袋装的薯片，一般用复数。炸薯条不叫 chips，叫 fries。",
   "category": "第二阶段常用词",
   "lesson": 16,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
    "薯片",
-   "薯条",
-   "炸薯条",
    "炸薯片",
    "炸土豆片",
-   "薯片；薯条"
+   "土豆片"
   ],
-  "formation": "chip · 薯片；薯条",
-  "explanation": "英国的 chips 是炸薯条，美国的 chips 是薯片，薯条在美国叫 fries。"
+  "formation": "chip · 薯片",
+  "explanation": "美国的 chips 是袋装的薯片，一般用复数。炸薯条不叫 chips，叫 fries。"
  },
  {
   "id": "stage2.ice-cream",
@@ -3605,23 +3607,22 @@
   "explanation": "「酒吧」的「吧」就是它的音译，读音和 car 押韵。a chocolate bar 是一条巧克力。"
  },
  {
-  "id": "stage2.pub",
-  "word": "pub",
-  "meaning": "酒馆",
-  "pronunciation": "pʌb",
-  "example": "They go to the pub on Fridays.",
-  "translation": "他们每到星期五都去酒馆。",
-  "memoryCue": "英国街头的小酒馆，能喝酒也能吃饭。美国一般就说 bar。",
+  "id": "stage2.fries",
+  "word": "fries",
+  "meaning": "薯条",
+  "pronunciation": "fraɪz",
+  "example": "I want a sandwich and fries, please.",
+  "translation": "我要一个三明治和薯条，谢谢。",
+  "memoryCue": "fries 是炸薯条，总是用复数，全称是 French fries。读音和 eyes 押韵。",
   "category": "第二阶段常用词",
   "lesson": 16,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
-   "酒馆",
-   "酒吧",
-   "小酒馆"
+   "薯条",
+   "炸薯条"
   ],
-  "formation": "pub · 酒馆",
-  "explanation": "英国街头的小酒馆，能喝酒也能吃饭。美国一般就说 bar。"
+  "formation": "fries · 薯条",
+  "explanation": "fries 是炸薯条，总是用复数，全称是 French fries。读音和 eyes 押韵。"
  },
  {
   "id": "stage2.cafe",
@@ -3668,7 +3669,7 @@
   "word": "customer",
   "meaning": "顾客",
   "pronunciation": "ˈkʌstəmɚ",
-  "example": "The shop has many customers today.",
+  "example": "The store has many customers today.",
   "translation": "这家店今天顾客很多。",
   "memoryCue": "来买东西、花钱的人就是 customer。重音在最前面的 cus。",
   "category": "第二阶段常用词",
@@ -3832,43 +3833,43 @@
  {
   "id": "stage2.pound",
   "word": "pound",
-  "meaning": "英镑；磅",
+  "meaning": "磅；英镑",
   "pronunciation": "paʊnd",
-  "example": "This book cost me ten pounds.",
-  "translation": "这本书花了我十英镑。",
-  "memoryCue": "英国的钱叫 pound，读音和 round 押韵。它也是重量单位「磅」，一磅不到半公斤。",
+  "example": "The baby is eight pounds.",
+  "translation": "这个宝宝八磅重。",
+  "memoryCue": "美国称重量用 pound，一磅不到半公斤，读音和 round 押韵。它也是英国的钱「英镑」。",
   "category": "第二阶段常用词",
   "lesson": 17,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
-   "英镑",
    "磅",
+   "英镑",
    "镑",
-   "英镑；磅"
+   "磅；英镑"
   ],
-  "formation": "pound · 英镑；磅",
-  "explanation": "英国的钱叫 pound，读音和 round 押韵。它也是重量单位「磅」，一磅不到半公斤。"
+  "formation": "pound · 磅；英镑",
+  "explanation": "美国称重量用 pound，一磅不到半公斤，读音和 round 押韵。它也是英国的钱「英镑」。"
  },
  {
   "id": "stage2.penny",
   "word": "penny",
-  "meaning": "便士；一分钱",
+  "meaning": "一分钱；一分硬币",
   "pronunciation": "ˈpɛni",
   "example": "He did not pay a penny.",
   "translation": "他一分钱都没付。",
-  "memoryCue": "英国一 pound 是一百 penny，复数是 pence。美国的一分硬币也叫 penny。",
+  "memoryCue": "美国最小的硬币是 penny，值一 cent。复数是 pennies。",
   "category": "第二阶段常用词",
   "lesson": 17,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
-   "便士",
    "一分钱",
    "一分硬币",
+   "便士",
    "分",
-   "便士；一分钱"
+   "一分钱；一分硬币"
   ],
-  "formation": "penny · 便士；一分钱",
-  "explanation": "英国一 pound 是一百 penny，复数是 pence。美国的一分硬币也叫 penny。"
+  "formation": "penny · 一分钱；一分硬币",
+  "explanation": "美国最小的硬币是 penny，值一 cent。复数是 pennies。"
  },
  {
   "id": "stage2.sale",
@@ -4116,27 +4117,24 @@
   "explanation": "uni 是「一」，form 是「样式」，大家穿成一个样子。开头读 you，前面用 a 不用 an。"
  },
  {
-  "id": "stage2.trainer",
-  "word": "trainer",
-  "meaning": "运动鞋；教练",
-  "pronunciation": "ˈtreɪnɚ",
-  "example": "I need new trainers for running.",
+  "id": "stage2.sneaker",
+  "word": "sneaker",
+  "meaning": "运动鞋",
+  "pronunciation": "ˈsnikɚ",
+  "example": "I need new sneakers for running.",
   "translation": "我需要一双新的跑步鞋。",
-  "memoryCue": "英国把运动鞋叫 trainers，美国叫 sneakers。在美国 trainer 多指健身教练。",
+  "memoryCue": "sneaker 是软底的运动鞋，一般用复数 sneakers。ea 读长音，和 eat 一样。",
   "category": "第二阶段常用词",
   "lesson": 18,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
    "运动鞋",
-   "教练",
    "跑鞋",
    "球鞋",
-   "教员",
-   "训练员",
-   "运动鞋；教练"
+   "跑步鞋"
   ],
-  "formation": "trainer · 运动鞋；教练",
-  "explanation": "英国把运动鞋叫 trainers，美国叫 sneakers。在美国 trainer 多指健身教练。"
+  "formation": "sneaker · 运动鞋",
+  "explanation": "sneaker 是软底的运动鞋，一般用复数 sneakers。ea 读长音，和 eat 一样。"
  },
  {
   "id": "stage2.blonde",
@@ -5056,42 +5054,41 @@
   "explanation": "down 加 stairs 就是楼下，和 upstairs 是一对。"
  },
  {
-  "id": "stage2.cinema",
-  "word": "cinema",
+  "id": "stage2.movie-theater",
+  "word": "movie theater",
   "meaning": "电影院",
-  "pronunciation": "ˈsɪnəmə",
-  "example": "Let's go to the cinema tonight.",
+  "pronunciation": "ˈmuvi ˌθiətɚ",
+  "example": "Let's go to the movie theater tonight.",
   "translation": "我们今晚去看电影吧。",
-  "memoryCue": "cinema 开头的 c 读 s 的音。这是英国的说法，美国人常说 movie theater。",
+  "memoryCue": "movie 加 theater，放电影的地方就是电影院。口头上也说 go to the movies。",
   "category": "第二阶段常用词",
   "lesson": 23,
-  "partOfSpeech": "名词",
+  "partOfSpeech": "短语",
   "acceptedAnswers": [
-   "电影院"
+   "电影院",
+   "影院"
   ],
-  "formation": "cinema · 电影院",
-  "explanation": "cinema 开头的 c 读 s 的音。这是英国的说法，美国人常说 movie theater。"
+  "formation": "movie theater · 电影院",
+  "explanation": "movie 加 theater，放电影的地方就是电影院。口头上也说 go to the movies。"
  },
  {
   "id": "stage2.theater",
   "word": "theater",
-  "meaning": "剧院；电影院",
+  "meaning": "剧院",
   "pronunciation": "ˈθiətɚ",
   "example": "We saw a play at the theater.",
   "translation": "我们在剧院看了一场话剧。",
-  "memoryCue": "开头 th 要咬舌尖。美国拼作 theater，英国拼作 theatre。",
+  "memoryCue": "开头 th 要咬舌尖。看话剧的地方是 theater，看电影的是 movie theater。",
   "category": "第二阶段常用词",
   "lesson": 23,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
    "剧院",
-   "电影院",
    "戏院",
-   "剧场",
-   "剧院；电影院"
+   "剧场"
   ],
-  "formation": "theater · 剧院；电影院",
-  "explanation": "开头 th 要咬舌尖。美国拼作 theater，英国拼作 theatre。"
+  "formation": "theater · 剧院",
+  "explanation": "开头 th 要咬舌尖。看话剧的地方是 theater，看电影的是 movie theater。"
  },
  {
   "id": "stage2.museum",
@@ -5861,61 +5858,45 @@
   "explanation": "plastic 也能当形容词用，塑料袋是 plastic bag，塑料瓶是 plastic bottle。"
  },
  {
-  "id": "stage2.rubbish",
-  "word": "rubbish",
+  "id": "stage2.garbage",
+  "word": "garbage",
   "meaning": "垃圾",
-  "pronunciation": "ˈrʌbɪʃ",
-  "example": "Put the rubbish in the bin.",
+  "pronunciation": "ˈɡɑrbɪdʒ",
+  "example": "Put the garbage in the trash.",
   "translation": "把垃圾扔进垃圾桶。",
-  "memoryCue": "rubbish 是英国的说法，美国人说 garbage 或者 trash。中间两个 b。",
+  "memoryCue": "garbage 和已学的 trash 都是垃圾。结尾的 age 读得很轻，像 ij。",
   "category": "第二阶段常用词",
   "lesson": 26,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
    "垃圾",
-   "废物"
+   "废物",
+   "垃圾桶"
   ],
-  "formation": "rubbish · 垃圾",
-  "explanation": "rubbish 是英国的说法，美国人说 garbage 或者 trash。中间两个 b。"
+  "formation": "garbage · 垃圾",
+  "explanation": "garbage 和已学的 trash 都是垃圾。结尾的 age 读得很轻，像 ij。"
  },
  {
   "id": "stage2.gas",
   "word": "gas",
-  "meaning": "燃气；气体；汽油",
+  "meaning": "汽油；燃气；气体",
   "pronunciation": "ɡæs",
   "example": "We cook with gas at home.",
   "translation": "我们在家用燃气做饭。",
-  "memoryCue": "gas 是气体，也是做饭的燃气。美国人说给车加的汽油也是 gas。",
+  "memoryCue": "gas 是气体，也是做饭的燃气。给车加的汽油也叫 gas，加油站是 gas station。",
   "category": "第二阶段常用词",
   "lesson": 26,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
+   "汽油",
    "燃气",
    "气体",
-   "汽油",
    "煤气",
    "天然气",
-   "燃气；气体；汽油"
+   "汽油；燃气；气体"
   ],
-  "formation": "gas · 燃气；气体；汽油",
-  "explanation": "gas 是气体，也是做饭的燃气。美国人说给车加的汽油也是 gas。"
- },
- {
-  "id": "stage2.petrol",
-  "word": "petrol",
-  "meaning": "汽油",
-  "pronunciation": "ˈpɛtrəl",
-  "example": "The car needs more petrol.",
-  "translation": "这辆车该加油了。",
-  "memoryCue": "petrol 是英国的说法，美国人说 gas。加油站在美国叫 gas station。",
-  "category": "第二阶段常用词",
-  "lesson": 26,
-  "partOfSpeech": "名词",
-  "acceptedAnswers": [
-   "汽油"
-  ],
-  "formation": "petrol · 汽油",
-  "explanation": "petrol 是英国的说法，美国人说 gas。加油站在美国叫 gas station。"
+  "formation": "gas · 汽油；燃气；气体",
+  "explanation": "gas 是气体，也是做饭的燃气。给车加的汽油也叫 gas，加油站是 gas station。"
  },
  {
   "id": "stage2.electricity",
@@ -5977,22 +5958,22 @@
  {
   "id": "stage2.football",
   "word": "football",
-  "meaning": "足球；美式橄榄球",
+  "meaning": "美式橄榄球；橄榄球",
   "pronunciation": "ˈfʊtˌbɔl",
   "example": "The boys play football after school.",
-  "translation": "男孩们放学后踢足球。",
-  "memoryCue": "foot 加 ball。在英国是足球，在美国是美式橄榄球，美国人管足球叫 soccer。",
+  "translation": "男孩们放学后打橄榄球。",
+  "memoryCue": "foot 加 ball。在美国 football 是抱着球跑的美式橄榄球，用脚踢的足球叫 soccer。",
   "category": "第二阶段常用词",
   "lesson": 27,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
-   "足球",
    "美式橄榄球",
    "橄榄球",
-   "足球；美式橄榄球"
+   "足球",
+   "美式橄榄球；橄榄球"
   ],
-  "formation": "football · 足球；美式橄榄球",
-  "explanation": "foot 加 ball。在英国是足球，在美国是美式橄榄球，美国人管足球叫 soccer。"
+  "formation": "football · 美式橄榄球；橄榄球",
+  "explanation": "foot 加 ball。在美国 football 是抱着球跑的美式橄榄球，用脚踢的足球叫 soccer。"
  },
  {
   "id": "stage2.soccer",
@@ -6001,7 +5982,7 @@
   "pronunciation": "ˈsɑkɚ",
   "example": "My daughter plays soccer on Saturdays.",
   "translation": "我女儿星期六踢足球。",
-  "memoryCue": "soccer 是美国人对足球的叫法。中间两个 c 读 k 的音。",
+  "memoryCue": "用脚踢的足球，美国叫 soccer。中间两个 c 读 k 的音。",
   "category": "第二阶段常用词",
   "lesson": 27,
   "partOfSpeech": "名词",
@@ -6010,7 +5991,7 @@
    "英式足球"
   ],
   "formation": "soccer · 足球",
-  "explanation": "soccer 是美国人对足球的叫法。中间两个 c 读 k 的音。"
+  "explanation": "用脚踢的足球，美国叫 soccer。中间两个 c 读 k 的音。"
  },
  {
   "id": "stage2.basketball",
@@ -6874,7 +6855,7 @@
   "pronunciation": "fɪlm",
   "example": "We watched a film about a dog.",
   "translation": "我们看了一部关于狗的电影。",
-  "memoryCue": "英国人说 film，美国人更常说 movie，都是电影。l 和 m 要连着读出来。",
+  "memoryCue": "film 和 movie 都是电影，平时说 movie 更多。l 和 m 要连着读出来。",
   "category": "第二阶段常用词",
   "lesson": 31,
   "partOfSpeech": "名词",
@@ -6885,7 +6866,7 @@
    "电影；胶卷"
   ],
   "formation": "film · 电影；胶卷",
-  "explanation": "英国人说 film，美国人更常说 movie，都是电影。l 和 m 要连着读出来。"
+  "explanation": "film 和 movie 都是电影，平时说 movie 更多。l 和 m 要连着读出来。"
  },
  {
   "id": "stage2.movie",
@@ -7591,25 +7572,22 @@
   "explanation": "smart 是聪明，phone 是电话，聪明的电话就是智能手机，连着写成一个词。"
  },
  {
-  "id": "stage2.mobile",
-  "word": "mobile",
-  "meaning": "移动的；手机",
-  "pronunciation": "ˈmoʊbəl",
-  "example": "I left my mobile phone on the bus.",
+  "id": "stage2.cell-phone",
+  "word": "cell phone",
+  "meaning": "手机",
+  "pronunciation": "ˈsɛl ˌfoʊn",
+  "example": "I left my cell phone on the bus.",
   "translation": "我把手机落在公共汽车上了。",
-  "memoryCue": "mobile phone 是手机。英国人直接说 mobile，美国人更常说 cell phone。",
+  "memoryCue": "cell phone 是手机，口头上常常只说 phone。cell 开头的 c 读 s 的音。",
   "category": "第二阶段常用词",
   "lesson": 34,
-  "partOfSpeech": "形容词",
+  "partOfSpeech": "短语",
   "acceptedAnswers": [
-   "移动的",
    "手机",
-   "可移动的",
-   "流动的",
-   "移动的；手机"
+   "移动电话"
   ],
-  "formation": "mobile · 移动的；手机",
-  "explanation": "mobile phone 是手机。英国人直接说 mobile，美国人更常说 cell phone。"
+  "formation": "cell phone · 手机",
+  "explanation": "cell phone 是手机，口头上常常只说 phone。cell 开头的 c 读 s 的音。"
  },
  {
   "id": "stage2.screen",
@@ -8680,21 +8658,22 @@
   "explanation": "lecture 是大学里老师讲、学生听的大课。结尾 ture 和 picture 一样读。"
  },
  {
-  "id": "stage2.term",
-  "word": "term",
+  "id": "stage2.semester",
+  "word": "semester",
   "meaning": "学期",
-  "pronunciation": "tɝm",
-  "example": "The new term starts in September.",
+  "pronunciation": "səˈmɛstɚ",
+  "example": "The new semester starts in September.",
   "translation": "新学期九月开始。",
-  "memoryCue": "term 是学期，英国学校常用。美国大学多说 semester。",
+  "memoryCue": "semester 是学期，美国学校一年一般两个 semester。重音在中间的 mes。",
   "category": "第二阶段常用词",
   "lesson": 38,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
-   "学期"
+   "学期",
+   "半学年"
   ],
-  "formation": "term · 学期",
-  "explanation": "term 是学期，英国学校常用。美国大学多说 semester。"
+  "formation": "semester · 学期",
+  "explanation": "semester 是学期，美国学校一年一般两个 semester。重音在中间的 mes。"
  },
  {
   "id": "stage2.chemistry",
@@ -9336,7 +9315,7 @@
   "pronunciation": "əˈsɪstənt",
   "example": "Ask my assistant for the report.",
   "translation": "找我的助理要那份报告。",
-  "memoryCue": "assist 是帮助，加 ant 就是帮忙的人。shop assistant 是店员。",
+  "memoryCue": "assist 是帮助，加 ant 就是帮忙的人。sales assistant 是店员。",
   "category": "第二阶段常用词",
   "lesson": 41,
   "partOfSpeech": "名词",
@@ -9346,7 +9325,7 @@
    "助理；助手"
   ],
   "formation": "assistant · 助理；助手",
-  "explanation": "assist 是帮助，加 ant 就是帮忙的人。shop assistant 是店员。"
+  "explanation": "assist 是帮助，加 ant 就是帮忙的人。sales assistant 是店员。"
  },
  {
   "id": "stage2.boss",
@@ -9642,24 +9621,24 @@
  {
   "id": "stage2.post",
   "word": "post",
-  "meaning": "发布；邮寄",
+  "meaning": "发布；帖子",
   "pronunciation": "poʊst",
   "example": "She posts photos online every day.",
   "translation": "她每天都在网上发照片。",
-  "memoryCue": "在网上发东西叫 post。英国也用 post 表示寄信，美国寄信说 mail。",
+  "memoryCue": "在网上发东西叫 post，发出来的那一条也叫 post。寄信不用它，用已学的 mail。",
   "category": "第二阶段常用词",
   "lesson": 43,
   "partOfSpeech": "动词",
   "acceptedAnswers": [
    "发布",
-   "邮寄",
-   "发帖",
    "帖子",
-   "寄",
-   "发布；邮寄"
+   "发帖",
+   "发表",
+   "张贴",
+   "发布；帖子"
   ],
-  "formation": "post · 发布；邮寄",
-  "explanation": "在网上发东西叫 post。英国也用 post 表示寄信，美国寄信说 mail。"
+  "formation": "post · 发布；帖子",
+  "explanation": "在网上发东西叫 post，发出来的那一条也叫 post。寄信不用它，用已学的 mail。"
  },
  {
   "id": "stage2.code",
@@ -10086,7 +10065,7 @@
   "pronunciation": "trʌk",
   "example": "A big truck is in front of us.",
   "translation": "我们前面有一辆大卡车。",
-  "memoryCue": "truck 是拉货的大车。美国说 truck，英国说 lorry。",
+  "memoryCue": "truck 是拉货的大车。ck 读 k 的音，和 duck、luck 押韵。",
   "category": "第二阶段常用词",
   "lesson": 45,
   "partOfSpeech": "名词",
@@ -10095,25 +10074,7 @@
    "货车"
   ],
   "formation": "truck · 卡车",
-  "explanation": "truck 是拉货的大车。美国说 truck，英国说 lorry。"
- },
- {
-  "id": "stage2.lorry",
-  "word": "lorry",
-  "meaning": "卡车",
-  "pronunciation": "ˈlɔri",
-  "example": "The lorry carries food to the shops.",
-  "translation": "这辆卡车把食品运到商店去。",
-  "memoryCue": "lorry 是英国的说法，美国人说 truck。两个词是同一种车。",
-  "category": "第二阶段常用词",
-  "lesson": 45,
-  "partOfSpeech": "名词",
-  "acceptedAnswers": [
-   "卡车",
-   "货车"
-  ],
-  "formation": "lorry · 卡车",
-  "explanation": "lorry 是英国的说法，美国人说 truck。两个词是同一种车。"
+  "explanation": "truck 是拉货的大车。ck 读 k 的音，和 duck、luck 押韵。"
  },
  {
   "id": "stage2.motorcycle",
@@ -10172,13 +10133,13 @@
   "explanation": "traffic 不可数。堵车说 a traffic jam，红绿灯是 traffic light。"
  },
  {
-  "id": "stage2.railway",
-  "word": "railway",
+  "id": "stage2.railroad",
+  "word": "railroad",
   "meaning": "铁路",
-  "pronunciation": "ˈreɪlˌweɪ",
-  "example": "The railway station is near the park.",
-  "translation": "火车站在公园附近。",
-  "memoryCue": "rail 是铁轨，way 是路。英国说 railway，美国多说 railroad。",
+  "pronunciation": "ˈreɪlˌroʊd",
+  "example": "The old railroad goes through our town.",
+  "translation": "那条老铁路穿过我们的小镇。",
+  "memoryCue": "rail 是铁轨，road 是路，铁轨铺成的路就是 railroad。",
   "category": "第二阶段常用词",
   "lesson": 45,
   "partOfSpeech": "名词",
@@ -10186,8 +10147,8 @@
    "铁路",
    "铁道"
   ],
-  "formation": "railway · 铁路",
-  "explanation": "rail 是铁轨，way 是路。英国说 railway，美国多说 railroad。"
+  "formation": "railroad · 铁路",
+  "explanation": "rail 是铁轨，road 是路，铁轨铺成的路就是 railroad。"
  },
  {
   "id": "stage2.platform",
@@ -10209,24 +10170,22 @@
   "explanation": "火车站里上下车的站台。几号站台就在 platform 后面加数字。"
  },
  {
-  "id": "stage2.underground",
-  "word": "underground",
-  "meaning": "地铁；地下的",
-  "pronunciation": "ˈʌndɚˌɡraʊnd",
-  "example": "We took the underground to the museum.",
+  "id": "stage2.subway",
+  "word": "subway",
+  "meaning": "地铁",
+  "pronunciation": "ˈsʌbˌweɪ",
+  "example": "We took the subway to the museum.",
   "translation": "我们坐地铁去了博物馆。",
-  "memoryCue": "under 加 ground，地面以下。英国把地铁叫 the underground，美国说 subway。",
+  "memoryCue": "sub 是在下面，way 是路，地下的路就是地铁。坐地铁说 take the subway。",
   "category": "第二阶段常用词",
   "lesson": 45,
   "partOfSpeech": "名词",
   "acceptedAnswers": [
    "地铁",
-   "地下的",
-   "地下",
-   "地铁；地下的"
+   "地下铁"
   ],
-  "formation": "underground · 地铁；地下的",
-  "explanation": "under 加 ground，地面以下。英国把地铁叫 the underground，美国说 subway。"
+  "formation": "subway · 地铁",
+  "explanation": "sub 是在下面，way 是路，地下的路就是地铁。坐地铁说 take the subway。"
  },
  {
   "id": "stage2.route",
@@ -10417,13 +10376,13 @@
   "explanation": "next 是「下一个」，next to 就是紧挨着、在旁边。to 不能丢。"
  },
  {
-  "id": "stage2.towards",
-  "word": "towards",
+  "id": "stage2.toward",
+  "word": "toward",
   "meaning": "朝；向",
-  "pronunciation": "təˈwɔrdz",
-  "example": "He is walking towards us.",
+  "pronunciation": "tɔrd",
+  "example": "He is walking toward us.",
   "translation": "他正朝我们走过来。",
-  "memoryCue": "towards 是朝着某个方向，不一定到达。美国更常写成 toward，不带 s。",
+  "memoryCue": "toward 是朝着某个方向，不一定到达。读成一个音节，和 board 押韵。",
   "category": "第二阶段常用词",
   "lesson": 46,
   "partOfSpeech": "介词",
@@ -10434,8 +10393,8 @@
    "向着",
    "朝；向"
   ],
-  "formation": "towards · 朝；向",
-  "explanation": "towards 是朝着某个方向，不一定到达。美国更常写成 toward，不带 s。"
+  "formation": "toward · 朝；向",
+  "explanation": "toward 是朝着某个方向，不一定到达。读成一个音节，和 board 押韵。"
  },
  {
   "id": "stage2.along",
@@ -14041,7 +14000,7 @@
   "word": "create",
   "meaning": "创造；创建",
   "pronunciation": "kriˈeɪt",
-  "example": "She created a website for her shop.",
+  "example": "She created a website for her store.",
   "translation": "她给自己的店建了一个网站。",
   "memoryCue": "学过的 creative 是「有创造力的」，动词 create 是从无到有地做出来。",
   "category": "第二阶段常用词",
@@ -15101,7 +15060,7 @@
   "word": "crowd",
   "meaning": "人群",
   "pronunciation": "kraʊd",
-  "example": "A crowd stood outside the shop.",
+  "example": "A crowd stood outside the store.",
   "translation": "一群人站在商店外面。",
   "memoryCue": "crowd 是挤在一起的一大群人。ow 读音和 now 里的一样。",
   "category": "第二阶段常用词",
@@ -16052,7 +16011,7 @@
   "word": "variety",
   "meaning": "多样；种类",
   "pronunciation": "vəˈraɪəti",
-  "example": "The shop sells a variety of fruit.",
+  "example": "The store sells a variety of fruit.",
   "translation": "这家店卖各种各样的水果。",
   "memoryCue": "a variety of 是「各种各样的」。重音在 ri 上，这里的 i 读得和 I 一样。",
   "category": "第二阶段常用词",

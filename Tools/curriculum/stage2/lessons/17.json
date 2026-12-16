@@ -3,7 +3,7 @@
  "title": "结账和小费",
  "words": [
   {"word": "waiter", "pos": "名词", "meaning": "服务员", "ipa": "ˈweɪtɚ", "example": "The waiter brought us the menu.", "translation": "服务员给我们拿来了菜单。", "cue": "wait 加 er，在餐厅里等着为你服务的人。女服务员叫 waitress。", "answers": ["男服务员", "侍者", "餐厅服务员"]},
-  {"word": "customer", "pos": "名词", "meaning": "顾客", "ipa": "ˈkʌstəmɚ", "example": "The shop has many customers today.", "translation": "这家店今天顾客很多。", "cue": "来买东西、花钱的人就是 customer。重音在最前面的 cus。", "answers": ["客户", "客人"]},
+  {"word": "customer", "pos": "名词", "meaning": "顾客", "ipa": "ˈkʌstəmɚ", "example": "The store has many customers today.", "translation": "这家店今天顾客很多。", "cue": "来买东西、花钱的人就是 customer。重音在最前面的 cus。", "answers": ["客户", "客人"]},
   {"word": "guest", "pos": "名词", "meaning": "客人；房客", "ipa": "ɡɛst", "example": "We have guests for dinner tonight.", "translation": "今晚有客人来我们家吃饭。", "cue": "u 不发音。请来的客人、住旅馆的客人是 guest，买东西的是 customer。", "answers": ["宾客", "来宾", "旅客"]},
   {"word": "reception", "pos": "名词", "meaning": "前台；接待处", "ipa": "rɪˈsɛpʃən", "example": "Please leave your key at reception.", "translation": "请把钥匙留在前台。", "cue": "旅馆或公司一进门的前台。结尾 tion 和 station 的结尾读法一样。", "answers": ["接待", "招待会", "服务台"]},
   {"word": "service", "pos": "名词", "meaning": "服务", "ipa": "ˈsɝvɪs", "example": "The service here is very good.", "translation": "这里的服务很好。", "cue": "已学的 serve 是动词，service 是名词。结尾读得很轻，和 office 的结尾一样。", "answers": ["服务业", "接待"]},
@@ -11,8 +11,8 @@
   {"word": "cost", "pos": "动词", "meaning": "花费；费用", "ipa": "kɔst", "example": "How much does this coat cost?", "translation": "这件外套多少钱？", "cue": "问价钱说 How much does it cost。过去式不变，还是 cost。也可以当名词「费用」。", "answers": ["价钱", "成本", "价格是", "值"]},
   {"word": "cent", "pos": "名词", "meaning": "分；美分", "ipa": "sɛnt", "example": "I only have fifty cents.", "translation": "我只有五十美分。", "cue": "一百个 cent 是一 dollar。c 读成 s 的音，和 century 是一家，都和「百」有关。", "answers": ["分钱", "一分钱"]},
   {"word": "euro", "pos": "名词", "meaning": "欧元", "ipa": "ˈjʊroʊ", "example": "The room is sixty euros a night.", "translation": "这个房间一晚六十欧元。", "cue": "欧洲很多国家用的钱。开头读得像 you，复数加 s。"},
-  {"word": "pound", "pos": "名词", "meaning": "英镑；磅", "ipa": "paʊnd", "example": "This book cost me ten pounds.", "translation": "这本书花了我十英镑。", "cue": "英国的钱叫 pound，读音和 round 押韵。它也是重量单位「磅」，一磅不到半公斤。", "answers": ["镑"]},
-  {"word": "penny", "pos": "名词", "meaning": "便士；一分钱", "ipa": "ˈpɛni", "example": "He did not pay a penny.", "translation": "他一分钱都没付。", "cue": "英国一 pound 是一百 penny，复数是 pence。美国的一分硬币也叫 penny。", "answers": ["一分硬币", "分"]},
+  {"word": "pound", "pos": "名词", "meaning": "磅；英镑", "ipa": "paʊnd", "example": "The baby is eight pounds.", "translation": "这个宝宝八磅重。", "cue": "美国称重量用 pound，一磅不到半公斤，读音和 round 押韵。它也是英国的钱「英镑」。", "answers": ["镑"]},
+  {"word": "penny", "pos": "名词", "meaning": "一分钱；一分硬币", "ipa": "ˈpɛni", "example": "He did not pay a penny.", "translation": "他一分钱都没付。", "cue": "美国最小的硬币是 penny，值一 cent。复数是 pennies。", "answers": ["便士", "分"]},
   {"word": "sale", "pos": "名词", "meaning": "减价；出售", "ipa": "seɪl", "example": "All the shoes are on sale today.", "translation": "今天所有的鞋都打折。", "cue": "读音和 sail 一样。on sale 在美国多指打折，for sale 是「待售」。", "answers": ["打折", "大减价", "销售", "促销"]}
  ],
  "dialogue": {

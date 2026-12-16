@@ -766,7 +766,7 @@
    "stage2.have-to",
    "stage2.used-to",
    "stage2.cannot",
-   "stage2.any-more",
+   "stage2.anymore",
    "stage2.all-right",
    "stage2.ah",
    "stage2.hey",
@@ -851,7 +851,7 @@
    "stage2.lifestyle",
    "stage2.life",
    "stage2.wake",
-   "stage2.washing",
+   "stage2.laundry",
    "stage2.tidy",
    "stage2.shopping",
    "stage2.enjoy",
@@ -895,7 +895,7 @@
     },
     {
      "speaker": "A",
-     "text": "I tidy my room and do the washing.",
+     "text": "I tidy my room and do the laundry.",
      "translation": "我收拾房间、洗衣服。"
     },
     {
@@ -1111,7 +1111,7 @@
    "stage2.chef",
    "stage2.delicious",
    "stage2.fresh",
-   "stage2.bin"
+   "stage2.trash"
   ],
   "dialogue": {
    "day": 14,
@@ -1274,13 +1274,13 @@
    "stage2.beef",
    "stage2.sandwich",
    "stage2.chocolate",
-   "stage2.biscuit",
+   "stage2.cookie",
    "stage2.chip",
    "stage2.ice-cream",
    "stage2.sauce",
    "stage2.beer",
    "stage2.bar",
-   "stage2.pub",
+   "stage2.fries",
    "stage2.cafe"
   ],
   "dialogue": {
@@ -1451,7 +1451,7 @@
    "stage2.tie",
    "stage2.belt",
    "stage2.uniform",
-   "stage2.trainer"
+   "stage2.sneaker"
   ],
   "dialogue": {
    "day": 18,
@@ -1865,7 +1865,7 @@
   "lesson": 23,
   "title": "城里的去处",
   "wordIDs": [
-   "stage2.cinema",
+   "stage2.movie-theater",
    "stage2.theater",
    "stage2.museum",
    "stage2.gallery",
@@ -1910,12 +1910,12 @@
     },
     {
      "speaker": "B",
-     "text": "We can see a play at the theater, or go to the cinema.",
+     "text": "We can see a play at the theater, or go to the movie theater.",
      "translation": "我们可以去剧院看话剧，或者去电影院。"
     },
     {
      "speaker": "A",
-     "text": "The cinema, please. I'm too tired for a long play.",
+     "text": "The movie theater, please. I'm too tired for a long play.",
      "translation": "去电影院吧。我太累了，看不了很长的话剧。"
     },
     {
@@ -2127,9 +2127,8 @@
    "stage2.pollution",
    "stage2.recycle",
    "stage2.plastic",
-   "stage2.rubbish",
+   "stage2.garbage",
    "stage2.gas",
-   "stage2.petrol",
    "stage2.electricity",
    "stage2.planet"
   ],
@@ -2796,7 +2795,7 @@
    "stage2.laptop",
    "stage2.tablet",
    "stage2.smartphone",
-   "stage2.mobile",
+   "stage2.cell-phone",
    "stage2.screen",
    "stage2.printer",
    "stage2.device",
@@ -3139,7 +3138,7 @@
    "stage2.university",
    "stage2.professor",
    "stage2.lecture",
-   "stage2.term"
+   "stage2.semester"
   ],
   "dialogue": {
    "day": 38,
@@ -3153,7 +3152,7 @@
     },
     {
      "speaker": "B",
-     "text": "Yes. This is my first term at this university.",
+     "text": "Yes. This is my first semester at this university.",
      "translation": "是的。这是我在这所大学的第一个学期。"
     },
     {
@@ -3178,7 +3177,7 @@
     },
     {
      "speaker": "A",
-     "text": "Do you have an exam this term?",
+     "text": "Do you have an exam this semester?",
      "translation": "你这学期有考试吗？"
     },
     {
@@ -3233,7 +3232,7 @@
    "lines": [
     {
      "speaker": "A",
-     "text": "What are you studying this term, Ben?",
+     "text": "What are you studying this semester, Ben?",
      "translation": "本，你这学期学什么？"
     },
     {
@@ -3724,13 +3723,12 @@
   "wordIDs": [
    "stage2.van",
    "stage2.truck",
-   "stage2.lorry",
    "stage2.motorcycle",
    "stage2.vehicle",
    "stage2.traffic",
-   "stage2.railway",
+   "stage2.railroad",
    "stage2.platform",
-   "stage2.underground",
+   "stage2.subway",
    "stage2.route",
    "stage2.parking",
    "stage2.mile"
@@ -3814,7 +3812,7 @@
    "stage2.below",
    "stage2.behind",
    "stage2.next-to",
-   "stage2.towards",
+   "stage2.toward",
    "stage2.along",
    "stage2.around",
    "stage2.away",
@@ -3832,7 +3830,7 @@
     },
     {
      "speaker": "B",
-     "text": "Walk along this street, towards the river.",
+     "text": "Walk along this street, toward the river.",
      "translation": "沿着这条街走，朝河的方向。"
     },
     {

@@ -2,7 +2,7 @@
  "lesson": 31,
  "title": "电影电视剧",
  "words": [
-  {"word": "film", "pos": "名词", "meaning": "电影；胶卷", "ipa": "fɪlm", "example": "We watched a film about a dog.", "translation": "我们看了一部关于狗的电影。", "cue": "英国人说 film，美国人更常说 movie，都是电影。l 和 m 要连着读出来。", "answers": ["影片"]},
+  {"word": "film", "pos": "名词", "meaning": "电影；胶卷", "ipa": "fɪlm", "example": "We watched a film about a dog.", "translation": "我们看了一部关于狗的电影。", "cue": "film 和 movie 都是电影，平时说 movie 更多。l 和 m 要连着读出来。", "answers": ["影片"]},
   {"word": "movie", "pos": "名词", "meaning": "电影", "ipa": "ˈmuvi", "example": "Do you want to see a movie tonight?", "translation": "今晚你想看电影吗？", "cue": "move 是动，会动的画面就是 movie。去看电影是 go to the movies。", "answers": ["影片"]},
   {"word": "cartoon", "pos": "名词", "meaning": "动画片；漫画", "ipa": "kɑrˈtun", "example": "My kids watch cartoons every morning.", "translation": "我的孩子们每天早上看动画片。", "cue": "中文的「卡通」就是照它的读音来的。重音在后面的 toon。", "answers": ["卡通", "卡通片"]},
   {"word": "comedy", "pos": "名词", "meaning": "喜剧", "ipa": "ˈkɑmədi", "example": "I need a good comedy after a bad day.", "translation": "糟糕的一天过后，我需要看一部好喜剧。", "cue": "重音在最前面。让人笑的电影或电视剧都叫 comedy，复数是 comedies。", "answers": ["喜剧片"]},

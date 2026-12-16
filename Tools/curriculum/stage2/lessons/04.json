@@ -2,7 +2,7 @@
  "lesson": 4,
  "title": "日期和钟点",
  "words": [
-  {"word": "autumn", "pos": "名词", "meaning": "秋天", "ipa": "ˈɔtəm", "example": "The trees are beautiful in autumn.", "translation": "秋天的树很美。", "cue": "autumn 是秋天，结尾的 n 不发音。美国人更常说 fall。", "answers": ["秋季"]},
+  {"word": "autumn", "pos": "名词", "meaning": "秋天", "ipa": "ˈɔtəm", "example": "The trees are beautiful in autumn.", "translation": "秋天的树很美。", "cue": "autumn 是秋天，结尾的 n 不发音。美国人口头上更常用已学的 fall 表示秋天。", "answers": ["秋季"]},
   {"word": "date", "pos": "名词", "meaning": "日期；约会", "ipa": "deɪt", "example": "What is the date today?", "translation": "今天几号？", "cue": "date 是日期。问今天几号就说 What is the date today。"},
   {"word": "century", "pos": "名词", "meaning": "世纪；一百年", "ipa": "ˈsɛntʃɚi", "example": "This house is a century old.", "translation": "这座房子有一百年了。", "cue": "century 是一百年，也就是一个世纪。a century old 是有一百年了。", "answers": ["百年"]},
   {"word": "period", "pos": "名词", "meaning": "一段时间；时期", "ipa": "ˈpɪriəd", "example": "We stayed there for a short period.", "translation": "我们在那里住了很短一段时间。", "cue": "period 是一段时间。a short period 就是很短的一段时间。"},
