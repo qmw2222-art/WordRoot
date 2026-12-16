@@ -1,0 +1,36 @@
+{
+ "lesson": 13,
+ "title": "恋爱和婚姻",
+ "words": [
+  {"word": "boyfriend", "pos": "名词", "meaning": "男朋友", "ipa": "ˈbɔɪˌfrɛnd", "example": "Her boyfriend is a teacher.", "translation": "她男朋友是老师。", "cue": "boy 和 friend 连着写，专指恋爱对象。普通的男性朋友只说 a friend。", "answers": ["男友"]},
+  {"word": "girlfriend", "pos": "名词", "meaning": "女朋友", "ipa": "ˈɡɝlˌfrɛnd", "example": "He has a new girlfriend.", "translation": "他交了新女朋友。", "cue": "girl 和 friend 连着写。男生说 my girlfriend，指的就是恋爱对象。", "answers": ["女友"]},
+  {"word": "partner", "pos": "名词", "meaning": "伴侣；搭档", "ipa": "ˈpɑrtnɚ", "example": "My partner and I live together.", "translation": "我和我的伴侣住在一起。", "cue": "开头就是 part。可以指丈夫、妻子或恋人，也可以指一起做事的搭档。", "answers": ["伙伴", "合伙人", "配偶", "另一半"]},
+  {"word": "couple", "pos": "名词", "meaning": "夫妻；情侣；两三个", "ipa": "ˈkʌpəl", "example": "They are a happy couple.", "translation": "他们是幸福的一对。", "cue": "ou 和 cousin 里一样读得短。a couple 是一对，a couple of days 是两三天。", "answers": ["一对", "夫妇", "一对情侣"]},
+  {"word": "marry", "pos": "动词", "meaning": "结婚；娶；嫁", "ipa": "ˈmɛri", "example": "Will you marry me?", "translation": "你愿意和我结婚吗？", "cue": "已学的 married 就是它变来的。直接说 marry me，后面不加 with。", "answers": ["和…结婚", "嫁给", "娶"]},
+  {"word": "wedding", "pos": "名词", "meaning": "婚礼", "ipa": "ˈwɛdɪŋ", "example": "Their wedding is in June.", "translation": "他们的婚礼在六月。", "cue": "中间两个 d。wedding 是办婚礼的那场仪式，marry 是结婚这个动作。", "answers": ["结婚典礼"]},
+  {"word": "divorced", "pos": "形容词", "meaning": "离了婚的", "ipa": "dɪˈvɔrst", "example": "My parents are divorced.", "translation": "我父母离婚了。", "cue": "和 married 相反。get divorced 是离婚，重音在 vor 上，结尾读成 t。", "answers": ["离婚的", "离婚了", "离异的"]},
+  {"word": "born", "pos": "动词", "meaning": "出生", "ipa": "bɔrn", "example": "My daughter was born in May.", "translation": "我女儿是五月出生的。", "cue": "总是说 be born，比如 I was born in 后面接地点或年月。已学的 birth 是它的名词。", "answers": ["出世", "诞生"]},
+  {"word": "die", "pos": "动词", "meaning": "死；去世", "ipa": "daɪ", "example": "My grandfather died last year.", "translation": "我爷爷去年去世了。", "cue": "已学的 dead 是形容词，death 是名词，die 是动词。进行式写成 dying。", "answers": ["死亡", "死去", "逝世"]},
+  {"word": "alive", "pos": "形容词", "meaning": "活着的", "ipa": "əˈlaɪv", "example": "Is her grandmother still alive?", "translation": "她奶奶还在世吗？", "cue": "和 dead 相反。只放在 be 动词后面，不放在名词前。读音和 five 押韵。", "answers": ["活的", "在世的", "还活着"]},
+  {"word": "single", "pos": "形容词", "meaning": "单身的；单个的", "ipa": "ˈsɪŋɡəl", "example": "My brother is still single.", "translation": "我哥哥还单身。", "cue": "没结婚也没对象就是 single。还指「单个的」，a single room 是单人间。", "answers": ["未婚的", "单一的", "单身"]},
+  {"word": "teenager", "pos": "名词", "meaning": "青少年", "ipa": "ˈtinˌeɪdʒɚ", "example": "Their son is a teenager now.", "translation": "他们的儿子现在已经是十几岁的少年了。", "cue": "thirteen 到 nineteen 都带 teen，这个年纪的人就是 teenager，中间是 age。", "answers": ["十几岁的孩子", "十几岁的少年", "少年"]}
+ ],
+ "dialogue": {
+  "title": "在婚礼上",
+  "scene": "你在朋友的婚礼上和旁边的一位客人聊天。",
+  "lines": [
+   {"speaker": "A", "text": "What a beautiful wedding!", "translation": "多美的婚礼啊！"},
+   {"speaker": "B", "text": "Yes. They are a happy couple.", "translation": "是啊，他们是幸福的一对。"},
+   {"speaker": "A", "text": "Are you married?", "translation": "你结婚了吗？"},
+   {"speaker": "B", "text": "No, I am single. And you?", "translation": "没有，我单身。你呢？"},
+   {"speaker": "A", "text": "I have a boyfriend. We are getting married next year.", "translation": "我有男朋友，我们明年结婚。"},
+   {"speaker": "B", "text": "That is great! Is he from this town?", "translation": "太好了！他是本地人吗？"},
+   {"speaker": "A", "text": "Yes. He was born here, like me.", "translation": "是的。他和我一样，都是在这里出生的。"},
+   {"speaker": "B", "text": "Then your wedding will be here too!", "translation": "那你们的婚礼也会在这里办了！"}
+  ],
+  "questions": [
+   {"question": "B 结婚了吗？", "options": ["结婚了", "没有，单身", "离婚了"], "answer": 1},
+   {"question": "A 打算什么时候结婚？", "options": ["明年", "下个月", "今年六月"], "answer": 0}
+  ]
+ }
+}

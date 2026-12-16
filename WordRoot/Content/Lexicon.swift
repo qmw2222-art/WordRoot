@@ -15,8 +15,13 @@ struct Lexicon {
     let families: [WordFamily]
     let unavailableFamilyCount: Int
     let basicWords: [String: Word]
+    /// Common words of the second stage. They stay out of basicWords: the 100-day course must teach every basic word.
+    let stage2Words: [String: Word]
     var familySenseIDs: Set<String> { Set(entriesByID.keys) }
-    func word(id: String) -> Word? { entriesByID[WordSense.canonical(id)]?.word ?? basicWords[WordSense.canonical(id)] }
+    func word(id: String) -> Word? {
+        let key = WordSense.canonical(id)
+        return entriesByID[key]?.word ?? basicWords[key] ?? stage2Words[key]
+    }
     private let familiesByID: [String: WordFamily]
     private let entriesByID: [String: Entry]
 
@@ -111,8 +116,26 @@ struct Lexicon {
         return Self(
             families: families, unavailableFamilyCount: unavailableFamilyCount,
             basicWords: Dictionary(uniqueKeysWithValues: basic.map { (WordSense.canonical($0.id), entriesByID[WordSense.canonical($0.id)]?.word ?? $0) }),
+            stage2Words: Self.stage2Words(in: bundle, decoder: decoder, taken: Set(entriesByID.keys).union(basic.map(\.id)),
+                                     spellings: Set(basic.map { $0.word.lowercased() }).union(entriesByID.values.map { $0.word.word.lowercased() })),
             familiesByID: familiesByID, entriesByID: entriesByID, soundGroups: bySound
         )
+    }
+}
+
+extension Lexicon {
+    static let stage2Prefix = "stage2."
+
+    /// A missing or damaged file leaves the second stage out. The 100-day course still loads.
+    fileprivate static func stage2Words(in bundle: Bundle, decoder: JSONDecoder, taken: Set<String>,
+                                        spellings: Set<String>) -> [String: Word] {
+        guard let url = bundle.url(forResource: "stage2-words", withExtension: "json"),
+              let words = try? decoder.decode([Word].self, from: Data(contentsOf: url)),
+              words.allSatisfy({ $0.isValid && $0.id.hasPrefix(stage2Prefix) && !taken.contains($0.id)
+                  && !spellings.contains($0.word.lowercased()) }),
+              Set(words.map(\.id)).count == words.count,
+              Set(words.map { $0.word.lowercased() }).count == words.count else { return [:] }
+        return Dictionary(uniqueKeysWithValues: words.map { ($0.id, $0) })
     }
 }
 
@@ -188,6 +211,8 @@ struct Word: Decodable, Identifiable {
     let exampleForm: String?
     let acceptedAnswers: [String]
     let otherMeanings: [String]?
+
+    var isStage2: Bool { id.hasPrefix(Lexicon.stage2Prefix) }
 
     // Shared by listening, contextual explanations and delayed recall.
     var meaningAliases: [String] {

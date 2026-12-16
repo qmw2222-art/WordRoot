@@ -1,0 +1,36 @@
+{
+ "lesson": 19,
+ "title": "样子和打扮",
+ "words": [
+  {"word": "blonde", "pos": "形容词", "meaning": "金发的", "ipa": "blɑnd", "example": "She has long blonde hair.", "translation": "她有一头金色的长发。", "cue": "专门用来说头发是金黄色的。结尾的 e 不读，也可以写成 blond。", "answers": ["金色的", "金黄色的", "浅黄色的"]},
+  {"word": "curly", "pos": "形容词", "meaning": "卷曲的", "ipa": "ˈkɝli", "example": "My son has curly hair.", "translation": "我儿子是卷发。", "cue": "curl 是「卷」，加 y 变成形容词。curly hair 是卷发，相反是 straight hair。", "answers": ["卷的", "卷发的", "鬈曲的"]},
+  {"word": "pretty", "pos": "形容词", "meaning": "漂亮的；相当", "ipa": "ˈprɪti", "example": "Their daughter is very pretty.", "translation": "他们的女儿很漂亮。", "cue": "多用来夸女孩和小东西好看。口语里还当副词，pretty good 是「相当好」。", "answers": ["好看的", "可爱的", "挺"]},
+  {"word": "lovely", "pos": "形容词", "meaning": "可爱的；美好的", "ipa": "ˈlʌvli", "example": "We had a lovely day by the sea.", "translation": "我们在海边度过了美好的一天。", "cue": "love 加 ly。人、天气、一顿饭都可以说 lovely，英国人特别爱用。", "answers": ["漂亮的", "令人愉快的", "好看的"]},
+  {"word": "appearance", "pos": "名词", "meaning": "外表；外貌", "ipa": "əˈpɪrəns", "example": "She cares about her appearance.", "translation": "她很在意自己的外表。", "cue": "一个人看上去的样子。两个 p，重音在第二个音节，读得和 near 押韵。", "answers": ["外观", "相貌", "长相", "出现"]},
+  {"word": "height", "pos": "名词", "meaning": "身高；高度", "ipa": "haɪt", "example": "We are about the same height.", "translation": "我们差不多一样高。", "cue": "high 的名词。读音和 white 押韵，不要照着 eight 来读。", "answers": ["高", "个子"]},
+  {"word": "shape", "pos": "名词", "meaning": "形状；外形", "ipa": "ʃeɪp", "example": "The cake is in the shape of a heart.", "translation": "这个蛋糕是心形的。", "cue": "圆的、方的都是 shape。in shape 还指身体状态好，out of shape 是缺乏锻炼。", "answers": ["样子", "身材"]},
+  {"word": "style", "pos": "名词", "meaning": "风格；款式", "ipa": "staɪl", "example": "I like the style of her clothes.", "translation": "我喜欢她的穿衣风格。", "cue": "前面学的 lifestyle 后一半就是它。y 读得和 my 里一样。hairstyle 是发型。", "answers": ["样式", "方式", "式样"]},
+  {"word": "fashion", "pos": "名词", "meaning": "时尚；时装", "ipa": "ˈfæʃən", "example": "Long skirts are in fashion this year.", "translation": "今年流行长裙。", "cue": "in fashion 是正流行，out of fashion 是过时了。结尾读得和 station 的结尾一样。", "answers": ["流行", "潮流", "时髦"]},
+  {"word": "model", "pos": "名词", "meaning": "模特；模型；型号", "ipa": "ˈmɑdəl", "example": "Her sister is a fashion model.", "translation": "她姐姐是时装模特。", "cue": "「模特」就是它的音译。它还指模型和型号，比如 a new model of car。", "answers": ["模特儿", "款式", "榜样"]},
+  {"word": "jewelry", "pos": "名词", "meaning": "珠宝；首饰", "ipa": "ˈdʒuəlri", "example": "She does not wear much jewelry.", "translation": "她不怎么戴首饰。", "cue": "已学的 jewel 是一颗宝石，jewelry 是首饰的总称，不加 s。英国拼成 jewellery。", "answers": ["珠宝首饰", "饰品"]},
+  {"word": "designer", "pos": "名词", "meaning": "设计师", "ipa": "dɪˈzaɪnɚ", "example": "He is a designer at a clothing company.", "translation": "他是一家服装公司的设计师。", "cue": "已学的 design 加 er，做设计的人，g 不发音。designer clothes 指名牌服装。", "answers": ["设计者", "设计人员"]}
+ ],
+ "dialogue": {
+  "title": "照片上的女孩",
+  "scene": "你在朋友家看到一张照片，问照片上的女孩是谁。",
+  "lines": [
+   {"speaker": "A", "text": "Who is the girl with the curly blonde hair?", "translation": "那个金色卷发的女孩是谁？"},
+   {"speaker": "B", "text": "That is my cousin Lily. She is a model.", "translation": "那是我表妹 Lily，她是模特。"},
+   {"speaker": "A", "text": "Wow. She is very pretty.", "translation": "哇，她真漂亮。"},
+   {"speaker": "B", "text": "Yes, and she is a lovely person too.", "translation": "是啊，而且她人也很可爱。"},
+   {"speaker": "A", "text": "I like her style. Is that her own jewelry?", "translation": "我喜欢她的风格。那些首饰是她自己的吗？"},
+   {"speaker": "B", "text": "Yes, she makes it herself.", "translation": "是的，是她自己做的。"},
+   {"speaker": "A", "text": "Really? So she is a designer too!", "translation": "真的吗？那她还是个设计师呢！"},
+   {"speaker": "B", "text": "Yeah. She loves fashion.", "translation": "是啊，她很热爱时尚。"}
+  ],
+  "questions": [
+   {"question": "Lily 是做什么工作的？", "options": ["模特", "老师", "医生"], "answer": 0},
+   {"question": "Lily 戴的首饰是哪里来的？", "options": ["朋友送的", "她自己做的", "在店里买的"], "answer": 1}
+  ]
+ }
+}

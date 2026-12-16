@@ -1,0 +1,35 @@
+{
+ "lesson": 6,
+ "title": "某个人，某件事",
+ "words": [
+  {"word": "somebody", "pos": "代词", "meaning": "某人；有人", "ipa": "ˈsʌmˌbɑdi", "example": "Somebody is at the door.", "translation": "门口有人。", "cue": "some 加 body，某个人。用在肯定句里，和 someone 意思一样。"},
+  {"word": "someone", "pos": "代词", "meaning": "某人；有人", "ipa": "ˈsʌmˌwʌn", "example": "Someone took my umbrella.", "translation": "有人拿走了我的伞。", "cue": "some 加 one，某个人。不知道是谁，或者不必说是谁时用。"},
+  {"word": "something", "pos": "代词", "meaning": "某事；某物", "ipa": "ˈsʌmθɪŋ", "example": "I want something to drink.", "translation": "我想喝点东西。", "cue": "some 加 thing，某个东西。something to drink 是喝的东西。", "answers": ["某样东西", "什么东西"]},
+  {"word": "somewhere", "pos": "副词", "meaning": "在某处", "ipa": "ˈsʌmˌwɛr", "example": "My keys are somewhere in this room.", "translation": "我的钥匙就在这个房间的某个地方。", "cue": "some 加 where，某个地方。知道在附近但说不清在哪儿时用。", "answers": ["某个地方", "某处"]},
+  {"word": "anybody", "pos": "代词", "meaning": "任何人", "ipa": "ˈɛniˌbɑdi", "example": "Is anybody home?", "translation": "有人在家吗？", "cue": "any 加 body，任何人。常用在问句和否定句里。"},
+  {"word": "anyone", "pos": "代词", "meaning": "任何人", "ipa": "ˈɛniˌwʌn", "example": "I don't know anyone here.", "translation": "这里我谁也不认识。", "cue": "any 加 one，和 anybody 一样。在否定句里是谁也不的意思。"},
+  {"word": "anything", "pos": "代词", "meaning": "任何事；任何东西", "ipa": "ˈɛniˌθɪŋ", "example": "Do you need anything from the store?", "translation": "你需要我从店里带点什么吗？", "cue": "any 加 thing。问句里是什么东西，否定句里是什么也不。", "answers": ["什么", "任何事物"]},
+  {"word": "anywhere", "pos": "副词", "meaning": "在任何地方", "ipa": "ˈɛniˌwɛr", "example": "I can't find my phone anywhere.", "translation": "我哪儿都找不到我的手机。", "cue": "any 加 where，任何地方。否定句里就是哪儿都不。", "answers": ["任何地方", "哪儿"]},
+  {"word": "everybody", "pos": "代词", "meaning": "每个人；大家", "ipa": "ˈɛvriˌbɑdi", "example": "Everybody likes her.", "translation": "大家都喜欢她。", "cue": "every 加 body，每个人。后面的动词要用单数，比如 likes。", "answers": ["所有人"]},
+  {"word": "everyone", "pos": "代词", "meaning": "每个人；大家", "ipa": "ˈɛvriˌwʌn", "example": "Good morning, everyone.", "translation": "大家早上好。", "cue": "every 加 one，大家。和 everybody 一样，向一群人打招呼时很常用。", "answers": ["所有人"]},
+  {"word": "everything", "pos": "代词", "meaning": "一切；每件事", "ipa": "ˈɛvriˌθɪŋ", "example": "Thanks for everything.", "translation": "谢谢你做的一切。", "cue": "every 加 thing，所有的事和东西。后面的动词也用单数。", "answers": ["所有东西", "所有事"]},
+  {"word": "everywhere", "pos": "副词", "meaning": "到处", "ipa": "ˈɛvriˌwɛr", "example": "I looked everywhere for my keys.", "translation": "我到处找我的钥匙。", "cue": "every 加 where，到处。some、any、every 都能加 where。", "answers": ["处处", "每个地方"]}
+ ],
+ "dialogue": {
+  "title": "钥匙找不到了",
+  "scene": "你在办公室找不到钥匙，同事帮你一起找。",
+  "lines": [
+   {"speaker": "A", "text": "I can't find my keys anywhere.", "translation": "我哪儿都找不到我的钥匙。"},
+   {"speaker": "B", "text": "Did you look in your bag?", "translation": "你看过包里了吗？"},
+   {"speaker": "A", "text": "Yes. I looked everywhere. Maybe someone took them.", "translation": "看了，我到处都找过了。可能有人拿走了。"},
+   {"speaker": "B", "text": "I don't think so. Wait, there is something under the table.", "translation": "我觉得不会。等等，桌子下面有个东西。"},
+   {"speaker": "A", "text": "Oh, my keys! Thanks.", "translation": "啊，是我的钥匙！谢谢。"},
+   {"speaker": "B", "text": "No problem. Now, do you want something to eat?", "translation": "不客气。那现在想吃点什么吗？"},
+   {"speaker": "A", "text": "Yes, please. Anything is fine.", "translation": "好啊，什么都行。"}
+  ],
+  "questions": [
+   {"question": "钥匙最后是在哪里找到的？", "options": ["包里", "桌子下面", "门上"], "answer": 1},
+   {"question": "你想吃什么？", "options": ["什么都行", "什么也不想吃", "只想喝点东西"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "lesson": 31,
+ "title": "电影电视剧",
+ "words": [
+  {"word": "film", "pos": "名词", "meaning": "电影；胶卷", "ipa": "fɪlm", "example": "We watched a film about a dog.", "translation": "我们看了一部关于狗的电影。", "cue": "英国人说 film，美国人更常说 movie，都是电影。l 和 m 要连着读出来。", "answers": ["影片"]},
+  {"word": "movie", "pos": "名词", "meaning": "电影", "ipa": "ˈmuvi", "example": "Do you want to see a movie tonight?", "translation": "今晚你想看电影吗？", "cue": "move 是动，会动的画面就是 movie。去看电影是 go to the movies。", "answers": ["影片"]},
+  {"word": "cartoon", "pos": "名词", "meaning": "动画片；漫画", "ipa": "kɑrˈtun", "example": "My kids watch cartoons every morning.", "translation": "我的孩子们每天早上看动画片。", "cue": "中文的「卡通」就是照它的读音来的。重音在后面的 toon。", "answers": ["卡通", "卡通片"]},
+  {"word": "comedy", "pos": "名词", "meaning": "喜剧", "ipa": "ˈkɑmədi", "example": "I need a good comedy after a bad day.", "translation": "糟糕的一天过后，我需要看一部好喜剧。", "cue": "重音在最前面。让人笑的电影或电视剧都叫 comedy，复数是 comedies。", "answers": ["喜剧片"]},
+  {"word": "drama", "pos": "名词", "meaning": "戏剧；剧情片", "ipa": "ˈdrɑmə", "example": "She likes drama more than comedy.", "translation": "比起喜剧，她更喜欢剧情片。", "cue": "和 comedy 相对，drama 是故事比较严肃的戏。电视剧可以说 TV drama。", "answers": ["剧", "电视剧"]},
+  {"word": "series", "pos": "名词", "meaning": "连续剧；系列", "ipa": "ˈsɪriz", "example": "This series has ten parts.", "translation": "这部剧有十集。", "cue": "series 单数复数一个样，一部剧也带 s。电视连续剧是 TV series。", "answers": ["电视剧", "剧集"]},
+  {"word": "scene", "pos": "名词", "meaning": "场景；一场戏", "ipa": "sin", "example": "The last scene made me cry.", "translation": "最后一场戏把我看哭了。", "cue": "sc 里的 c 不发音，读起来和 seen 一样。电影里的一段戏就是一个 scene。", "answers": ["场面", "镜头"]},
+  {"word": "actress", "pos": "名词", "meaning": "女演员", "ipa": "ˈæktrəs", "example": "The actress in this movie is very young.", "translation": "这部电影里的女演员很年轻。", "cue": "actor 是演员，把 or 换成 ress 专指女演员。重音在前面的 act 上。"},
+  {"word": "director", "pos": "名词", "meaning": "导演；主管", "ipa": "dəˈrɛktɚ", "example": "The director made three movies last year.", "translation": "这位导演去年拍了三部电影。", "cue": "direct 是指挥，加 or 就是指挥大家的人。在片场是导演，在公司是主管。"},
+  {"word": "character", "pos": "名词", "meaning": "角色；人物；性格", "ipa": "ˈkɛrəktɚ", "example": "Which character do you like best?", "translation": "你最喜欢哪个角色？", "cue": "开头的 ch 读成 k 的音。故事、电影里的每个人物都是一个 character。"},
+  {"word": "celebrity", "pos": "名词", "meaning": "名人；明星", "ipa": "səˈlɛbrəti", "example": "I saw a celebrity at the airport today.", "translation": "我今天在机场看到了一位名人。", "cue": "重音在第二个音节 le 上。有名的演员、歌手都是 celebrity，复数是 celebrities。", "answers": ["名流"]}
+ ],
+ "dialogue": {
+  "title": "今晚看什么",
+  "scene": "你和朋友在家，商量今晚看哪部片子。",
+  "lines": [
+   {"speaker": "A", "text": "Let's watch a movie tonight.", "translation": "我们今晚看部电影吧。"},
+   {"speaker": "B", "text": "Good idea. A comedy or a drama?", "translation": "好主意。看喜剧还是剧情片？"},
+   {"speaker": "A", "text": "A comedy, please. I had a long day.", "translation": "喜剧吧。我今天累了一天。"},
+   {"speaker": "B", "text": "How about this one? The director is very good.", "translation": "这部怎么样？导演很不错。"},
+   {"speaker": "A", "text": "I know that actress. She was in a series last year.", "translation": "我认识那个女演员。她去年演过一部连续剧。"},
+   {"speaker": "B", "text": "Yes. Her character in this movie is a bad cook.", "translation": "对。她在这部电影里的角色是个很差的厨师。"},
+   {"speaker": "A", "text": "That sounds good. Let's watch it.", "translation": "听起来不错。我们就看这部吧。"},
+   {"speaker": "B", "text": "OK. The first scene is in a kitchen.", "translation": "好。第一场戏就在厨房里。"}
+  ],
+  "questions": [
+   {"question": "他们决定看什么类型的电影？", "options": ["剧情片", "喜剧", "动画片"], "answer": 1},
+   {"question": "女演员在电影里演什么角色？", "options": ["很差的厨师", "有名的导演", "一位老师"], "answer": 0}
+  ]
+ }
+}

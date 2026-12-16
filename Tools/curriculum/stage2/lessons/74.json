@@ -1,0 +1,36 @@
+{
+ "lesson": 74,
+ "title": "最后一课：零散的词",
+ "words": [
+  {"word": "role", "pos": "名词", "meaning": "角色；作用", "ipa": "roʊl", "example": "She plays the role of a doctor in the movie.", "translation": "她在电影里演一位医生。", "cue": "role 是戏里的角色，也指一个人起的作用。读音和面包卷的 roll 完全一样。"},
+  {"word": "ending", "pos": "名词", "meaning": "结局；结尾", "ipa": "ˈɛndɪŋ", "example": "I love movies with a happy ending.", "translation": "我喜欢结局圆满的电影。", "cue": "end 加 ing，专指故事、电影的结尾。a happy ending 是大团圆结局。"},
+  {"word": "god", "pos": "名词", "meaning": "神；上帝", "ipa": "ɡɑd", "example": "The ancient people had a god of the sea.", "translation": "古人有一位海神。", "cue": "god 是神。把首字母大写成 God，指的是上帝。Oh my God 就是「我的天」。"},
+  {"word": "hero", "pos": "名词", "meaning": "英雄；主人公", "ipa": "ˈhɪroʊ", "example": "My father is my hero.", "translation": "我爸爸是我心中的英雄。", "cue": "hero 是英雄，也指故事里的主人公。两个以上要加 es，写成 heroes。"},
+  {"word": "target", "pos": "名词", "meaning": "目标；靶子", "ipa": "ˈtɑrɡət", "example": "Our target is to save five hundred dollars.", "translation": "我们的目标是存下五百美元。", "cue": "target 本来是射箭的靶子，也指要达到的具体目标。这里的 g 读硬音，和 get 里的一样。"},
+  {"word": "training", "pos": "名词", "meaning": "训练；培训", "ipa": "ˈtreɪnɪŋ", "example": "New workers get two weeks of training.", "translation": "新员工要接受两周的培训。", "cue": "train 当动词是训练，加 ing 变成名词。它不能数，不说 a training。"},
+  {"word": "teenage", "pos": "形容词", "meaning": "十几岁的；青少年的", "ipa": "ˈtinˌeɪdʒ", "example": "She has two teenage sons.", "translation": "她有两个十几岁的儿子。", "cue": "十三到十九都带 teen，再加 age 年龄，就是十几岁的。这样的孩子叫 teenager。"},
+  {"word": "architecture", "pos": "名词", "meaning": "建筑；建筑学", "ipa": "ˈɑrkəˌtɛktʃɚ", "example": "I love the architecture of this old city.", "translation": "我喜欢这座老城的建筑。", "cue": "这里的 ch 读 k，不读 church 里的那个音。architecture 指建筑的风格和设计。"},
+  {"word": "survey", "pos": "名词", "meaning": "调查", "ipa": "ˈsɝveɪ", "example": "Please answer this short survey.", "translation": "请回答这份简短的调查问卷。", "cue": "survey 是问很多人同样的问题来了解情况。结尾 ey 读音和 they 的结尾一样。"},
+  {"word": "symbol", "pos": "名词", "meaning": "象征；符号", "ipa": "ˈsɪmbəl", "example": "A red heart is a symbol of love.", "translation": "红心是爱的象征。", "cue": "symbol 是代表某种意思的图形或东西。这里的 y 读短音，和 system 里的一样。"},
+  {"word": "pink", "pos": "形容词", "meaning": "粉红色的；粉红色", "ipa": "pɪŋk", "example": "She is wearing a pink dress.", "translation": "她穿着一条粉红色的连衣裙。", "cue": "pink 是粉红色，red 加上 white 调出来的颜色。和 drink、think 押韵。"},
+  {"word": "purple", "pos": "形容词", "meaning": "紫色的；紫色", "ipa": "ˈpɝpəl", "example": "I bought a purple umbrella.", "translation": "我买了一把紫色的雨伞。", "cue": "purple 是紫色，red 加上 blue 调出来的颜色。ur 读音和 nurse 里的一样。"}
+ ],
+ "dialogue": {
+  "title": "昨晚的电影",
+  "scene": "你和朋友昨晚一起看了一部电影，今天喝咖啡时聊起它。",
+  "lines": [
+   {"speaker": "A", "text": "Did you like the movie last night?", "translation": "昨晚的电影你喜欢吗？"},
+   {"speaker": "B", "text": "Yes! The hero was a teenage girl with pink hair.", "translation": "喜欢！主人公是一个粉红色头发的十几岁女孩。"},
+   {"speaker": "A", "text": "I liked her role. And the purple city was beautiful.", "translation": "我喜欢她那个角色。那座紫色的城市也很美。"},
+   {"speaker": "B", "text": "The architecture was amazing. But the ending was sad.", "translation": "里面的建筑太棒了。不过结局很伤感。"},
+   {"speaker": "A", "text": "True. Was the old tree a symbol of hope?", "translation": "是啊。那棵老树是希望的象征吗？"},
+   {"speaker": "B", "text": "I think so. It was like a god of the forest.", "translation": "我觉得是。它就像一位森林之神。"},
+   {"speaker": "A", "text": "The actors did months of training for it.", "translation": "演员们为这部电影训练了好几个月。"},
+   {"speaker": "B", "text": "You can see it. It was a great movie.", "translation": "看得出来。真是一部好电影。"}
+  ],
+  "questions": [
+   {"question": "电影的主人公是谁？", "options": ["一位老国王", "一个十几岁的女孩", "一位医生"], "answer": 1},
+   {"question": "朋友觉得电影的结局怎么样？", "options": ["很伤感", "很好笑", "很无聊"], "answer": 0}
+  ]
+ }
+}

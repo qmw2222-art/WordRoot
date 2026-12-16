@@ -1,0 +1,36 @@
+{
+ "lesson": 4,
+ "title": "日期和钟点",
+ "words": [
+  {"word": "autumn", "pos": "名词", "meaning": "秋天", "ipa": "ˈɔtəm", "example": "The trees are beautiful in autumn.", "translation": "秋天的树很美。", "cue": "autumn 是秋天，结尾的 n 不发音。美国人更常说 fall。", "answers": ["秋季"]},
+  {"word": "date", "pos": "名词", "meaning": "日期；约会", "ipa": "deɪt", "example": "What is the date today?", "translation": "今天几号？", "cue": "date 是日期。问今天几号就说 What is the date today。"},
+  {"word": "century", "pos": "名词", "meaning": "世纪；一百年", "ipa": "ˈsɛntʃɚi", "example": "This house is a century old.", "translation": "这座房子有一百年了。", "cue": "century 是一百年，也就是一个世纪。a century old 是有一百年了。", "answers": ["百年"]},
+  {"word": "period", "pos": "名词", "meaning": "一段时间；时期", "ipa": "ˈpɪriəd", "example": "We stayed there for a short period.", "translation": "我们在那里住了很短一段时间。", "cue": "period 是一段时间。a short period 就是很短的一段时间。"},
+  {"word": "moment", "pos": "名词", "meaning": "片刻；时刻", "ipa": "ˈmoʊmənt", "example": "Please wait a moment.", "translation": "请稍等一下。", "cue": "moment 是很短的一会儿。请人等一下就说 wait a moment。", "answers": ["一会儿", "瞬间"]},
+  {"word": "midnight", "pos": "名词", "meaning": "午夜", "ipa": "ˈmɪdˌnaɪt", "example": "I went to bed at midnight.", "translation": "我半夜十二点才睡。", "cue": "mid 是中间，加上 night，夜的正中间就是午夜十二点。", "answers": ["半夜", "半夜十二点"]},
+  {"word": "o'clock", "pos": "副词", "meaning": "…点钟", "ipa": "əˈklɑk", "example": "The meeting starts at nine o'clock.", "translation": "会议九点开始。", "cue": "o'clock 只用在整点，放在数字后面，nine o'clock 是九点。", "answers": ["点钟", "点"]},
+  {"word": "ago", "pos": "副词", "meaning": "以前", "ipa": "əˈɡoʊ", "example": "I met her three years ago.", "translation": "我三年前认识了她。", "cue": "ago 放在一段时间后面，表示多久以前，two days ago 是两天前。", "answers": ["之前", "…以前"]},
+  {"word": "later", "pos": "副词", "meaning": "后来；待会儿", "ipa": "ˈleɪtɚ", "example": "I'll call you later.", "translation": "我待会儿给你打电话。", "cue": "later 是 late 加 r，晚一点、待会儿。道别可以说 See you later。", "answers": ["以后", "稍后"]},
+  {"word": "soon", "pos": "副词", "meaning": "很快；不久", "ipa": "sun", "example": "Dinner will be ready soon.", "translation": "晚饭很快就好。", "cue": "soon 是很快、不久。See you soon 就是一会儿见。", "answers": ["马上"]},
+  {"word": "once", "pos": "副词", "meaning": "一次；曾经", "ipa": "wʌns", "example": "I go to the library once a week.", "translation": "我每周去一次图书馆。", "cue": "once 是一次，开头读起来和 one 一样。两次是学过的 twice。"},
+  {"word": "daily", "pos": "形容词", "meaning": "每日的；每天", "ipa": "ˈdeɪli", "example": "There is a daily bus to the airport.", "translation": "每天都有一班去机场的公共汽车。", "cue": "daily 是 day 把 y 改成 i 再加 ly，每天的，也可以当副词表示每天。", "answers": ["每天的", "日常的"]}
+ ],
+ "dialogue": {
+  "title": "几点见面",
+  "scene": "你到了餐厅，打电话约朋友 Lucy 见面。",
+  "lines": [
+   {"speaker": "A", "text": "Hello, Lucy. Are you free at six o'clock?", "translation": "喂，Lucy。你六点有空吗？"},
+   {"speaker": "B", "text": "Sorry, I am still at work. Can we meet later?", "translation": "抱歉，我还在上班。晚一点见行吗？"},
+   {"speaker": "A", "text": "Okay. How about eight o'clock?", "translation": "好。八点怎么样？"},
+   {"speaker": "B", "text": "Good. Where are you now?", "translation": "可以。你现在在哪儿？"},
+   {"speaker": "A", "text": "At the restaurant near your office. I arrived ten minutes ago.", "translation": "在你办公室附近的餐厅。我十分钟前到的。"},
+   {"speaker": "B", "text": "Oh! Wait a moment. I will finish soon.", "translation": "啊！等我一下，我很快就忙完。"},
+   {"speaker": "A", "text": "No problem. They are open till midnight.", "translation": "没关系。他们开到半夜十二点。"},
+   {"speaker": "B", "text": "Great. See you soon!", "translation": "太好了。一会儿见！"}
+  ],
+  "questions": [
+   {"question": "Lucy 为什么六点不能见面？", "options": ["她还在上班", "她在餐厅吃饭", "她已经回家了"], "answer": 0},
+   {"question": "餐厅开到什么时候？", "options": ["八点", "午夜", "六点"], "answer": 1}
+  ]
+ }
+}

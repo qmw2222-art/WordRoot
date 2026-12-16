@@ -1,0 +1,35 @@
+{
+ "lesson": 11,
+ "title": "每天的生活",
+ "words": [
+  {"word": "routine", "pos": "名词", "meaning": "日常安排；惯例", "ipa": "ruˈtin", "example": "My morning routine is very simple.", "translation": "我早上的日常安排很简单。", "cue": "每天按固定顺序做的那一套事，比如 morning routine。重音在后半。", "answers": ["常规", "例行公事", "日常"]},
+  {"word": "everyday", "pos": "形容词", "meaning": "日常的；每天的", "ipa": "ˈɛvriˌdeɪ", "example": "These are my everyday shoes.", "translation": "这是我平时穿的鞋。", "cue": "连写的 everyday 是形容词，放在名词前；分开写的 every day 是「每天」。", "answers": ["平常的", "平时的"]},
+  {"word": "lifestyle", "pos": "名词", "meaning": "生活方式", "ipa": "ˈlaɪfˌstaɪl", "example": "He has a healthy lifestyle.", "translation": "他的生活方式很健康。", "cue": "由 life 和 style 两个词拼成，生活的方式。常说 a healthy lifestyle。"},
+  {"word": "life", "pos": "名词", "meaning": "生活；生命", "ipa": "laɪf", "example": "I like my life here.", "translation": "我喜欢我在这里的生活。", "cue": "已学的 live 是动词，life 是名词。复数要把 f 变成 v，写成 lives。", "answers": ["人生", "一生"]},
+  {"word": "wake", "pos": "动词", "meaning": "醒来；叫醒", "ipa": "weɪk", "example": "I wake up at six every day.", "translation": "我每天六点醒来。", "cue": "常和 up 连用，wake up 就是醒来。过去式是 woke。和已学的 awake 是一家。", "answers": ["醒", "睡醒"]},
+  {"word": "washing", "pos": "名词", "meaning": "洗衣服；要洗的衣物", "ipa": "ˈwɑʃɪŋ", "example": "I do the washing on Sunday.", "translation": "我星期天洗衣服。", "cue": "wash 加 ing。do the washing 是洗衣服，美国更常说 do the laundry。", "answers": ["洗衣", "洗涤"]},
+  {"word": "tidy", "pos": "形容词", "meaning": "整洁的；收拾", "ipa": "ˈtaɪdi", "example": "Her room is always tidy.", "translation": "她的房间总是很整洁。", "cue": "当形容词是「整洁的」，也可以当动词，tidy up 就是收拾一下。", "answers": ["整齐的", "整理"]},
+  {"word": "shopping", "pos": "名词", "meaning": "购物；买的东西", "ipa": "ˈʃɑpɪŋ", "example": "We go shopping every Saturday.", "translation": "我们每个星期六都去购物。", "cue": "shop 双写 p 再加 ing。go shopping 是去逛街购物，do the shopping 是去采购。", "answers": ["买东西"]},
+  {"word": "enjoy", "pos": "动词", "meaning": "喜欢；享受", "ipa": "ɪnˈdʒɔɪ", "example": "I enjoy cooking for my family.", "translation": "我喜欢给家人做饭。", "cue": "后面接动词时要用 ing 形式，比如 enjoy reading、enjoy cooking。", "answers": ["喜爱", "欣赏"]},
+  {"word": "working", "pos": "形容词", "meaning": "工作的；有工作的", "ipa": "ˈwɝkɪŋ", "example": "My working day starts at nine.", "translation": "我的工作日九点开始。", "cue": "work 加 ing，放在名词前。working day 是工作日，working mother 是上班的妈妈。", "answers": ["上班的"]},
+  {"word": "thinking", "pos": "名词", "meaning": "思考；想法", "ipa": "ˈθɪŋkɪŋ", "example": "I do my best thinking at night.", "translation": "我晚上想事情想得最清楚。", "cue": "think 加 ing 变成名词，指「思考」这件事。开头是咬舌音，别读成 sinking。", "answers": ["思想", "思维"]}
+ ],
+ "dialogue": {
+  "title": "你的一天",
+  "scene": "你和新同事聊各自每天的生活安排。",
+  "lines": [
+   {"speaker": "A", "text": "What is your morning routine?", "translation": "你早上一般怎么安排？"},
+   {"speaker": "B", "text": "I wake up at six and go for a walk.", "translation": "我六点醒来，然后去散步。"},
+   {"speaker": "A", "text": "Wow, that is early. I wake up at eight.", "translation": "哇，真早。我八点才醒。"},
+   {"speaker": "B", "text": "Do you enjoy your working day?", "translation": "你上班的日子过得开心吗？"},
+   {"speaker": "A", "text": "Yes, but I am tired after work.", "translation": "开心，不过下班后很累。"},
+   {"speaker": "B", "text": "What do you do on the weekend?", "translation": "你周末做什么？"},
+   {"speaker": "A", "text": "I tidy my room and do the washing.", "translation": "我收拾房间、洗衣服。"},
+   {"speaker": "B", "text": "I go shopping on Saturday. I enjoy that.", "translation": "我星期六去购物，我很喜欢。"}
+  ],
+  "questions": [
+   {"question": "B 早上几点醒来？", "options": ["六点", "八点", "九点"], "answer": 0},
+   {"question": "A 周末做什么？", "options": ["去购物", "收拾房间、洗衣服", "去散步"], "answer": 1}
+  ]
+ }
+}

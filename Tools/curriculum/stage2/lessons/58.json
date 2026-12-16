@@ -1,0 +1,35 @@
+{
+ "lesson": 58,
+ "title": "建议和承诺",
+ "words": [
+  {"word": "shout", "pos": "动词", "meaning": "喊叫", "ipa": "ʃaʊt", "example": "Please do not shout at the children.", "translation": "请不要冲孩子们大喊大叫。", "cue": "shout 里有 out，声音大得传到外面去。shout at 某人是冲他吼。", "answers": ["大喊", "喊"]},
+  {"word": "complain", "pos": "动词", "meaning": "抱怨；投诉", "ipa": "kəmˈpleɪn", "example": "He always complains about the weather.", "translation": "他总是抱怨天气。", "cue": "complain about 某事是抱怨它。重音在后面的 plain。"},
+  {"word": "suggest", "pos": "动词", "meaning": "建议", "ipa": "səɡˈdʒɛst", "example": "I suggest we take a taxi.", "translation": "我建议我们坐出租车。", "cue": "学过的 suggestion 去掉 ion 就是动词。后面常跟一个句子或 ing 形式。", "answers": ["提议"]},
+  {"word": "recommend", "pos": "动词", "meaning": "推荐", "ipa": "ˌrɛkəˈmɛnd", "example": "Can you recommend a good restaurant?", "translation": "你能推荐一家好餐馆吗？", "cue": "一个 c 两个 m，容易写错。请人推荐就问 Can you recommend。", "answers": ["建议"]},
+  {"word": "promise", "pos": "动词", "meaning": "承诺；答应", "ipa": "ˈprɑmɪs", "example": "I promise to call you tomorrow.", "translation": "我保证明天给你打电话。", "cue": "结尾 ise 读得很轻很短。I promise 就是「我保证」，也可以作名词。", "answers": ["保证", "许诺"]},
+  {"word": "refuse", "pos": "动词", "meaning": "拒绝", "ipa": "rɪˈfjuz", "example": "She refused to answer the question.", "translation": "她拒绝回答这个问题。", "cue": "refuse to 做某事，就是不肯做。结尾的 s 读成 z 的音。"},
+  {"word": "advice", "pos": "名词", "meaning": "建议；忠告", "ipa": "ədˈvaɪs", "example": "Can you give me some advice?", "translation": "你能给我一些建议吗？", "cue": "advice 不可数，不说 an advice，要说 some advice 或 a piece of advice。", "answers": ["劝告"]},
+  {"word": "speech", "pos": "名词", "meaning": "演讲；讲话", "ipa": "spitʃ", "example": "He gave a short speech at the wedding.", "translation": "他在婚礼上做了简短的讲话。", "cue": "speak 的名词，但元音写成两个 e。发表演讲说 give a speech。", "answers": ["发言"]},
+  {"word": "speaker", "pos": "名词", "meaning": "演讲者；说话的人", "ipa": "ˈspikɚ", "example": "The speaker talked about her life.", "translation": "演讲者讲了她的人生。", "cue": "speak 加 er，就是说话的人。音箱也叫 speaker，因为声音从它出来。", "answers": ["发言人"]},
+  {"word": "listener", "pos": "名词", "meaning": "听的人；听众", "ipa": "ˈlɪsənɚ", "example": "My mother is a very good listener.", "translation": "我妈妈很善于听别人说话。", "cue": "listen 加 er，中间的 t 不发音。a good listener 是善于倾听的人。", "answers": ["倾听者"]},
+  {"word": "informal", "pos": "形容词", "meaning": "非正式的；随意的", "ipa": "ɪnˈfɔrməl", "example": "The party is informal, so wear jeans.", "translation": "派对很随意，穿牛仔裤就行。", "cue": "学过的 formal 前面加 in 表示「不」。informal 的场合，穿着说话都可以随意。"}
+ ],
+ "dialogue": {
+  "title": "吵人的狗",
+  "scene": "你的朋友抱怨邻居的狗太吵，你给他出主意。",
+  "lines": [
+   {"speaker": "A", "text": "My neighbor's dog is so noisy. I can't sleep.", "translation": "我邻居的狗太吵了，我睡不着。"},
+   {"speaker": "B", "text": "Don't just complain to me. I suggest you talk to him.", "translation": "别光跟我抱怨。我建议你去找他谈谈。"},
+   {"speaker": "A", "text": "I did. He refused to listen and shouted at me.", "translation": "谈过了。他不肯听，还冲我吼。"},
+   {"speaker": "B", "text": "Then I recommend writing him a short letter.", "translation": "那我建议你给他写封短信。"},
+   {"speaker": "A", "text": "Good advice. Should it be formal?", "translation": "好建议。要写得正式吗？"},
+   {"speaker": "B", "text": "No, keep it informal and friendly.", "translation": "不用，写得随意、友好一点。"},
+   {"speaker": "A", "text": "OK. I promise not to shout back.", "translation": "好。我保证不吼回去。"},
+   {"speaker": "B", "text": "Good. Tell me what he says.", "translation": "好。告诉我他怎么说。"}
+  ],
+  "questions": [
+   {"question": "朋友遇到了什么麻烦？", "options": ["邻居不还钱", "邻居的狗太吵", "邻居常开派对"], "answer": 1},
+   {"question": "你建议他接下来怎么做？", "options": ["搬家", "报警", "写一封友好的短信"], "answer": 2}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 63,
+ "title": "借和还",
+ "words": [
+  {"word": "borrow", "pos": "动词", "meaning": "借（入）", "ipa": "ˈbɑroʊ", "example": "Can I borrow your pen?", "translation": "我能借一下你的笔吗？", "cue": "borrow 是从别人那里借进来。Can I borrow 是开口借东西最常用的话。", "answers": ["借", "借入", "借用"]},
+  {"word": "lend", "pos": "动词", "meaning": "借（出）", "ipa": "lɛnd", "example": "Can you lend me ten dollars?", "translation": "你能借我十美元吗？", "cue": "lend 是把自己的东西借出去，方向和 borrow 相反。过去式是 lent。", "answers": ["借", "借出", "借给"]},
+  {"word": "share", "pos": "动词", "meaning": "分享；合用", "ipa": "ʃɛr", "example": "I share a room with my brother.", "translation": "我和哥哥合住一个房间。", "cue": "share 是一起用，或者分一些给别人。读音和 care 押韵。", "answers": ["共用", "分"]},
+  {"word": "collect", "pos": "动词", "meaning": "收集；领取", "ipa": "kəˈlɛkt", "example": "He collects old stamps.", "translation": "他收集旧邮票。", "cue": "collect 是把东西一个个收到一起，集邮就是 collect stamps。", "answers": ["收藏"]},
+  {"word": "receive", "pos": "动词", "meaning": "收到", "ipa": "rɪˈsiv", "example": "I received your letter yesterday.", "translation": "我昨天收到了你的信。", "cue": "学过的 receipt 是收据，receive 是收到。c 后面先写 e 再写 i。", "answers": ["接到"]},
+  {"word": "steal", "pos": "动词", "meaning": "偷", "ipa": "stil", "example": "Someone tried to steal my bike.", "translation": "有人想偷我的自行车。", "cue": "读音和学过的 steel 完全一样。过去式不规则，是 stole。", "answers": ["偷窃"]},
+  {"word": "hide", "pos": "动词", "meaning": "藏；躲", "ipa": "haɪd", "example": "The cat likes to hide under the bed.", "translation": "这只猫喜欢躲在床底下。", "cue": "hide 是把东西或者自己藏起来。过去式是 hid，元音变短。", "answers": ["躲藏", "隐藏"]},
+  {"word": "spend", "pos": "动词", "meaning": "花（钱）；度过", "ipa": "spɛnd", "example": "I spend too much money on clothes.", "translation": "我在衣服上花钱太多了。", "cue": "花钱和花时间都用 spend，花在什么上面用 on。过去式是 spent。", "answers": ["花", "花钱", "花费"]},
+  {"word": "sell", "pos": "动词", "meaning": "卖", "ipa": "sɛl", "example": "They sell fresh bread every morning.", "translation": "他们每天早上卖新鲜面包。", "cue": "sell 是卖，buy 是买，正好一对。学过的 sale 是它的名词。", "answers": ["出售"]},
+  {"word": "deal", "pos": "名词", "meaning": "交易；协议", "ipa": "dil", "example": "We got a good deal on the car.", "translation": "这辆车我们买得很划算。", "cue": "a good deal 是划算的买卖。It's a deal 就是「成交，说定了」。", "answers": ["买卖"]},
+  {"word": "contain", "pos": "动词", "meaning": "包含；装有", "ipa": "kənˈteɪn", "example": "This box contains old photos.", "translation": "这个盒子里装着旧照片。", "cue": "contain 是里面装着或含有。装东西的容器就叫 container。", "answers": ["含有"]},
+  {"word": "include", "pos": "动词", "meaning": "包括", "ipa": "ɪnˈklud", "example": "The price includes breakfast.", "translation": "价格包含早餐。", "cue": "include 是把某一项算在里面。问价钱时常问 Is tax included。", "answers": ["包含"]}
+ ],
+ "dialogue": {
+  "title": "又来借钱",
+  "scene": "你想买一件打折的夹克，找朋友山姆借钱。",
+  "lines": [
+   {"speaker": "A", "text": "Hi, Sam. Can I borrow twenty dollars?", "translation": "嗨，山姆。我能借二十美元吗？"},
+   {"speaker": "B", "text": "Again? You always spend your money so fast.", "translation": "又借？你花钱总是这么快。"},
+   {"speaker": "A", "text": "I know. But I found a great deal on a jacket.", "translation": "我知道。可我看到一件夹克特别划算。"},
+   {"speaker": "B", "text": "Does the price include tax?", "translation": "价格含税吗？"},
+   {"speaker": "A", "text": "Yes. And they only sell it this week.", "translation": "含。而且他们只卖这一个星期。"},
+   {"speaker": "B", "text": "OK. I'll lend you the money this time.", "translation": "好吧。这次我借给你。"},
+   {"speaker": "A", "text": "Thanks! I'll return it when I receive my salary.", "translation": "谢谢！我一拿到工资就还你。"},
+   {"speaker": "B", "text": "Good. And don't hide from me next month!", "translation": "好。下个月可别躲着我！"}
+  ],
+  "questions": [
+   {"question": "你借钱想买什么？", "options": ["一双鞋", "一件夹克", "一部手机"], "answer": 1},
+   {"question": "你打算什么时候还钱？", "options": ["明天", "下个星期一", "拿到工资的时候"], "answer": 2}
+  ]
+ }
+}

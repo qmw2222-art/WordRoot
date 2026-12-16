@@ -1,0 +1,36 @@
+{
+ "lesson": 47,
+ "title": "害怕和兴奋",
+ "words": [
+  {"word": "afraid", "pos": "形容词", "meaning": "害怕的", "ipa": "əˈfreɪd", "example": "I'm afraid of big dogs.", "translation": "我怕大狗。", "cue": "怕什么就说 afraid of 什么。I'm afraid 还能客气地表示「恐怕」。", "answers": ["恐怕"]},
+  {"word": "scared", "pos": "形容词", "meaning": "害怕的", "ipa": "skɛrd", "example": "She was scared of the dark.", "translation": "她怕黑。", "cue": "scared 和 afraid 意思差不多，更口语，后面也接 of。", "answers": ["受惊的"]},
+  {"word": "scary", "pos": "形容词", "meaning": "吓人的", "ipa": "ˈskɛri", "example": "That movie was really scary.", "translation": "那部电影真的很吓人。", "cue": "东西吓人是 scary，人被吓到是 scared。", "answers": ["可怕的", "恐怖的"]},
+  {"word": "nervous", "pos": "形容词", "meaning": "紧张的", "ipa": "ˈnɝvəs", "example": "I always feel nervous before a test.", "translation": "考试前我总是很紧张。", "cue": "考试、面试、上台之前的那种紧张，就是 nervous。", "answers": ["不安的"]},
+  {"word": "worried", "pos": "形容词", "meaning": "担心的", "ipa": "ˈwɝid", "example": "Your mother is worried about you.", "translation": "你妈妈很担心你。", "cue": "担心谁、担心什么事，说 worried about。", "answers": ["担忧的"]},
+  {"word": "worry", "pos": "动词", "meaning": "担心", "ipa": "ˈwɝi", "example": "Don't worry, we have time.", "translation": "别担心，我们有时间。", "cue": "Don't worry 就是「别担心」，天天用得上。worried 是它变来的形容词。", "answers": ["担忧", "发愁"]},
+  {"word": "excited", "pos": "形容词", "meaning": "兴奋的；激动的", "ipa": "ɪkˈsaɪtɪd", "example": "The kids are excited about the trip.", "translation": "孩子们对这次旅行很兴奋。", "cue": "人觉得兴奋用 excited，常说 excited about 某件事。"},
+  {"word": "exciting", "pos": "形容词", "meaning": "令人兴奋的", "ipa": "ɪkˈsaɪtɪŋ", "example": "It was an exciting game.", "translation": "那是一场激动人心的比赛。", "cue": "事情让人兴奋用 exciting，人自己兴奋用 excited。", "answers": ["激动人心的", "刺激的"]},
+  {"word": "bored", "pos": "形容词", "meaning": "感到无聊的", "ipa": "bɔrd", "example": "I'm bored. Let's go out.", "translation": "我好无聊。我们出去吧。", "cue": "人觉得没意思是 bored。别和 board 板子弄混，两个词读音一样。", "answers": ["无聊的", "厌烦的"]},
+  {"word": "boring", "pos": "形容词", "meaning": "无聊的；乏味的", "ipa": "ˈbɔrɪŋ", "example": "This book is so boring.", "translation": "这本书太无聊了。", "cue": "书、电影、课没意思是 boring。说 I'm boring 就成了「我这人很无趣」。", "answers": ["没意思的"]},
+  {"word": "surprised", "pos": "形容词", "meaning": "惊讶的", "ipa": "sɚˈpraɪzd", "example": "I was surprised to see him there.", "translation": "在那儿看到他，我很惊讶。", "cue": "surprise 加 d，是人感到惊讶。常说 surprised to see 或 surprised at。", "answers": ["吃惊的", "意外的"]},
+  {"word": "surprising", "pos": "形容词", "meaning": "令人惊讶的", "ipa": "sɚˈpraɪzɪŋ", "example": "The news was very surprising.", "translation": "这个消息非常令人惊讶。", "cue": "又是一对：消息是 surprising，听到消息的人是 surprised。", "answers": ["出人意料的", "惊人的"]}
+ ],
+ "dialogue": {
+  "title": "第一次坐飞机",
+  "scene": "你明天第一次坐飞机，朋友来问你的心情。",
+  "lines": [
+   {"speaker": "A", "text": "Are you excited about your trip tomorrow?", "translation": "明天要出门了，你兴奋吗？"},
+   {"speaker": "B", "text": "Yes, but I'm a little nervous too.", "translation": "兴奋，不过也有点紧张。"},
+   {"speaker": "A", "text": "Why? Are you afraid of flying?", "translation": "为什么？你怕坐飞机吗？"},
+   {"speaker": "B", "text": "Not really afraid. I just worry too much.", "translation": "也不算怕，我就是想得太多。"},
+   {"speaker": "A", "text": "Don't worry. Flying isn't scary at all.", "translation": "别担心，坐飞机一点也不吓人。"},
+   {"speaker": "B", "text": "Really? I'm surprised to hear that.", "translation": "真的吗？听你这么说我挺意外的。"},
+   {"speaker": "A", "text": "It's a little boring, so take a book.", "translation": "其实有点无聊，带本书吧。"},
+   {"speaker": "B", "text": "Boring is fine. I feel better now.", "translation": "无聊没关系。我现在好多了。"}
+  ],
+  "questions": [
+   {"question": "B 现在的心情怎么样？", "options": ["很无聊", "又兴奋又有点紧张", "一点也不在乎"], "answer": 1},
+   {"question": "A 觉得坐飞机怎么样？", "options": ["有点无聊，但不吓人", "非常吓人", "特别刺激"], "answer": 0}
+  ]
+ }
+}

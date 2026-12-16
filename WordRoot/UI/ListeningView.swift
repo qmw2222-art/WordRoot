@@ -3,6 +3,9 @@ import SwiftUI
 /// Listen first without the text, answer two questions, then read along.
 struct ListeningView: View {
     let dialogue: ListeningDialogue
+    /// A second-stage dialogue. Its lesson number is not a day of the 100-day plan, so nothing is logged under that day.
+    var stage2 = false
+    var onFinish: (() -> Void)?
 
     @Environment(SpeechPlayer.self) private var speaker
     @Environment(\.dismiss) private var dismiss
@@ -46,7 +49,7 @@ struct ListeningView: View {
             .frame(maxWidth: 640).frame(maxWidth: .infinity, alignment: .leading)
         }
         .background(MapStyle.page.ignoresSafeArea())
-        .navigationTitle("第 \(dialogue.day) 天 · 听对话").navigationBarTitleDisplayMode(.inline)
+        .navigationTitle(stage2 ? "第 \(dialogue.day) 课 · 听对话" : "第 \(dialogue.day) 天 · 听对话").navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar).toolbar(.hidden, for: .tabBar)
         .onChange(of: speaker.lastCompletedID) { _, id in if id == "listening.all" { heardOnce = true } }
         .onDisappear {
@@ -115,7 +118,9 @@ struct ListeningView: View {
                 .padding(.vertical, 9)
                 if index < dialogue.lines.count - 1 { Divider() }
             }
-            Button { dismiss() } label: { Text("回到今天的任务").font(.headline).frame(maxWidth: .infinity, minHeight: 52) }
+            Button { if let onFinish { onFinish() } else { dismiss() } } label: {
+                Text(stage2 ? "完成这一课" : "回到今天的任务").font(.headline).frame(maxWidth: .infinity, minHeight: 52)
+            }
                 .buttonStyle(.borderedProminent).tint(MapStyle.accent).padding(.top, 16)
                 .accessibilityIdentifier("listening.done")
         }
@@ -131,6 +136,11 @@ struct ListeningView: View {
     private func check() {
         checked = true
         let score = correctCount
+        if stage2 {
+            // Still a day of study, but not the listening of day N of the 100-day plan.
+            journalData = StudyJournal.decode(journalData).marking(.now).encoded
+            return
+        }
         journalData = StudyJournal.decode(journalData).updating(day: dialogue.day) {
             $0.listeningDoneAt = $0.listeningDoneAt ?? .now
             $0.listeningCorrect = max($0.listeningCorrect ?? 0, score)

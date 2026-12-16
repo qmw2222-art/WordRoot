@@ -1,0 +1,36 @@
+{
+ "lesson": 61,
+ "title": "动手做",
+ "words": [
+  {"word": "catch", "pos": "动词", "meaning": "接住；赶上", "ipa": "kætʃ", "example": "Can you catch the ball?", "translation": "你能接住球吗？", "cue": "catch 是接住飞来的东西，赶上公共汽车也说 catch a bus。过去式是 caught。", "answers": ["抓住"]},
+  {"word": "throw", "pos": "动词", "meaning": "扔", "ipa": "θroʊ", "example": "Do not throw your clothes on the floor.", "translation": "别把衣服扔在地板上。", "cue": "throw 是扔出去，catch 是接住，正好一对。过去式是 threw。", "answers": ["投", "抛"]},
+  {"word": "hit", "pos": "动词", "meaning": "打；撞", "ipa": "hɪt", "example": "He hit the ball very hard.", "translation": "他把球打得很用力。", "cue": "hit 的过去式还是 hit，不变。打球、打人、撞到东西都能用。", "answers": ["击中"]},
+  {"word": "hold", "pos": "动词", "meaning": "拿着；握住", "ipa": "hoʊld", "example": "Can you hold my bag for a minute?", "translation": "你能帮我拿一下包吗？", "cue": "hold 是拿在手里不放。电话里说 hold on，是「请稍等」。", "answers": ["抱着", "抓住"]},
+  {"word": "pick", "pos": "动词", "meaning": "挑选；摘", "ipa": "pɪk", "example": "Pick a color you like.", "translation": "挑一个你喜欢的颜色。", "cue": "pick 是用手挑出来或摘下来。pick up 是捡起来，也指开车接人。", "answers": ["选"]},
+  {"word": "knock", "pos": "动词", "meaning": "敲", "ipa": "nɑk", "example": "Someone is knocking on the door.", "translation": "有人在敲门。", "cue": "开头的 k 不发音。敲门说 knock on the door。"},
+  {"word": "fill", "pos": "动词", "meaning": "装满；填", "ipa": "fɪl", "example": "She filled the bottle with water.", "translation": "她把瓶子装满了水。", "cue": "学过的 full 是满的，fill 是把它装满。填表格说 fill in。", "answers": ["填满"]},
+  {"word": "fix", "pos": "动词", "meaning": "修理", "ipa": "fɪks", "example": "My father can fix the bike.", "translation": "我爸爸会修这辆自行车。", "cue": "fix 是口语里最常用的「修」。学过的 fixed 是「固定的」，来自它的另一个意思。", "answers": ["修", "修好"]},
+  {"word": "repair", "pos": "动词", "meaning": "修理", "ipa": "rɪˈpɛr", "example": "They are repairing the road.", "translation": "他们正在修路。", "cue": "repair 和 fix 意思一样，稍正式，修车修路常用。后半读起来像 pair。", "answers": ["修", "维修"]},
+  {"word": "remove", "pos": "动词", "meaning": "拿走；去掉", "ipa": "rɪˈmuv", "example": "Please remove your shoes at the door.", "translation": "请在门口脱鞋。", "cue": "move 前面加 re，把东西移开。脱鞋、摘帽子也可以用 remove。", "answers": ["移走", "脱掉"]},
+  {"word": "replace", "pos": "动词", "meaning": "更换；替换", "ipa": "rɪˈpleɪs", "example": "We need to replace the old lamp.", "translation": "我们得把那盏旧灯换掉。", "cue": "place 前面加 re，在原来的位置放一个新的，就是更换。", "answers": ["取代", "换"]},
+  {"word": "break", "pos": "动词", "meaning": "打破；弄坏", "ipa": "breɪk", "example": "Be careful not to break the glass.", "translation": "小心别把玻璃杯打破了。", "cue": "读音和学过的 brake 完全一样。学过的 broken 是它的过去分词。", "answers": ["打碎"]}
+ ],
+ "dialogue": {
+  "title": "窗户破了",
+  "scene": "你回到家，发现窗户的玻璃破了，问家人怎么回事。",
+  "lines": [
+   {"speaker": "A", "text": "What happened to the window?", "translation": "窗户怎么了？"},
+   {"speaker": "B", "text": "The kids were throwing a ball, and it hit the glass.", "translation": "孩子们在扔球，球砸到玻璃上了。"},
+   {"speaker": "A", "text": "Oh no. Did it break?", "translation": "天哪。破了吗？"},
+   {"speaker": "B", "text": "Yes. I removed the broken glass, but I can't fix it myself.", "translation": "破了。碎玻璃我清走了，可我自己修不了。"},
+   {"speaker": "A", "text": "Don't worry. I can replace the glass tomorrow.", "translation": "别担心。我明天可以换块玻璃。"},
+   {"speaker": "B", "text": "Thanks! Can you hold this box for me?", "translation": "谢谢！你能帮我拿一下这个箱子吗？"},
+   {"speaker": "A", "text": "OK. Next time, tell them to catch the ball!", "translation": "好。下次叫他们把球接住！"},
+   {"speaker": "B", "text": "I will.", "translation": "我会的。"}
+  ],
+  "questions": [
+   {"question": "窗户是怎么破的？", "options": ["被球砸破的", "被风吹破的", "被小偷打破的"], "answer": 0},
+   {"question": "玻璃什么时候能换好？", "options": ["今天晚上", "明天", "下个星期"], "answer": 1}
+  ]
+ }
+}

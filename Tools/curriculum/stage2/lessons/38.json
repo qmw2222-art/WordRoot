@@ -1,0 +1,36 @@
+{
+ "lesson": 38,
+ "title": "在学校",
+ "words": [
+  {"word": "class", "pos": "名词", "meaning": "班级；课", "ipa": "klæs", "example": "Our class starts at nine.", "translation": "我们的课九点开始。", "cue": "class 既是「班级」也是「一节课」。上课的时候说 in class。", "answers": ["班", "一节课"]},
+  {"word": "classroom", "pos": "名词", "meaning": "教室", "ipa": "ˈklæsˌrum", "example": "The classroom is on the second floor.", "translation": "教室在二楼。", "cue": "class 加 room，上课的房间就是教室。"},
+  {"word": "lesson", "pos": "名词", "meaning": "一节课；课", "ipa": "ˈlɛsən", "example": "I have a piano lesson today.", "translation": "我今天有一节钢琴课。", "cue": "lesson 是一节课或一课书的内容。钢琴课说 piano lesson。", "answers": ["课程"]},
+  {"word": "course", "pos": "名词", "meaning": "课程", "ipa": "kɔrs", "example": "I am taking a cooking course.", "translation": "我在上一门烹饪课程。", "cue": "course 是一整门课程，由很多节 lesson 组成。上一门课说 take a course。", "answers": ["一门课"]},
+  {"word": "student", "pos": "名词", "meaning": "学生", "ipa": "ˈstudənt", "example": "She is a student at this school.", "translation": "她是这所学校的学生。", "cue": "student 和 study 开头一样，学习的人就是学生。"},
+  {"word": "teacher", "pos": "名词", "meaning": "老师", "ipa": "ˈtitʃɚ", "example": "Our teacher is very kind.", "translation": "我们的老师人很好。", "cue": "teach 是教，加 er 就是教的人，老师。", "answers": ["教师"]},
+  {"word": "exam", "pos": "名词", "meaning": "考试", "ipa": "ɪɡˈzæm", "example": "We have an exam on Friday.", "translation": "我们星期五有考试。", "cue": "exam 是 examination 的简短说法。参加考试说 take an exam。"},
+  {"word": "college", "pos": "名词", "meaning": "大学；学院", "ipa": "ˈkɑlɪdʒ", "example": "My brother goes to college.", "translation": "我哥哥在上大学。", "cue": "美国人说上大学常说 go to college。结尾 ege 读得很轻。"},
+  {"word": "university", "pos": "名词", "meaning": "大学", "ipa": "ˌjunəˈvɝsəti", "example": "My sister studies at a big university.", "translation": "我姐姐在一所很大的大学读书。", "cue": "university 开头读得像 you，所以前面用 a 不用 an。"},
+  {"word": "professor", "pos": "名词", "meaning": "教授", "ipa": "prəˈfɛsɚ", "example": "The professor answered my question.", "translation": "教授回答了我的问题。", "cue": "professor 是大学里的教授。拼写是一个 f 两个 s。"},
+  {"word": "lecture", "pos": "名词", "meaning": "讲座；讲课", "ipa": "ˈlɛktʃɚ", "example": "The lecture starts at ten.", "translation": "讲座十点开始。", "cue": "lecture 是大学里老师讲、学生听的大课。结尾 ture 和 picture 一样读。", "answers": ["大课", "演讲"]},
+  {"word": "term", "pos": "名词", "meaning": "学期", "ipa": "tɝm", "example": "The new term starts in September.", "translation": "新学期九月开始。", "cue": "term 是学期，英国学校常用。美国大学多说 semester。"}
+ ],
+ "dialogue": {
+  "title": "新学期第一天",
+  "scene": "你刚上大学，在教室门口和一个新同学聊起来。",
+  "lines": [
+   {"speaker": "A", "text": "Hi! Are you a student here?", "translation": "嗨！你是这里的学生吗？"},
+   {"speaker": "B", "text": "Yes. This is my first term at this university.", "translation": "是的。这是我在这所大学的第一个学期。"},
+   {"speaker": "A", "text": "Me too. Which course are you taking?", "translation": "我也是。你上哪门课程？"},
+   {"speaker": "B", "text": "English. My class is in that classroom.", "translation": "英语。我的课就在那间教室。"},
+   {"speaker": "A", "text": "Who is your teacher?", "translation": "你的老师是谁？"},
+   {"speaker": "B", "text": "A new professor. Her lectures are great.", "translation": "一位新来的教授。她讲课讲得很好。"},
+   {"speaker": "A", "text": "Do you have an exam this term?", "translation": "你这学期有考试吗？"},
+   {"speaker": "B", "text": "Yes, in December. I need to study hard!", "translation": "有，在十二月。我得好好学习！"}
+  ],
+  "questions": [
+   {"question": "对方上的是哪门课程？", "options": ["钢琴", "英语", "烹饪"], "answer": 1},
+   {"question": "考试在什么时候？", "options": ["九月", "星期五", "十二月"], "answer": 2}
+  ]
+ }
+}

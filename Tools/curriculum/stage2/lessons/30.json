@@ -1,0 +1,36 @@
+{
+ "lesson": 30,
+ "title": "音乐",
+ "words": [
+  {"word": "guitar", "pos": "名词", "meaning": "吉他", "ipa": "ɡɪˈtɑr", "example": "He plays the guitar every evening.", "translation": "他每天晚上弹吉他。", "cue": "读音就像「吉他」，重音在后面。gu 里的 u 不发音。弹吉他是 play the guitar。"},
+  {"word": "piano", "pos": "名词", "meaning": "钢琴", "ipa": "piˈænoʊ", "example": "My daughter is learning the piano.", "translation": "我女儿在学钢琴。", "cue": "重音在中间的 a 上。弹钢琴是 play the piano，乐器前面要加 the。"},
+  {"word": "jazz", "pos": "名词", "meaning": "爵士乐", "ipa": "dʒæz", "example": "We listened to jazz at a small bar.", "translation": "我们在一家小酒吧听了爵士乐。", "cue": "中文的「爵士」就是照 jazz 的读音来的。结尾是两个 z。", "answers": ["爵士"]},
+  {"word": "pop", "pos": "名词", "meaning": "流行音乐", "ipa": "pɑp", "example": "I like pop more than jazz.", "translation": "比起爵士乐，我更喜欢流行音乐。", "cue": "流行音乐也说 pop music。o 读得像 hot 里的 o，嘴巴要张大。", "answers": ["流行乐"]},
+  {"word": "classical", "pos": "形容词", "meaning": "古典的", "ipa": "ˈklæsɪkəl", "example": "Classical music helps me sleep.", "translation": "古典音乐能帮我入睡。", "cue": "古典音乐是 classical music，不要说成 classic music。结尾 cal 读得很轻。"},
+  {"word": "musical", "pos": "形容词", "meaning": "音乐的；音乐剧", "ipa": "ˈmjuzɪkəl", "example": "Can you play a musical instrument?", "translation": "你会演奏乐器吗？", "cue": "music 加 al 变成形容词。乐器是 musical instrument。当名词时是音乐剧。"},
+  {"word": "musician", "pos": "名词", "meaning": "音乐家；乐手", "ipa": "mjuˈzɪʃən", "example": "Her brother is a jazz musician.", "translation": "她哥哥是爵士乐手。", "cue": "music 加 ian 表示做这一行的人。重音移到中间，结尾 cian 读成「申」。"},
+  {"word": "sing", "pos": "动词", "meaning": "唱；唱歌", "ipa": "sɪŋ", "example": "We always sing in the car.", "translation": "我们总是在车里唱歌。", "cue": "sing a song 就是唱一首歌，两个词长得很像。过去式是 sang。"},
+  {"word": "singer", "pos": "名词", "meaning": "歌手", "ipa": "ˈsɪŋɚ", "example": "The singer has a beautiful voice.", "translation": "这位歌手的嗓音很美。", "cue": "sing 加 er 就是唱歌的人。中间的 g 不单独发音，不要读成 finger 那样。", "answers": ["歌唱家"]},
+  {"word": "singing", "pos": "名词", "meaning": "唱歌；歌声", "ipa": "ˈsɪŋɪŋ", "example": "I can hear singing from the next room.", "translation": "我能听到隔壁房间传来的歌声。", "cue": "sing 加 ing，当名词用，指唱歌这件事，也指听到的歌声。"},
+  {"word": "concert", "pos": "名词", "meaning": "音乐会；演唱会", "ipa": "ˈkɑnsɚt", "example": "The concert starts at eight tonight.", "translation": "音乐会今晚八点开始。", "cue": "重音在前面，中间的 c 读成 s 的音。去听音乐会是 go to a concert。"},
+  {"word": "dance", "pos": "动词", "meaning": "跳舞；舞蹈", "ipa": "dæns", "example": "Let's dance to this song.", "translation": "我们跟着这首歌跳舞吧。", "cue": "dance 既是跳舞这个动作，也是名词舞蹈。跟着音乐跳说 dance to the music。"}
+ ],
+ "dialogue": {
+  "title": "周五的音乐会",
+  "scene": "你和同事聊各自喜欢的音乐，约好一起去听音乐会。",
+  "lines": [
+   {"speaker": "A", "text": "What kind of music do you like?", "translation": "你喜欢什么类型的音乐？"},
+   {"speaker": "B", "text": "I love jazz. I play the piano a little, too.", "translation": "我很喜欢爵士乐。我也会弹一点钢琴。"},
+   {"speaker": "A", "text": "Really? I like pop. I sing and play the guitar.", "translation": "真的吗？我喜欢流行音乐。我唱歌，也弹吉他。"},
+   {"speaker": "B", "text": "Then you are a musician!", "translation": "那你是个音乐人啊！"},
+   {"speaker": "A", "text": "No, I'm not. There is a jazz concert on Friday night. Do you want to go?", "translation": "不，算不上。星期五晚上有一场爵士音乐会，你想去吗？"},
+   {"speaker": "B", "text": "Yes! Who is the singer?", "translation": "想！歌手是谁？"},
+   {"speaker": "A", "text": "A young woman from Paris. People say her singing is beautiful.", "translation": "一位来自巴黎的年轻女士。大家都说她唱得很美。"},
+   {"speaker": "B", "text": "Great. Maybe we can dance, too.", "translation": "太好了。也许我们还能跳跳舞。"}
+  ],
+  "questions": [
+   {"question": "B 喜欢什么音乐？", "options": ["爵士乐", "流行音乐", "古典音乐"], "answer": 0},
+   {"question": "音乐会在什么时候？", "options": ["星期六上午", "今天晚上", "星期五晚上"], "answer": 2}
+  ]
+ }
+}

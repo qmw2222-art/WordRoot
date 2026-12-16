@@ -1,0 +1,36 @@
+{
+ "lesson": 29,
+ "title": "户外活动",
+ "words": [
+  {"word": "swimming", "pos": "名词", "meaning": "游泳", "ipa": "ˈswɪmɪŋ", "example": "Swimming is good for your back.", "translation": "游泳对你的背有好处。", "cue": "swim 加 ing 要多写一个 m。go swimming 就是去游泳。"},
+  {"word": "ski", "pos": "动词", "meaning": "滑雪", "ipa": "ski", "example": "I want to learn to ski this winter.", "translation": "今年冬天我想学滑雪。", "cue": "ski 只有三个字母，结尾的 i 读长音，像中文的「衣」。"},
+  {"word": "skiing", "pos": "名词", "meaning": "滑雪；滑雪运动", "ipa": "ˈskiɪŋ", "example": "We go skiing in the mountains every year.", "translation": "我们每年都去山里滑雪。", "cue": "ski 直接加 ing，两个 i 连着写。go skiing 是去滑雪。"},
+  {"word": "sailing", "pos": "名词", "meaning": "帆船运动；航行", "ipa": "ˈseɪlɪŋ", "example": "They go sailing on the lake in summer.", "translation": "他们夏天在湖上玩帆船。", "cue": "sail 是帆，也是坐船航行。加 ing 就是帆船运动，go sailing。"},
+  {"word": "camping", "pos": "名词", "meaning": "露营", "ipa": "ˈkæmpɪŋ", "example": "We went camping by the river last weekend.", "translation": "上周末我们去河边露营了。", "cue": "和 swimming、skiing 一样，说 go camping，去露营。", "answers": ["野营"]},
+  {"word": "camp", "pos": "名词", "meaning": "营地；露营", "ipa": "kæmp", "example": "Our camp was near a small lake.", "translation": "我们的营地在一个小湖边。", "cue": "camp 是营地，也可以当动词表示露营。孩子去的夏令营叫 summer camp。", "answers": ["野营"]},
+  {"word": "climb", "pos": "动词", "meaning": "爬；攀登", "ipa": "klaɪm", "example": "We climbed the hill before lunch.", "translation": "我们午饭前爬上了那座小山。", "cue": "结尾的 b 不发音。爬山、爬树、爬楼梯都用 climb。"},
+  {"word": "ride", "pos": "动词", "meaning": "骑；乘坐", "ipa": "raɪd", "example": "Can you ride a horse?", "translation": "你会骑马吗？", "cue": "骑马、骑车用 ride，坐公共汽车也可以说 ride the bus。过去式是 rode。"},
+  {"word": "cycle", "pos": "动词", "meaning": "骑自行车", "ipa": "ˈsaɪkəl", "example": "I cycle to work when the weather is good.", "translation": "天气好的时候我骑自行车上班。", "cue": "开头的 cy 读成「赛」。cycle 本来是圆圈，轮子转圈就是骑车。", "answers": ["骑车"]},
+  {"word": "bicycle", "pos": "名词", "meaning": "自行车", "ipa": "ˈbaɪsɪkəl", "example": "He goes to school by bicycle.", "translation": "他骑自行车上学。", "cue": "bi 是二，cycle 是轮子，两个轮子就是自行车。", "answers": ["单车", "脚踏车"]},
+  {"word": "bike", "pos": "名词", "meaning": "自行车", "ipa": "baɪk", "example": "I ride my bike to the park on Sundays.", "translation": "我星期天骑自行车去公园。", "cue": "bike 是 bicycle 的口语说法，平时更常用。骑车是 ride a bike。", "answers": ["单车", "脚踏车"]},
+  {"word": "hobby", "pos": "名词", "meaning": "爱好", "ipa": "ˈhɑbi", "example": "My hobby is climbing mountains.", "translation": "我的爱好是爬山。", "cue": "中间两个 b。复数把 y 变成 ies，写成 hobbies。", "answers": ["业余爱好", "兴趣"]}
+ ],
+ "dialogue": {
+  "title": "周末去哪儿玩",
+  "scene": "你和朋友聊这个周末去户外做什么。",
+  "lines": [
+   {"speaker": "A", "text": "What do you do on weekends?", "translation": "你周末都做什么？"},
+   {"speaker": "B", "text": "I ride my bike or go swimming. What about you?", "translation": "我骑自行车或者去游泳。你呢？"},
+   {"speaker": "A", "text": "My hobby is camping. I camp by the lake every month.", "translation": "我的爱好是露营。我每个月都去湖边露营。"},
+   {"speaker": "B", "text": "That sounds great. Can I come with you this Saturday?", "translation": "听起来很棒。这个星期六我能跟你一起去吗？"},
+   {"speaker": "A", "text": "Yes, you can. We can climb the hill in the morning.", "translation": "可以啊。我们上午可以爬那座小山。"},
+   {"speaker": "B", "text": "Good. Is it far? Can we cycle there?", "translation": "好。远吗？我们能骑车去吗？"},
+   {"speaker": "A", "text": "No, it's too far. I'll drive.", "translation": "不行，太远了。我开车。"},
+   {"speaker": "B", "text": "OK. See you on Saturday morning.", "translation": "好的。星期六上午见。"}
+  ],
+  "questions": [
+   {"question": "A 的爱好是什么？", "options": ["游泳", "露营", "滑雪"], "answer": 1},
+   {"question": "他们星期六怎么去湖边？", "options": ["骑自行车", "坐公共汽车", "开车"], "answer": 2}
+  ]
+ }
+}

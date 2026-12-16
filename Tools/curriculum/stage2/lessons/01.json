@@ -1,0 +1,36 @@
+{
+ "lesson": 1,
+ "title": "数到一百",
+ "words": [
+  {"word": "eleven", "pos": "数词", "meaning": "十一", "ipa": "ɪˈlɛvən", "example": "I have eleven apples.", "translation": "我有十一个苹果。", "cue": "ten 后面就是 eleven，十一。它和 twelve 是两个要单独记的数。"},
+  {"word": "twelve", "pos": "数词", "meaning": "十二", "ipa": "twɛlv", "example": "There are twelve eggs in the box.", "translation": "盒子里有十二个鸡蛋。", "cue": "twelve 开头的 tw 和 two 一样，十加二就是十二。"},
+  {"word": "thirteen", "pos": "数词", "meaning": "十三", "ipa": "ˌθɝˈtin", "example": "My sister is thirteen.", "translation": "我妹妹十三岁。", "cue": "thir 是 three 变来的，加上 teen 就是十三。十三到十九都带 teen。"},
+  {"word": "fifteen", "pos": "数词", "meaning": "十五", "ipa": "ˌfɪfˈtin", "example": "The bus comes in fifteen minutes.", "translation": "公共汽车十五分钟后到。", "cue": "five 变成 fif，再加 teen，就是十五。"},
+  {"word": "eighteen", "pos": "数词", "meaning": "十八", "ipa": "ˌeɪˈtin", "example": "He is eighteen this year.", "translation": "他今年十八岁。", "cue": "eight 加 teen，中间只写一个 t，就是十八。"},
+  {"word": "thirty", "pos": "数词", "meaning": "三十", "ipa": "ˈθɝti", "example": "We have thirty minutes.", "translation": "我们有三十分钟。", "cue": "结尾是 ty 的都是整十。thirty 是三十，thirteen 是十三，别听混。"},
+  {"word": "forty", "pos": "数词", "meaning": "四十", "ipa": "ˈfɔrti", "example": "My father is forty.", "translation": "我爸爸四十岁。", "cue": "four 去掉 u 再加 ty，就是四十。写的时候没有 u。"},
+  {"word": "fifty", "pos": "数词", "meaning": "五十", "ipa": "ˈfɪfti", "example": "This bag is fifty dollars.", "translation": "这个包五十美元。", "cue": "和 fifteen 一样用 fif，加 ty 就是五十。"},
+  {"word": "sixty", "pos": "数词", "meaning": "六十", "ipa": "ˈsɪksti", "example": "There are sixty minutes in an hour.", "translation": "一小时有六十分钟。", "cue": "six 直接加 ty，就是六十。"},
+  {"word": "seventy", "pos": "数词", "meaning": "七十", "ipa": "ˈsɛvənti", "example": "My mother is seventy.", "translation": "我妈妈七十岁。", "cue": "seven 直接加 ty，就是七十。"},
+  {"word": "eighty", "pos": "数词", "meaning": "八十", "ipa": "ˈeɪti", "example": "The ticket is eighty dollars.", "translation": "这张票八十美元。", "cue": "eight 加 y，就是八十，中间只写一个 t。"},
+  {"word": "ninety", "pos": "数词", "meaning": "九十", "ipa": "ˈnaɪnti", "example": "Ninety and ten make one hundred.", "translation": "九十加十等于一百。", "cue": "nine 直接加 ty，就是九十。再加十就到 one hundred 了。"}
+ ],
+ "dialogue": {
+  "title": "一共多少钱",
+  "scene": "你在小店买水果，和店员算一共多少钱。",
+  "lines": [
+   {"speaker": "A", "text": "How much are the apples?", "translation": "苹果多少钱？"},
+   {"speaker": "B", "text": "Twelve apples are thirty dollars.", "translation": "十二个苹果三十美元。"},
+   {"speaker": "A", "text": "And the oranges?", "translation": "那橙子呢？"},
+   {"speaker": "B", "text": "Fifteen oranges are forty dollars.", "translation": "十五个橙子四十美元。"},
+   {"speaker": "A", "text": "OK. I'll take the apples and the oranges.", "translation": "好，苹果和橙子我都要。"},
+   {"speaker": "B", "text": "That is seventy dollars.", "translation": "一共七十美元。"},
+   {"speaker": "A", "text": "Here is one hundred.", "translation": "给你一百。"},
+   {"speaker": "B", "text": "Thanks. Here is thirty dollars back.", "translation": "谢谢。找你三十美元。"}
+  ],
+  "questions": [
+   {"question": "十二个苹果多少钱？", "options": ["三十美元", "四十美元", "十三美元"], "answer": 0},
+   {"question": "店员找了多少钱？", "options": ["七十美元", "三十美元", "一百美元"], "answer": 1}
+  ]
+ }
+}

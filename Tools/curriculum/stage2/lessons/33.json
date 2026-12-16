@@ -1,0 +1,35 @@
+{
+ "lesson": 33,
+ "title": "玩和爱好",
+ "words": [
+  {"word": "game", "pos": "名词", "meaning": "游戏；比赛", "ipa": "ɡeɪm", "example": "Let's play a game after dinner.", "translation": "晚饭后我们玩个游戏吧。", "cue": "玩游戏是 play a game。球类的一场比赛也叫 game，比如 a basketball game。"},
+  {"word": "toy", "pos": "名词", "meaning": "玩具", "ipa": "tɔɪ", "example": "The baby has a new toy.", "translation": "宝宝有一个新玩具。", "cue": "把 boy 的 b 换成 t 就是 toy，男孩爱玩具，两个词读音也押韵。"},
+  {"word": "CD", "pos": "名词", "meaning": "光盘；唱片", "ipa": "ˌsiˈdi", "example": "I still have this CD from my school days.", "translation": "我还留着上学时的这张唱片。", "cue": "直接读两个字母 C 和 D，重音在 D 上。两个字母都大写，复数写成 CDs。", "answers": ["光碟", "激光唱片"]},
+  {"word": "DVD", "pos": "名词", "meaning": "影碟；光盘", "ipa": "ˌdiviˈdi", "example": "We watched a DVD at home last night.", "translation": "昨晚我们在家看了一张影碟。", "cue": "读三个字母 D、V、D，重音在最后。CD 用来听歌，DVD 用来看电影。", "answers": ["光碟"]},
+  {"word": "recording", "pos": "名词", "meaning": "录音；录像", "ipa": "rɪˈkɔrdɪŋ", "example": "I have a recording of her first concert.", "translation": "我有她第一场音乐会的录音。", "cue": "record 当动词是录下来，加 ing 就是录好的声音或画面。重音在 cor 上。"},
+  {"word": "track", "pos": "名词", "meaning": "歌曲；小路；轨道", "ipa": "træk", "example": "The first track on this CD is the best.", "translation": "这张唱片的第一首歌最好听。", "cue": "CD 上的一首歌叫一个 track。它也指小路和火车的轨道。", "answers": ["曲目", "一首歌", "跑道"]},
+  {"word": "dancing", "pos": "名词", "meaning": "跳舞；舞蹈", "ipa": "ˈdænsɪŋ", "example": "We went dancing on Saturday night.", "translation": "星期六晚上我们去跳舞了。", "cue": "dance 去掉 e 再加 ing。go dancing 是去跳舞，和 go swimming 一个用法。"},
+  {"word": "flying", "pos": "名词", "meaning": "飞行；乘飞机", "ipa": "ˈflaɪɪŋ", "example": "I don't like flying at night.", "translation": "我不喜欢在夜里坐飞机。", "cue": "fly 直接加 ing，y 不用变。坐飞机出门这件事就叫 flying。", "answers": ["坐飞机"]},
+  {"word": "adventure", "pos": "名词", "meaning": "冒险；奇遇", "ipa": "ədˈvɛntʃɚ", "example": "Our week in the mountains was a great adventure.", "translation": "我们在山里的那一周是一次很棒的冒险。", "cue": "重音在中间的 ven 上，结尾 ture 和 picture 的结尾读法一样。", "answers": ["历险"]},
+  {"word": "favorite", "pos": "形容词", "meaning": "最喜欢的", "ipa": "ˈfeɪvərɪt", "example": "What is your favorite game?", "translation": "你最喜欢的游戏是什么？", "cue": "本身就是「最」喜欢，前面不用再加 most。这是美式拼法，英国人中间多写一个 u。", "answers": ["最喜爱的", "最爱的"]},
+  {"word": "perform", "pos": "动词", "meaning": "表演；演出", "ipa": "pɚˈfɔrm", "example": "The band will perform three songs tonight.", "translation": "乐队今晚要表演三首歌。", "cue": "重音在后面的 form 上。唱歌、跳舞、演戏给观众看，都可以用 perform。", "answers": ["演奏", "演唱"]}
+ ],
+ "dialogue": {
+  "title": "收拾旧东西",
+  "scene": "你和朋友在家收拾旧箱子，翻出不少小时候的东西。",
+  "lines": [
+   {"speaker": "A", "text": "Look! This was my favorite toy.", "translation": "看！这是我以前最喜欢的玩具。"},
+   {"speaker": "B", "text": "A little plane! Did you like flying?", "translation": "一架小飞机！你那时候喜欢飞行吗？"},
+   {"speaker": "A", "text": "Yes. Every flight was an adventure for me.", "translation": "喜欢。每次坐飞机对我来说都是一次冒险。"},
+   {"speaker": "B", "text": "And what is on this old CD?", "translation": "那这张旧光盘里是什么？"},
+   {"speaker": "A", "text": "It is a recording of my school band. We performed at a festival.", "translation": "是我们学校乐队的录音。我们在一个艺术节上演出过。"},
+   {"speaker": "B", "text": "Let's play it. Which track is the best?", "translation": "我们放来听听吧。哪一首最好？"},
+   {"speaker": "A", "text": "The second one. Then we can play this old game.", "translation": "第二首。听完我们可以玩这个老游戏。"},
+   {"speaker": "B", "text": "Great. I love games.", "translation": "太好了。我很喜欢玩游戏。"}
+  ],
+  "questions": [
+   {"question": "A 以前最喜欢的玩具是什么？", "options": ["一架小飞机", "一个球", "一辆小汽车"], "answer": 0},
+   {"question": "那张旧光盘里是什么？", "options": ["一部电影", "学校乐队的录音", "一个游戏"], "answer": 1}
+  ]
+ }
+}

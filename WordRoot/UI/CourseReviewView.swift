@@ -123,7 +123,8 @@ struct HomeLearningProgress: View {
             .font(.footnote)
             .accessibilityIdentifier("course.completedCount")
         let total = Set(course.days.flatMap(\.lessonIDs)).count
-        Text("已学 \(items.count) / \(total) 个词")
+        // The total counts the 100-day course only, so second-stage words stay out of both numbers.
+        Text("已学 \(items.filter { !$0.word.isStage2 }.count) / \(total) 个词")
             .font(.footnote).accessibilityIdentifier("course.learnedSenses")
         ProgressView(value: Double(completedDayCount), total: Double(course.days.count))
             .tint(MapStyle.accent)

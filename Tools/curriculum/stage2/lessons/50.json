@@ -1,0 +1,36 @@
+{
+ "lesson": 50,
+ "title": "太糟了",
+ "words": [
+  {"word": "awful", "pos": "形容词", "meaning": "糟糕的；很差的", "ipa": "ˈɔfəl", "example": "The weather was awful all week.", "translation": "这一整个星期天气都很糟。", "cue": "比 bad 重得多。天气、味道、感觉很差都能说 awful。", "answers": ["可怕的", "极坏的"]},
+  {"word": "terrible", "pos": "形容词", "meaning": "糟糕的；可怕的", "ipa": "ˈtɛrəbəl", "example": "I had a terrible day at work.", "translation": "我今天上班糟透了。", "cue": "和 awful 差不多，都是「糟透了」。中间是两个 r。", "answers": ["很差的", "严重的"]},
+  {"word": "stupid", "pos": "形容词", "meaning": "愚蠢的", "ipa": "ˈstupɪd", "example": "I made a stupid mistake.", "translation": "我犯了个愚蠢的错误。", "cue": "说事情蠢可以，直接说别人 stupid 很不客气，要小心用。", "answers": ["笨的", "傻的"]},
+  {"word": "rude", "pos": "形容词", "meaning": "粗鲁的；没礼貌的", "ipa": "rud", "example": "It's rude to talk with your mouth full.", "translation": "嘴里塞满东西说话很没礼貌。", "cue": "对人没礼貌，说 rude to 某人。和 food 押韵。", "answers": ["无礼的", "不礼貌的"]},
+  {"word": "dangerous", "pos": "形容词", "meaning": "危险的", "ipa": "ˈdeɪndʒɚəs", "example": "It's dangerous to swim in this river.", "translation": "在这条河里游泳很危险。", "cue": "danger 是「危险」，加 ous 变形容词。famous 也是 ous 结尾。"},
+  {"word": "impossible", "pos": "形容词", "meaning": "不可能的", "ipa": "ɪmˈpɑsəbəl", "example": "It's impossible to park here.", "translation": "这里根本没法停车。", "cue": "possible 前面加 im 就是反义词。在 p 前面用 im，不用 un。", "answers": ["办不到的"]},
+  {"word": "extreme", "pos": "形容词", "meaning": "极端的；极度的", "ipa": "ɪkˈstrim", "example": "We can't work in this extreme heat.", "translation": "这么酷热，我们没法干活。", "cue": "到了最厉害的程度。extreme cold 是严寒，extreme heat 是酷热。", "answers": ["极限的"]},
+  {"word": "extremely", "pos": "副词", "meaning": "极其；非常", "ipa": "ɪkˈstrimli", "example": "The test was extremely difficult.", "translation": "这次考试难极了。", "cue": "extreme 加 ly，比 very 还要强，放在形容词前面。", "answers": ["极度", "极端地"]},
+  {"word": "enormous", "pos": "形容词", "meaning": "巨大的", "ipa": "ɪˈnɔrməs", "example": "They live in an enormous house.", "translation": "他们住在一栋巨大的房子里。", "cue": "比 big 大得多。开头是元音，前面用 an，不用 a。", "answers": ["庞大的", "极大的"]},
+  {"word": "huge", "pos": "形容词", "meaning": "巨大的", "ipa": "hjudʒ", "example": "There is a huge tree in the garden.", "translation": "花园里有一棵巨大的树。", "cue": "和 enormous 一样是「非常大」，更短更口语。结尾 ge 读成 j 的音。", "answers": ["庞大的", "极大的"]},
+  {"word": "noisy", "pos": "形容词", "meaning": "吵闹的", "ipa": "ˈnɔɪzi", "example": "The street is too noisy at night.", "translation": "这条街晚上太吵了。", "cue": "noise 是「噪音」，去掉 e 加 y 变形容词。反义词是 quiet。", "answers": ["嘈杂的", "吵的"]},
+  {"word": "crowded", "pos": "形容词", "meaning": "拥挤的", "ipa": "ˈkraʊdɪd", "example": "The train is always crowded in the morning.", "translation": "早上的火车总是很挤。", "cue": "crowd 是「人群」，加 ed 就是人挤人的样子。结尾 ed 要单独读出来。", "answers": ["挤的", "人多的"]}
+ ],
+ "dialogue": {
+  "title": "糟糕的假期",
+  "scene": "你刚度假回来，朋友问你玩得怎么样，可是这次旅行很不顺。",
+  "lines": [
+   {"speaker": "A", "text": "How was your trip?", "translation": "你的旅行怎么样？"},
+   {"speaker": "B", "text": "Awful. The hotel was noisy, and the food was terrible.", "translation": "糟透了。旅馆很吵，饭菜也很难吃。"},
+   {"speaker": "A", "text": "Oh no. Was the beach nice?", "translation": "啊？那海滩还好吗？"},
+   {"speaker": "B", "text": "It was extremely crowded, and the waves were huge.", "translation": "人挤得不得了，浪还特别大。"},
+   {"speaker": "A", "text": "That sounds dangerous.", "translation": "听起来很危险。"},
+   {"speaker": "B", "text": "It was. Swimming was impossible.", "translation": "是啊，根本没法游泳。"},
+   {"speaker": "A", "text": "And the people at the hotel?", "translation": "那旅馆里的人呢？"},
+   {"speaker": "B", "text": "One man was very rude to us. Never again!", "translation": "有个男的对我们很没礼貌。再也不去了！"}
+  ],
+  "questions": [
+   {"question": "旅馆有什么问题？", "options": ["很吵，饭菜难吃", "太贵了", "离海滩太远"], "answer": 0},
+   {"question": "B 为什么没法游泳？", "options": ["水太冷", "浪太大，很危险", "海滩关闭了"], "answer": 1}
+  ]
+ }
+}

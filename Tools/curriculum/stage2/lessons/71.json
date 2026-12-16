@@ -1,0 +1,36 @@
+{
+ "lesson": 71,
+ "title": "数量和图表",
+ "words": [
+  {"word": "figure", "pos": "名词", "meaning": "数字；人物", "ipa": "ˈfɪɡjɚ", "example": "The sales figures are good this month.", "translation": "这个月的销售数字不错。", "cue": "figure 在报告里指统计出来的数字，比 number 正式。也可以指一个人物。"},
+  {"word": "quantity", "pos": "名词", "meaning": "数量", "ipa": "ˈkwɑntəti", "example": "We only need a small quantity of sugar.", "translation": "我们只需要少量的糖。", "cue": "quantity 是数量，quality 是质量，两个词只差中间几个字母，别看错。"},
+  {"word": "average", "pos": "形容词", "meaning": "平均的；平均数", "ipa": "ˈævrɪdʒ", "example": "The average age of the class is twenty.", "translation": "这个班的平均年龄是二十岁。", "cue": "average 是平均。中间的 e 不读，只读两个音节。on average 是「平均来说」。"},
+  {"word": "variety", "pos": "名词", "meaning": "多样；种类", "ipa": "vəˈraɪəti", "example": "The shop sells a variety of fruit.", "translation": "这家店卖各种各样的水果。", "cue": "a variety of 是「各种各样的」。重音在 ri 上，这里的 i 读得和 I 一样。"},
+  {"word": "type", "pos": "名词", "meaning": "类型；种类", "ipa": "taɪp", "example": "What type of music do you like?", "translation": "你喜欢哪种类型的音乐？", "cue": "type 和 kind 意思差不多，问种类用 what type of。当动词是打字。"},
+  {"word": "chart", "pos": "名词", "meaning": "图表", "ipa": "tʃɑrt", "example": "This chart shows the weather for the week.", "translation": "这张图表显示了这一周的天气。", "cue": "chart 是用线条和方块表示数字的图表。和 art、start 押韵。"},
+  {"word": "per", "pos": "介词", "meaning": "每", "ipa": "pɝ", "example": "The room costs fifty dollars per night.", "translation": "这个房间每晚五十美元。", "cue": "per 是「每一」，后面直接跟单位，不加 a。per night 是每晚，per person 是每人。"},
+  {"word": "percent", "pos": "名词", "meaning": "百分之…；百分比", "ipa": "pɚˈsɛnt", "example": "Ten percent of the students were late.", "translation": "百分之十的学生迟到了。", "cue": "per 是每，cent 是一百，合起来是每一百里有几个。数字放前面，percent 不加 s。", "answers": ["百分之", "百分点"]},
+  {"word": "extra", "pos": "形容词", "meaning": "额外的", "ipa": "ˈɛkstrə", "example": "Do you have an extra pen?", "translation": "你有多余的笔吗？", "cue": "extra 是比正常多出来的。衣服尺码里的 XL，第一个字母 X 就代表 extra。"},
+  {"word": "whole", "pos": "形容词", "meaning": "整个的；全部的", "ipa": "hoʊl", "example": "I was at home the whole day.", "translation": "我一整天都待在家里。", "cue": "whole 开头的 w 不发音，和 hole 读音完全一样。the whole day 是一整天。"},
+  {"word": "main", "pos": "形容词", "meaning": "主要的", "ipa": "meɪn", "example": "The main door is on the left.", "translation": "正门在左边。", "cue": "main 是最重要、最大的那个。ai 读音和 rain 里的一样。main street 是主街。"},
+  {"word": "lot", "pos": "名词", "meaning": "许多；大量", "ipa": "lɑt", "example": "I have a lot of work today.", "translation": "我今天有很多工作。", "cue": "a lot of 是很多，能数和不能数的东西都能用。单说 a lot 是「非常、很多」。"}
+ ],
+ "dialogue": {
+  "title": "钱花在哪儿了",
+  "scene": "你和家人坐下来，看一张这个月家里花钱的图表。",
+  "lines": [
+   {"speaker": "A", "text": "Look at this chart of our spending.", "translation": "看看这张我们花钱的图表。"},
+   {"speaker": "B", "text": "Wow. We spend a lot on food.", "translation": "哇。我们在吃的上面花了很多。"},
+   {"speaker": "A", "text": "Yes, about forty percent of our money.", "translation": "是啊，大约占了我们钱的百分之四十。"},
+   {"speaker": "B", "text": "What is the main type of food we buy?", "translation": "我们买得最多的是哪一类食物？"},
+   {"speaker": "A", "text": "Meat. The average is two hundred dollars per month.", "translation": "肉。平均每个月两百美元。"},
+   {"speaker": "B", "text": "Maybe we can buy a smaller quantity.", "translation": "也许我们可以少买一点。"},
+   {"speaker": "A", "text": "Good idea. A variety of vegetables is cheaper.", "translation": "好主意。多买几样蔬菜更便宜。"},
+   {"speaker": "B", "text": "Then we will have extra money for a trip.", "translation": "那我们就有多余的钱去旅行了。"}
+  ],
+  "questions": [
+   {"question": "吃的大约占了多少钱？", "options": ["百分之十四", "百分之四十", "百分之二十"], "answer": 1},
+   {"question": "省下来的钱打算做什么？", "options": ["去旅行", "买新车", "买更多的肉"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 12,
+ "title": "一家人",
+ "words": [
+  {"word": "dad", "pos": "名词", "meaning": "爸爸", "ipa": "dæd", "example": "My dad cooks dinner every night.", "translation": "我爸爸每天晚上做晚饭。", "cue": "father 的口语说法，孩子当面就叫 Dad。小孩子还会叫 daddy。", "answers": ["父亲", "老爸"]},
+  {"word": "mom", "pos": "名词", "meaning": "妈妈", "ipa": "mɑm", "example": "My mom is a doctor.", "translation": "我妈妈是医生。", "cue": "mother 的口语说法。美国写 mom，英国写 mum，中间的元音也不一样。", "answers": ["母亲", "老妈"]},
+  {"word": "aunt", "pos": "名词", "meaning": "姑姑；姨妈；婶婶", "ipa": "ænt", "example": "My aunt lives near us.", "translation": "我姑姑住在我们附近。", "cue": "爸妈的姐妹、叔叔舅舅的妻子都叫 aunt。美国多读得和 ant 一样。", "answers": ["阿姨", "姑妈", "舅妈", "伯母", "姨"]},
+  {"word": "uncle", "pos": "名词", "meaning": "叔叔；舅舅；伯伯", "ipa": "ˈʌŋkəl", "example": "My uncle has a small farm.", "translation": "我叔叔有一个小农场。", "cue": "爸妈的兄弟、姑姑阿姨的丈夫都叫 uncle，不分叔叔还是舅舅。", "answers": ["伯父", "姑父", "姨父", "舅"]},
+  {"word": "cousin", "pos": "名词", "meaning": "堂兄弟姐妹；表兄弟姐妹", "ipa": "ˈkʌzən", "example": "My cousin is the same age as me.", "translation": "我表哥和我同岁。", "cue": "uncle 和 aunt 的孩子都是 cousin，不分男女大小。ou 读得短，像 up 的开头。", "answers": ["表哥", "表姐", "表弟", "表妹", "堂哥", "堂姐", "堂弟", "堂妹", "表亲", "堂亲"]},
+  {"word": "grandfather", "pos": "名词", "meaning": "爷爷；外公", "ipa": "ˈɡrændˌfɑðɚ", "example": "My grandfather is ninety years old.", "translation": "我爷爷九十岁了。", "cue": "grand 加 father，比爸爸高一辈。爷爷和外公都是它，口语叫 grandpa。", "answers": ["祖父", "外祖父", "姥爷"]},
+  {"word": "grandmother", "pos": "名词", "meaning": "奶奶；外婆", "ipa": "ˈɡrændˌmʌðɚ", "example": "My grandmother makes the best soup.", "translation": "我奶奶做的汤最好喝。", "cue": "grand 加 mother，奶奶和外婆都是它，口语叫 grandma。", "answers": ["祖母", "外祖母", "姥姥"]},
+  {"word": "grandparent", "pos": "名词", "meaning": "祖父母；外祖父母", "ipa": "ˈɡrændˌpɛrənt", "example": "I see my grandparents every Sunday.", "translation": "我每个星期天都去看爷爷奶奶。", "cue": "grand 加 parent。常用复数 grandparents，指爷爷奶奶或外公外婆两个人。", "answers": ["爷爷奶奶", "外公外婆", "祖父或祖母"]},
+  {"word": "parent", "pos": "名词", "meaning": "父母；家长", "ipa": "ˈpɛrənt", "example": "My parents live in a small town.", "translation": "我父母住在一个小镇上。", "cue": "一个 parent 是爸爸或妈妈中的一位，说「父母」要用复数 parents。", "answers": ["父亲或母亲", "双亲", "父亲", "母亲"]},
+  {"word": "twin", "pos": "名词", "meaning": "双胞胎", "ipa": "twɪn", "example": "My twin brother is taller than me.", "translation": "我的双胞胎哥哥比我高。", "cue": "开头的 tw 和 two、twice 一样，都有「二」的意思。一对双胞胎说 twins。", "answers": ["双胞胎之一", "孪生"]},
+  {"word": "kid", "pos": "名词", "meaning": "小孩", "ipa": "kɪd", "example": "The kids are playing in the garden.", "translation": "孩子们正在花园里玩。", "cue": "child 的口语说法，日常比 child 更常用。复数直接加 s，kids。", "answers": ["孩子", "小孩子", "儿童"]},
+  {"word": "adult", "pos": "名词", "meaning": "成年人", "ipa": "əˈdʌlt", "example": "This book is for adults, not kids.", "translation": "这本书是给大人看的，不是给小孩看的。", "cue": "和 kid 相对，满十八岁就算 adult。美国重音多在后面的 dult。", "answers": ["大人", "成人"]}
+ ],
+ "dialogue": {
+  "title": "一张全家福",
+  "scene": "你在朋友家看到一张全家人的照片，问照片上都是谁。",
+  "lines": [
+   {"speaker": "A", "text": "Is this a picture of your family?", "translation": "这是你们全家的照片吗？"},
+   {"speaker": "B", "text": "Yes. This is my mom and this is my dad.", "translation": "是的。这是我妈妈，这是我爸爸。"},
+   {"speaker": "A", "text": "Who is the old man?", "translation": "这位老人是谁？"},
+   {"speaker": "B", "text": "He is my grandfather. He is eighty.", "translation": "他是我爷爷，八十岁了。"},
+   {"speaker": "A", "text": "And the two girls? Are they twins?", "translation": "那两个女孩呢？她们是双胞胎吗？"},
+   {"speaker": "B", "text": "Yes, they are my cousins. My aunt and uncle live in London.", "translation": "是的，她们是我的堂妹。我叔叔婶婶住在伦敦。"},
+   {"speaker": "A", "text": "The kids look happy.", "translation": "孩子们看起来很开心。"},
+   {"speaker": "B", "text": "Yeah. We all meet at my grandparents' house every summer.", "translation": "是啊。每年夏天我们都在爷爷奶奶家团聚。"}
+  ],
+  "questions": [
+   {"question": "照片上的老人是谁？", "options": ["B 的爷爷", "B 的叔叔", "B 的爸爸"], "answer": 0},
+   {"question": "那两个女孩是 B 的什么人？", "options": ["姐姐", "堂妹", "姑姑"], "answer": 1}
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+# 第二阶段排课：课号 | 课名 | 本课的词（逗号分隔，按教学顺序）。每课 11–12 个词。
+1|数到一百|eleven, twelve, thirteen, fifteen, eighteen, thirty, forty, fifty, sixty, seventy, eighty, ninety
+2|十几和大数|fourteen, sixteen, seventeen, nineteen, zero, million, billion, half, quarter, double, twice, pair
+3|十二个月|January, February, March, April, June, July, August, September, October, November, December, season
+4|日期和钟点|autumn, date, century, period, moment, midnight, o'clock, ago, later, soon, once, daily
+5|我自己，你自己|myself, yourself, himself, herself, itself, ourselves, themselves, hers, yours, its, whose, own
+6|某个人，某件事|somebody, someone, something, somewhere, anybody, anyone, anything, anywhere, everybody, everyone, everything, everywhere
+7|没有人，两个都|nobody, no one, nothing, nowhere, none, neither, either, both, each, another, else, several
+8|常用的小词|belong, possession, matter, miss, lie, fit, solve, react, likely, rather, yet
+9|次序和位置|third, fourth, fifth, next, bottom, center, into, cross, gap, further, fast
+10|口头常说的|might, shall, have to, used to, cannot, any more, all right, ah, hey, oh, wow, yeah
+11|每天的生活|routine, everyday, lifestyle, life, wake, washing, tidy, shopping, enjoy, working, thinking
+12|一家人|dad, mom, aunt, uncle, cousin, grandfather, grandmother, grandparent, parent, twin, kid, adult
+13|恋爱和婚姻|boyfriend, girlfriend, partner, couple, marry, wedding, divorced, born, die, alive, single, teenager
+14|在厨房|kitchen, fridge, cupboard, bowl, dish, boil, cooking, recipe, chef, delicious, fresh, bin
+15|蔬菜水果|banana, lemon, tomato, carrot, onion, bean, pepper, vegetable, salad, juice, jam, cream
+16|吃点喝点|chicken, beef, sandwich, chocolate, biscuit, chip, ice cream, sauce, beer, bar, pub, cafe
+17|结账和小费|waiter, customer, guest, reception, service, tip, cost, cent, euro, pound, penny, sale
+18|穿什么|clothes, clothing, jacket, jeans, T-shirt, sweater, pants, suit, tie, belt, uniform, trainer
+19|样子和打扮|blonde, curly, pretty, lovely, appearance, height, shape, style, fashion, model, jewelry, designer
+20|哪里不舒服|ankle, shoulder, headache, flu, illness, injury, hurt, sick, health, patient, nurse, dentist
+21|健康的习惯|diet, exercise, gym, habit, smoking, cigarette, drug, stress, relax, weak, virus, energy
+22|家里的东西|apartment, furniture, carpet, lamp, mirror, desk, chair, shower, towel, stair, upstairs, downstairs
+23|城里的去处|cinema, theater, museum, gallery, castle, palace, tower, park, pool, hall, club, corner
+24|山川湖海|beach, coast, forest, hill, lake, ocean, valley, desert, rock, ground, nature, wild
+25|动物和农场|elephant, lion, bear, frog, mouse, spider, pet, feed, farmer, farming, village, fishing
+26|天气和环境|storm, temperature, climate, environment, pollution, recycle, plastic, rubbish, gas, petrol, electricity, planet
+27|球类运动|sport, football, soccer, basketball, baseball, tennis, golf, hockey, team, coach, goal, score
+28|比赛输赢|race, win, winner, lose, beat, prize, award, compete, athlete, runner, running, fan
+29|户外活动|swimming, ski, skiing, sailing, camping, camp, climb, ride, cycle, bicycle, bike, hobby
+30|音乐|guitar, piano, jazz, pop, classical, musical, musician, sing, singer, singing, concert, dance
+31|电影电视剧|film, movie, cartoon, comedy, drama, series, scene, actress, director, character, celebrity
+32|画画和艺术|artist, painter, painting, draw, drawing, image, photo, poster, creative, original, festival, dancer
+33|玩和爱好|game, toy, CD, DVD, recording, track, dancing, flying, adventure, favorite, perform
+34|电子设备|laptop, tablet, smartphone, mobile, screen, printer, device, digital, electronic, electrical, app, download
+35|上网|online, website, web, site, blog, link, network, profile, user, video, data, search
+36|新闻媒体|newspaper, magazine, article, journalist, reporter, report, radio, television, TV, program, media, interview
+37|读书写字|novel, author, title, essay, diary, sentence, phrase, spell, spelling, text, topic, column
+38|在学校|class, classroom, lesson, course, student, teacher, exam, college, university, professor, lecture, term
+39|学科和实验|chemistry, physics, mathematics, math, lab, experiment, research, researcher, scientist, skill, practice, task
+40|学会和学对|explain, explanation, repeat, correct, correctly, mistake, improve, progress, pronounce, meaning, understanding, guess
+41|各种职业|engineer, architect, lawyer, pilot, driver, officer, policeman, soldier, detective, businessman, assistant, boss
+42|上班|career, employ, employee, employer, colleague, salary, earn, professional, department, factory, conference, schedule
+43|办公和工具|document, mail, post, code, blank, tool, equipment, wooden, piece, advertise, advertising
+44|出门旅行|holiday, vacation, trip, tour, tourist, tourism, visitor, visit, abroad, foreign, passenger, airline
+45|路上的车|van, truck, lorry, motorcycle, vehicle, traffic, railway, platform, underground, route, parking, mile
+46|方位和距离|kilometer, meter, speed, above, below, behind, next to, towards, along, around, away, onto
+47|害怕和兴奋|afraid, scared, scary, nervous, worried, worry, excited, exciting, bored, boring, surprised, surprising
+48|开心不开心|pleased, unhappy, sadly, happily, crazy, lazy, lucky, luck, fun, funny, joke, laughter
+49|真不错|amazing, brilliant, excellent, fantastic, wonderful, perfect, ideal, cool, popular, famous, successful, interesting
+50|太糟了|awful, terrible, stupid, rude, dangerous, impossible, extreme, extremely, enormous, huge, noisy, crowded
+51|他是什么样的人|clever, intelligent, friendly, polite, careful, carefully, personality, behave, manner, comfortable, interested, alone
+52|比一比|best, better, worse, worst, less, least, few, similar, typical, usual, unusual, ordinary
+53|说得更准|actually, already, certainly, definitely, especially, exactly, finally, immediately, nearly, normally, probably, recently
+54|怎么做的|suddenly, quickly, quietly, slowly, loudly, easily, badly, clearly, completely, differently, mostly, perhaps
+55|把话连起来|although, however, instead, anyway, since, until, during, except, according to, firstly, secondly, fortunately
+56|见面和聚会|goodbye, greet, thank, invite, invitation, party, celebrate, gift, guy, lady, sir, neighbor
+57|聊天和讨论|chat, conversation, discuss, argue, agree, disagree, comment, mention, reply, respond, response, communicate
+58|建议和承诺|shout, complain, suggest, recommend, promise, refuse, advice, speech, speaker, listener, informal
+59|想法和决定|believe, imagine, suppose, consider, expect, realize, recognize, notice, wish, dream, decide, choice
+60|开始和发生|begin, beginning, continue, become, happen, appear, disappear, exist, follow, following, return, enter
+61|动手做|catch, throw, hit, hold, pick, knock, fill, fix, repair, remove, replace, break
+62|建造和保护|build, create, develop, invent, discover, destroy, protect, prevent, avoid, save, provide, publish
+63|借和还|borrow, lend, share, collect, receive, steal, hide, spend, sell, deal, contain, include
+64|安排和办成|arrange, arrangement, organize, prepare, manage, apply, accept, allow, involve, achieve, succeed, fail
+65|变多变少|add, count, raise, rise, grow, reach, affect, compare, connect, connected, identify, focus
+66|出事了|accident, disaster, criminal, thief, kill, evidence, case, missing, lost, crowd, unfortunately
+67|国家和领袖|president, king, queen, leader, capital, national, international, united, state, population, community, culture
+68|人和社会|tradition, traditional, charity, social, human, individual, member, personal, relationship, situation, opportunity, possibility
+69|办法和结果|ability, advantage, benefit, success, solution, strategy, method, option, alternative, factor, feature, result
+70|地区和部分|area, region, continent, world, background, context, source, section, sheet, item, pattern
+71|数量和图表|figure, quantity, average, variety, type, chart, per, percent, extra, whole, main, lot
+72|新的旧的|ancient, modern, recent, local, available, closed, empty, heavy, large, rich, real, sure
+73|确切地说|asleep, fair, final, major, negative, positive, specific, particular, exact, based, included, including
+74|最后一课：零散的词|role, ending, god, hero, target, training, teenage, architecture, survey, symbol, pink, purple

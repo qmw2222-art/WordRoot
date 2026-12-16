@@ -1,0 +1,36 @@
+{
+ "lesson": 60,
+ "title": "开始和发生",
+ "words": [
+  {"word": "begin", "pos": "动词", "meaning": "开始", "ipa": "bɪˈɡɪn", "example": "The movie begins at eight.", "translation": "电影八点开始。", "cue": "和 start 意思一样，稍正式一点。过去式不规则，是 began。"},
+  {"word": "beginning", "pos": "名词", "meaning": "开头；开始", "ipa": "bɪˈɡɪnɪŋ", "example": "I missed the beginning of the movie.", "translation": "我错过了电影的开头。", "cue": "begin 双写 n 再加 ing。in the beginning 是「起初」。", "answers": ["开端"]},
+  {"word": "continue", "pos": "动词", "meaning": "继续", "ipa": "kənˈtɪnju", "example": "We continued walking in the rain.", "translation": "我们在雨中继续走。", "cue": "continue 是不停下来接着做。重音在中间的 tin。"},
+  {"word": "become", "pos": "动词", "meaning": "成为；变得", "ipa": "bɪˈkʌm", "example": "She wants to become a doctor.", "translation": "她想成为一名医生。", "cue": "be 加 come，慢慢「来到」某种状态。过去式是 became。", "answers": ["变成"]},
+  {"word": "happen", "pos": "动词", "meaning": "发生", "ipa": "ˈhæpən", "example": "What happened to your car?", "translation": "你的车怎么了？", "cue": "问「怎么了」就说 What happened。开头像 happy，也是两个 p。"},
+  {"word": "appear", "pos": "动词", "meaning": "出现；显得", "ipa": "əˈpɪr", "example": "A man appeared at the door.", "translation": "一个男人出现在门口。", "cue": "学过的 appearance 是外表，appear 是出现在眼前。后半读起来像 ear。", "answers": ["看起来"]},
+  {"word": "disappear", "pos": "动词", "meaning": "消失", "ipa": "ˌdɪsəˈpɪr", "example": "My keys disappeared again.", "translation": "我的钥匙又不见了。", "cue": "appear 加 dis 就是相反的意思。一个 s 两个 p，别写错。", "answers": ["不见"]},
+  {"word": "exist", "pos": "动词", "meaning": "存在", "ipa": "ɪɡˈzɪst", "example": "Does life exist on other planets?", "translation": "别的星球上有生命吗？", "cue": "学过的 existence 是名词，exist 是动词。这里的 x 读浊音，像 eggs 的结尾。"},
+  {"word": "follow", "pos": "动词", "meaning": "跟随；遵循", "ipa": "ˈfɑloʊ", "example": "Please follow me to your table.", "translation": "请跟我到您的桌位。", "cue": "follow 是跟在后面走，也指照着做，比如 follow the rules。", "answers": ["跟着", "遵守"]},
+  {"word": "following", "pos": "形容词", "meaning": "接下来的；下列的", "ipa": "ˈfɑloʊɪŋ", "example": "We left the following morning.", "translation": "我们第二天早上就走了。", "cue": "follow 加 ing，跟在后面的。the following day 就是第二天。", "answers": ["下面的", "随后的"]},
+  {"word": "return", "pos": "动词", "meaning": "返回；归还", "ipa": "rɪˈtɝn", "example": "He returned home late at night.", "translation": "他深夜才回到家。", "cue": "学过的 turn 前面加 re，转回来。人回来和还东西都用 return。", "answers": ["回来", "还"]},
+  {"word": "enter", "pos": "动词", "meaning": "进入", "ipa": "ˈɛntɚ", "example": "She entered the room quietly.", "translation": "她悄悄地走进了房间。", "cue": "enter 后面直接跟地方，不加 into。键盘上的回车键也叫 Enter。", "answers": ["进"]}
+ ],
+ "dialogue": {
+  "title": "电影快开始了",
+  "scene": "你到电影院晚了，朋友在门口等你。",
+  "lines": [
+   {"speaker": "A", "text": "Sorry I'm late. Did I miss the beginning?", "translation": "抱歉我来晚了。我错过开头了吗？"},
+   {"speaker": "B", "text": "No, the movie begins in five minutes.", "translation": "没有，电影五分钟后开始。"},
+   {"speaker": "A", "text": "Good. What happened to Tom? He disappeared.", "translation": "那就好。汤姆怎么了？他人不见了。"},
+   {"speaker": "B", "text": "He returned to the car. He forgot his glasses.", "translation": "他回车里去了。他忘了拿眼镜。"},
+   {"speaker": "A", "text": "I see. Can we enter now?", "translation": "明白了。我们现在能进去吗？"},
+   {"speaker": "B", "text": "Yes. Follow me. Our seats are in the front.", "translation": "可以。跟我来。我们的座位在前面。"},
+   {"speaker": "A", "text": "Wait, Tom just appeared at the door.", "translation": "等一下，汤姆刚出现在门口。"},
+   {"speaker": "B", "text": "Great. Let's go in.", "translation": "太好了。我们进去吧。"}
+  ],
+  "questions": [
+   {"question": "电影什么时候开始？", "options": ["已经开始了", "五分钟后", "半小时后"], "answer": 1},
+   {"question": "汤姆刚才去做什么了？", "options": ["买票", "买饮料", "回车里拿眼镜"], "answer": 2}
+  ]
+ }
+}

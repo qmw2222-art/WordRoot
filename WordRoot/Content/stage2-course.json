@@ -1,0 +1,6268 @@
+[
+ {
+  "lesson": 1,
+  "title": "数到一百",
+  "wordIDs": [
+   "stage2.eleven",
+   "stage2.twelve",
+   "stage2.thirteen",
+   "stage2.fifteen",
+   "stage2.eighteen",
+   "stage2.thirty",
+   "stage2.forty",
+   "stage2.fifty",
+   "stage2.sixty",
+   "stage2.seventy",
+   "stage2.eighty",
+   "stage2.ninety"
+  ],
+  "dialogue": {
+   "day": 1,
+   "title": "一共多少钱",
+   "scene": "你在小店买水果，和店员算一共多少钱。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "How much are the apples?",
+     "translation": "苹果多少钱？"
+    },
+    {
+     "speaker": "B",
+     "text": "Twelve apples are thirty dollars.",
+     "translation": "十二个苹果三十美元。"
+    },
+    {
+     "speaker": "A",
+     "text": "And the oranges?",
+     "translation": "那橙子呢？"
+    },
+    {
+     "speaker": "B",
+     "text": "Fifteen oranges are forty dollars.",
+     "translation": "十五个橙子四十美元。"
+    },
+    {
+     "speaker": "A",
+     "text": "OK. I'll take the apples and the oranges.",
+     "translation": "好，苹果和橙子我都要。"
+    },
+    {
+     "speaker": "B",
+     "text": "That is seventy dollars.",
+     "translation": "一共七十美元。"
+    },
+    {
+     "speaker": "A",
+     "text": "Here is one hundred.",
+     "translation": "给你一百。"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks. Here is thirty dollars back.",
+     "translation": "谢谢。找你三十美元。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "十二个苹果多少钱？",
+     "options": [
+      "三十美元",
+      "四十美元",
+      "十三美元"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "店员找了多少钱？",
+     "options": [
+      "七十美元",
+      "三十美元",
+      "一百美元"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 2,
+  "title": "十几和大数",
+  "wordIDs": [
+   "stage2.fourteen",
+   "stage2.sixteen",
+   "stage2.seventeen",
+   "stage2.nineteen",
+   "stage2.zero",
+   "stage2.million",
+   "stage2.billion",
+   "stage2.half",
+   "stage2.quarter",
+   "stage2.double",
+   "stage2.twice",
+   "stage2.pair"
+  ],
+  "dialogue": {
+   "day": 2,
+   "title": "买鞋和袜子",
+   "scene": "你在鞋店买鞋，和店员算价钱。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hi. How much is this pair of shoes?",
+     "translation": "你好，这双鞋多少钱？"
+    },
+    {
+     "speaker": "B",
+     "text": "They are sixty dollars, but today they are half price.",
+     "translation": "六十美元，不过今天半价。"
+    },
+    {
+     "speaker": "A",
+     "text": "Great. So one pair is thirty dollars?",
+     "translation": "太好了。那一双就是三十美元？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. And socks are four dollars a pair.",
+     "translation": "对。袜子四美元一双。"
+    },
+    {
+     "speaker": "A",
+     "text": "I'll take the shoes and four pairs of socks.",
+     "translation": "我要这双鞋，再要四双袜子。"
+    },
+    {
+     "speaker": "B",
+     "text": "Okay. That is forty-six dollars.",
+     "translation": "好的，一共四十六美元。"
+    },
+    {
+     "speaker": "A",
+     "text": "Here is fifty. I come here twice a month!",
+     "translation": "给你五十。我一个月来这儿两次呢！"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks. Here is four dollars back. See you again!",
+     "translation": "谢谢。找你四美元。欢迎再来！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "这双鞋今天卖多少钱？",
+     "options": [
+      "六十美元",
+      "三十美元",
+      "十六美元"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "你多久来一次这家店？",
+     "options": [
+      "一个月两次",
+      "一周两次",
+      "一年两次"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 3,
+  "title": "十二个月",
+  "wordIDs": [
+   "stage2.january",
+   "stage2.february",
+   "stage2.march",
+   "stage2.april",
+   "stage2.june",
+   "stage2.july",
+   "stage2.august",
+   "stage2.september",
+   "stage2.october",
+   "stage2.november",
+   "stage2.december",
+   "stage2.season"
+  ],
+  "dialogue": {
+   "day": 3,
+   "title": "生日在几月",
+   "scene": "你和朋友 Anna 聊生日和喜欢的季节。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "When is your birthday, Anna?",
+     "translation": "Anna，你的生日是什么时候？"
+    },
+    {
+     "speaker": "B",
+     "text": "It is in July. How about you?",
+     "translation": "在七月。你呢？"
+    },
+    {
+     "speaker": "A",
+     "text": "Mine is in December. It is always cold.",
+     "translation": "我的在十二月，总是很冷。"
+    },
+    {
+     "speaker": "B",
+     "text": "Do you like winter?",
+     "translation": "你喜欢冬天吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "No. I like spring best. April and May are beautiful here.",
+     "translation": "不喜欢。我最喜欢春天，这里的四月和五月很美。"
+    },
+    {
+     "speaker": "B",
+     "text": "My season is summer. We go to the sea every August.",
+     "translation": "我喜欢的季节是夏天。我们每年八月都去海边。"
+    },
+    {
+     "speaker": "A",
+     "text": "That sounds nice. But I am only free in October.",
+     "translation": "听起来不错。可是我只有十月有空。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then come with us in October. The sea is still warm!",
+     "translation": "那十月跟我们一起去吧，海水还是暖的！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Anna 的生日在几月？",
+     "options": [
+      "七月",
+      "十二月",
+      "八月"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "你最喜欢哪个季节？",
+     "options": [
+      "夏天",
+      "冬天",
+      "春天"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 4,
+  "title": "日期和钟点",
+  "wordIDs": [
+   "stage2.autumn",
+   "stage2.date",
+   "stage2.century",
+   "stage2.period",
+   "stage2.moment",
+   "stage2.midnight",
+   "stage2.o-clock",
+   "stage2.ago",
+   "stage2.later",
+   "stage2.soon",
+   "stage2.once",
+   "stage2.daily"
+  ],
+  "dialogue": {
+   "day": 4,
+   "title": "几点见面",
+   "scene": "你到了餐厅，打电话约朋友 Lucy 见面。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello, Lucy. Are you free at six o'clock?",
+     "translation": "喂，Lucy。你六点有空吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Sorry, I am still at work. Can we meet later?",
+     "translation": "抱歉，我还在上班。晚一点见行吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Okay. How about eight o'clock?",
+     "translation": "好。八点怎么样？"
+    },
+    {
+     "speaker": "B",
+     "text": "Good. Where are you now?",
+     "translation": "可以。你现在在哪儿？"
+    },
+    {
+     "speaker": "A",
+     "text": "At the restaurant near your office. I arrived ten minutes ago.",
+     "translation": "在你办公室附近的餐厅。我十分钟前到的。"
+    },
+    {
+     "speaker": "B",
+     "text": "Oh! Wait a moment. I will finish soon.",
+     "translation": "啊！等我一下，我很快就忙完。"
+    },
+    {
+     "speaker": "A",
+     "text": "No problem. They are open till midnight.",
+     "translation": "没关系。他们开到半夜十二点。"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. See you soon!",
+     "translation": "太好了。一会儿见！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Lucy 为什么六点不能见面？",
+     "options": [
+      "她还在上班",
+      "她在餐厅吃饭",
+      "她已经回家了"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "餐厅开到什么时候？",
+     "options": [
+      "八点",
+      "午夜",
+      "六点"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 5,
+  "title": "我自己，你自己",
+  "wordIDs": [
+   "stage2.myself",
+   "stage2.yourself",
+   "stage2.himself",
+   "stage2.herself",
+   "stage2.itself",
+   "stage2.ourselves",
+   "stage2.themselves",
+   "stage2.hers",
+   "stage2.yours",
+   "stage2.its",
+   "stage2.whose",
+   "stage2.own"
+  ],
+  "dialogue": {
+   "day": 5,
+   "title": "这是谁的外套",
+   "scene": "你和同事 B 在办公室发现一件没人拿的外套。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Whose coat is this? Is it yours?",
+     "translation": "这是谁的外套？是你的吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, mine is here. Maybe it is Lucy's.",
+     "translation": "不是，我的在这儿。可能是 Lucy 的。"
+    },
+    {
+     "speaker": "A",
+     "text": "No, hers is red. This one is blue.",
+     "translation": "不是，她的是红色的。这件是蓝色的。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then it is Tom's. He always forgets his own things.",
+     "translation": "那就是 Tom 的。他老是忘自己的东西。"
+    },
+    {
+     "speaker": "A",
+     "text": "You are right. His name is inside.",
+     "translation": "你说得对，里面有他的名字。"
+    },
+    {
+     "speaker": "B",
+     "text": "I'll call him. He can come and get it himself.",
+     "translation": "我给他打电话，让他自己来拿。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. I made this cake myself. Do you want some?",
+     "translation": "好。这个蛋糕是我自己做的，你要来点吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, please!",
+     "translation": "好啊，谢谢！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "那件蓝色外套是谁的？",
+     "options": [
+      "Lucy 的",
+      "Tom 的",
+      "你的"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Lucy 的外套是什么颜色？",
+     "options": [
+      "蓝色",
+      "黑色",
+      "红色"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 6,
+  "title": "某个人，某件事",
+  "wordIDs": [
+   "stage2.somebody",
+   "stage2.someone",
+   "stage2.something",
+   "stage2.somewhere",
+   "stage2.anybody",
+   "stage2.anyone",
+   "stage2.anything",
+   "stage2.anywhere",
+   "stage2.everybody",
+   "stage2.everyone",
+   "stage2.everything",
+   "stage2.everywhere"
+  ],
+  "dialogue": {
+   "day": 6,
+   "title": "钥匙找不到了",
+   "scene": "你在办公室找不到钥匙，同事帮你一起找。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I can't find my keys anywhere.",
+     "translation": "我哪儿都找不到我的钥匙。"
+    },
+    {
+     "speaker": "B",
+     "text": "Did you look in your bag?",
+     "translation": "你看过包里了吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes. I looked everywhere. Maybe someone took them.",
+     "translation": "看了，我到处都找过了。可能有人拿走了。"
+    },
+    {
+     "speaker": "B",
+     "text": "I don't think so. Wait, there is something under the table.",
+     "translation": "我觉得不会。等等，桌子下面有个东西。"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh, my keys! Thanks.",
+     "translation": "啊，是我的钥匙！谢谢。"
+    },
+    {
+     "speaker": "B",
+     "text": "No problem. Now, do you want something to eat?",
+     "translation": "不客气。那现在想吃点什么吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, please. Anything is fine.",
+     "translation": "好啊，什么都行。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "钥匙最后是在哪里找到的？",
+     "options": [
+      "包里",
+      "桌子下面",
+      "门上"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "你想吃什么？",
+     "options": [
+      "什么都行",
+      "什么也不想吃",
+      "只想喝点东西"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 7,
+  "title": "没有人，两个都",
+  "wordIDs": [
+   "stage2.nobody",
+   "stage2.no-one",
+   "stage2.nothing",
+   "stage2.nowhere",
+   "stage2.none",
+   "stage2.neither",
+   "stage2.either",
+   "stage2.both",
+   "stage2.each",
+   "stage2.another",
+   "stage2.else",
+   "stage2.several"
+  ],
+  "dialogue": {
+   "day": 7,
+   "title": "喝点什么",
+   "scene": "你和朋友 Sam 在咖啡店点东西。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Do you want tea or coffee, Sam?",
+     "translation": "Sam，你要茶还是咖啡？"
+    },
+    {
+     "speaker": "B",
+     "text": "Neither, thanks. I had several cups at work.",
+     "translation": "都不要，谢谢。我上班时喝了好几杯了。"
+    },
+    {
+     "speaker": "A",
+     "text": "Then how about cake or fruit?",
+     "translation": "那蛋糕或者水果呢？"
+    },
+    {
+     "speaker": "B",
+     "text": "Both, please! I ate nothing this morning.",
+     "translation": "两样都要！我早上什么都没吃。"
+    },
+    {
+     "speaker": "A",
+     "text": "Okay. Anything else?",
+     "translation": "好。还要别的吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, nothing else. Where can we sit?",
+     "translation": "不要了。我们坐哪儿？"
+    },
+    {
+     "speaker": "A",
+     "text": "It is full inside, but nobody is sitting outside.",
+     "translation": "里面坐满了，不过外面没人坐。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good. Let's sit outside then.",
+     "translation": "好，那我们坐外面吧。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Sam 为什么不要茶和咖啡？",
+     "options": [
+      "他上班时已经喝了好几杯",
+      "他不喜欢喝",
+      "这里的太贵了"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "他们最后坐在哪里？",
+     "options": [
+      "店里面",
+      "店外面",
+      "回办公室"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 8,
+  "title": "常用的小词",
+  "wordIDs": [
+   "stage2.belong",
+   "stage2.possession",
+   "stage2.matter",
+   "stage2.miss",
+   "stage2.lie",
+   "stage2.fit",
+   "stage2.solve",
+   "stage2.react",
+   "stage2.likely",
+   "stage2.rather",
+   "stage2.yet"
+  ],
+  "dialogue": {
+   "day": 8,
+   "title": "这件外套是谁的",
+   "scene": "你在办公室拿着一件外套问同事。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Does this coat belong to you?",
+     "translation": "这件外套是你的吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No. It doesn't fit me. It is too small.",
+     "translation": "不是。我穿不合身，太小了。"
+    },
+    {
+     "speaker": "A",
+     "text": "Maybe it is Emma's. Is she here yet?",
+     "translation": "可能是 Emma 的。她来了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Not yet. She missed her bus this morning.",
+     "translation": "还没有。她今天早上没赶上公共汽车。"
+    },
+    {
+     "speaker": "A",
+     "text": "Then I'll put it on her table.",
+     "translation": "那我把它放在她桌上。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. She is likely to arrive soon.",
+     "translation": "好主意。她很可能马上就到。"
+    },
+    {
+     "speaker": "A",
+     "text": "What's the matter? You look tired.",
+     "translation": "你怎么了？看起来很累。"
+    },
+    {
+     "speaker": "B",
+     "text": "I have a problem at work, and I can't solve it.",
+     "translation": "工作上有个问题，我解决不了。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "这件外套为什么不是 B 的？",
+     "options": [
+      "他穿太小了",
+      "太贵了",
+      "颜色不对"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Emma 今天早上怎么了？",
+     "options": [
+      "她生病了",
+      "她来得很早",
+      "她没赶上公共汽车"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 9,
+  "title": "次序和位置",
+  "wordIDs": [
+   "stage2.third",
+   "stage2.fourth",
+   "stage2.fifth",
+   "stage2.next",
+   "stage2.bottom",
+   "stage2.center",
+   "stage2.into",
+   "stage2.cross",
+   "stage2.gap",
+   "stage2.further",
+   "stage2.fast"
+  ],
+  "dialogue": {
+   "day": 9,
+   "title": "图书馆怎么走",
+   "scene": "你在街上向路人问去图书馆的路。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Excuse me, where is the library?",
+     "translation": "打扰一下，图书馆在哪儿？"
+    },
+    {
+     "speaker": "B",
+     "text": "It is in the center of town. Go down this street.",
+     "translation": "在镇中心。沿着这条街走。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is it far?",
+     "translation": "远吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No. Cross the bridge and take the third street on the left.",
+     "translation": "不远。过了桥，在第三条街左转。"
+    },
+    {
+     "speaker": "A",
+     "text": "The third street. And then?",
+     "translation": "第三条街。然后呢？"
+    },
+    {
+     "speaker": "B",
+     "text": "Walk a little further. The library is next to the bank.",
+     "translation": "再往前走一点。图书馆就在银行旁边。"
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks! I'll walk fast. It closes at five.",
+     "translation": "谢谢！我得走快点，它五点关门。"
+    },
+    {
+     "speaker": "B",
+     "text": "You are welcome.",
+     "translation": "不客气。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "图书馆在哪里？",
+     "options": [
+      "在镇中心，银行旁边",
+      "在车站旁边",
+      "在桥下面"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "你为什么要走快点？",
+     "options": [
+      "快下雨了",
+      "图书馆五点关门",
+      "你很饿"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 10,
+  "title": "口头常说的",
+  "wordIDs": [
+   "stage2.might",
+   "stage2.shall",
+   "stage2.have-to",
+   "stage2.used-to",
+   "stage2.cannot",
+   "stage2.any-more",
+   "stage2.all-right",
+   "stage2.ah",
+   "stage2.hey",
+   "stage2.oh",
+   "stage2.wow",
+   "stage2.yeah"
+  ],
+  "dialogue": {
+   "day": 10,
+   "title": "去散步吗",
+   "scene": "你约朋友 Jack 出去走走。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hey, Jack! Shall we go for a walk?",
+     "translation": "嘿，Jack！我们去散散步吧？"
+    },
+    {
+     "speaker": "B",
+     "text": "Oh, sorry. I have to finish my homework.",
+     "translation": "哦，抱歉。我得把作业做完。"
+    },
+    {
+     "speaker": "A",
+     "text": "All right. How about this evening?",
+     "translation": "好吧。那今天晚上呢？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yeah, that is fine. But it might rain.",
+     "translation": "嗯，可以。不过可能会下雨。"
+    },
+    {
+     "speaker": "A",
+     "text": "Then we can go to the new coffee shop.",
+     "translation": "那我们可以去那家新开的咖啡店。"
+    },
+    {
+     "speaker": "B",
+     "text": "Wow, is it open? I used to work near there.",
+     "translation": "哇，它开了？我以前就在那附近上班。"
+    },
+    {
+     "speaker": "A",
+     "text": "Ah, so you know the way!",
+     "translation": "啊，那你认识路！"
+    },
+    {
+     "speaker": "B",
+     "text": "Yeah. See you at seven.",
+     "translation": "嗯。七点见。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Jack 现在为什么不能去散步？",
+     "options": [
+      "他得做完作业",
+      "他生病了",
+      "外面在下雨"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "如果下雨，他们打算去哪里？",
+     "options": [
+      "图书馆",
+      "Jack 家",
+      "新开的咖啡店"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 11,
+  "title": "每天的生活",
+  "wordIDs": [
+   "stage2.routine",
+   "stage2.everyday",
+   "stage2.lifestyle",
+   "stage2.life",
+   "stage2.wake",
+   "stage2.washing",
+   "stage2.tidy",
+   "stage2.shopping",
+   "stage2.enjoy",
+   "stage2.working",
+   "stage2.thinking"
+  ],
+  "dialogue": {
+   "day": 11,
+   "title": "你的一天",
+   "scene": "你和新同事聊各自每天的生活安排。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What is your morning routine?",
+     "translation": "你早上一般怎么安排？"
+    },
+    {
+     "speaker": "B",
+     "text": "I wake up at six and go for a walk.",
+     "translation": "我六点醒来，然后去散步。"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow, that is early. I wake up at eight.",
+     "translation": "哇，真早。我八点才醒。"
+    },
+    {
+     "speaker": "B",
+     "text": "Do you enjoy your working day?",
+     "translation": "你上班的日子过得开心吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, but I am tired after work.",
+     "translation": "开心，不过下班后很累。"
+    },
+    {
+     "speaker": "B",
+     "text": "What do you do on the weekend?",
+     "translation": "你周末做什么？"
+    },
+    {
+     "speaker": "A",
+     "text": "I tidy my room and do the washing.",
+     "translation": "我收拾房间、洗衣服。"
+    },
+    {
+     "speaker": "B",
+     "text": "I go shopping on Saturday. I enjoy that.",
+     "translation": "我星期六去购物，我很喜欢。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 早上几点醒来？",
+     "options": [
+      "六点",
+      "八点",
+      "九点"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "A 周末做什么？",
+     "options": [
+      "去购物",
+      "收拾房间、洗衣服",
+      "去散步"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 12,
+  "title": "一家人",
+  "wordIDs": [
+   "stage2.dad",
+   "stage2.mom",
+   "stage2.aunt",
+   "stage2.uncle",
+   "stage2.cousin",
+   "stage2.grandfather",
+   "stage2.grandmother",
+   "stage2.grandparent",
+   "stage2.parent",
+   "stage2.twin",
+   "stage2.kid",
+   "stage2.adult"
+  ],
+  "dialogue": {
+   "day": 12,
+   "title": "一张全家福",
+   "scene": "你在朋友家看到一张全家人的照片，问照片上都是谁。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Is this a picture of your family?",
+     "translation": "这是你们全家的照片吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. This is my mom and this is my dad.",
+     "translation": "是的。这是我妈妈，这是我爸爸。"
+    },
+    {
+     "speaker": "A",
+     "text": "Who is the old man?",
+     "translation": "这位老人是谁？"
+    },
+    {
+     "speaker": "B",
+     "text": "He is my grandfather. He is eighty.",
+     "translation": "他是我爷爷，八十岁了。"
+    },
+    {
+     "speaker": "A",
+     "text": "And the two girls? Are they twins?",
+     "translation": "那两个女孩呢？她们是双胞胎吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, they are my cousins. My aunt and uncle live in London.",
+     "translation": "是的，她们是我的堂妹。我叔叔婶婶住在伦敦。"
+    },
+    {
+     "speaker": "A",
+     "text": "The kids look happy.",
+     "translation": "孩子们看起来很开心。"
+    },
+    {
+     "speaker": "B",
+     "text": "Yeah. We all meet at my grandparents' house every summer.",
+     "translation": "是啊。每年夏天我们都在爷爷奶奶家团聚。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "照片上的老人是谁？",
+     "options": [
+      "B 的爷爷",
+      "B 的叔叔",
+      "B 的爸爸"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "那两个女孩是 B 的什么人？",
+     "options": [
+      "姐姐",
+      "堂妹",
+      "姑姑"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 13,
+  "title": "恋爱和婚姻",
+  "wordIDs": [
+   "stage2.boyfriend",
+   "stage2.girlfriend",
+   "stage2.partner",
+   "stage2.couple",
+   "stage2.marry",
+   "stage2.wedding",
+   "stage2.divorced",
+   "stage2.born",
+   "stage2.die",
+   "stage2.alive",
+   "stage2.single",
+   "stage2.teenager"
+  ],
+  "dialogue": {
+   "day": 13,
+   "title": "在婚礼上",
+   "scene": "你在朋友的婚礼上和旁边的一位客人聊天。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What a beautiful wedding!",
+     "translation": "多美的婚礼啊！"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. They are a happy couple.",
+     "translation": "是啊，他们是幸福的一对。"
+    },
+    {
+     "speaker": "A",
+     "text": "Are you married?",
+     "translation": "你结婚了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, I am single. And you?",
+     "translation": "没有，我单身。你呢？"
+    },
+    {
+     "speaker": "A",
+     "text": "I have a boyfriend. We are getting married next year.",
+     "translation": "我有男朋友，我们明年结婚。"
+    },
+    {
+     "speaker": "B",
+     "text": "That is great! Is he from this town?",
+     "translation": "太好了！他是本地人吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes. He was born here, like me.",
+     "translation": "是的。他和我一样，都是在这里出生的。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then your wedding will be here too!",
+     "translation": "那你们的婚礼也会在这里办了！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 结婚了吗？",
+     "options": [
+      "结婚了",
+      "没有，单身",
+      "离婚了"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "A 打算什么时候结婚？",
+     "options": [
+      "明年",
+      "下个月",
+      "今年六月"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 14,
+  "title": "在厨房",
+  "wordIDs": [
+   "stage2.kitchen",
+   "stage2.fridge",
+   "stage2.cupboard",
+   "stage2.bowl",
+   "stage2.dish",
+   "stage2.boil",
+   "stage2.cooking",
+   "stage2.recipe",
+   "stage2.chef",
+   "stage2.delicious",
+   "stage2.fresh",
+   "stage2.bin"
+  ],
+  "dialogue": {
+   "day": 14,
+   "title": "一起做晚饭",
+   "scene": "你在朋友家的厨房里帮忙做晚饭。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Your kitchen is so clean!",
+     "translation": "你的厨房真干净！"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks. Can you get the eggs from the fridge?",
+     "translation": "谢谢。你能从冰箱里拿一下鸡蛋吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Here they are. What are we cooking?",
+     "translation": "给你。我们做什么？"
+    },
+    {
+     "speaker": "B",
+     "text": "Egg soup. It is my mom's recipe.",
+     "translation": "鸡蛋汤，是我妈妈的做法。"
+    },
+    {
+     "speaker": "A",
+     "text": "Shall I boil the water?",
+     "translation": "要我烧水吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, please. The bowls are in the cupboard.",
+     "translation": "好的，麻烦了。碗在橱柜里。"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow, it smells delicious.",
+     "translation": "哇，闻起来真香。"
+    },
+    {
+     "speaker": "B",
+     "text": "I am not a chef, but I love cooking.",
+     "translation": "我不是厨师，但我很爱做饭。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "鸡蛋放在哪里？",
+     "options": [
+      "冰箱里",
+      "橱柜里",
+      "桌子上"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "这道汤是谁的做法？",
+     "options": [
+      "B 自己的",
+      "一位厨师的",
+      "B 妈妈的"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 15,
+  "title": "蔬菜水果",
+  "wordIDs": [
+   "stage2.banana",
+   "stage2.lemon",
+   "stage2.tomato",
+   "stage2.carrot",
+   "stage2.onion",
+   "stage2.bean",
+   "stage2.pepper",
+   "stage2.vegetable",
+   "stage2.salad",
+   "stage2.juice",
+   "stage2.jam",
+   "stage2.cream"
+  ],
+  "dialogue": {
+   "day": 15,
+   "title": "在菜摊前",
+   "scene": "你在菜市场的摊位前买蔬菜和水果。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello. Are these tomatoes fresh?",
+     "translation": "你好。这些西红柿新鲜吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, they came in this morning.",
+     "translation": "新鲜，今天早上刚到的。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. I want six tomatoes and two onions.",
+     "translation": "好。我要六个西红柿和两个洋葱。"
+    },
+    {
+     "speaker": "B",
+     "text": "Do you need any fruit? The bananas are very sweet.",
+     "translation": "要水果吗？香蕉很甜。"
+    },
+    {
+     "speaker": "A",
+     "text": "No, thanks. But I need a lemon for the salad.",
+     "translation": "不用了，谢谢。不过我要一个柠檬做沙拉。"
+    },
+    {
+     "speaker": "B",
+     "text": "Here you are. Anything else?",
+     "translation": "给你。还要别的吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Some carrots, please. My kids love them.",
+     "translation": "再来点胡萝卜。我的孩子们很爱吃。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. That is nine dollars.",
+     "translation": "好的，一共九美元。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "A 买了几个西红柿？",
+     "options": [
+      "两个",
+      "六个",
+      "九个"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "A 买柠檬做什么用？",
+     "options": [
+      "做沙拉",
+      "泡茶",
+      "做果汁"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 16,
+  "title": "吃点喝点",
+  "wordIDs": [
+   "stage2.chicken",
+   "stage2.beef",
+   "stage2.sandwich",
+   "stage2.chocolate",
+   "stage2.biscuit",
+   "stage2.chip",
+   "stage2.ice-cream",
+   "stage2.sauce",
+   "stage2.beer",
+   "stage2.bar",
+   "stage2.pub",
+   "stage2.cafe"
+  ],
+  "dialogue": {
+   "day": 16,
+   "title": "吃点什么",
+   "scene": "你和朋友坐在咖啡馆里商量吃什么。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I am hungry. What do you want to eat?",
+     "translation": "我饿了。你想吃什么？"
+    },
+    {
+     "speaker": "B",
+     "text": "A chicken sandwich and some chips. And you?",
+     "translation": "一个鸡肉三明治，再来点薯片。你呢？"
+    },
+    {
+     "speaker": "A",
+     "text": "I will have the beef with tomato sauce.",
+     "translation": "我要番茄酱汁牛肉。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. Do you want a beer?",
+     "translation": "好主意。你要啤酒吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "No, thanks. Just water for me.",
+     "translation": "不了，谢谢。我喝水就行。"
+    },
+    {
+     "speaker": "B",
+     "text": "Shall we have ice cream after that?",
+     "translation": "吃完以后我们再来点冰淇淋好吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes! I want chocolate ice cream.",
+     "translation": "好啊！我要巧克力冰淇淋。"
+    },
+    {
+     "speaker": "B",
+     "text": "Me too. I love this cafe.",
+     "translation": "我也要。我很喜欢这家咖啡馆。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 想吃什么？",
+     "options": [
+      "鸡肉三明治和薯片",
+      "番茄酱汁牛肉",
+      "巧克力"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "A 想喝什么？",
+     "options": [
+      "啤酒",
+      "咖啡",
+      "水"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 17,
+  "title": "结账和小费",
+  "wordIDs": [
+   "stage2.waiter",
+   "stage2.customer",
+   "stage2.guest",
+   "stage2.reception",
+   "stage2.service",
+   "stage2.tip",
+   "stage2.cost",
+   "stage2.cent",
+   "stage2.euro",
+   "stage2.pound",
+   "stage2.penny",
+   "stage2.sale"
+  ],
+  "dialogue": {
+   "day": 17,
+   "title": "买单",
+   "scene": "你在餐厅吃完饭，叫服务员来结账。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Excuse me. Can we have the bill, please?",
+     "translation": "打扰一下，可以给我们账单吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Here you are. That is forty-two dollars and fifty cents.",
+     "translation": "给您。一共四十二美元五十美分。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is the tip in the bill?",
+     "translation": "账单里包含小费吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, the tip is not in the bill.",
+     "translation": "没有，账单里不含小费。"
+    },
+    {
+     "speaker": "A",
+     "text": "OK. Here is fifty dollars. Keep the change.",
+     "translation": "好的。这是五十美元，不用找了。"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks very much! Was the food good?",
+     "translation": "非常感谢！饭菜还可以吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, and the service was great.",
+     "translation": "很好，服务也很棒。"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks. We like to see happy customers.",
+     "translation": "谢谢。顾客满意我们就高兴。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "账单是多少钱？",
+     "options": [
+      "四十二美元五十美分",
+      "五十美元",
+      "四十美元"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "账单里包含小费吗？",
+     "options": [
+      "包含",
+      "不包含",
+      "没有提到"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 18,
+  "title": "穿什么",
+  "wordIDs": [
+   "stage2.clothes",
+   "stage2.clothing",
+   "stage2.jacket",
+   "stage2.jeans",
+   "stage2.t-shirt",
+   "stage2.sweater",
+   "stage2.pants",
+   "stage2.suit",
+   "stage2.tie",
+   "stage2.belt",
+   "stage2.uniform",
+   "stage2.trainer"
+  ],
+  "dialogue": {
+   "day": 18,
+   "title": "买上班穿的衣服",
+   "scene": "你在服装店里，请店员帮你挑上班穿的衣服。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello. I need some clothes for my new job.",
+     "translation": "你好。我换了新工作，需要买些衣服。"
+    },
+    {
+     "speaker": "B",
+     "text": "Do you need a suit?",
+     "translation": "您需要西装吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "No, we do not wear suits. Just a jacket and pants.",
+     "translation": "不用，我们不穿西装。一件夹克和一条裤子就行。"
+    },
+    {
+     "speaker": "B",
+     "text": "This gray jacket is nice. Try it on.",
+     "translation": "这件灰色夹克不错，您试试。"
+    },
+    {
+     "speaker": "A",
+     "text": "It fits well. How much is it?",
+     "translation": "很合身。多少钱？"
+    },
+    {
+     "speaker": "B",
+     "text": "Ninety dollars. Do you want a tie or a belt too?",
+     "translation": "九十美元。您还要领带或者腰带吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "A belt, please. I never wear a tie.",
+     "translation": "要一条腰带。我从来不打领带。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. The belts are over here.",
+     "translation": "好的，腰带在这边。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "A 为什么要买衣服？",
+     "options": [
+      "因为有了新工作",
+      "因为要参加婚礼",
+      "因为天气变冷了"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "除了夹克和裤子，A 还要了什么？",
+     "options": [
+      "领带",
+      "毛衣",
+      "腰带"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 19,
+  "title": "样子和打扮",
+  "wordIDs": [
+   "stage2.blonde",
+   "stage2.curly",
+   "stage2.pretty",
+   "stage2.lovely",
+   "stage2.appearance",
+   "stage2.height",
+   "stage2.shape",
+   "stage2.style",
+   "stage2.fashion",
+   "stage2.model",
+   "stage2.jewelry",
+   "stage2.designer"
+  ],
+  "dialogue": {
+   "day": 19,
+   "title": "照片上的女孩",
+   "scene": "你在朋友家看到一张照片，问照片上的女孩是谁。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Who is the girl with the curly blonde hair?",
+     "translation": "那个金色卷发的女孩是谁？"
+    },
+    {
+     "speaker": "B",
+     "text": "That is my cousin Lily. She is a model.",
+     "translation": "那是我表妹 Lily，她是模特。"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow. She is very pretty.",
+     "translation": "哇，她真漂亮。"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, and she is a lovely person too.",
+     "translation": "是啊，而且她人也很可爱。"
+    },
+    {
+     "speaker": "A",
+     "text": "I like her style. Is that her own jewelry?",
+     "translation": "我喜欢她的风格。那些首饰是她自己的吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, she makes it herself.",
+     "translation": "是的，是她自己做的。"
+    },
+    {
+     "speaker": "A",
+     "text": "Really? So she is a designer too!",
+     "translation": "真的吗？那她还是个设计师呢！"
+    },
+    {
+     "speaker": "B",
+     "text": "Yeah. She loves fashion.",
+     "translation": "是啊，她很热爱时尚。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Lily 是做什么工作的？",
+     "options": [
+      "模特",
+      "老师",
+      "医生"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "Lily 戴的首饰是哪里来的？",
+     "options": [
+      "朋友送的",
+      "她自己做的",
+      "在店里买的"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 20,
+  "title": "哪里不舒服",
+  "wordIDs": [
+   "stage2.ankle",
+   "stage2.shoulder",
+   "stage2.headache",
+   "stage2.flu",
+   "stage2.illness",
+   "stage2.injury",
+   "stage2.hurt",
+   "stage2.sick",
+   "stage2.health",
+   "stage2.patient",
+   "stage2.nurse",
+   "stage2.dentist"
+  ],
+  "dialogue": {
+   "day": 20,
+   "title": "看医生",
+   "scene": "你身体不舒服，去诊所看医生。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello. What's the matter?",
+     "translation": "你好。哪里不舒服？"
+    },
+    {
+     "speaker": "B",
+     "text": "I have a headache, and my shoulder hurts.",
+     "translation": "我头痛，肩膀也疼。"
+    },
+    {
+     "speaker": "A",
+     "text": "Do you feel sick?",
+     "translation": "你想吐吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. I think I have the flu.",
+     "translation": "想。我觉得我得了流感。"
+    },
+    {
+     "speaker": "A",
+     "text": "Let me look. Yes, it's the flu, but it's not serious.",
+     "translation": "我看看。是流感，不过不严重。"
+    },
+    {
+     "speaker": "B",
+     "text": "What should I do?",
+     "translation": "我该怎么办？"
+    },
+    {
+     "speaker": "A",
+     "text": "Take this medicine and rest for three days.",
+     "translation": "吃这个药，休息三天。"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks, doctor.",
+     "translation": "谢谢医生。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "病人哪里疼？",
+     "options": [
+      "脚踝",
+      "肩膀",
+      "牙"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "医生让病人做什么？",
+     "options": [
+      "吃药并休息三天",
+      "去看牙医",
+      "明天再来"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 21,
+  "title": "健康的习惯",
+  "wordIDs": [
+   "stage2.diet",
+   "stage2.exercise",
+   "stage2.gym",
+   "stage2.habit",
+   "stage2.smoking",
+   "stage2.cigarette",
+   "stage2.drug",
+   "stage2.stress",
+   "stage2.relax",
+   "stage2.weak",
+   "stage2.virus",
+   "stage2.energy"
+  ],
+  "dialogue": {
+   "day": 21,
+   "title": "换个活法",
+   "scene": "你的朋友 Ben 看起来很累，你们聊起生活习惯。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "You look tired, Ben. Are you okay?",
+     "translation": "Ben，你看起来很累。还好吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "I have too much stress at work, and I have no energy.",
+     "translation": "我工作压力太大，一点精力都没有。"
+    },
+    {
+     "speaker": "A",
+     "text": "Do you exercise?",
+     "translation": "你锻炼吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No. And my diet is bad. I eat chips every night.",
+     "translation": "不锻炼。我吃得也不好，每天晚上都吃薯片。"
+    },
+    {
+     "speaker": "A",
+     "text": "Come to the gym with me. It helps me relax.",
+     "translation": "跟我去健身房吧。那能让我放松。"
+    },
+    {
+     "speaker": "B",
+     "text": "Okay. I want to change my habits.",
+     "translation": "好。我想改改我的习惯。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. Let's start tomorrow morning.",
+     "translation": "很好。我们明天早上就开始。"
+    },
+    {
+     "speaker": "B",
+     "text": "All right. See you at the gym.",
+     "translation": "行。健身房见。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Ben 为什么没有精力？",
+     "options": [
+      "工作压力太大",
+      "得了流感",
+      "昨晚没睡觉"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "朋友建议 Ben 做什么？",
+     "options": [
+      "去看医生",
+      "少抽烟",
+      "一起去健身房"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 22,
+  "title": "家里的东西",
+  "wordIDs": [
+   "stage2.apartment",
+   "stage2.furniture",
+   "stage2.carpet",
+   "stage2.lamp",
+   "stage2.mirror",
+   "stage2.desk",
+   "stage2.chair",
+   "stage2.shower",
+   "stage2.towel",
+   "stage2.stair",
+   "stage2.upstairs",
+   "stage2.downstairs"
+  ],
+  "dialogue": {
+   "day": 22,
+   "title": "参观新家",
+   "scene": "你搬了新家，朋友 Lucy 第一次来做客。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Welcome to my new apartment, Lucy!",
+     "translation": "Lucy，欢迎来我的新公寓！"
+    },
+    {
+     "speaker": "B",
+     "text": "Wow, it's lovely. Is the furniture new?",
+     "translation": "哇，真漂亮。家具是新的吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Only the desk and the chairs. The lamp was my grandmother's.",
+     "translation": "只有书桌和椅子是新的。那盏灯是我奶奶的。"
+    },
+    {
+     "speaker": "B",
+     "text": "I love the mirror on the wall. Where is the bathroom?",
+     "translation": "我喜欢墙上那面镜子。卫生间在哪儿？"
+    },
+    {
+     "speaker": "A",
+     "text": "It's upstairs, next to my bedroom.",
+     "translation": "在楼上，我卧室旁边。"
+    },
+    {
+     "speaker": "B",
+     "text": "You have stairs in your apartment? That's great!",
+     "translation": "你的公寓里还有楼梯？太棒了！"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes. The kitchen is downstairs, and the bedroom is upstairs.",
+     "translation": "对。厨房在楼下，卧室在楼上。"
+    },
+    {
+     "speaker": "B",
+     "text": "It's a really nice place.",
+     "translation": "这地方真不错。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "哪些家具是新的？",
+     "options": [
+      "灯和镜子",
+      "书桌和椅子",
+      "地毯和毛巾"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "卫生间在哪里？",
+     "options": [
+      "楼下厨房旁边",
+      "公寓外面",
+      "楼上卧室旁边"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 23,
+  "title": "城里的去处",
+  "wordIDs": [
+   "stage2.cinema",
+   "stage2.theater",
+   "stage2.museum",
+   "stage2.gallery",
+   "stage2.castle",
+   "stage2.palace",
+   "stage2.tower",
+   "stage2.park",
+   "stage2.pool",
+   "stage2.hall",
+   "stage2.club",
+   "stage2.corner"
+  ],
+  "dialogue": {
+   "day": 23,
+   "title": "周六去哪儿",
+   "scene": "你和朋友商量星期六去城里哪里玩。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What do you want to do on Saturday?",
+     "translation": "星期六你想做什么？"
+    },
+    {
+     "speaker": "B",
+     "text": "Let's go to the museum. The new gallery there is open now.",
+     "translation": "去博物馆吧。那里新的展厅现在开放了。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good idea. Where is it?",
+     "translation": "好主意。它在哪儿？"
+    },
+    {
+     "speaker": "B",
+     "text": "It's on the corner, next to the park.",
+     "translation": "就在拐角处，公园旁边。"
+    },
+    {
+     "speaker": "A",
+     "text": "And after that?",
+     "translation": "那之后呢？"
+    },
+    {
+     "speaker": "B",
+     "text": "We can see a play at the theater, or go to the cinema.",
+     "translation": "我们可以去剧院看话剧，或者去电影院。"
+    },
+    {
+     "speaker": "A",
+     "text": "The cinema, please. I'm too tired for a long play.",
+     "translation": "去电影院吧。我太累了，看不了很长的话剧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Okay. Let's meet at the park at ten.",
+     "translation": "好。我们十点在公园见。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "博物馆在哪里？",
+     "options": [
+      "拐角处，公园旁边",
+      "剧院对面",
+      "城堡里面"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "看完博物馆以后，他们打算去哪儿？",
+     "options": [
+      "剧院",
+      "电影院",
+      "游泳池"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 24,
+  "title": "山川湖海",
+  "wordIDs": [
+   "stage2.beach",
+   "stage2.coast",
+   "stage2.forest",
+   "stage2.hill",
+   "stage2.lake",
+   "stage2.ocean",
+   "stage2.valley",
+   "stage2.desert",
+   "stage2.rock",
+   "stage2.ground",
+   "stage2.nature",
+   "stage2.wild"
+  ],
+  "dialogue": {
+   "day": 24,
+   "title": "夏天去哪儿",
+   "scene": "你和家人商量今年夏天去哪里度假。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Where do you want to go this summer?",
+     "translation": "今年夏天你想去哪儿？"
+    },
+    {
+     "speaker": "B",
+     "text": "I want to go to the beach and swim in the ocean.",
+     "translation": "我想去海滩，在海里游泳。"
+    },
+    {
+     "speaker": "A",
+     "text": "I like the mountains more. We can walk in the forest.",
+     "translation": "我更喜欢山。我们可以在森林里散步。"
+    },
+    {
+     "speaker": "B",
+     "text": "But I love the water!",
+     "translation": "可是我喜欢水啊！"
+    },
+    {
+     "speaker": "A",
+     "text": "I know a lake in a valley. You can swim, and I can walk.",
+     "translation": "我知道山谷里有个湖。你可以游泳，我可以散步。"
+    },
+    {
+     "speaker": "B",
+     "text": "Is it beautiful?",
+     "translation": "那儿美吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Very. There are green hills, a forest, and wild birds.",
+     "translation": "很美。有青翠的小山、森林，还有野鸟。"
+    },
+    {
+     "speaker": "B",
+     "text": "Okay, let's go to the lake.",
+     "translation": "好，那我们就去湖边吧。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 一开始想去哪里？",
+     "options": [
+      "沙漠",
+      "山里",
+      "海滩"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "他们最后决定去哪儿？",
+     "options": [
+      "山谷里的湖",
+      "海边的小镇",
+      "森林里的小屋"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 25,
+  "title": "动物和农场",
+  "wordIDs": [
+   "stage2.elephant",
+   "stage2.lion",
+   "stage2.bear",
+   "stage2.frog",
+   "stage2.mouse",
+   "stage2.spider",
+   "stage2.pet",
+   "stage2.feed",
+   "stage2.farmer",
+   "stage2.farming",
+   "stage2.village",
+   "stage2.fishing"
+  ],
+  "dialogue": {
+   "day": 25,
+   "title": "叔叔的农场",
+   "scene": "你问朋友 Amy 上个周末去了哪里。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Where did you go last weekend, Amy?",
+     "translation": "Amy，你上周末去哪儿了？"
+    },
+    {
+     "speaker": "B",
+     "text": "I went to my uncle's farm. It's in a small village.",
+     "translation": "我去了我叔叔的农场。在一个小村子里。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is he a farmer?",
+     "translation": "他是农民吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. He has cows, sheep, and a pet dog.",
+     "translation": "是的。他养了牛、羊，还有一只宠物狗。"
+    },
+    {
+     "speaker": "A",
+     "text": "Did you help him?",
+     "translation": "你帮他干活了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. I helped him feed the chickens every morning.",
+     "translation": "帮了。我每天早上帮他喂鸡。"
+    },
+    {
+     "speaker": "A",
+     "text": "That sounds great. What did you do in the afternoon?",
+     "translation": "听起来真不错。下午你们做什么？"
+    },
+    {
+     "speaker": "B",
+     "text": "We went fishing in the river.",
+     "translation": "我们去河里钓鱼。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Amy 的叔叔住在哪里？",
+     "options": [
+      "大城市里",
+      "一个小村子里",
+      "海边"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "Amy 每天早上做什么？",
+     "options": [
+      "帮叔叔喂鸡",
+      "去河里钓鱼",
+      "遛狗"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 26,
+  "title": "天气和环境",
+  "wordIDs": [
+   "stage2.storm",
+   "stage2.temperature",
+   "stage2.climate",
+   "stage2.environment",
+   "stage2.pollution",
+   "stage2.recycle",
+   "stage2.plastic",
+   "stage2.rubbish",
+   "stage2.gas",
+   "stage2.petrol",
+   "stage2.electricity",
+   "stage2.planet"
+  ],
+  "dialogue": {
+   "day": 26,
+   "title": "今年的天气真怪",
+   "scene": "你和同事聊起昨晚的暴风雨，说到怎样保护环境。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you hear the storm last night?",
+     "translation": "昨晚的暴风雨你听到了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes! The weather is strange this year.",
+     "translation": "听到了！今年的天气很怪。"
+    },
+    {
+     "speaker": "A",
+     "text": "It's the climate. The temperature goes up every year.",
+     "translation": "是气候的问题。气温每年都在升高。"
+    },
+    {
+     "speaker": "B",
+     "text": "What can we do to help the environment?",
+     "translation": "我们能为环境做点什么呢？"
+    },
+    {
+     "speaker": "A",
+     "text": "We can recycle plastic and not waste electricity.",
+     "translation": "我们可以回收塑料，不浪费电。"
+    },
+    {
+     "speaker": "B",
+     "text": "I walk to work now, so I don't buy gas.",
+     "translation": "我现在走路上班，所以不用买汽油了。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. It's the only planet we have.",
+     "translation": "很好。我们只有这一个地球。"
+    },
+    {
+     "speaker": "B",
+     "text": "You're right. Let's start today.",
+     "translation": "你说得对。我们今天就开始吧。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "他们觉得天气为什么变怪了？",
+     "options": [
+      "因为昨晚有暴风雨",
+      "因为气温每年都在升高",
+      "因为垃圾太多"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "B 现在怎么去上班？",
+     "options": [
+      "开电动车",
+      "坐公共汽车",
+      "走路"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 27,
+  "title": "球类运动",
+  "wordIDs": [
+   "stage2.sport",
+   "stage2.football",
+   "stage2.soccer",
+   "stage2.basketball",
+   "stage2.baseball",
+   "stage2.tennis",
+   "stage2.golf",
+   "stage2.hockey",
+   "stage2.team",
+   "stage2.coach",
+   "stage2.goal",
+   "stage2.score"
+  ],
+  "dialogue": {
+   "day": 27,
+   "title": "加入球队",
+   "scene": "你和同学 Jack 聊起各自喜欢的运动。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Do you play any sports, Jack?",
+     "translation": "Jack，你平时做什么运动吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, I play soccer on the school team.",
+     "translation": "做啊，我在校队踢足球。"
+    },
+    {
+     "speaker": "A",
+     "text": "Are you good?",
+     "translation": "你踢得好吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "I scored two goals last Saturday!",
+     "translation": "我上星期六进了两个球！"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow! I like basketball more, but I'm not tall.",
+     "translation": "哇！我更喜欢篮球，可是我个子不高。"
+    },
+    {
+     "speaker": "B",
+     "text": "Come and play soccer with us. Our coach is very nice.",
+     "translation": "来跟我们一起踢足球吧。我们教练人很好。"
+    },
+    {
+     "speaker": "A",
+     "text": "Okay. When does the team meet?",
+     "translation": "好啊。球队什么时候集合？"
+    },
+    {
+     "speaker": "B",
+     "text": "Every Tuesday and Thursday after school.",
+     "translation": "每个星期二和星期四放学后。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Jack 上星期六进了几个球？",
+     "options": [
+      "一个",
+      "两个",
+      "三个"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "球队什么时候集合？",
+     "options": [
+      "星期二和星期四放学后",
+      "每个星期六上午",
+      "每天晚上"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 28,
+  "title": "比赛输赢",
+  "wordIDs": [
+   "stage2.race",
+   "stage2.win",
+   "stage2.winner",
+   "stage2.lose",
+   "stage2.beat",
+   "stage2.prize",
+   "stage2.award",
+   "stage2.compete",
+   "stage2.athlete",
+   "stage2.runner",
+   "stage2.running",
+   "stage2.fan"
+  ],
+  "dialogue": {
+   "day": 28,
+   "title": "昨天的比赛",
+   "scene": "你和朋友聊起昨天看的一场赛跑。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you watch the race yesterday?",
+     "translation": "你昨天看比赛了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes! Anna was the winner. She beat every other runner.",
+     "translation": "看了！Anna 赢了。她把其他选手全都打败了。"
+    },
+    {
+     "speaker": "A",
+     "text": "She is a great athlete. Did she get a prize?",
+     "translation": "她是个了不起的运动员。她拿到奖了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "She got a gold cup and five hundred dollars.",
+     "translation": "她得了一座金杯和五百美元。"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow. I'm a big fan of hers.",
+     "translation": "哇。我是她的铁杆粉丝。"
+    },
+    {
+     "speaker": "B",
+     "text": "Me too. She never loses.",
+     "translation": "我也是。她从来不输。"
+    },
+    {
+     "speaker": "A",
+     "text": "Will she compete next month?",
+     "translation": "她下个月还参赛吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, and I think she will win again.",
+     "translation": "参赛，我觉得她还会赢。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Anna 得到了什么奖？",
+     "options": [
+      "一辆新车",
+      "一千美元",
+      "一座金杯和五百美元"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Anna 下个月会做什么？",
+     "options": [
+      "再去参加比赛",
+      "休息一个月",
+      "去当教练"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 29,
+  "title": "户外活动",
+  "wordIDs": [
+   "stage2.swimming",
+   "stage2.ski",
+   "stage2.skiing",
+   "stage2.sailing",
+   "stage2.camping",
+   "stage2.camp",
+   "stage2.climb",
+   "stage2.ride",
+   "stage2.cycle",
+   "stage2.bicycle",
+   "stage2.bike",
+   "stage2.hobby"
+  ],
+  "dialogue": {
+   "day": 29,
+   "title": "周末去哪儿玩",
+   "scene": "你和朋友聊这个周末去户外做什么。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What do you do on weekends?",
+     "translation": "你周末都做什么？"
+    },
+    {
+     "speaker": "B",
+     "text": "I ride my bike or go swimming. What about you?",
+     "translation": "我骑自行车或者去游泳。你呢？"
+    },
+    {
+     "speaker": "A",
+     "text": "My hobby is camping. I camp by the lake every month.",
+     "translation": "我的爱好是露营。我每个月都去湖边露营。"
+    },
+    {
+     "speaker": "B",
+     "text": "That sounds great. Can I come with you this Saturday?",
+     "translation": "听起来很棒。这个星期六我能跟你一起去吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, you can. We can climb the hill in the morning.",
+     "translation": "可以啊。我们上午可以爬那座小山。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good. Is it far? Can we cycle there?",
+     "translation": "好。远吗？我们能骑车去吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "No, it's too far. I'll drive.",
+     "translation": "不行，太远了。我开车。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. See you on Saturday morning.",
+     "translation": "好的。星期六上午见。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "A 的爱好是什么？",
+     "options": [
+      "游泳",
+      "露营",
+      "滑雪"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "他们星期六怎么去湖边？",
+     "options": [
+      "骑自行车",
+      "坐公共汽车",
+      "开车"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 30,
+  "title": "音乐",
+  "wordIDs": [
+   "stage2.guitar",
+   "stage2.piano",
+   "stage2.jazz",
+   "stage2.pop",
+   "stage2.classical",
+   "stage2.musical",
+   "stage2.musician",
+   "stage2.sing",
+   "stage2.singer",
+   "stage2.singing",
+   "stage2.concert",
+   "stage2.dance"
+  ],
+  "dialogue": {
+   "day": 30,
+   "title": "周五的音乐会",
+   "scene": "你和同事聊各自喜欢的音乐，约好一起去听音乐会。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What kind of music do you like?",
+     "translation": "你喜欢什么类型的音乐？"
+    },
+    {
+     "speaker": "B",
+     "text": "I love jazz. I play the piano a little, too.",
+     "translation": "我很喜欢爵士乐。我也会弹一点钢琴。"
+    },
+    {
+     "speaker": "A",
+     "text": "Really? I like pop. I sing and play the guitar.",
+     "translation": "真的吗？我喜欢流行音乐。我唱歌，也弹吉他。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then you are a musician!",
+     "translation": "那你是个音乐人啊！"
+    },
+    {
+     "speaker": "A",
+     "text": "No, I'm not. There is a jazz concert on Friday night. Do you want to go?",
+     "translation": "不，算不上。星期五晚上有一场爵士音乐会，你想去吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes! Who is the singer?",
+     "translation": "想！歌手是谁？"
+    },
+    {
+     "speaker": "A",
+     "text": "A young woman from Paris. People say her singing is beautiful.",
+     "translation": "一位来自巴黎的年轻女士。大家都说她唱得很美。"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. Maybe we can dance, too.",
+     "translation": "太好了。也许我们还能跳跳舞。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 喜欢什么音乐？",
+     "options": [
+      "爵士乐",
+      "流行音乐",
+      "古典音乐"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "音乐会在什么时候？",
+     "options": [
+      "星期六上午",
+      "今天晚上",
+      "星期五晚上"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 31,
+  "title": "电影电视剧",
+  "wordIDs": [
+   "stage2.film",
+   "stage2.movie",
+   "stage2.cartoon",
+   "stage2.comedy",
+   "stage2.drama",
+   "stage2.series",
+   "stage2.scene",
+   "stage2.actress",
+   "stage2.director",
+   "stage2.character",
+   "stage2.celebrity"
+  ],
+  "dialogue": {
+   "day": 31,
+   "title": "今晚看什么",
+   "scene": "你和朋友在家，商量今晚看哪部片子。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's watch a movie tonight.",
+     "translation": "我们今晚看部电影吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. A comedy or a drama?",
+     "translation": "好主意。看喜剧还是剧情片？"
+    },
+    {
+     "speaker": "A",
+     "text": "A comedy, please. I had a long day.",
+     "translation": "喜剧吧。我今天累了一天。"
+    },
+    {
+     "speaker": "B",
+     "text": "How about this one? The director is very good.",
+     "translation": "这部怎么样？导演很不错。"
+    },
+    {
+     "speaker": "A",
+     "text": "I know that actress. She was in a series last year.",
+     "translation": "我认识那个女演员。她去年演过一部连续剧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. Her character in this movie is a bad cook.",
+     "translation": "对。她在这部电影里的角色是个很差的厨师。"
+    },
+    {
+     "speaker": "A",
+     "text": "That sounds good. Let's watch it.",
+     "translation": "听起来不错。我们就看这部吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. The first scene is in a kitchen.",
+     "translation": "好。第一场戏就在厨房里。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "他们决定看什么类型的电影？",
+     "options": [
+      "剧情片",
+      "喜剧",
+      "动画片"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "女演员在电影里演什么角色？",
+     "options": [
+      "很差的厨师",
+      "有名的导演",
+      "一位老师"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 32,
+  "title": "画画和艺术",
+  "wordIDs": [
+   "stage2.artist",
+   "stage2.painter",
+   "stage2.painting",
+   "stage2.draw",
+   "stage2.drawing",
+   "stage2.image",
+   "stage2.photo",
+   "stage2.poster",
+   "stage2.creative",
+   "stage2.original",
+   "stage2.festival",
+   "stage2.dancer"
+  ],
+  "dialogue": {
+   "day": 32,
+   "title": "逛艺术节",
+   "scene": "你和朋友在艺术节上看画，想买一幅带回家。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Look at this painting. I love the colors.",
+     "translation": "看这幅画。我很喜欢这些颜色。"
+    },
+    {
+     "speaker": "B",
+     "text": "Me too. Who is the artist?",
+     "translation": "我也是。画家是谁？"
+    },
+    {
+     "speaker": "A",
+     "text": "A young painter from this town. She is here at the festival.",
+     "translation": "本地的一位年轻画家。她就在艺术节现场。"
+    },
+    {
+     "speaker": "B",
+     "text": "She is very creative. Is this the original?",
+     "translation": "她很有创造力。这是原作吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, but it is too expensive for me. I'll buy the poster.",
+     "translation": "是的，不过对我来说太贵了。我买张海报吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. Can I take a photo of you with it?",
+     "translation": "好主意。我能给你和它拍张合照吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, please. Then let's go and see the drawings.",
+     "translation": "好啊。然后我们去看素描吧。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "A 最后决定买什么？",
+     "options": [
+      "原画",
+      "一张照片",
+      "海报"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "A 为什么不买原画？",
+     "options": [
+      "太贵了",
+      "颜色不好看",
+      "画家不在"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 33,
+  "title": "玩和爱好",
+  "wordIDs": [
+   "stage2.game",
+   "stage2.toy",
+   "stage2.cd",
+   "stage2.dvd",
+   "stage2.recording",
+   "stage2.track",
+   "stage2.dancing",
+   "stage2.flying",
+   "stage2.adventure",
+   "stage2.favorite",
+   "stage2.perform"
+  ],
+  "dialogue": {
+   "day": 33,
+   "title": "收拾旧东西",
+   "scene": "你和朋友在家收拾旧箱子，翻出不少小时候的东西。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Look! This was my favorite toy.",
+     "translation": "看！这是我以前最喜欢的玩具。"
+    },
+    {
+     "speaker": "B",
+     "text": "A little plane! Did you like flying?",
+     "translation": "一架小飞机！你那时候喜欢飞行吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes. Every flight was an adventure for me.",
+     "translation": "喜欢。每次坐飞机对我来说都是一次冒险。"
+    },
+    {
+     "speaker": "B",
+     "text": "And what is on this old CD?",
+     "translation": "那这张旧光盘里是什么？"
+    },
+    {
+     "speaker": "A",
+     "text": "It is a recording of my school band. We performed at a festival.",
+     "translation": "是我们学校乐队的录音。我们在一个艺术节上演出过。"
+    },
+    {
+     "speaker": "B",
+     "text": "Let's play it. Which track is the best?",
+     "translation": "我们放来听听吧。哪一首最好？"
+    },
+    {
+     "speaker": "A",
+     "text": "The second one. Then we can play this old game.",
+     "translation": "第二首。听完我们可以玩这个老游戏。"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. I love games.",
+     "translation": "太好了。我很喜欢玩游戏。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "A 以前最喜欢的玩具是什么？",
+     "options": [
+      "一架小飞机",
+      "一个球",
+      "一辆小汽车"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "那张旧光盘里是什么？",
+     "options": [
+      "一部电影",
+      "学校乐队的录音",
+      "一个游戏"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 34,
+  "title": "电子设备",
+  "wordIDs": [
+   "stage2.laptop",
+   "stage2.tablet",
+   "stage2.smartphone",
+   "stage2.mobile",
+   "stage2.screen",
+   "stage2.printer",
+   "stage2.device",
+   "stage2.digital",
+   "stage2.electronic",
+   "stage2.electrical",
+   "stage2.app",
+   "stage2.download"
+  ],
+  "dialogue": {
+   "day": 34,
+   "title": "买一台新设备",
+   "scene": "你在电子产品店，想给自己挑一台工作用的设备。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello. I need a new device for work.",
+     "translation": "你好。我工作上需要一台新设备。"
+    },
+    {
+     "speaker": "B",
+     "text": "Do you want a laptop or a tablet?",
+     "translation": "您想要笔记本电脑还是平板电脑？"
+    },
+    {
+     "speaker": "A",
+     "text": "A tablet, I think. My laptop is too big.",
+     "translation": "平板电脑吧。我的笔记本电脑太大了。"
+    },
+    {
+     "speaker": "B",
+     "text": "This one is light, and the screen is very clear.",
+     "translation": "这台很轻，屏幕也很清晰。"
+    },
+    {
+     "speaker": "A",
+     "text": "Nice. Can I download the same apps I have on my smartphone?",
+     "translation": "不错。我能下载和我智能手机上一样的应用吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, you can. It works with a printer, too.",
+     "translation": "可以的。它也能连打印机。"
+    },
+    {
+     "speaker": "A",
+     "text": "Great. How much is it?",
+     "translation": "太好了。多少钱？"
+    },
+    {
+     "speaker": "B",
+     "text": "Three hundred dollars.",
+     "translation": "三百美元。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "A 为什么不想要笔记本电脑？",
+     "options": [
+      "太贵了",
+      "太大了",
+      "屏幕不清楚"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "这台平板电脑多少钱？",
+     "options": [
+      "一百美元",
+      "两百美元",
+      "三百美元"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 35,
+  "title": "上网",
+  "wordIDs": [
+   "stage2.online",
+   "stage2.website",
+   "stage2.web",
+   "stage2.site",
+   "stage2.blog",
+   "stage2.link",
+   "stage2.network",
+   "stage2.profile",
+   "stage2.user",
+   "stage2.video",
+   "stage2.data",
+   "stage2.search"
+  ],
+  "dialogue": {
+   "day": 35,
+   "title": "网上找菜谱",
+   "scene": "你想在网上找一个做鱼的菜谱，朋友给你推荐了一个网站。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I want to cook fish tonight, but I don't know how.",
+     "translation": "我今晚想做鱼，可是不知道怎么做。"
+    },
+    {
+     "speaker": "B",
+     "text": "Just search online. I know a good website.",
+     "translation": "上网搜一下就行。我知道一个不错的网站。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is it a food blog?",
+     "translation": "是美食博客吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. There is a short video for every dish.",
+     "translation": "是的。每道菜都有一个短视频。"
+    },
+    {
+     "speaker": "A",
+     "text": "Great. Can you send me the link?",
+     "translation": "太好了。你能把链接发给我吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. Do you have enough data on your phone?",
+     "translation": "好。你手机流量够吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "No, but I can use the network at home.",
+     "translation": "不够，不过我可以用家里的网络。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good. The site is free for every user.",
+     "translation": "好。这个网站对所有用户都免费。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "A 今晚想做什么菜？",
+     "options": [
+      "鸡肉",
+      "汤",
+      "鱼"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "A 打算怎么上网看视频？",
+     "options": [
+      "用手机流量",
+      "用家里的网络",
+      "去朋友家"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 36,
+  "title": "新闻媒体",
+  "wordIDs": [
+   "stage2.newspaper",
+   "stage2.magazine",
+   "stage2.article",
+   "stage2.journalist",
+   "stage2.reporter",
+   "stage2.report",
+   "stage2.radio",
+   "stage2.television",
+   "stage2.tv",
+   "stage2.program",
+   "stage2.media",
+   "stage2.interview"
+  ],
+  "dialogue": {
+   "day": 36,
+   "title": "上电视了",
+   "scene": "你的朋友开了一家小餐馆，她告诉你有记者来采访了她。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Listen! A reporter came to my restaurant today.",
+     "translation": "你听我说！今天有位记者来我的餐馆了。"
+    },
+    {
+     "speaker": "B",
+     "text": "Really? From a newspaper?",
+     "translation": "真的吗？是报社的？"
+    },
+    {
+     "speaker": "A",
+     "text": "No, from a TV program about food.",
+     "translation": "不是，是一个电视美食节目的。"
+    },
+    {
+     "speaker": "B",
+     "text": "Wow! Did she interview you?",
+     "translation": "哇！她采访你了吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, for ten minutes. It was great.",
+     "translation": "采访了，有十分钟。感觉很棒。"
+    },
+    {
+     "speaker": "B",
+     "text": "When can I see it on television?",
+     "translation": "我什么时候能在电视上看到？"
+    },
+    {
+     "speaker": "A",
+     "text": "Next Sunday night. There will be an article in a magazine, too.",
+     "translation": "下星期天晚上。杂志上还会有一篇文章。"
+    },
+    {
+     "speaker": "B",
+     "text": "You are in the media now! I'll watch it.",
+     "translation": "你现在上媒体了！我一定看。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "那位记者是哪里来的？",
+     "options": [
+      "一家报社",
+      "一个电视节目",
+      "一家电台"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "节目什么时候播出？",
+     "options": [
+      "下星期天晚上",
+      "今天晚上",
+      "明天上午"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 37,
+  "title": "读书写字",
+  "wordIDs": [
+   "stage2.novel",
+   "stage2.author",
+   "stage2.title",
+   "stage2.essay",
+   "stage2.diary",
+   "stage2.sentence",
+   "stage2.phrase",
+   "stage2.spell",
+   "stage2.spelling",
+   "stage2.text",
+   "stage2.topic",
+   "stage2.column"
+  ],
+  "dialogue": {
+   "day": 37,
+   "title": "英语作文",
+   "scene": "你在写英语课的作文，请同学帮你看一看。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Can you look at my essay? It's for school.",
+     "translation": "你能看看我的作文吗？是学校要交的。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. What is the topic?",
+     "translation": "好。主题是什么？"
+    },
+    {
+     "speaker": "A",
+     "text": "My favorite novel and its author.",
+     "translation": "我最喜欢的小说和它的作者。"
+    },
+    {
+     "speaker": "B",
+     "text": "The first sentence is good, but check your spelling here.",
+     "translation": "第一句写得不错，不过检查一下这里的拼写。"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh, how do you spell that word?",
+     "translation": "哦，那个词怎么拼？"
+    },
+    {
+     "speaker": "B",
+     "text": "Let me write it for you. And you need a title at the top.",
+     "translation": "我写给你看。还有，你需要在最上面加个标题。"
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks. I'll send you a text when I finish.",
+     "translation": "谢谢你。我写完了给你发短信。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "作文的主题是什么？",
+     "options": [
+      "最喜欢的小说和作者",
+      "我的日记",
+      "一份报纸专栏"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "B 说作文还缺什么？",
+     "options": [
+      "第一句话",
+      "一张照片",
+      "一个标题"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 38,
+  "title": "在学校",
+  "wordIDs": [
+   "stage2.class",
+   "stage2.classroom",
+   "stage2.lesson",
+   "stage2.course",
+   "stage2.student",
+   "stage2.teacher",
+   "stage2.exam",
+   "stage2.college",
+   "stage2.university",
+   "stage2.professor",
+   "stage2.lecture",
+   "stage2.term"
+  ],
+  "dialogue": {
+   "day": 38,
+   "title": "新学期第一天",
+   "scene": "你刚上大学，在教室门口和一个新同学聊起来。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hi! Are you a student here?",
+     "translation": "嗨！你是这里的学生吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. This is my first term at this university.",
+     "translation": "是的。这是我在这所大学的第一个学期。"
+    },
+    {
+     "speaker": "A",
+     "text": "Me too. Which course are you taking?",
+     "translation": "我也是。你上哪门课程？"
+    },
+    {
+     "speaker": "B",
+     "text": "English. My class is in that classroom.",
+     "translation": "英语。我的课就在那间教室。"
+    },
+    {
+     "speaker": "A",
+     "text": "Who is your teacher?",
+     "translation": "你的老师是谁？"
+    },
+    {
+     "speaker": "B",
+     "text": "A new professor. Her lectures are great.",
+     "translation": "一位新来的教授。她讲课讲得很好。"
+    },
+    {
+     "speaker": "A",
+     "text": "Do you have an exam this term?",
+     "translation": "你这学期有考试吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, in December. I need to study hard!",
+     "translation": "有，在十二月。我得好好学习！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "对方上的是哪门课程？",
+     "options": [
+      "钢琴",
+      "英语",
+      "烹饪"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "考试在什么时候？",
+     "options": [
+      "九月",
+      "星期五",
+      "十二月"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 39,
+  "title": "学科和实验",
+  "wordIDs": [
+   "stage2.chemistry",
+   "stage2.physics",
+   "stage2.mathematics",
+   "stage2.math",
+   "stage2.lab",
+   "stage2.experiment",
+   "stage2.research",
+   "stage2.researcher",
+   "stage2.scientist",
+   "stage2.skill",
+   "stage2.practice",
+   "stage2.task"
+  ],
+  "dialogue": {
+   "day": 39,
+   "title": "你这学期学什么",
+   "scene": "你在学校碰到朋友，聊起他这学期上的课。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What are you studying this term, Ben?",
+     "translation": "本，你这学期学什么？"
+    },
+    {
+     "speaker": "B",
+     "text": "Chemistry and physics. I love doing experiments in the lab.",
+     "translation": "化学和物理。我喜欢在实验室做实验。"
+    },
+    {
+     "speaker": "A",
+     "text": "Do you want to be a scientist?",
+     "translation": "你想当科学家吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. I want to do research on clean energy.",
+     "translation": "想。我想做清洁能源方面的研究。"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow. Are you good at math too?",
+     "translation": "哇。你数学也好吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Not really. But I practice every day.",
+     "translation": "不太好。不过我每天都练习。"
+    },
+    {
+     "speaker": "A",
+     "text": "That's a good habit. Math is an important skill.",
+     "translation": "这是个好习惯。数学是一项重要的技能。"
+    },
+    {
+     "speaker": "B",
+     "text": "I know. It's my hardest task this year.",
+     "translation": "我知道。这是我今年最难的任务。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "本想研究什么？",
+     "options": [
+      "清洁能源",
+      "气候",
+      "数学"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "本的数学怎么样？",
+     "options": [
+      "非常好",
+      "他不学数学",
+      "不太好，但每天练习"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 40,
+  "title": "学会和学对",
+  "wordIDs": [
+   "stage2.explain",
+   "stage2.explanation",
+   "stage2.repeat",
+   "stage2.correct",
+   "stage2.correctly",
+   "stage2.mistake",
+   "stage2.improve",
+   "stage2.progress",
+   "stage2.pronounce",
+   "stage2.meaning",
+   "stage2.understanding",
+   "stage2.guess"
+  ],
+  "dialogue": {
+   "day": 40,
+   "title": "这个词怎么读",
+   "scene": "你在英语课上碰到一个生词，向老师请教。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Excuse me, how do you pronounce this word?",
+     "translation": "打扰一下，这个词怎么读？"
+    },
+    {
+     "speaker": "B",
+     "text": "Listen first, then repeat after me.",
+     "translation": "先听，然后跟我读。"
+    },
+    {
+     "speaker": "A",
+     "text": "OK. And what is its meaning?",
+     "translation": "好的。那它是什么意思？"
+    },
+    {
+     "speaker": "B",
+     "text": "Try to guess. Read the sentence again.",
+     "translation": "试着猜一猜。把这句话再读一遍。"
+    },
+    {
+     "speaker": "A",
+     "text": "Does it mean very big?",
+     "translation": "是「非常大」的意思吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, that is correct! No mistakes today.",
+     "translation": "对，完全正确！今天一个错都没有。"
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks for the explanation.",
+     "translation": "谢谢你的讲解。"
+    },
+    {
+     "speaker": "B",
+     "text": "You're welcome. You are making great progress.",
+     "translation": "不客气。你进步很大。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "老师让你怎么弄明白词的意思？",
+     "options": [
+      "再读一遍句子，自己猜",
+      "查词典",
+      "问同学"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "你猜的意思对吗？",
+     "options": [
+      "不对",
+      "对了",
+      "老师没有说"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 41,
+  "title": "各种职业",
+  "wordIDs": [
+   "stage2.engineer",
+   "stage2.architect",
+   "stage2.lawyer",
+   "stage2.pilot",
+   "stage2.driver",
+   "stage2.officer",
+   "stage2.policeman",
+   "stage2.soldier",
+   "stage2.detective",
+   "stage2.businessman",
+   "stage2.assistant",
+   "stage2.boss"
+  ],
+  "dialogue": {
+   "day": 41,
+   "title": "你是做什么的",
+   "scene": "你在朋友家吃饭，和刚认识的人聊起各自的工作。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What do you do, David?",
+     "translation": "大卫，你是做什么的？"
+    },
+    {
+     "speaker": "B",
+     "text": "I am an engineer. And you?",
+     "translation": "我是工程师。你呢？"
+    },
+    {
+     "speaker": "A",
+     "text": "I am a lawyer. My husband is a pilot.",
+     "translation": "我是律师。我丈夫是飞行员。"
+    },
+    {
+     "speaker": "B",
+     "text": "Wow! My brother is a police officer.",
+     "translation": "哇！我哥哥是警察。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is his job hard?",
+     "translation": "他的工作辛苦吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Sometimes. But he loves it.",
+     "translation": "有时候辛苦。不过他很喜欢。"
+    },
+    {
+     "speaker": "A",
+     "text": "What about your wife?",
+     "translation": "那你太太呢？"
+    },
+    {
+     "speaker": "B",
+     "text": "She is an assistant. Her boss is a businessman from London.",
+     "translation": "她是助理。她的老板是一位伦敦来的商人。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "大卫是做什么的？",
+     "options": [
+      "律师",
+      "工程师",
+      "飞行员"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "大卫的哥哥做什么工作？",
+     "options": [
+      "警察",
+      "助理",
+      "商人"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 42,
+  "title": "上班",
+  "wordIDs": [
+   "stage2.career",
+   "stage2.employ",
+   "stage2.employee",
+   "stage2.employer",
+   "stage2.colleague",
+   "stage2.salary",
+   "stage2.earn",
+   "stage2.professional",
+   "stage2.department",
+   "stage2.factory",
+   "stage2.conference",
+   "stage2.schedule"
+  ],
+  "dialogue": {
+   "day": 42,
+   "title": "新工作怎么样",
+   "scene": "你的朋友刚换了工作，你问她新工作怎么样。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "How is your new job, Emma?",
+     "translation": "艾玛，你的新工作怎么样？"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. My colleagues are friendly, and the salary is good.",
+     "translation": "很好。同事们很友好，工资也不错。"
+    },
+    {
+     "speaker": "A",
+     "text": "Which department are you in?",
+     "translation": "你在哪个部门？"
+    },
+    {
+     "speaker": "B",
+     "text": "Sales. But my schedule is very busy.",
+     "translation": "销售部。不过我的日程特别满。"
+    },
+    {
+     "speaker": "A",
+     "text": "Do you work on weekends?",
+     "translation": "你周末上班吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Sometimes. There is a big conference in Paris next month.",
+     "translation": "有时候。下个月在巴黎有一个大型会议。"
+    },
+    {
+     "speaker": "A",
+     "text": "Wow. Do you earn more now?",
+     "translation": "哇。你现在挣得更多了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. And it's good for my career.",
+     "translation": "是的。而且这对我的事业有好处。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "艾玛在哪个部门工作？",
+     "options": [
+      "广告部",
+      "销售部",
+      "工厂"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "下个月在巴黎有什么？",
+     "options": [
+      "一场婚礼",
+      "一次假期",
+      "一个大型会议"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 43,
+  "title": "办公和工具",
+  "wordIDs": [
+   "stage2.document",
+   "stage2.mail",
+   "stage2.post",
+   "stage2.code",
+   "stage2.blank",
+   "stage2.tool",
+   "stage2.equipment",
+   "stage2.wooden",
+   "stage2.piece",
+   "stage2.advertise",
+   "stage2.advertising"
+  ],
+  "dialogue": {
+   "day": 43,
+   "title": "新设备到了",
+   "scene": "你在办公室，问同事新买的设备到了没有。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Sam, did the new equipment come today?",
+     "translation": "山姆，新设备今天到了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, it came in the mail this morning.",
+     "translation": "到了，今天早上寄来的。"
+    },
+    {
+     "speaker": "A",
+     "text": "Great. Is there a document in the box?",
+     "translation": "太好了。箱子里有文件吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, but one page is blank.",
+     "translation": "有，不过有一页是空白的。"
+    },
+    {
+     "speaker": "A",
+     "text": "That's strange. Do we need any tools for it?",
+     "translation": "真奇怪。装它需要什么工具吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No. We just need a code from the website.",
+     "translation": "不用。只需要网站上的一个代码。"
+    },
+    {
+     "speaker": "A",
+     "text": "OK. I'll post a photo of it online.",
+     "translation": "好。我把它的照片发到网上。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. That is free advertising for us!",
+     "translation": "好主意。这可是给我们免费做广告！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "新设备是怎么到的？",
+     "options": [
+      "同事带来的",
+      "自己去店里买的",
+      "今天早上寄来的"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "用这台设备还需要什么？",
+     "options": [
+      "网站上的一个代码",
+      "几件工具",
+      "一份新文件"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 44,
+  "title": "出门旅行",
+  "wordIDs": [
+   "stage2.holiday",
+   "stage2.vacation",
+   "stage2.trip",
+   "stage2.tour",
+   "stage2.tourist",
+   "stage2.tourism",
+   "stage2.visitor",
+   "stage2.visit",
+   "stage2.abroad",
+   "stage2.foreign",
+   "stage2.passenger",
+   "stage2.airline"
+  ],
+  "dialogue": {
+   "day": 44,
+   "title": "今年去哪儿度假",
+   "scene": "你和朋友聊起今年的度假计划。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Where are you going on vacation this year?",
+     "translation": "你今年去哪儿度假？"
+    },
+    {
+     "speaker": "B",
+     "text": "I'm going abroad. I will visit Paris in July.",
+     "translation": "我要出国。七月去巴黎玩。"
+    },
+    {
+     "speaker": "A",
+     "text": "Great! Is it a long trip?",
+     "translation": "真好！要去很久吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Just one week. I booked a tour of the city.",
+     "translation": "就一个星期。我订了一个市区游览。"
+    },
+    {
+     "speaker": "A",
+     "text": "Paris is full of tourists in summer.",
+     "translation": "夏天的巴黎到处都是游客。"
+    },
+    {
+     "speaker": "B",
+     "text": "I know. But I love foreign cities.",
+     "translation": "我知道。可我就是喜欢外国的城市。"
+    },
+    {
+     "speaker": "A",
+     "text": "Which airline are you flying with?",
+     "translation": "你坐哪家航空公司的飞机？"
+    },
+    {
+     "speaker": "B",
+     "text": "I don't remember. But the tickets were cheap.",
+     "translation": "我不记得了。不过机票很便宜。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "朋友打算去哪儿度假？",
+     "options": [
+      "伦敦",
+      "巴黎",
+      "海边"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "这次旅行有多长？",
+     "options": [
+      "一个星期",
+      "一个月",
+      "整个七月"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 45,
+  "title": "路上的车",
+  "wordIDs": [
+   "stage2.van",
+   "stage2.truck",
+   "stage2.lorry",
+   "stage2.motorcycle",
+   "stage2.vehicle",
+   "stage2.traffic",
+   "stage2.railway",
+   "stage2.platform",
+   "stage2.underground",
+   "stage2.route",
+   "stage2.parking",
+   "stage2.mile"
+  ],
+  "dialogue": {
+   "day": 45,
+   "title": "赶火车",
+   "scene": "你坐朋友的车去火车站，路上堵车了。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Why are we so slow?",
+     "translation": "我们怎么开得这么慢？"
+    },
+    {
+     "speaker": "B",
+     "text": "The traffic is bad. There is a big truck in front of us.",
+     "translation": "路上很堵。我们前面有一辆大卡车。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is there another route to the station?",
+     "translation": "去车站还有别的路线吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, but it is five miles longer.",
+     "translation": "有，不过要多走五英里。"
+    },
+    {
+     "speaker": "A",
+     "text": "Our train leaves at nine from platform two.",
+     "translation": "我们的火车九点从二号站台开。"
+    },
+    {
+     "speaker": "B",
+     "text": "It's OK. We have time.",
+     "translation": "没事。我们来得及。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is there parking at the station?",
+     "translation": "车站有地方停车吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, and it is free.",
+     "translation": "有，而且是免费的。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "为什么车开得很慢？",
+     "options": [
+      "车坏了",
+      "路上堵，前面有辆大卡车",
+      "走错路了"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "火车从几号站台开？",
+     "options": [
+      "五号",
+      "九号",
+      "二号"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 46,
+  "title": "方位和距离",
+  "wordIDs": [
+   "stage2.kilometer",
+   "stage2.meter",
+   "stage2.speed",
+   "stage2.above",
+   "stage2.below",
+   "stage2.behind",
+   "stage2.next-to",
+   "stage2.towards",
+   "stage2.along",
+   "stage2.around",
+   "stage2.away",
+   "stage2.onto"
+  ],
+  "dialogue": {
+   "day": 46,
+   "title": "火车站怎么走",
+   "scene": "你在街上找火车站，向路人问路。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Excuse me, where is the train station?",
+     "translation": "打扰一下，火车站在哪儿？"
+    },
+    {
+     "speaker": "B",
+     "text": "Walk along this street, towards the river.",
+     "translation": "沿着这条街走，朝河的方向。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is it far away?",
+     "translation": "离这儿远吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No. It's about five hundred meters.",
+     "translation": "不远。大概五百米。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is it next to the big hotel?",
+     "translation": "是在那家大酒店旁边吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, it's behind the hotel. Go around the corner.",
+     "translation": "不是，在酒店后面。拐过那个街角就是。"
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks very much!",
+     "translation": "太感谢了！"
+    },
+    {
+     "speaker": "B",
+     "text": "You're welcome.",
+     "translation": "不客气。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "火车站离这里多远？",
+     "options": [
+      "大概五百米",
+      "两公里",
+      "十公里"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "火车站在酒店的哪边？",
+     "options": [
+      "旁边",
+      "前面",
+      "后面"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 47,
+  "title": "害怕和兴奋",
+  "wordIDs": [
+   "stage2.afraid",
+   "stage2.scared",
+   "stage2.scary",
+   "stage2.nervous",
+   "stage2.worried",
+   "stage2.worry",
+   "stage2.excited",
+   "stage2.exciting",
+   "stage2.bored",
+   "stage2.boring",
+   "stage2.surprised",
+   "stage2.surprising"
+  ],
+  "dialogue": {
+   "day": 47,
+   "title": "第一次坐飞机",
+   "scene": "你明天第一次坐飞机，朋友来问你的心情。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Are you excited about your trip tomorrow?",
+     "translation": "明天要出门了，你兴奋吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, but I'm a little nervous too.",
+     "translation": "兴奋，不过也有点紧张。"
+    },
+    {
+     "speaker": "A",
+     "text": "Why? Are you afraid of flying?",
+     "translation": "为什么？你怕坐飞机吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Not really afraid. I just worry too much.",
+     "translation": "也不算怕，我就是想得太多。"
+    },
+    {
+     "speaker": "A",
+     "text": "Don't worry. Flying isn't scary at all.",
+     "translation": "别担心，坐飞机一点也不吓人。"
+    },
+    {
+     "speaker": "B",
+     "text": "Really? I'm surprised to hear that.",
+     "translation": "真的吗？听你这么说我挺意外的。"
+    },
+    {
+     "speaker": "A",
+     "text": "It's a little boring, so take a book.",
+     "translation": "其实有点无聊，带本书吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Boring is fine. I feel better now.",
+     "translation": "无聊没关系。我现在好多了。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 现在的心情怎么样？",
+     "options": [
+      "很无聊",
+      "又兴奋又有点紧张",
+      "一点也不在乎"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "A 觉得坐飞机怎么样？",
+     "options": [
+      "有点无聊，但不吓人",
+      "非常吓人",
+      "特别刺激"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 48,
+  "title": "开心不开心",
+  "wordIDs": [
+   "stage2.pleased",
+   "stage2.unhappy",
+   "stage2.sadly",
+   "stage2.happily",
+   "stage2.crazy",
+   "stage2.lazy",
+   "stage2.lucky",
+   "stage2.luck",
+   "stage2.fun",
+   "stage2.funny",
+   "stage2.joke",
+   "stage2.laughter"
+  ],
+  "dialogue": {
+   "day": 48,
+   "title": "昨晚玩得怎么样",
+   "scene": "你昨晚去 Tom 家玩了，今天朋友来问你玩得怎么样。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you have fun at Tom's house last night?",
+     "translation": "你昨晚在 Tom 家玩得开心吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes! Tom told a very funny joke.",
+     "translation": "开心！Tom 讲了个特别好笑的笑话。"
+    },
+    {
+     "speaker": "A",
+     "text": "I could hear the laughter from the kitchen.",
+     "translation": "我在厨房都听到笑声了。"
+    },
+    {
+     "speaker": "B",
+     "text": "And I won the card game. I was so lucky!",
+     "translation": "我打牌还赢了。运气太好了！"
+    },
+    {
+     "speaker": "A",
+     "text": "Good for you! Was Anna there?",
+     "translation": "真不错！Anna 去了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No. Sadly, she had to work.",
+     "translation": "没有。可惜她得上班。"
+    },
+    {
+     "speaker": "A",
+     "text": "Poor Anna. She must be unhappy about it.",
+     "translation": "可怜的 Anna，她肯定不开心。"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. Let's take her out for dinner tomorrow.",
+     "translation": "是啊。我们明天请她出去吃晚饭吧。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 为什么说自己运气好？",
+     "options": [
+      "讲了个好笑的笑话",
+      "不用上班",
+      "打牌赢了"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Anna 为什么没去 Tom 家？",
+     "options": [
+      "她得上班",
+      "她不开心",
+      "她太懒了"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 49,
+  "title": "真不错",
+  "wordIDs": [
+   "stage2.amazing",
+   "stage2.brilliant",
+   "stage2.excellent",
+   "stage2.fantastic",
+   "stage2.wonderful",
+   "stage2.perfect",
+   "stage2.ideal",
+   "stage2.cool",
+   "stage2.popular",
+   "stage2.famous",
+   "stage2.successful",
+   "stage2.interesting"
+  ],
+  "dialogue": {
+   "day": 49,
+   "title": "那家新餐厅",
+   "scene": "你刚去过一家新开的餐厅，朋友问你感觉怎么样。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "How was the new restaurant?",
+     "translation": "那家新餐厅怎么样？"
+    },
+    {
+     "speaker": "B",
+     "text": "It was fantastic! The fish was perfect.",
+     "translation": "太棒了！鱼做得很完美。"
+    },
+    {
+     "speaker": "A",
+     "text": "I hear it's very popular now.",
+     "translation": "我听说它现在很火。"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. The cook is famous, and the service is excellent.",
+     "translation": "是的。厨师很有名，服务也非常好。"
+    },
+    {
+     "speaker": "A",
+     "text": "Sounds wonderful. Is it expensive?",
+     "translation": "听起来真不错。贵吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Not really. It's ideal for a family dinner.",
+     "translation": "不太贵，很适合一家人去吃晚饭。"
+    },
+    {
+     "speaker": "A",
+     "text": "Cool! Let's go there on Saturday.",
+     "translation": "好啊！我们星期六去吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Brilliant idea. I'll book a table.",
+     "translation": "好主意。我来订位。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 觉得那家餐厅怎么样？",
+     "options": [
+      "太贵了",
+      "非常棒",
+      "很普通"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "他们打算星期六做什么？",
+     "options": [
+      "在家做鱼",
+      "去见那位厨师",
+      "去那家餐厅吃饭"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 50,
+  "title": "太糟了",
+  "wordIDs": [
+   "stage2.awful",
+   "stage2.terrible",
+   "stage2.stupid",
+   "stage2.rude",
+   "stage2.dangerous",
+   "stage2.impossible",
+   "stage2.extreme",
+   "stage2.extremely",
+   "stage2.enormous",
+   "stage2.huge",
+   "stage2.noisy",
+   "stage2.crowded"
+  ],
+  "dialogue": {
+   "day": 50,
+   "title": "糟糕的假期",
+   "scene": "你刚度假回来，朋友问你玩得怎么样，可是这次旅行很不顺。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "How was your trip?",
+     "translation": "你的旅行怎么样？"
+    },
+    {
+     "speaker": "B",
+     "text": "Awful. The hotel was noisy, and the food was terrible.",
+     "translation": "糟透了。旅馆很吵，饭菜也很难吃。"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh no. Was the beach nice?",
+     "translation": "啊？那海滩还好吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "It was extremely crowded, and the waves were huge.",
+     "translation": "人挤得不得了，浪还特别大。"
+    },
+    {
+     "speaker": "A",
+     "text": "That sounds dangerous.",
+     "translation": "听起来很危险。"
+    },
+    {
+     "speaker": "B",
+     "text": "It was. Swimming was impossible.",
+     "translation": "是啊，根本没法游泳。"
+    },
+    {
+     "speaker": "A",
+     "text": "And the people at the hotel?",
+     "translation": "那旅馆里的人呢？"
+    },
+    {
+     "speaker": "B",
+     "text": "One man was very rude to us. Never again!",
+     "translation": "有个男的对我们很没礼貌。再也不去了！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "旅馆有什么问题？",
+     "options": [
+      "很吵，饭菜难吃",
+      "太贵了",
+      "离海滩太远"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "B 为什么没法游泳？",
+     "options": [
+      "水太冷",
+      "浪太大，很危险",
+      "海滩关闭了"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 51,
+  "title": "他是什么样的人",
+  "wordIDs": [
+   "stage2.clever",
+   "stage2.intelligent",
+   "stage2.friendly",
+   "stage2.polite",
+   "stage2.careful",
+   "stage2.carefully",
+   "stage2.personality",
+   "stage2.behave",
+   "stage2.manner",
+   "stage2.comfortable",
+   "stage2.interested",
+   "stage2.alone"
+  ],
+  "dialogue": {
+   "day": 51,
+   "title": "新老板",
+   "scene": "你换了新工作，朋友问你新老板是什么样的人。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What is your new boss like?",
+     "translation": "你的新老板是什么样的人？"
+    },
+    {
+     "speaker": "B",
+     "text": "She is friendly and very intelligent.",
+     "translation": "她很友好，也非常聪明。"
+    },
+    {
+     "speaker": "A",
+     "text": "That's good. Is she polite to everyone?",
+     "translation": "那不错。她对谁都有礼貌吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. She has a quiet manner and listens carefully.",
+     "translation": "是的。她待人很温和，听别人说话也很认真。"
+    },
+    {
+     "speaker": "A",
+     "text": "She has a nice personality, then.",
+     "translation": "那她性格挺好的。"
+    },
+    {
+     "speaker": "B",
+     "text": "She does. I feel comfortable with her.",
+     "translation": "是啊。和她在一起我很自在。"
+    },
+    {
+     "speaker": "A",
+     "text": "Are you interested in the work too?",
+     "translation": "那你对工作本身也感兴趣吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Very. And I never have to work alone.",
+     "translation": "很感兴趣。而且我从来不用一个人干活。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "新老板是什么样的人？",
+     "options": [
+      "聪明但没礼貌",
+      "很懒",
+      "友好又聪明"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "B 和新老板相处感觉怎么样？",
+     "options": [
+      "很紧张",
+      "很自在",
+      "很无聊"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 52,
+  "title": "比一比",
+  "wordIDs": [
+   "stage2.best",
+   "stage2.better",
+   "stage2.worse",
+   "stage2.worst",
+   "stage2.less",
+   "stage2.least",
+   "stage2.few",
+   "stage2.similar",
+   "stage2.typical",
+   "stage2.usual",
+   "stage2.unusual",
+   "stage2.ordinary"
+  ],
+  "dialogue": {
+   "day": 52,
+   "title": "哪部手机好",
+   "scene": "你在手机店挑手机，请店员帮你比较两部手机。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Which phone is better, this one or that one?",
+     "translation": "这部手机和那部，哪个更好？"
+    },
+    {
+     "speaker": "B",
+     "text": "They are similar, but this one costs less.",
+     "translation": "两部差不多，不过这部便宜一些。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is the camera worse?",
+     "translation": "它的相机差一些吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No. I think it's the best camera in the store.",
+     "translation": "不差。我觉得它是店里最好的相机。"
+    },
+    {
+     "speaker": "A",
+     "text": "Really? That's unusual for a cheap phone.",
+     "translation": "真的吗？便宜的手机这样可不多见。"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. Few phones are this good.",
+     "translation": "是的。没几部手机有这么好。"
+    },
+    {
+     "speaker": "A",
+     "text": "Great. Do you have it in black?",
+     "translation": "太好了。有黑色的吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Of course. Black is the usual color people buy.",
+     "translation": "当然有。大家一般都买黑色。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "这部手机和那部比怎么样？",
+     "options": [
+      "更贵",
+      "更便宜",
+      "更大"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "店员怎么评价这部手机的相机？",
+     "options": [
+      "店里最好的",
+      "比那部差",
+      "很普通"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 53,
+  "title": "说得更准",
+  "wordIDs": [
+   "stage2.actually",
+   "stage2.already",
+   "stage2.certainly",
+   "stage2.definitely",
+   "stage2.especially",
+   "stage2.exactly",
+   "stage2.finally",
+   "stage2.immediately",
+   "stage2.nearly",
+   "stage2.normally",
+   "stage2.probably",
+   "stage2.recently"
+  ],
+  "dialogue": {
+   "day": 53,
+   "title": "你到哪儿了",
+   "scene": "你在餐厅等 Ben 吃晚饭，他还没到，你打电话问他。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hi Ben, where are you? It's nearly eight.",
+     "translation": "喂，Ben，你在哪儿？都快八点了。"
+    },
+    {
+     "speaker": "B",
+     "text": "Sorry! I've already left the office.",
+     "translation": "对不起！我已经离开办公室了。"
+    },
+    {
+     "speaker": "A",
+     "text": "You're normally early. Why are you late today?",
+     "translation": "你平时都很早到。今天怎么晚了？"
+    },
+    {
+     "speaker": "B",
+     "text": "Actually, I had a long meeting. I've been busy recently.",
+     "translation": "其实是开了个很长的会。我最近很忙。"
+    },
+    {
+     "speaker": "A",
+     "text": "I see. When exactly will you be here?",
+     "translation": "明白了。你到底几点能到？"
+    },
+    {
+     "speaker": "B",
+     "text": "Probably in ten minutes.",
+     "translation": "大概十分钟后。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. I'll order the food immediately.",
+     "translation": "好。我马上点菜。"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks! I'm definitely hungry.",
+     "translation": "谢谢！我确实饿了。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Ben 为什么来晚了？",
+     "options": [
+      "没赶上公共汽车",
+      "忘了时间",
+      "开了个很长的会"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "Ben 大概多久能到？",
+     "options": [
+      "十分钟",
+      "八分钟",
+      "一个小时"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 54,
+  "title": "怎么做的",
+  "wordIDs": [
+   "stage2.suddenly",
+   "stage2.quickly",
+   "stage2.quietly",
+   "stage2.slowly",
+   "stage2.loudly",
+   "stage2.easily",
+   "stage2.badly",
+   "stage2.clearly",
+   "stage2.completely",
+   "stage2.differently",
+   "stage2.mostly",
+   "stage2.perhaps"
+  ],
+  "dialogue": {
+   "day": 54,
+   "title": "第一堂驾驶课",
+   "scene": "你刚上完第一堂驾驶课，朋友问你开得怎么样。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "How was your first driving lesson?",
+     "translation": "你的第一堂驾驶课怎么样？"
+    },
+    {
+     "speaker": "B",
+     "text": "I drove badly. A car suddenly stopped in front of me.",
+     "translation": "我开得很差。前面有辆车突然停了下来。"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh no! What did you do?",
+     "translation": "天哪！那你怎么办的？"
+    },
+    {
+     "speaker": "B",
+     "text": "I stopped quickly. Then my teacher spoke quietly and clearly.",
+     "translation": "我赶紧停住了。然后教练说话很轻、很清楚。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good teacher. Perhaps you were just nervous.",
+     "translation": "教练不错。也许你只是紧张。"
+    },
+    {
+     "speaker": "B",
+     "text": "Mostly, yes. I'll drive more slowly next time.",
+     "translation": "主要是紧张。下次我开慢一点。"
+    },
+    {
+     "speaker": "A",
+     "text": "Don't worry. You'll learn easily.",
+     "translation": "别担心，你会很容易学会的。"
+    },
+    {
+     "speaker": "B",
+     "text": "I hope so. Thanks!",
+     "translation": "但愿吧。谢谢！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "B 的第一堂驾驶课怎么样？",
+     "options": [
+      "开得很好",
+      "开得很差",
+      "没有去上"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "前面那辆车怎么了？",
+     "options": [
+      "开得很慢",
+      "开得很快",
+      "突然停下了"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 55,
+  "title": "把话连起来",
+  "wordIDs": [
+   "stage2.although",
+   "stage2.however",
+   "stage2.instead",
+   "stage2.anyway",
+   "stage2.since",
+   "stage2.until",
+   "stage2.during",
+   "stage2.except",
+   "stage2.according-to",
+   "stage2.firstly",
+   "stage2.secondly",
+   "stage2.fortunately"
+  ],
+  "dialogue": {
+   "day": 55,
+   "title": "周日的计划变了",
+   "scene": "你和朋友本来打算星期天去海边，可是天气预报说要下雨。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Are we still going to the beach on Sunday?",
+     "translation": "我们星期天还去海边吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "According to the news, it will rain until evening.",
+     "translation": "新闻上说，雨要一直下到傍晚。"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh. Let's see a movie instead.",
+     "translation": "哦，那我们改去看电影吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea, although the theater will be crowded.",
+     "translation": "好主意，虽然电影院人会很多。"
+    },
+    {
+     "speaker": "A",
+     "text": "Fortunately, I can book the tickets now.",
+     "translation": "幸好我现在就能订票。"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. I'm free all day except the morning.",
+     "translation": "太好了。我除了上午，全天都有空。"
+    },
+    {
+     "speaker": "A",
+     "text": "Then let's go in the afternoon.",
+     "translation": "那我们下午去吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. We can have dinner after the movie anyway.",
+     "translation": "好。反正看完电影还能一起吃晚饭。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "他们为什么不去海边了？",
+     "options": [
+      "海边人太多",
+      "星期天要下雨",
+      "订不到票"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "B 星期天什么时候没空？",
+     "options": [
+      "上午",
+      "下午",
+      "晚上"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 56,
+  "title": "见面和聚会",
+  "wordIDs": [
+   "stage2.goodbye",
+   "stage2.greet",
+   "stage2.thank",
+   "stage2.invite",
+   "stage2.invitation",
+   "stage2.party",
+   "stage2.celebrate",
+   "stage2.gift",
+   "stage2.guy",
+   "stage2.lady",
+   "stage2.sir",
+   "stage2.neighbor"
+  ],
+  "dialogue": {
+   "day": 56,
+   "title": "周六的派对",
+   "scene": "你在楼下遇到邻居安娜，邀请她周六来家里参加派对。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hi, Anna. We are having a party on Saturday.",
+     "translation": "嗨，安娜。我们星期六要开个派对。"
+    },
+    {
+     "speaker": "B",
+     "text": "A party? What are you celebrating?",
+     "translation": "派对？你们要庆祝什么？"
+    },
+    {
+     "speaker": "A",
+     "text": "My wife's birthday. I want to invite you.",
+     "translation": "我妻子的生日。我想邀请你来。"
+    },
+    {
+     "speaker": "B",
+     "text": "Thank you for the invitation! Should I bring a gift?",
+     "translation": "谢谢你的邀请！我要带礼物吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "No, just come. Our new neighbor is coming too.",
+     "translation": "不用，人来就行。我们的新邻居也会来。"
+    },
+    {
+     "speaker": "B",
+     "text": "The guy with the big dog?",
+     "translation": "那个养大狗的男的？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, that's him. See you on Saturday!",
+     "translation": "对，就是他。星期六见！"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. Goodbye!",
+     "translation": "太好了。再见！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "派对是为了庆祝什么？",
+     "options": [
+      "搬新家",
+      "妻子的生日",
+      "找到新工作"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "安娜需要带礼物吗？",
+     "options": [
+      "不用，人来就行",
+      "要带一件小礼物",
+      "要带一瓶酒"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 57,
+  "title": "聊天和讨论",
+  "wordIDs": [
+   "stage2.chat",
+   "stage2.conversation",
+   "stage2.discuss",
+   "stage2.argue",
+   "stage2.agree",
+   "stage2.disagree",
+   "stage2.comment",
+   "stage2.mention",
+   "stage2.reply",
+   "stage2.respond",
+   "stage2.response",
+   "stage2.communicate"
+  ],
+  "dialogue": {
+   "day": 57,
+   "title": "汤姆的计划",
+   "scene": "你和同事在办公室讨论汤姆发来的一份计划。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you reply to Tom's email?",
+     "translation": "你回汤姆的邮件了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Not yet. I don't agree with his plan.",
+     "translation": "还没有。我不同意他的计划。"
+    },
+    {
+     "speaker": "A",
+     "text": "Why do you disagree?",
+     "translation": "你为什么不同意？"
+    },
+    {
+     "speaker": "B",
+     "text": "It costs too much. He didn't mention the price.",
+     "translation": "花费太高了。他都没提价格。"
+    },
+    {
+     "speaker": "A",
+     "text": "Then we should discuss it with him.",
+     "translation": "那我们应该和他讨论一下。"
+    },
+    {
+     "speaker": "B",
+     "text": "You're right. I don't want to argue by email.",
+     "translation": "你说得对。我不想在邮件里争。"
+    },
+    {
+     "speaker": "A",
+     "text": "Let's chat with him after lunch.",
+     "translation": "我们午饭后跟他聊聊吧。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. I'll respond to him now.",
+     "translation": "好主意。我现在就回他。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "同事为什么不同意汤姆的计划？",
+     "options": [
+      "花费太高",
+      "时间太长",
+      "人手不够"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "他们打算什么时候和汤姆聊？",
+     "options": [
+      "明天早上",
+      "现在马上",
+      "午饭后"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 58,
+  "title": "建议和承诺",
+  "wordIDs": [
+   "stage2.shout",
+   "stage2.complain",
+   "stage2.suggest",
+   "stage2.recommend",
+   "stage2.promise",
+   "stage2.refuse",
+   "stage2.advice",
+   "stage2.speech",
+   "stage2.speaker",
+   "stage2.listener",
+   "stage2.informal"
+  ],
+  "dialogue": {
+   "day": 58,
+   "title": "吵人的狗",
+   "scene": "你的朋友抱怨邻居的狗太吵，你给他出主意。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "My neighbor's dog is so noisy. I can't sleep.",
+     "translation": "我邻居的狗太吵了，我睡不着。"
+    },
+    {
+     "speaker": "B",
+     "text": "Don't just complain to me. I suggest you talk to him.",
+     "translation": "别光跟我抱怨。我建议你去找他谈谈。"
+    },
+    {
+     "speaker": "A",
+     "text": "I did. He refused to listen and shouted at me.",
+     "translation": "谈过了。他不肯听，还冲我吼。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then I recommend writing him a short letter.",
+     "translation": "那我建议你给他写封短信。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good advice. Should it be formal?",
+     "translation": "好建议。要写得正式吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, keep it informal and friendly.",
+     "translation": "不用，写得随意、友好一点。"
+    },
+    {
+     "speaker": "A",
+     "text": "OK. I promise not to shout back.",
+     "translation": "好。我保证不吼回去。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good. Tell me what he says.",
+     "translation": "好。告诉我他怎么说。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "朋友遇到了什么麻烦？",
+     "options": [
+      "邻居不还钱",
+      "邻居的狗太吵",
+      "邻居常开派对"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "你建议他接下来怎么做？",
+     "options": [
+      "搬家",
+      "报警",
+      "写一封友好的短信"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 59,
+  "title": "想法和决定",
+  "wordIDs": [
+   "stage2.believe",
+   "stage2.imagine",
+   "stage2.suppose",
+   "stage2.consider",
+   "stage2.expect",
+   "stage2.realize",
+   "stage2.recognize",
+   "stage2.notice",
+   "stage2.wish",
+   "stage2.dream",
+   "stage2.decide",
+   "stage2.choice"
+  ],
+  "dialogue": {
+   "day": 59,
+   "title": "去伦敦工作",
+   "scene": "你告诉朋友，你在考虑一份伦敦的工作。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I am considering a job in London.",
+     "translation": "我在考虑一份伦敦的工作。"
+    },
+    {
+     "speaker": "B",
+     "text": "Wow! I didn't expect that. Have you decided?",
+     "translation": "哇！真没想到。你决定了吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Not yet. I can't imagine living far from my family.",
+     "translation": "还没有。我无法想象离家人那么远。"
+    },
+    {
+     "speaker": "B",
+     "text": "I suppose it's a difficult choice.",
+     "translation": "我想这个选择挺难的。"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes. But working abroad is my dream.",
+     "translation": "是啊。可是去国外工作是我的梦想。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then I believe you should go.",
+     "translation": "那我觉得你应该去。"
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks. I wish I could take you with me!",
+     "translation": "谢谢。真希望能把你也带上！"
+    },
+    {
+     "speaker": "B",
+     "text": "Don't worry. I'll visit you.",
+     "translation": "别担心。我会去看你的。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "你为什么还没决定？",
+     "options": [
+      "工资太低",
+      "不想离家人太远",
+      "不喜欢伦敦"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "朋友的看法是什么？",
+     "options": [
+      "你应该去",
+      "你应该留下",
+      "你应该再等一年"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 60,
+  "title": "开始和发生",
+  "wordIDs": [
+   "stage2.begin",
+   "stage2.beginning",
+   "stage2.continue",
+   "stage2.become",
+   "stage2.happen",
+   "stage2.appear",
+   "stage2.disappear",
+   "stage2.exist",
+   "stage2.follow",
+   "stage2.following",
+   "stage2.return",
+   "stage2.enter"
+  ],
+  "dialogue": {
+   "day": 60,
+   "title": "电影快开始了",
+   "scene": "你到电影院晚了，朋友在门口等你。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Sorry I'm late. Did I miss the beginning?",
+     "translation": "抱歉我来晚了。我错过开头了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, the movie begins in five minutes.",
+     "translation": "没有，电影五分钟后开始。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. What happened to Tom? He disappeared.",
+     "translation": "那就好。汤姆怎么了？他人不见了。"
+    },
+    {
+     "speaker": "B",
+     "text": "He returned to the car. He forgot his glasses.",
+     "translation": "他回车里去了。他忘了拿眼镜。"
+    },
+    {
+     "speaker": "A",
+     "text": "I see. Can we enter now?",
+     "translation": "明白了。我们现在能进去吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. Follow me. Our seats are in the front.",
+     "translation": "可以。跟我来。我们的座位在前面。"
+    },
+    {
+     "speaker": "A",
+     "text": "Wait, Tom just appeared at the door.",
+     "translation": "等一下，汤姆刚出现在门口。"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. Let's go in.",
+     "translation": "太好了。我们进去吧。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "电影什么时候开始？",
+     "options": [
+      "已经开始了",
+      "五分钟后",
+      "半小时后"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "汤姆刚才去做什么了？",
+     "options": [
+      "买票",
+      "买饮料",
+      "回车里拿眼镜"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 61,
+  "title": "动手做",
+  "wordIDs": [
+   "stage2.catch",
+   "stage2.throw",
+   "stage2.hit",
+   "stage2.hold",
+   "stage2.pick",
+   "stage2.knock",
+   "stage2.fill",
+   "stage2.fix",
+   "stage2.repair",
+   "stage2.remove",
+   "stage2.replace",
+   "stage2.break"
+  ],
+  "dialogue": {
+   "day": 61,
+   "title": "窗户破了",
+   "scene": "你回到家，发现窗户的玻璃破了，问家人怎么回事。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What happened to the window?",
+     "translation": "窗户怎么了？"
+    },
+    {
+     "speaker": "B",
+     "text": "The kids were throwing a ball, and it hit the glass.",
+     "translation": "孩子们在扔球，球砸到玻璃上了。"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh no. Did it break?",
+     "translation": "天哪。破了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. I removed the broken glass, but I can't fix it myself.",
+     "translation": "破了。碎玻璃我清走了，可我自己修不了。"
+    },
+    {
+     "speaker": "A",
+     "text": "Don't worry. I can replace the glass tomorrow.",
+     "translation": "别担心。我明天可以换块玻璃。"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks! Can you hold this box for me?",
+     "translation": "谢谢！你能帮我拿一下这个箱子吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "OK. Next time, tell them to catch the ball!",
+     "translation": "好。下次叫他们把球接住！"
+    },
+    {
+     "speaker": "B",
+     "text": "I will.",
+     "translation": "我会的。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "窗户是怎么破的？",
+     "options": [
+      "被球砸破的",
+      "被风吹破的",
+      "被小偷打破的"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "玻璃什么时候能换好？",
+     "options": [
+      "今天晚上",
+      "明天",
+      "下个星期"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 62,
+  "title": "建造和保护",
+  "wordIDs": [
+   "stage2.build",
+   "stage2.create",
+   "stage2.develop",
+   "stage2.invent",
+   "stage2.discover",
+   "stage2.destroy",
+   "stage2.protect",
+   "stage2.prevent",
+   "stage2.avoid",
+   "stage2.save",
+   "stage2.provide",
+   "stage2.publish"
+  ],
+  "dialogue": {
+   "day": 62,
+   "title": "湖边要建工厂",
+   "scene": "你和朋友聊到有人想在湖边建工厂的消息。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you hear? They want to build a factory near the lake.",
+     "translation": "你听说了吗？他们想在湖边建一座工厂。"
+    },
+    {
+     "speaker": "B",
+     "text": "Really? That could destroy the forest.",
+     "translation": "真的吗？那可能会毁掉森林。"
+    },
+    {
+     "speaker": "A",
+     "text": "I know. We must protect it.",
+     "translation": "是啊。我们必须保护它。"
+    },
+    {
+     "speaker": "B",
+     "text": "Some people created a website to prevent it.",
+     "translation": "有些人建了个网站来阻止这件事。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. The newspaper published an article about it today.",
+     "translation": "很好。今天报纸也登了一篇相关的文章。"
+    },
+    {
+     "speaker": "B",
+     "text": "But the factory will provide many jobs.",
+     "translation": "可是工厂会提供很多工作岗位。"
+    },
+    {
+     "speaker": "A",
+     "text": "True. Maybe they can build it somewhere else.",
+     "translation": "没错。也许他们可以建在别的地方。"
+    },
+    {
+     "speaker": "B",
+     "text": "I hope so. That would save the lake.",
+     "translation": "希望如此。那样湖就保住了。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "他们想在哪里建工厂？",
+     "options": [
+      "市中心",
+      "山顶上",
+      "湖边"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "工厂能带来什么好处？",
+     "options": [
+      "很多工作岗位",
+      "更便宜的电",
+      "一条新路"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 63,
+  "title": "借和还",
+  "wordIDs": [
+   "stage2.borrow",
+   "stage2.lend",
+   "stage2.share",
+   "stage2.collect",
+   "stage2.receive",
+   "stage2.steal",
+   "stage2.hide",
+   "stage2.spend",
+   "stage2.sell",
+   "stage2.deal",
+   "stage2.contain",
+   "stage2.include"
+  ],
+  "dialogue": {
+   "day": 63,
+   "title": "又来借钱",
+   "scene": "你想买一件打折的夹克，找朋友山姆借钱。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hi, Sam. Can I borrow twenty dollars?",
+     "translation": "嗨，山姆。我能借二十美元吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Again? You always spend your money so fast.",
+     "translation": "又借？你花钱总是这么快。"
+    },
+    {
+     "speaker": "A",
+     "text": "I know. But I found a great deal on a jacket.",
+     "translation": "我知道。可我看到一件夹克特别划算。"
+    },
+    {
+     "speaker": "B",
+     "text": "Does the price include tax?",
+     "translation": "价格含税吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes. And they only sell it this week.",
+     "translation": "含。而且他们只卖这一个星期。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. I'll lend you the money this time.",
+     "translation": "好吧。这次我借给你。"
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks! I'll return it when I receive my salary.",
+     "translation": "谢谢！我一拿到工资就还你。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good. And don't hide from me next month!",
+     "translation": "好。下个月可别躲着我！"
+    }
+   ],
+   "questions": [
+    {
+     "question": "你借钱想买什么？",
+     "options": [
+      "一双鞋",
+      "一件夹克",
+      "一部手机"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "你打算什么时候还钱？",
+     "options": [
+      "明天",
+      "下个星期一",
+      "拿到工资的时候"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 64,
+  "title": "安排和办成",
+  "wordIDs": [
+   "stage2.arrange",
+   "stage2.arrangement",
+   "stage2.organize",
+   "stage2.prepare",
+   "stage2.manage",
+   "stage2.apply",
+   "stage2.accept",
+   "stage2.allow",
+   "stage2.involve",
+   "stage2.achieve",
+   "stage2.succeed",
+   "stage2.fail"
+  ],
+  "dialogue": {
+   "day": 64,
+   "title": "星期五的面试",
+   "scene": "你申请了一份酒店的工作，和朋友聊面试的事。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I applied for a job at a hotel last week.",
+     "translation": "我上星期申请了一家酒店的工作。"
+    },
+    {
+     "speaker": "B",
+     "text": "Great! Did they accept you?",
+     "translation": "太好了！他们录用你了吗？"
+    },
+    {
+     "speaker": "A",
+     "text": "Not yet. They arranged an interview for Friday.",
+     "translation": "还没有。他们安排了星期五面试。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then you need to prepare well. What does the job involve?",
+     "translation": "那你得好好准备。这份工作要做些什么？"
+    },
+    {
+     "speaker": "A",
+     "text": "I would organize events and manage a small team.",
+     "translation": "我要组织活动，还要管理一个小团队。"
+    },
+    {
+     "speaker": "B",
+     "text": "You can do it. I know you'll succeed.",
+     "translation": "你能行的。我知道你会成功。"
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks. I just hope I don't fail the interview.",
+     "translation": "谢谢。我只希望面试别搞砸。"
+    },
+    {
+     "speaker": "B",
+     "text": "You won't. Call me after it.",
+     "translation": "不会的。面试完给我打电话。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "面试安排在哪一天？",
+     "options": [
+      "星期五",
+      "星期一",
+      "星期三"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "这份工作要做什么？",
+     "options": [
+      "打扫房间",
+      "组织活动、管理团队",
+      "在前台接电话"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 65,
+  "title": "变多变少",
+  "wordIDs": [
+   "stage2.add",
+   "stage2.count",
+   "stage2.raise",
+   "stage2.rise",
+   "stage2.grow",
+   "stage2.reach",
+   "stage2.affect",
+   "stage2.compare",
+   "stage2.connect",
+   "stage2.connected",
+   "stage2.identify",
+   "stage2.focus"
+  ],
+  "dialogue": {
+   "day": 65,
+   "title": "小店的账",
+   "scene": "你和朋友合开了一家小餐馆，周末一起看这周的生意。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you count the money from this week?",
+     "translation": "这周的钱你数过了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. We made more than last week.",
+     "translation": "数了。比上周挣得多。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. How does it compare with last year?",
+     "translation": "不错。和去年比怎么样？"
+    },
+    {
+     "speaker": "B",
+     "text": "It is a little lower. Food prices keep rising.",
+     "translation": "低了一点。食材的价格一直在涨。"
+    },
+    {
+     "speaker": "A",
+     "text": "Should we raise our prices too?",
+     "translation": "我们也要涨价吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Not yet. That could affect how many people come.",
+     "translation": "先别涨。那可能会影响来的客人数量。"
+    },
+    {
+     "speaker": "A",
+     "text": "Then let's add some new dishes and grow slowly.",
+     "translation": "那我们就加几个新菜，慢慢做大。"
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. Let's focus on lunch first.",
+     "translation": "好主意。我们先把重点放在午餐上。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "这周的生意和上周比怎么样？",
+     "options": [
+      "比上周差",
+      "比上周好",
+      "和上周一样"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "他们决定先怎么做？",
+     "options": [
+      "马上涨价",
+      "关掉餐馆",
+      "加几个新菜"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 66,
+  "title": "出事了",
+  "wordIDs": [
+   "stage2.accident",
+   "stage2.disaster",
+   "stage2.criminal",
+   "stage2.thief",
+   "stage2.kill",
+   "stage2.evidence",
+   "stage2.case",
+   "stage2.missing",
+   "stage2.lost",
+   "stage2.crowd",
+   "stage2.unfortunately"
+  ],
+  "dialogue": {
+   "day": 66,
+   "title": "手机不见了",
+   "scene": "你在车站被偷了手机，回来后朋友看你脸色不好，问你怎么了。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "You look sad. What happened?",
+     "translation": "你看起来很难过。怎么了？"
+    },
+    {
+     "speaker": "B",
+     "text": "A thief took my phone at the station.",
+     "translation": "有个小偷在车站拿走了我的手机。"
+    },
+    {
+     "speaker": "A",
+     "text": "Oh no! Was there a big crowd?",
+     "translation": "天哪！当时人很多吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. A minute later my phone was missing.",
+     "translation": "是的。一分钟后我的手机就不见了。"
+    },
+    {
+     "speaker": "A",
+     "text": "Did you tell the police?",
+     "translation": "你报警了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, but unfortunately there is no evidence.",
+     "translation": "报了，但可惜没有证据。"
+    },
+    {
+     "speaker": "A",
+     "text": "Maybe the station cameras can help with your case.",
+     "translation": "也许车站的摄像头能帮上你这个案子。"
+    },
+    {
+     "speaker": "B",
+     "text": "I hope so. All my photos are lost.",
+     "translation": "希望如此。我的照片全没了。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "手机是在哪里被偷的？",
+     "options": [
+      "在车站",
+      "在商店",
+      "在家里"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "警察那边情况怎么样？",
+     "options": [
+      "已经抓到小偷",
+      "还没有证据",
+      "找回了手机"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 67,
+  "title": "国家和领袖",
+  "wordIDs": [
+   "stage2.president",
+   "stage2.king",
+   "stage2.queen",
+   "stage2.leader",
+   "stage2.capital",
+   "stage2.national",
+   "stage2.international",
+   "stage2.united",
+   "stage2.state",
+   "stage2.population",
+   "stage2.community",
+   "stage2.culture"
+  ],
+  "dialogue": {
+   "day": 67,
+   "title": "你的家乡",
+   "scene": "你在语言班认识了一位美国同学，课间聊起她的家乡。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Where are you from, Anna?",
+     "translation": "安娜，你是哪里人？"
+    },
+    {
+     "speaker": "B",
+     "text": "I'm from a small state in the United States.",
+     "translation": "我来自美国的一个小州。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is your city the state capital?",
+     "translation": "你的城市是州的首府吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "No, but it has a big international community.",
+     "translation": "不是，不过那里有一个很大的国际社区。"
+    },
+    {
+     "speaker": "A",
+     "text": "What is the population?",
+     "translation": "人口有多少？"
+    },
+    {
+     "speaker": "B",
+     "text": "About two million. We all love our national holidays.",
+     "translation": "大约两百万。我们都很喜欢全国性的节日。"
+    },
+    {
+     "speaker": "A",
+     "text": "I want to learn more about your culture.",
+     "translation": "我想多了解一些你们的文化。"
+    },
+    {
+     "speaker": "B",
+     "text": "Come and visit. I'll show you around.",
+     "translation": "来玩吧。我带你到处看看。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "安娜的城市有什么特点？",
+     "options": [
+      "是州的首府",
+      "只有两万人",
+      "有很大的国际社区"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "你想多了解什么？",
+     "options": [
+      "她那里的文化",
+      "她的工作",
+      "她的家人"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 68,
+  "title": "人和社会",
+  "wordIDs": [
+   "stage2.tradition",
+   "stage2.traditional",
+   "stage2.charity",
+   "stage2.social",
+   "stage2.human",
+   "stage2.individual",
+   "stage2.member",
+   "stage2.personal",
+   "stage2.relationship",
+   "stage2.situation",
+   "stage2.opportunity",
+   "stage2.possibility"
+  ],
+  "dialogue": {
+   "day": 68,
+   "title": "周六来帮忙",
+   "scene": "你刚搬到一个新社区，第一次去参加慈善机构的活动。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Are you a member of this charity?",
+     "translation": "你是这个慈善机构的成员吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. Helping others is a tradition in my family.",
+     "translation": "是的。帮助别人是我们家的传统。"
+    },
+    {
+     "speaker": "A",
+     "text": "I'm new here. It is a good opportunity to meet people.",
+     "translation": "我刚来这里。这是个认识人的好机会。"
+    },
+    {
+     "speaker": "B",
+     "text": "It is. We have a social evening every month.",
+     "translation": "是啊。我们每个月都有一次联谊晚会。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is there a possibility I could help on weekends?",
+     "translation": "我有可能在周末来帮忙吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Of course. What is your work situation?",
+     "translation": "当然可以。你工作上是什么情况？"
+    },
+    {
+     "speaker": "A",
+     "text": "I work on weekdays, but Saturdays are free.",
+     "translation": "我工作日上班，但周六有空。"
+    },
+    {
+     "speaker": "B",
+     "text": "Great. See you on Saturday then.",
+     "translation": "太好了。那周六见。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "这个机构每个月有什么活动？",
+     "options": [
+      "一次旅行",
+      "一次联谊晚会",
+      "一次考试"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "你什么时候有空帮忙？",
+     "options": [
+      "周六",
+      "工作日",
+      "每天晚上"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 69,
+  "title": "办法和结果",
+  "wordIDs": [
+   "stage2.ability",
+   "stage2.advantage",
+   "stage2.benefit",
+   "stage2.success",
+   "stage2.solution",
+   "stage2.strategy",
+   "stage2.method",
+   "stage2.option",
+   "stage2.alternative",
+   "stage2.factor",
+   "stage2.feature",
+   "stage2.result"
+  ],
+  "dialogue": {
+   "day": 69,
+   "title": "想个办法",
+   "scene": "你和同事开会，商量怎么让公司的手机应用多赚一点钱。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "We are not making enough money. We need a solution.",
+     "translation": "我们挣的钱不够。得想个解决办法。"
+    },
+    {
+     "speaker": "B",
+     "text": "One option is to lower our prices.",
+     "translation": "一个选择是降价。"
+    },
+    {
+     "speaker": "A",
+     "text": "That has one advantage. But is there an alternative?",
+     "translation": "那有一个好处。不过还有别的办法吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "We could add a new feature to the app.",
+     "translation": "我们可以给应用加一个新功能。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good. Price is not the only factor.",
+     "translation": "好。价格不是唯一的因素。"
+    },
+    {
+     "speaker": "B",
+     "text": "Right. A better app will benefit everyone.",
+     "translation": "对。应用更好，对大家都有好处。"
+    },
+    {
+     "speaker": "A",
+     "text": "Let's try this strategy for three months.",
+     "translation": "这个策略我们先试三个月。"
+    },
+    {
+     "speaker": "B",
+     "text": "OK. Then we can look at the results.",
+     "translation": "好。到时候我们再看结果。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "同事先提出的办法是什么？",
+     "options": [
+      "降价",
+      "换工作",
+      "多招人"
+     ],
+     "answer": 0
+    },
+    {
+     "question": "他们最后决定怎么做？",
+     "options": [
+      "马上涨价",
+      "什么都不做",
+      "加新功能，试三个月"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 70,
+  "title": "地区和部分",
+  "wordIDs": [
+   "stage2.area",
+   "stage2.region",
+   "stage2.continent",
+   "stage2.world",
+   "stage2.background",
+   "stage2.context",
+   "stage2.source",
+   "stage2.section",
+   "stage2.sheet",
+   "stage2.item",
+   "stage2.pattern"
+  ],
+  "dialogue": {
+   "day": 70,
+   "title": "一份地理报告",
+   "scene": "你在图书馆遇到同学，她正在准备一份地理课的报告。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What is your report about?",
+     "translation": "你的报告是关于什么的？"
+    },
+    {
+     "speaker": "B",
+     "text": "A region in the north of our continent.",
+     "translation": "我们这个大洲北部的一个地区。"
+    },
+    {
+     "speaker": "A",
+     "text": "Nice. Did you find a good source?",
+     "translation": "不错。你找到好的资料来源了吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. This sheet shows each area on the map.",
+     "translation": "找到了。这张纸上标出了地图上的每个区域。"
+    },
+    {
+     "speaker": "A",
+     "text": "What is in the first section?",
+     "translation": "第一部分写的是什么？"
+    },
+    {
+     "speaker": "B",
+     "text": "Some background about the people there.",
+     "translation": "关于当地人的一些背景。"
+    },
+    {
+     "speaker": "A",
+     "text": "I see a pattern. Most people live near the sea.",
+     "translation": "我看出一个规律。大多数人都住在海边。"
+    },
+    {
+     "speaker": "B",
+     "text": "Right. It is the same around the world.",
+     "translation": "对。全世界都是这样。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "报告的第一部分讲什么？",
+     "options": [
+      "当地的天气",
+      "当地的食物",
+      "当地人的背景"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "你发现了什么规律？",
+     "options": [
+      "大多数人住在山上",
+      "大多数人住在海边",
+      "大多数人住在北方"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 71,
+  "title": "数量和图表",
+  "wordIDs": [
+   "stage2.figure",
+   "stage2.quantity",
+   "stage2.average",
+   "stage2.variety",
+   "stage2.type",
+   "stage2.chart",
+   "stage2.per",
+   "stage2.percent",
+   "stage2.extra",
+   "stage2.whole",
+   "stage2.main",
+   "stage2.lot"
+  ],
+  "dialogue": {
+   "day": 71,
+   "title": "钱花在哪儿了",
+   "scene": "你和家人坐下来，看一张这个月家里花钱的图表。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Look at this chart of our spending.",
+     "translation": "看看这张我们花钱的图表。"
+    },
+    {
+     "speaker": "B",
+     "text": "Wow. We spend a lot on food.",
+     "translation": "哇。我们在吃的上面花了很多。"
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, about forty percent of our money.",
+     "translation": "是啊，大约占了我们钱的百分之四十。"
+    },
+    {
+     "speaker": "B",
+     "text": "What is the main type of food we buy?",
+     "translation": "我们买得最多的是哪一类食物？"
+    },
+    {
+     "speaker": "A",
+     "text": "Meat. The average is two hundred dollars per month.",
+     "translation": "肉。平均每个月两百美元。"
+    },
+    {
+     "speaker": "B",
+     "text": "Maybe we can buy a smaller quantity.",
+     "translation": "也许我们可以少买一点。"
+    },
+    {
+     "speaker": "A",
+     "text": "Good idea. A variety of vegetables is cheaper.",
+     "translation": "好主意。多买几样蔬菜更便宜。"
+    },
+    {
+     "speaker": "B",
+     "text": "Then we will have extra money for a trip.",
+     "translation": "那我们就有多余的钱去旅行了。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "吃的大约占了多少钱？",
+     "options": [
+      "百分之十四",
+      "百分之四十",
+      "百分之二十"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "省下来的钱打算做什么？",
+     "options": [
+      "去旅行",
+      "买新车",
+      "买更多的肉"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 72,
+  "title": "新的旧的",
+  "wordIDs": [
+   "stage2.ancient",
+   "stage2.modern",
+   "stage2.recent",
+   "stage2.local",
+   "stage2.available",
+   "stage2.closed",
+   "stage2.empty",
+   "stage2.heavy",
+   "stage2.large",
+   "stage2.rich",
+   "stage2.real",
+   "stage2.sure"
+  ],
+  "dialogue": {
+   "day": 72,
+   "title": "博物馆今天不开",
+   "scene": "你在外地旅行，到游客中心问博物馆今天开不开门。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Excuse me, is the museum of ancient art open today?",
+     "translation": "请问，古代艺术博物馆今天开门吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Sorry, it is closed. But the modern art museum is open.",
+     "translation": "抱歉，今天闭馆。不过现代艺术博物馆开着。"
+    },
+    {
+     "speaker": "A",
+     "text": "Are tickets still available?",
+     "translation": "还有票吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Sure. It is almost empty in the morning.",
+     "translation": "当然有。上午那里几乎没人。"
+    },
+    {
+     "speaker": "A",
+     "text": "Great. Is there a local restaurant near it?",
+     "translation": "太好了。附近有当地的餐馆吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, a large one. The food is real home cooking.",
+     "translation": "有，很大的一家。做的是地道的家常菜。"
+    },
+    {
+     "speaker": "A",
+     "text": "Can I leave this heavy bag here?",
+     "translation": "我可以把这个很重的包放在这儿吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Sure, no problem.",
+     "translation": "当然，没问题。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "今天哪个博物馆开门？",
+     "options": [
+      "古代艺术博物馆",
+      "两个都不开",
+      "现代艺术博物馆"
+     ],
+     "answer": 2
+    },
+    {
+     "question": "你想把什么留在游客中心？",
+     "options": [
+      "一个很重的包",
+      "一张门票",
+      "一把雨伞"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 73,
+  "title": "确切地说",
+  "wordIDs": [
+   "stage2.asleep",
+   "stage2.fair",
+   "stage2.final",
+   "stage2.major",
+   "stage2.negative",
+   "stage2.positive",
+   "stage2.specific",
+   "stage2.particular",
+   "stage2.exact",
+   "stage2.based",
+   "stage2.included",
+   "stage2.including"
+  ],
+  "dialogue": {
+   "day": 73,
+   "title": "订一日游",
+   "scene": "你在旅行社的柜台，想订一个周六的城市一日游。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I'd like to book the city tour, please.",
+     "translation": "我想订城市一日游。"
+    },
+    {
+     "speaker": "B",
+     "text": "Sure. Is there a particular day you want?",
+     "translation": "好的。您想订具体哪一天？"
+    },
+    {
+     "speaker": "A",
+     "text": "Saturday. What is the exact price?",
+     "translation": "周六。确切的价格是多少？"
+    },
+    {
+     "speaker": "B",
+     "text": "Forty dollars, including lunch.",
+     "translation": "四十美元，含午餐。"
+    },
+    {
+     "speaker": "A",
+     "text": "Is the museum ticket included too?",
+     "translation": "博物馆的门票也包括在内吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. The price is based on a group of ten.",
+     "translation": "是的。这个价格是按十人团算的。"
+    },
+    {
+     "speaker": "A",
+     "text": "That sounds fair. When is the final day to pay?",
+     "translation": "听起来很合理。最晚哪天付款？"
+    },
+    {
+     "speaker": "B",
+     "text": "Friday. People are very positive about this tour.",
+     "translation": "周五。大家对这条线路的评价都很好。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "四十美元里包括什么？",
+     "options": [
+      "只有车费",
+      "午餐和博物馆门票",
+      "晚餐和酒店"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "最晚哪天付款？",
+     "options": [
+      "周六",
+      "周四",
+      "周五"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ },
+ {
+  "lesson": 74,
+  "title": "最后一课：零散的词",
+  "wordIDs": [
+   "stage2.role",
+   "stage2.ending",
+   "stage2.god",
+   "stage2.hero",
+   "stage2.target",
+   "stage2.training",
+   "stage2.teenage",
+   "stage2.architecture",
+   "stage2.survey",
+   "stage2.symbol",
+   "stage2.pink",
+   "stage2.purple"
+  ],
+  "dialogue": {
+   "day": 74,
+   "title": "昨晚的电影",
+   "scene": "你和朋友昨晚一起看了一部电影，今天喝咖啡时聊起它。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you like the movie last night?",
+     "translation": "昨晚的电影你喜欢吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes! The hero was a teenage girl with pink hair.",
+     "translation": "喜欢！主人公是一个粉红色头发的十几岁女孩。"
+    },
+    {
+     "speaker": "A",
+     "text": "I liked her role. And the purple city was beautiful.",
+     "translation": "我喜欢她那个角色。那座紫色的城市也很美。"
+    },
+    {
+     "speaker": "B",
+     "text": "The architecture was amazing. But the ending was sad.",
+     "translation": "里面的建筑太棒了。不过结局很伤感。"
+    },
+    {
+     "speaker": "A",
+     "text": "True. Was the old tree a symbol of hope?",
+     "translation": "是啊。那棵老树是希望的象征吗？"
+    },
+    {
+     "speaker": "B",
+     "text": "I think so. It was like a god of the forest.",
+     "translation": "我觉得是。它就像一位森林之神。"
+    },
+    {
+     "speaker": "A",
+     "text": "The actors did months of training for it.",
+     "translation": "演员们为这部电影训练了好几个月。"
+    },
+    {
+     "speaker": "B",
+     "text": "You can see it. It was a great movie.",
+     "translation": "看得出来。真是一部好电影。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "电影的主人公是谁？",
+     "options": [
+      "一位老国王",
+      "一个十几岁的女孩",
+      "一位医生"
+     ],
+     "answer": 1
+    },
+    {
+     "question": "朋友觉得电影的结局怎么样？",
+     "options": [
+      "很伤感",
+      "很好笑",
+      "很无聊"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+]

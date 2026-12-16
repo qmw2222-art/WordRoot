@@ -1,0 +1,36 @@
+{
+ "lesson": 23,
+ "title": "城里的去处",
+ "words": [
+  {"word": "cinema", "pos": "名词", "meaning": "电影院", "ipa": "ˈsɪnəmə", "example": "Let's go to the cinema tonight.", "translation": "我们今晚去看电影吧。", "cue": "cinema 开头的 c 读 s 的音。这是英国的说法，美国人常说 movie theater。"},
+  {"word": "theater", "pos": "名词", "meaning": "剧院；电影院", "ipa": "ˈθiətɚ", "example": "We saw a play at the theater.", "translation": "我们在剧院看了一场话剧。", "cue": "开头 th 要咬舌尖。美国拼作 theater，英国拼作 theatre。", "answers": ["戏院", "剧场"]},
+  {"word": "museum", "pos": "名词", "meaning": "博物馆", "ipa": "mjuˈziəm", "example": "The museum is free on Sundays.", "translation": "博物馆星期天免费。", "cue": "重音在中间的 se 上，s 读 z 的音。里面放着老东西让人参观。"},
+  {"word": "gallery", "pos": "名词", "meaning": "美术馆；画廊", "ipa": "ˈɡæləri", "example": "There are beautiful pictures in this gallery.", "translation": "这家美术馆里有很美的画。", "cue": "gallery 是专门看画、看艺术品的地方，常说 art gallery。", "answers": ["艺术馆"]},
+  {"word": "castle", "pos": "名词", "meaning": "城堡", "ipa": "ˈkæsəl", "example": "An old castle stands on the mountain.", "translation": "山上矗立着一座古堡。", "cue": "castle 中间的 t 不发音。厚墙、高塔的那种石头城堡。"},
+  {"word": "palace", "pos": "名词", "meaning": "宫殿", "ipa": "ˈpæləs", "example": "The palace has more than a hundred rooms.", "translation": "这座宫殿有一百多个房间。", "cue": "palace 是国王住的华丽宫殿，castle 是用来防守的城堡。", "answers": ["皇宫", "王宫"]},
+  {"word": "tower", "pos": "名词", "meaning": "塔", "ipa": "ˈtaʊɚ", "example": "You can see the city from the tower.", "translation": "从塔上可以看到这座城市。", "cue": "tower 里的 ow 读得像 how 里的，和 shower 押韵。又高又细的建筑。", "answers": ["塔楼"]},
+  {"word": "park", "pos": "名词", "meaning": "公园", "ipa": "pɑrk", "example": "We walk the dog in the park.", "translation": "我们在公园里遛狗。", "cue": "park 是公园，当动词是停车。停车场叫 parking lot。"},
+  {"word": "pool", "pos": "名词", "meaning": "游泳池；水池", "ipa": "pul", "example": "The hotel has a big swimming pool.", "translation": "这家酒店有个大游泳池。", "cue": "游泳池的全称是 swimming pool，平时只说 pool 就行。oo 读长音。", "answers": ["泳池"]},
+  {"word": "hall", "pos": "名词", "meaning": "大厅；礼堂；走廊", "ipa": "hɔl", "example": "The meeting is in the school hall.", "translation": "会议在学校礼堂开。", "cue": "hall 和 ball、wall 押韵。town hall 是市政厅，进门的过道也叫 hall。", "answers": ["门厅"]},
+  {"word": "club", "pos": "名词", "meaning": "俱乐部；社团", "ipa": "klʌb", "example": "I joined a book club last month.", "translation": "我上个月加入了一个读书会。", "cue": "有共同爱好的人组成 club，加入说 join a club。晚上跳舞的夜店也叫 club。", "answers": ["夜店", "会"]},
+  {"word": "corner", "pos": "名词", "meaning": "拐角；角落", "ipa": "ˈkɔrnɚ", "example": "The bank is on the corner of this street.", "translation": "银行就在这条街的拐角处。", "cue": "街角用 on the corner，房间的角落用 in the corner。", "answers": ["街角", "角"]}
+ ],
+ "dialogue": {
+  "title": "周六去哪儿",
+  "scene": "你和朋友商量星期六去城里哪里玩。",
+  "lines": [
+   {"speaker": "A", "text": "What do you want to do on Saturday?", "translation": "星期六你想做什么？"},
+   {"speaker": "B", "text": "Let's go to the museum. The new gallery there is open now.", "translation": "去博物馆吧。那里新的展厅现在开放了。"},
+   {"speaker": "A", "text": "Good idea. Where is it?", "translation": "好主意。它在哪儿？"},
+   {"speaker": "B", "text": "It's on the corner, next to the park.", "translation": "就在拐角处，公园旁边。"},
+   {"speaker": "A", "text": "And after that?", "translation": "那之后呢？"},
+   {"speaker": "B", "text": "We can see a play at the theater, or go to the cinema.", "translation": "我们可以去剧院看话剧，或者去电影院。"},
+   {"speaker": "A", "text": "The cinema, please. I'm too tired for a long play.", "translation": "去电影院吧。我太累了，看不了很长的话剧。"},
+   {"speaker": "B", "text": "Okay. Let's meet at the park at ten.", "translation": "好。我们十点在公园见。"}
+  ],
+  "questions": [
+   {"question": "博物馆在哪里？", "options": ["拐角处，公园旁边", "剧院对面", "城堡里面"], "answer": 0},
+   {"question": "看完博物馆以后，他们打算去哪儿？", "options": ["剧院", "电影院", "游泳池"], "answer": 1}
+  ]
+ }
+}

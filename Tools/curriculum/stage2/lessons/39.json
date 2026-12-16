@@ -1,0 +1,36 @@
+{
+ "lesson": 39,
+ "title": "学科和实验",
+ "words": [
+  {"word": "chemistry", "pos": "名词", "meaning": "化学", "ipa": "ˈkɛmɪstri", "example": "Chemistry is my favorite class.", "translation": "化学是我最喜欢的课。", "cue": "开头 ch 读成 k 的音，不读 chair 里的 ch。化学家是 chemist。"},
+  {"word": "physics", "pos": "名词", "meaning": "物理", "ipa": "ˈfɪzɪks", "example": "Physics is hard for me.", "translation": "物理对我来说很难。", "cue": "开头 ph 读 f 的音。结尾有 s，但它是一门课，当单数用。", "answers": ["物理学"]},
+  {"word": "mathematics", "pos": "名词", "meaning": "数学", "ipa": "ˌmæθəˈmætɪks", "example": "He teaches mathematics at a university.", "translation": "他在一所大学教数学。", "cue": "数学的全称，比较正式。平时说短的 math 就行。"},
+  {"word": "math", "pos": "名词", "meaning": "数学", "ipa": "mæθ", "example": "I am good at math.", "translation": "我数学很好。", "cue": "mathematics 的简短说法。美国说 math，英国说 maths。"},
+  {"word": "lab", "pos": "名词", "meaning": "实验室", "ipa": "læb", "example": "We have chemistry class in the lab.", "translation": "我们在实验室上化学课。", "cue": "lab 是 laboratory 的简短说法，做实验的地方。"},
+  {"word": "experiment", "pos": "名词", "meaning": "实验", "ipa": "ɪkˈspɛrəmənt", "example": "We did an experiment in the lab today.", "translation": "我们今天在实验室做了一个实验。", "cue": "做实验说 do an experiment。重音在第二个音节 per 上。", "answers": ["试验"]},
+  {"word": "research", "pos": "名词", "meaning": "研究", "ipa": "ˈrisɝtʃ", "example": "She does research on the climate.", "translation": "她做气候方面的研究。", "cue": "research 是不可数的，不加 s。做研究说 do research。"},
+  {"word": "researcher", "pos": "名词", "meaning": "研究员", "ipa": "ˈrisɝtʃɚ", "example": "He is a researcher at the university.", "translation": "他是这所大学的研究员。", "cue": "research 加 er，做研究的人，研究员。", "answers": ["研究人员"]},
+  {"word": "scientist", "pos": "名词", "meaning": "科学家", "ipa": "ˈsaɪəntɪst", "example": "The scientist works in a big lab.", "translation": "这位科学家在一个大实验室工作。", "cue": "science 是科学，换成 ist 结尾就是科学家，和 artist 一样。"},
+  {"word": "skill", "pos": "名词", "meaning": "技能；技巧", "ipa": "skɪl", "example": "Cooking is a useful skill.", "translation": "做饭是一项有用的技能。", "cue": "skill 是练出来的本领，比如 cooking、driving。结尾两个 l。", "answers": ["本领", "技术"]},
+  {"word": "practice", "pos": "动词", "meaning": "练习", "ipa": "ˈpræktɪs", "example": "I practice the piano every day.", "translation": "我每天练钢琴。", "cue": "practice 是反复练。常说 Practice makes perfect，熟能生巧。", "answers": ["训练"]},
+  {"word": "task", "pos": "名词", "meaning": "任务", "ipa": "tæsk", "example": "I have three tasks to finish today.", "translation": "我今天有三项任务要完成。", "cue": "task 是要完成的一项具体工作，比 job 小。结尾 sk 和 desk 一样。", "answers": ["工作"]}
+ ],
+ "dialogue": {
+  "title": "你这学期学什么",
+  "scene": "你在学校碰到朋友，聊起他这学期上的课。",
+  "lines": [
+   {"speaker": "A", "text": "What are you studying this term, Ben?", "translation": "本，你这学期学什么？"},
+   {"speaker": "B", "text": "Chemistry and physics. I love doing experiments in the lab.", "translation": "化学和物理。我喜欢在实验室做实验。"},
+   {"speaker": "A", "text": "Do you want to be a scientist?", "translation": "你想当科学家吗？"},
+   {"speaker": "B", "text": "Yes. I want to do research on clean energy.", "translation": "想。我想做清洁能源方面的研究。"},
+   {"speaker": "A", "text": "Wow. Are you good at math too?", "translation": "哇。你数学也好吗？"},
+   {"speaker": "B", "text": "Not really. But I practice every day.", "translation": "不太好。不过我每天都练习。"},
+   {"speaker": "A", "text": "That's a good habit. Math is an important skill.", "translation": "这是个好习惯。数学是一项重要的技能。"},
+   {"speaker": "B", "text": "I know. It's my hardest task this year.", "translation": "我知道。这是我今年最难的任务。"}
+  ],
+  "questions": [
+   {"question": "本想研究什么？", "options": ["清洁能源", "气候", "数学"], "answer": 0},
+   {"question": "本的数学怎么样？", "options": ["非常好", "他不学数学", "不太好，但每天练习"], "answer": 2}
+  ]
+ }
+}

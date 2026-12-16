@@ -1,0 +1,36 @@
+{
+ "lesson": 59,
+ "title": "想法和决定",
+ "words": [
+  {"word": "believe", "pos": "动词", "meaning": "相信", "ipa": "bɪˈliv", "example": "I do not believe his story.", "translation": "我不相信他说的那套话。", "cue": "学过的名词 belief，把 f 换成 ve 就是动词。注意 i 在 e 前面。", "answers": ["认为"]},
+  {"word": "imagine", "pos": "动词", "meaning": "想象", "ipa": "ɪˈmædʒɪn", "example": "I cannot imagine life without music.", "translation": "我无法想象没有音乐的生活。", "cue": "学过的 image 是图像，imagine 就是在脑子里画出图像。重音在 ma 上。", "answers": ["设想"]},
+  {"word": "suppose", "pos": "动词", "meaning": "认为；猜想", "ipa": "səˈpoʊz", "example": "I suppose he is still at work.", "translation": "我想他大概还在上班。", "cue": "I suppose 是「我想大概是」，不太肯定时用。be supposed to 是「应该」。", "answers": ["料想", "假设"]},
+  {"word": "consider", "pos": "动词", "meaning": "考虑", "ipa": "kənˈsɪdɚ", "example": "We are considering moving to the city.", "translation": "我们正在考虑搬到城里去。", "cue": "consider 是认真想一想再决定。后面的动词用 ing 形式。", "answers": ["认为"]},
+  {"word": "expect", "pos": "动词", "meaning": "预料；期待", "ipa": "ɪkˈspɛkt", "example": "I did not expect to see you here.", "translation": "我没想到会在这儿见到你。", "cue": "expect 是认为某事会发生。别和学过的 except 混，那个是「除了」。", "answers": ["预计", "指望"]},
+  {"word": "realize", "pos": "动词", "meaning": "意识到；明白", "ipa": "ˈriəˌlaɪz", "example": "I realized that I left my keys at home.", "translation": "我意识到我把钥匙落在家里了。", "cue": "real 加 ize，忽然明白了真实的情况。英国拼写结尾是 ise。", "answers": ["发觉"]},
+  {"word": "recognize", "pos": "动词", "meaning": "认出", "ipa": "ˈrɛkəɡˌnaɪz", "example": "I did not recognize her with short hair.", "translation": "她剪了短发，我没认出来。", "cue": "recognize 是一见到就认出是谁。中间的 g 要读出来。", "answers": ["认得", "辨认出"]},
+  {"word": "notice", "pos": "动词", "meaning": "注意到", "ipa": "ˈnoʊtɪs", "example": "Did you notice his new glasses?", "translation": "你注意到他的新眼镜了吗？", "cue": "学过的 note 加 ice。notice 是眼睛耳朵留意到，作名词是「通知」。", "answers": ["留意到", "发现"]},
+  {"word": "wish", "pos": "动词", "meaning": "希望；祝愿", "ipa": "wɪʃ", "example": "I wish you a happy birthday.", "translation": "祝你生日快乐。", "cue": "wish 常用来祝福别人，或者说很难实现的愿望。能实现的希望多用 hope。", "answers": ["但愿", "祝"]},
+  {"word": "dream", "pos": "名词", "meaning": "梦；梦想", "ipa": "drim", "example": "I had a strange dream last night.", "translation": "我昨晚做了一个奇怪的梦。", "cue": "dream 既是睡觉做的梦，也是梦想。做梦说 have a dream。"},
+  {"word": "decide", "pos": "动词", "meaning": "决定", "ipa": "dɪˈsaɪd", "example": "We decided to stay at home.", "translation": "我们决定待在家里。", "cue": "学过的 decision 是名词，动词是 decide。决定做某事说 decide to。"},
+  {"word": "choice", "pos": "名词", "meaning": "选择", "ipa": "tʃɔɪs", "example": "You made a good choice.", "translation": "你做了个好选择。", "cue": "学过的动词 choose，名词是 choice。做选择说 make a choice。"}
+ ],
+ "dialogue": {
+  "title": "去伦敦工作",
+  "scene": "你告诉朋友，你在考虑一份伦敦的工作。",
+  "lines": [
+   {"speaker": "A", "text": "I am considering a job in London.", "translation": "我在考虑一份伦敦的工作。"},
+   {"speaker": "B", "text": "Wow! I didn't expect that. Have you decided?", "translation": "哇！真没想到。你决定了吗？"},
+   {"speaker": "A", "text": "Not yet. I can't imagine living far from my family.", "translation": "还没有。我无法想象离家人那么远。"},
+   {"speaker": "B", "text": "I suppose it's a difficult choice.", "translation": "我想这个选择挺难的。"},
+   {"speaker": "A", "text": "Yes. But working abroad is my dream.", "translation": "是啊。可是去国外工作是我的梦想。"},
+   {"speaker": "B", "text": "Then I believe you should go.", "translation": "那我觉得你应该去。"},
+   {"speaker": "A", "text": "Thanks. I wish I could take you with me!", "translation": "谢谢。真希望能把你也带上！"},
+   {"speaker": "B", "text": "Don't worry. I'll visit you.", "translation": "别担心。我会去看你的。"}
+  ],
+  "questions": [
+   {"question": "你为什么还没决定？", "options": ["工资太低", "不想离家人太远", "不喜欢伦敦"], "answer": 1},
+   {"question": "朋友的看法是什么？", "options": ["你应该去", "你应该留下", "你应该再等一年"], "answer": 0}
+  ]
+ }
+}

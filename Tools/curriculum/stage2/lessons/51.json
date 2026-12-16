@@ -1,0 +1,36 @@
+{
+ "lesson": 51,
+ "title": "他是什么样的人",
+ "words": [
+  {"word": "clever", "pos": "形容词", "meaning": "聪明的", "ipa": "ˈklɛvɚ", "example": "She is a clever girl and learns fast.", "translation": "她是个聪明的女孩，学得很快。", "cue": "脑子快、学得快。美国人平时更常说 smart，意思一样。", "answers": ["机灵的"]},
+  {"word": "intelligent", "pos": "形容词", "meaning": "聪明的；有智力的", "ipa": "ɪnˈtɛlədʒənt", "example": "Dogs are very intelligent animals.", "translation": "狗是非常聪明的动物。", "cue": "比 clever 正式，说的是智力高。重音在 tel 上，中间是两个 l。", "answers": ["有才智的", "智能的"]},
+  {"word": "friendly", "pos": "形容词", "meaning": "友好的", "ipa": "ˈfrɛndli", "example": "The people in this town are very friendly.", "translation": "这个镇上的人非常友好。", "cue": "friend 加 ly。它虽然以 ly 结尾，却是形容词，不是副词。", "answers": ["友善的", "和气的"]},
+  {"word": "polite", "pos": "形容词", "meaning": "有礼貌的", "ipa": "pəˈlaɪt", "example": "He is always polite to old people.", "translation": "他对老人总是很有礼貌。", "cue": "和 rude 相反。常说 please 和 thank you 的人就是 polite。", "answers": ["礼貌的", "客气的"]},
+  {"word": "careful", "pos": "形容词", "meaning": "小心的；仔细的", "ipa": "ˈkɛrfəl", "example": "Be careful! The floor is wet.", "translation": "小心！地板是湿的。", "cue": "care 加 ful。提醒别人「小心」就喊 Be careful。", "answers": ["谨慎的", "细心的"]},
+  {"word": "carefully", "pos": "副词", "meaning": "小心地；仔细地", "ipa": "ˈkɛrfəli", "example": "Please drive carefully tonight.", "translation": "今晚开车请小心。", "cue": "careful 加 ly，这时就有两个 l 了。用来说明动作做得怎么样。", "answers": ["认真地", "谨慎地"]},
+  {"word": "personality", "pos": "名词", "meaning": "性格；个性", "ipa": "ˌpɝsəˈnæləti", "example": "She has a warm personality.", "translation": "她性格很热情。", "cue": "从 person 来的，一个人的性格。重音在后面的 nal 上。", "answers": ["人格"]},
+  {"word": "behave", "pos": "动词", "meaning": "表现；守规矩", "ipa": "bɪˈheɪv", "example": "The children behaved well at dinner.", "translation": "孩子们吃晚饭时表现很好。", "cue": "be 加 have，却读得不像 have。对孩子说 Behave 是「乖一点」。", "answers": ["举止", "行为"]},
+  {"word": "manner", "pos": "名词", "meaning": "态度；方式", "ipa": "ˈmænɚ", "example": "She has a very friendly manner.", "translation": "她待人的态度非常友好。", "cue": "一个人待人的样子。加 s 的 manners 是「礼貌」，good manners 就是有礼貌。", "answers": ["举止", "礼貌"]},
+  {"word": "comfortable", "pos": "形容词", "meaning": "舒服的；自在的", "ipa": "ˈkʌmftɚbəl", "example": "This chair is very comfortable.", "translation": "这把椅子很舒服。", "cue": "椅子、鞋子舒服，或者和人相处很自在。口语里常读成三个音节。", "answers": ["舒适的"]},
+  {"word": "interested", "pos": "形容词", "meaning": "感兴趣的", "ipa": "ˈɪntrəstɪd", "example": "I'm interested in art and music.", "translation": "我对美术和音乐感兴趣。", "cue": "人感兴趣是 interested in，东西有趣是 interesting。", "answers": ["有兴趣的"]},
+  {"word": "alone", "pos": "形容词", "meaning": "独自的；一个人", "ipa": "əˈloʊn", "example": "She lives alone in a small apartment.", "translation": "她一个人住在一间小公寓里。", "cue": "拆开看是 a 加 lone，身边没有别人。它只说一个人，不一定孤单。", "answers": ["单独的", "独自", "单独"]}
+ ],
+ "dialogue": {
+  "title": "新老板",
+  "scene": "你换了新工作，朋友问你新老板是什么样的人。",
+  "lines": [
+   {"speaker": "A", "text": "What is your new boss like?", "translation": "你的新老板是什么样的人？"},
+   {"speaker": "B", "text": "She is friendly and very intelligent.", "translation": "她很友好，也非常聪明。"},
+   {"speaker": "A", "text": "That's good. Is she polite to everyone?", "translation": "那不错。她对谁都有礼貌吗？"},
+   {"speaker": "B", "text": "Yes. She has a quiet manner and listens carefully.", "translation": "是的。她待人很温和，听别人说话也很认真。"},
+   {"speaker": "A", "text": "She has a nice personality, then.", "translation": "那她性格挺好的。"},
+   {"speaker": "B", "text": "She does. I feel comfortable with her.", "translation": "是啊。和她在一起我很自在。"},
+   {"speaker": "A", "text": "Are you interested in the work too?", "translation": "那你对工作本身也感兴趣吗？"},
+   {"speaker": "B", "text": "Very. And I never have to work alone.", "translation": "很感兴趣。而且我从来不用一个人干活。"}
+  ],
+  "questions": [
+   {"question": "新老板是什么样的人？", "options": ["聪明但没礼貌", "很懒", "友好又聪明"], "answer": 2},
+   {"question": "B 和新老板相处感觉怎么样？", "options": ["很紧张", "很自在", "很无聊"], "answer": 1}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 54,
+ "title": "怎么做的",
+ "words": [
+  {"word": "suddenly", "pos": "副词", "meaning": "突然", "ipa": "ˈsʌdənli", "example": "The lights suddenly went out.", "translation": "灯突然灭了。", "cue": "sudden 加 ly，中间两个 d。讲故事说到「就在这时」，常用它开头。", "answers": ["忽然", "突然地"]},
+  {"word": "quickly", "pos": "副词", "meaning": "快速地；很快", "ipa": "ˈkwɪkli", "example": "Come quickly! The bus is here.", "translation": "快来！公共汽车到了。", "cue": "quick 加 ly。形容词加 ly 变副词，这一课的词大多是这么来的。", "answers": ["迅速地", "快"]},
+  {"word": "quietly", "pos": "副词", "meaning": "安静地；轻声地", "ipa": "ˈkwaɪətli", "example": "She closed the door quietly.", "translation": "她轻轻地关上了门。", "cue": "quiet 加 ly。别和 quickly 看混：quiet 中间是 ie，读两个音节。", "answers": ["悄悄地", "轻轻地"]},
+  {"word": "slowly", "pos": "副词", "meaning": "慢慢地", "ipa": "ˈsloʊli", "example": "Could you speak more slowly, please?", "translation": "请你说慢一点，好吗？", "cue": "听不懂时就说 More slowly, please，请对方说慢一点，很实用。", "answers": ["缓慢地", "慢"]},
+  {"word": "loudly", "pos": "副词", "meaning": "大声地", "ipa": "ˈlaʊdli", "example": "Someone was singing loudly next door.", "translation": "隔壁有人在大声唱歌。", "cue": "loud 加 ly，和 quietly 相反。ou 读得和 house 里的一样。", "answers": ["响亮地", "吵闹地"]},
+  {"word": "easily", "pos": "副词", "meaning": "容易地；轻松地", "ipa": "ˈizəli", "example": "I get tired easily these days.", "translation": "我最近很容易累。", "cue": "easy 变副词，y 改成 i 再加 ly，和 happily 是一个办法。", "answers": ["轻易地", "容易"]},
+  {"word": "badly", "pos": "副词", "meaning": "很差地；严重地", "ipa": "ˈbædli", "example": "Our team played badly yesterday.", "translation": "我们队昨天打得很差。", "cue": "bad 加 ly，说事情做得不好。它的反义词是 well，不是 goodly。", "answers": ["糟糕地", "不好"]},
+  {"word": "clearly", "pos": "副词", "meaning": "清楚地", "ipa": "ˈklɪrli", "example": "Please write your name clearly.", "translation": "请把你的名字写清楚。", "cue": "clear 加 ly。说得清楚、写得清楚、看得清楚，都用它。", "answers": ["清晰地", "明显地"]},
+  {"word": "completely", "pos": "副词", "meaning": "完全地；彻底地", "ipa": "kəmˈplitli", "example": "I completely forgot about the meeting.", "translation": "我把开会的事忘得一干二净。", "cue": "百分之百。complete 的 e 留着，直接加 ly。", "answers": ["完全", "彻底"]},
+  {"word": "differently", "pos": "副词", "meaning": "不同地", "ipa": "ˈdɪfrəntli", "example": "Everyone learns differently.", "translation": "每个人的学习方式都不一样。", "cue": "different 加 ly，「用不一样的方式」。中间是两个 f。", "answers": ["不一样地", "以不同方式"]},
+  {"word": "mostly", "pos": "副词", "meaning": "大多；主要", "ipa": "ˈmoʊstli", "example": "We mostly eat at home.", "translation": "我们大多在家吃饭。", "cue": "most 加 ly，大部分时候或者大部分是这样，但不是全部。", "answers": ["大部分", "通常"]},
+  {"word": "perhaps", "pos": "副词", "meaning": "也许；可能", "ipa": "pɚˈhæps", "example": "Perhaps she is still at work.", "form": "Perhaps", "translation": "她也许还在上班。", "cue": "和 maybe 一个意思，稍微正式一点。重音在后面的 haps 上。", "answers": ["或许", "大概"]}
+ ],
+ "dialogue": {
+  "title": "第一堂驾驶课",
+  "scene": "你刚上完第一堂驾驶课，朋友问你开得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How was your first driving lesson?", "translation": "你的第一堂驾驶课怎么样？"},
+   {"speaker": "B", "text": "I drove badly. A car suddenly stopped in front of me.", "translation": "我开得很差。前面有辆车突然停了下来。"},
+   {"speaker": "A", "text": "Oh no! What did you do?", "translation": "天哪！那你怎么办的？"},
+   {"speaker": "B", "text": "I stopped quickly. Then my teacher spoke quietly and clearly.", "translation": "我赶紧停住了。然后教练说话很轻、很清楚。"},
+   {"speaker": "A", "text": "Good teacher. Perhaps you were just nervous.", "translation": "教练不错。也许你只是紧张。"},
+   {"speaker": "B", "text": "Mostly, yes. I'll drive more slowly next time.", "translation": "主要是紧张。下次我开慢一点。"},
+   {"speaker": "A", "text": "Don't worry. You'll learn easily.", "translation": "别担心，你会很容易学会的。"},
+   {"speaker": "B", "text": "I hope so. Thanks!", "translation": "但愿吧。谢谢！"}
+  ],
+  "questions": [
+   {"question": "B 的第一堂驾驶课怎么样？", "options": ["开得很好", "开得很差", "没有去上"], "answer": 1},
+   {"question": "前面那辆车怎么了？", "options": ["开得很慢", "开得很快", "突然停下了"], "answer": 2}
+  ]
+ }
+}

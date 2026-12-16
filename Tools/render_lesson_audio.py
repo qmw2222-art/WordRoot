@@ -32,6 +32,11 @@ def clip_key(voice, text, ipa):
     return unicodedata.normalize("NFC", "\x1f".join((voice, ipa, text)))
 
 
+def stage2_words(content):
+    file = content / "stage2-words.json"
+    return json.loads(file.read_text()) if file.is_file() else []
+
+
 def collect_texts(content, words_only):
     phrases = {(AUDITION, ""), ("port", "")}
     readings = {}
@@ -59,7 +64,15 @@ def collect_texts(content, words_only):
         for word in json.loads(basic_file.read_text()):
             phrases.add((word["word"], word["pronunciation"]))
             add_example(word["example"], word.get("exampleReading"))
+    for word in stage2_words(content):
+        phrases.add((word["word"], word["pronunciation"]))
+        add_example(word["example"], word.get("exampleReading"))
     if not words_only:
+        stage2 = content / "stage2-course.json"
+        if stage2.is_file():
+            for lesson in json.loads(stage2.read_text()):
+                for line in lesson["dialogue"]["lines"]:
+                    add_example(line["text"])
         for path in sorted(content.glob("course-*.json")):
             for day in json.loads(path.read_text()):
                 phrases.add((day["bridge"]["text"], ""))
@@ -130,6 +143,9 @@ def coach_texts(content):
             phrases.add(spoken_meaning(word))
             phrases.add(word["memoryCue"])
             phrases.add(word.get("plainCue", word["memoryCue"]))
+    for word in stage2_words(content):
+        phrases.add(spoken_meaning(word))
+        phrases.add(word["memoryCue"])
     patterns = content / "patterns.json"
     if patterns.exists():
         phrases.update(lesson["explain"] for lesson in json.loads(patterns.read_text()))
@@ -171,6 +187,7 @@ def coach_readings(content):
     basic = content / "basic-850.json"
     if basic.exists():
         words += [(word, []) for word in json.loads(basic.read_text())]
+    words += [(word, []) for word in stage2_words(content)]
     for word, _ in words:
         if word.get("pronunciation"):
             word_ipas[word["word"].casefold()].add(word["pronunciation"])

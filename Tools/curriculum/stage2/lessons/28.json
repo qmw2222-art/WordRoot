@@ -1,0 +1,36 @@
+{
+ "lesson": 28,
+ "title": "比赛输赢",
+ "words": [
+  {"word": "race", "pos": "名词", "meaning": "赛跑；速度比赛", "ipa": "reɪs", "example": "The race starts at nine o'clock.", "translation": "比赛九点开始。", "cue": "比谁快的比赛都叫 race，跑步、游泳、赛车都算。和 face 押韵。", "answers": ["比赛", "竞赛"]},
+  {"word": "win", "pos": "动词", "meaning": "赢；获胜", "ipa": "wɪn", "example": "I hope our team wins tomorrow.", "translation": "希望我们队明天能赢。", "cue": "win 后面接比赛或奖，不接人。过去式是 won，读音和 one 一样。", "answers": ["赢得", "胜"]},
+  {"word": "winner", "pos": "名词", "meaning": "获胜者", "ipa": "ˈwɪnɚ", "example": "The winner gets a gold cup.", "translation": "获胜者能得到一座金杯。", "cue": "win 加 er，要双写 n。赢的人就是 winner。", "answers": ["赢家", "冠军", "胜利者"]},
+  {"word": "lose", "pos": "动词", "meaning": "输；丢失", "ipa": "luz", "example": "Nobody likes to lose.", "translation": "没有人喜欢输。", "cue": "lose 只有一个 o，s 读 z 的音。别和 loose 弄混，那是松的。过去式是 lost。", "answers": ["输掉", "失去", "弄丢"]},
+  {"word": "beat", "pos": "动词", "meaning": "打败；敲打", "ipa": "bit", "example": "Our team beat them last week.", "translation": "我们队上周打败了他们。", "cue": "beat 后面接人或队，win 后面接比赛。过去式还是 beat，不变。", "answers": ["击败", "战胜"]},
+  {"word": "prize", "pos": "名词", "meaning": "奖；奖品", "ipa": "praɪz", "example": "First prize is a new car.", "translation": "一等奖是一辆新车。", "cue": "prize 是比赛赢来的奖。和 price 很像，price 是价格，结尾读 s。", "answers": ["奖项", "奖金"]},
+  {"word": "award", "pos": "名词", "meaning": "奖；奖项", "ipa": "əˈwɔrd", "example": "He got an award for his work.", "translation": "他因为工作出色得了奖。", "cue": "award 是正式颁发的奖，表彰做得好的人。重音在后面，和 reward 长得像。", "answers": ["奖励"]},
+  {"word": "compete", "pos": "动词", "meaning": "比赛；竞争", "ipa": "kəmˈpit", "example": "Twelve teams compete for the cup.", "translation": "十二支队伍争夺这座奖杯。", "cue": "学过的 competition 就是从 compete 来的。重音在后面的 pete 上。", "answers": ["参赛", "竞赛"]},
+  {"word": "athlete", "pos": "名词", "meaning": "运动员", "ipa": "ˈæθˌlit", "example": "She is the best athlete in our school.", "translation": "她是我们学校最好的运动员。", "cue": "athlete 只有两个音节，th 要咬舌尖。专门练 sport 的人。"},
+  {"word": "runner", "pos": "名词", "meaning": "跑步的人；赛跑选手", "ipa": "ˈrʌnɚ", "example": "The first runner crossed the line.", "translation": "第一名选手冲过了终点线。", "cue": "run 加 er，要双写 n，和 winner 一样。", "answers": ["跑步者", "跑者"]},
+  {"word": "running", "pos": "名词", "meaning": "跑步", "ipa": "ˈrʌnɪŋ", "example": "Running is good for your heart.", "translation": "跑步对心脏有好处。", "cue": "run 加 ing，也要双写 n。去跑步说 go running。"},
+  {"word": "fan", "pos": "名词", "meaning": "迷，粉丝；风扇", "ipa": "fæn", "example": "I'm a big fan of this team.", "translation": "我是这支球队的铁杆球迷。", "cue": "很喜欢某个人或球队，就说 I'm a big fan of 加上名字。吹风的电扇也叫 fan。", "answers": ["粉丝", "球迷", "爱好者", "风扇"]}
+ ],
+ "dialogue": {
+  "title": "昨天的比赛",
+  "scene": "你和朋友聊起昨天看的一场赛跑。",
+  "lines": [
+   {"speaker": "A", "text": "Did you watch the race yesterday?", "translation": "你昨天看比赛了吗？"},
+   {"speaker": "B", "text": "Yes! Anna was the winner. She beat every other runner.", "translation": "看了！Anna 赢了。她把其他选手全都打败了。"},
+   {"speaker": "A", "text": "She is a great athlete. Did she get a prize?", "translation": "她是个了不起的运动员。她拿到奖了吗？"},
+   {"speaker": "B", "text": "She got a gold cup and five hundred dollars.", "translation": "她得了一座金杯和五百美元。"},
+   {"speaker": "A", "text": "Wow. I'm a big fan of hers.", "translation": "哇。我是她的铁杆粉丝。"},
+   {"speaker": "B", "text": "Me too. She never loses.", "translation": "我也是。她从来不输。"},
+   {"speaker": "A", "text": "Will she compete next month?", "translation": "她下个月还参赛吗？"},
+   {"speaker": "B", "text": "Yes, and I think she will win again.", "translation": "参赛，我觉得她还会赢。"}
+  ],
+  "questions": [
+   {"question": "Anna 得到了什么奖？", "options": ["一辆新车", "一千美元", "一座金杯和五百美元"], "answer": 2},
+   {"question": "Anna 下个月会做什么？", "options": ["再去参加比赛", "休息一个月", "去当教练"], "answer": 0}
+  ]
+ }
+}

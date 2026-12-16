@@ -1,0 +1,36 @@
+{
+ "lesson": 44,
+ "title": "出门旅行",
+ "words": [
+  {"word": "holiday", "pos": "名词", "meaning": "节日；假日", "ipa": "ˈhɑləˌdeɪ", "example": "Tomorrow is a holiday, so the bank is closed.", "translation": "明天是假日，所以银行不开门。", "cue": "美国的 holiday 是放假的节日。英国人说 holiday 也指度假，美国度假说 vacation。", "answers": ["假期"]},
+  {"word": "vacation", "pos": "名词", "meaning": "假期；度假", "ipa": "veɪˈkeɪʃən", "example": "We are going on vacation in July.", "translation": "我们七月要去度假。", "cue": "美国人说度假用 vacation。去度假是 go on vacation，介词用 on。", "answers": ["休假"]},
+  {"word": "trip", "pos": "名词", "meaning": "旅行；出行", "ipa": "trɪp", "example": "How was your trip to the mountains?", "translation": "你去山里玩得怎么样？", "cue": "trip 是一次出行，可长可短。出差是 business trip。", "answers": ["旅程", "行程"]},
+  {"word": "tour", "pos": "名词", "meaning": "游览；观光", "ipa": "tʊr", "example": "We took a bus tour of the city.", "translation": "我们坐巴士游览了这座城市。", "cue": "tour 是有人带着、一处一处看的游览。导游是 tour guide。", "answers": ["旅游", "参观"]},
+  {"word": "tourist", "pos": "名词", "meaning": "游客", "ipa": "ˈtʊrɪst", "example": "The beach is full of tourists in summer.", "translation": "夏天海滩上到处都是游客。", "cue": "tour 加 ist，游览的人，游客。和 artist、scientist 一样的结尾。", "answers": ["旅客", "观光客"]},
+  {"word": "tourism", "pos": "名词", "meaning": "旅游业", "ipa": "ˈtʊrˌɪzəm", "example": "Tourism is important for this island.", "translation": "旅游业对这座岛很重要。", "cue": "tour 加 ism，指旅游这个行业。和 tourist 只差结尾，一个是人，一个是行业。", "answers": ["旅游", "观光业"]},
+  {"word": "visitor", "pos": "名词", "meaning": "访客；游客", "ipa": "ˈvɪzətɚ", "example": "The museum gets many visitors every day.", "translation": "这座博物馆每天有很多参观的人。", "cue": "visit 加 or，来访的人。来看你的客人、来参观的游客都是 visitor。", "answers": ["来访者", "参观者", "客人"]},
+  {"word": "visit", "pos": "动词", "meaning": "参观；看望", "ipa": "ˈvɪzət", "example": "I visit my grandmother every Sunday.", "translation": "我每个星期天都去看望奶奶。", "cue": "visit 后面直接接人或地方，不加 to。比如 visit my parents。", "answers": ["拜访", "访问", "游览"]},
+  {"word": "abroad", "pos": "副词", "meaning": "在国外；到国外", "ipa": "əˈbrɔd", "example": "My sister is studying abroad.", "translation": "我姐姐在国外留学。", "cue": "abroad 前面不加 to 或 in，直接说 go abroad、live abroad。", "answers": ["国外", "出国"]},
+  {"word": "foreign", "pos": "形容词", "meaning": "外国的", "ipa": "ˈfɔrən", "example": "I want to learn a foreign language.", "translation": "我想学一门外语。", "cue": "中间的 g 不发音。外国人是 foreigner，外语是 foreign language。", "answers": ["国外的"]},
+  {"word": "passenger", "pos": "名词", "meaning": "乘客", "ipa": "ˈpæsəndʒɚ", "example": "There are fifty passengers on the bus.", "translation": "公共汽车上有五十名乘客。", "cue": "坐车、坐船、坐飞机的人。和 pass 开头一样，中间的 g 读 j 的音。", "answers": ["旅客"]},
+  {"word": "airline", "pos": "名词", "meaning": "航空公司", "ipa": "ˈɛrˌlaɪn", "example": "Which airline are you flying with?", "translation": "你坐哪家航空公司的飞机？", "cue": "air 加 line，空中的线路，就是航空公司。"}
+ ],
+ "dialogue": {
+  "title": "今年去哪儿度假",
+  "scene": "你和朋友聊起今年的度假计划。",
+  "lines": [
+   {"speaker": "A", "text": "Where are you going on vacation this year?", "translation": "你今年去哪儿度假？"},
+   {"speaker": "B", "text": "I'm going abroad. I will visit Paris in July.", "translation": "我要出国。七月去巴黎玩。"},
+   {"speaker": "A", "text": "Great! Is it a long trip?", "translation": "真好！要去很久吗？"},
+   {"speaker": "B", "text": "Just one week. I booked a tour of the city.", "translation": "就一个星期。我订了一个市区游览。"},
+   {"speaker": "A", "text": "Paris is full of tourists in summer.", "translation": "夏天的巴黎到处都是游客。"},
+   {"speaker": "B", "text": "I know. But I love foreign cities.", "translation": "我知道。可我就是喜欢外国的城市。"},
+   {"speaker": "A", "text": "Which airline are you flying with?", "translation": "你坐哪家航空公司的飞机？"},
+   {"speaker": "B", "text": "I don't remember. But the tickets were cheap.", "translation": "我不记得了。不过机票很便宜。"}
+  ],
+  "questions": [
+   {"question": "朋友打算去哪儿度假？", "options": ["伦敦", "巴黎", "海边"], "answer": 1},
+   {"question": "这次旅行有多长？", "options": ["一个星期", "一个月", "整个七月"], "answer": 0}
+  ]
+ }
+}

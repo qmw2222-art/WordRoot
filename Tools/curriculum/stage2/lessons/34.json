@@ -1,0 +1,36 @@
+{
+ "lesson": 34,
+ "title": "电子设备",
+ "words": [
+  {"word": "laptop", "pos": "名词", "meaning": "笔记本电脑", "ipa": "ˈlæpˌtɑp", "example": "I take my laptop to work every day.", "translation": "我每天带笔记本电脑去上班。", "cue": "lap 是坐着时的大腿，top 是上面，能放在腿上用的电脑就是 laptop。", "answers": ["手提电脑", "笔记本"]},
+  {"word": "tablet", "pos": "名词", "meaning": "平板电脑；药片", "ipa": "ˈtæblət", "example": "The kids watch cartoons on the tablet.", "translation": "孩子们在平板电脑上看动画片。", "cue": "table 加 t，像一块小平板。它也指药片，看病时会听到。", "answers": ["平板"]},
+  {"word": "smartphone", "pos": "名词", "meaning": "智能手机", "ipa": "ˈsmɑrtˌfoʊn", "example": "My mother got her first smartphone last year.", "translation": "我妈妈去年有了第一部智能手机。", "cue": "smart 是聪明，phone 是电话，聪明的电话就是智能手机，连着写成一个词。"},
+  {"word": "mobile", "pos": "形容词", "meaning": "移动的；手机", "ipa": "ˈmoʊbəl", "example": "I left my mobile phone on the bus.", "translation": "我把手机落在公共汽车上了。", "cue": "mobile phone 是手机。英国人直接说 mobile，美国人更常说 cell phone。", "answers": ["可移动的", "流动的"]},
+  {"word": "screen", "pos": "名词", "meaning": "屏幕", "ipa": "skrin", "example": "The screen on my phone is broken.", "translation": "我手机的屏幕碎了。", "cue": "手机、电脑、电视和电影院的屏幕都叫 screen，中间两个 e 读长音。", "answers": ["荧幕", "银幕"]},
+  {"word": "printer", "pos": "名词", "meaning": "打印机", "ipa": "ˈprɪntɚ", "example": "The printer is out of paper again.", "translation": "打印机又没纸了。", "cue": "print 是打印，加 er 就是打印的机器，和 paint 变 painter 是一个办法。"},
+  {"word": "device", "pos": "名词", "meaning": "设备；装置", "ipa": "dɪˈvaɪs", "example": "Please turn off all your devices now.", "translation": "现在请关掉你们所有的设备。", "cue": "重音在后面的 vice 上。手机、tablet、laptop 都可以统称 device。", "answers": ["仪器"]},
+  {"word": "digital", "pos": "形容词", "meaning": "数字的；数码的", "ipa": "ˈdɪdʒɪtəl", "example": "I bought a digital camera for my son.", "translation": "我给儿子买了一台数码相机。", "cue": "中间的 g 读成 j 的音。数码相机是 digital camera。", "answers": ["数位的"]},
+  {"word": "electronic", "pos": "形容词", "meaning": "电子的", "ipa": "ɪˌlɛkˈtrɑnɪk", "example": "This store has many electronic devices.", "translation": "这家店有很多电子设备。", "cue": "重音在 tron 上。有芯片的东西是 electronic，比如手机。email 的 e 就是它。"},
+  {"word": "electrical", "pos": "形容词", "meaning": "电的；电气的", "ipa": "ɪˈlɛktrɪkəl", "example": "The fire started from an electrical problem.", "translation": "这场火是由电路问题引起的。", "cue": "和电线、用电有关的是 electrical，比如电路问题。重音在 lec 上。", "answers": ["用电的", "电力的"]},
+  {"word": "app", "pos": "名词", "meaning": "应用程序；应用", "ipa": "æp", "example": "I use this app to learn new words.", "translation": "我用这个应用学新单词。", "cue": "app 当一个词读，和 apple 的开头一样，不要一个一个字母念。", "answers": ["应用软件", "手机应用", "软件"]},
+  {"word": "download", "pos": "动词", "meaning": "下载", "ipa": "ˈdaʊnˌloʊd", "example": "You can download the app for free.", "translation": "你可以免费下载这个应用。", "cue": "down 是向下，从网上拿到自己的设备里就是下载。重音在 down 上。"}
+ ],
+ "dialogue": {
+  "title": "买一台新设备",
+  "scene": "你在电子产品店，想给自己挑一台工作用的设备。",
+  "lines": [
+   {"speaker": "A", "text": "Hello. I need a new device for work.", "translation": "你好。我工作上需要一台新设备。"},
+   {"speaker": "B", "text": "Do you want a laptop or a tablet?", "translation": "您想要笔记本电脑还是平板电脑？"},
+   {"speaker": "A", "text": "A tablet, I think. My laptop is too big.", "translation": "平板电脑吧。我的笔记本电脑太大了。"},
+   {"speaker": "B", "text": "This one is light, and the screen is very clear.", "translation": "这台很轻，屏幕也很清晰。"},
+   {"speaker": "A", "text": "Nice. Can I download the same apps I have on my smartphone?", "translation": "不错。我能下载和我智能手机上一样的应用吗？"},
+   {"speaker": "B", "text": "Yes, you can. It works with a printer, too.", "translation": "可以的。它也能连打印机。"},
+   {"speaker": "A", "text": "Great. How much is it?", "translation": "太好了。多少钱？"},
+   {"speaker": "B", "text": "Three hundred dollars.", "translation": "三百美元。"}
+  ],
+  "questions": [
+   {"question": "A 为什么不想要笔记本电脑？", "options": ["太贵了", "太大了", "屏幕不清楚"], "answer": 1},
+   {"question": "这台平板电脑多少钱？", "options": ["一百美元", "两百美元", "三百美元"], "answer": 2}
+  ]
+ }
+}

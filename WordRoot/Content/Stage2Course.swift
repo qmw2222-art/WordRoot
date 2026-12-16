@@ -1,0 +1,52 @@
+import Foundation
+
+/// One lesson of the second stage: eleven or twelve common words and a dialogue that uses them.
+struct Stage2Lesson: Decodable, Identifiable {
+    let lesson: Int
+    let title: String
+    let wordIDs: [String]
+    let dialogue: ListeningDialogue
+
+    var id: Int { lesson }
+    var recordID: Int { Stage2Course.recordOffset + lesson }
+    var isFree: Bool { lesson == Stage2Course.freeLesson }
+
+    func words(in lexicon: Lexicon) -> [Word] { wordIDs.compactMap { lexicon.stage2Words[$0] } }
+}
+
+/// The common words the 100-day course leaves out, grouped by everyday scene.
+struct Stage2Course {
+    /// Learning records of the 100-day course end at 5100. Lesson N of this stage is stored as 20000 + N.
+    static let recordOffset = 20000
+    static let records = 20001...20999
+    static let freeLesson = 1
+
+    let lessons: [Stage2Lesson]
+
+    subscript(number: Int) -> Stage2Lesson? {
+        lessons.indices.contains(number - 1) ? lessons[number - 1] : nil
+    }
+
+    func lesson(forRecord record: Int) -> Stage2Lesson? {
+        Self.records.contains(record) ? self[record - Self.recordOffset] : nil
+    }
+
+    /// Nil when the stage is missing or damaged: its entry is hidden and the 100-day course is unaffected.
+    static let bundled: Self? = (try? Lexicon.bundled.get()).flatMap { load(from: .main, lexicon: $0) }
+
+    static func load(from bundle: Bundle, lexicon: Lexicon) -> Self? {
+        guard let url = bundle.url(forResource: "stage2-course", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let lessons = try? JSONDecoder().decode([Stage2Lesson].self, from: data) else { return nil }
+        let taught = lessons.flatMap(\.wordIDs)
+        guard !lessons.isEmpty, lessons.count <= records.count,
+              lessons.map(\.lesson) == Array(1...lessons.count),
+              Set(taught).count == taught.count, taught.allSatisfy({ lexicon.stage2Words[$0] != nil }),
+              lessons.allSatisfy({ lesson in
+                  !lesson.title.isEmpty && !lesson.wordIDs.isEmpty && lesson.dialogue.lines.count >= 2
+                      && !lesson.dialogue.questions.isEmpty
+                      && lesson.dialogue.questions.allSatisfy { $0.options.indices.contains($0.answer) }
+              }) else { return nil }
+        return Self(lessons: lessons)
+    }
+}

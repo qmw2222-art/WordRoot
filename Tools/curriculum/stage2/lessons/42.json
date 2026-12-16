@@ -1,0 +1,36 @@
+{
+ "lesson": 42,
+ "title": "上班",
+ "words": [
+  {"word": "career", "pos": "名词", "meaning": "职业；事业", "ipa": "kəˈrɪr", "example": "She wants a career in music.", "translation": "她想从事音乐事业。", "cue": "career 是长期从事的事业，job 只是眼前这份工作。重音在后面。", "answers": ["职业生涯"]},
+  {"word": "employ", "pos": "动词", "meaning": "雇用", "ipa": "ɪmˈplɔɪ", "example": "The company employs fifty people.", "translation": "这家公司雇了五十个人。", "cue": "employ 是花钱请人工作，雇用。后面两个词都是从它来的。", "answers": ["聘用", "雇佣"]},
+  {"word": "employee", "pos": "名词", "meaning": "员工；雇员", "ipa": "ɪmˈplɔɪi", "example": "Every employee gets a free lunch.", "translation": "每个员工都有一顿免费午餐。", "cue": "employ 加 ee，被雇用的人，员工。ee 结尾表示「被……的人」。", "answers": ["职员"]},
+  {"word": "employer", "pos": "名词", "meaning": "雇主", "ipa": "ɪmˈplɔɪɚ", "example": "My employer pays for my lunch.", "translation": "我的雇主给我付午饭钱。", "cue": "employ 加 er，雇别人的人或公司。和 employee 正好相反。", "answers": ["老板", "用人单位"]},
+  {"word": "colleague", "pos": "名词", "meaning": "同事", "ipa": "ˈkɑliɡ", "example": "I had lunch with a colleague.", "translation": "我和一位同事吃了午饭。", "cue": "一起工作的人。结尾 gue 只读 g 的音。美国也常说 coworker。"},
+  {"word": "salary", "pos": "名词", "meaning": "工资；薪水", "ipa": "ˈsælɚi", "example": "He gets a good salary.", "translation": "他的工资不错。", "cue": "salary 是按月或按年拿的工资。工资高说 a good salary。", "answers": ["薪资", "月薪"]},
+  {"word": "earn", "pos": "动词", "meaning": "挣；赚", "ipa": "ɝn", "example": "How much do you earn a month?", "translation": "你一个月挣多少钱？", "cue": "earn 是靠工作挣到钱。读音像 learn 去掉开头的 l。", "answers": ["挣钱", "赚钱", "挣得"]},
+  {"word": "professional", "pos": "形容词", "meaning": "职业的；专业的", "ipa": "prəˈfɛʃənəl", "example": "She is a professional singer.", "translation": "她是一名职业歌手。", "cue": "和 professor 开头一样。指当成职业来做的、专业的，口语里简称 pro。"},
+  {"word": "department", "pos": "名词", "meaning": "部门", "ipa": "dɪˈpɑrtmənt", "example": "I work in the sales department.", "translation": "我在销售部工作。", "cue": "公司或学校里的一个部门。department store 是百货商店。", "answers": ["部", "系"]},
+  {"word": "factory", "pos": "名词", "meaning": "工厂", "ipa": "ˈfæktɚi", "example": "My father works in a car factory.", "translation": "我爸爸在一家汽车厂工作。", "cue": "factory 是造东西的工厂。复数把 y 变成 ies，写成 factories。"},
+  {"word": "conference", "pos": "名词", "meaning": "会议", "ipa": "ˈkɑnfɚəns", "example": "The conference starts on Monday.", "translation": "会议星期一开始。", "cue": "conference 是很多人参加的大型会议，比 meeting 大，也更正式。", "answers": ["大会"]},
+  {"word": "schedule", "pos": "名词", "meaning": "日程表；时间表", "ipa": "ˈskɛdʒul", "example": "I have a busy schedule this week.", "translation": "我这周日程很满。", "cue": "美国读 sk 开头，像 school。on schedule 是按时、准时。", "answers": ["日程", "计划表"]}
+ ],
+ "dialogue": {
+  "title": "新工作怎么样",
+  "scene": "你的朋友刚换了工作，你问她新工作怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How is your new job, Emma?", "translation": "艾玛，你的新工作怎么样？"},
+   {"speaker": "B", "text": "Great. My colleagues are friendly, and the salary is good.", "translation": "很好。同事们很友好，工资也不错。"},
+   {"speaker": "A", "text": "Which department are you in?", "translation": "你在哪个部门？"},
+   {"speaker": "B", "text": "Sales. But my schedule is very busy.", "translation": "销售部。不过我的日程特别满。"},
+   {"speaker": "A", "text": "Do you work on weekends?", "translation": "你周末上班吗？"},
+   {"speaker": "B", "text": "Sometimes. There is a big conference in Paris next month.", "translation": "有时候。下个月在巴黎有一个大型会议。"},
+   {"speaker": "A", "text": "Wow. Do you earn more now?", "translation": "哇。你现在挣得更多了吗？"},
+   {"speaker": "B", "text": "Yes. And it's good for my career.", "translation": "是的。而且这对我的事业有好处。"}
+  ],
+  "questions": [
+   {"question": "艾玛在哪个部门工作？", "options": ["广告部", "销售部", "工厂"], "answer": 1},
+   {"question": "下个月在巴黎有什么？", "options": ["一场婚礼", "一次假期", "一个大型会议"], "answer": 2}
+  ]
+ }
+}

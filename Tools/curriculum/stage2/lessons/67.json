@@ -1,0 +1,36 @@
+{
+ "lesson": 67,
+ "title": "国家和领袖",
+ "words": [
+  {"word": "president", "pos": "名词", "meaning": "总统；主席", "ipa": "ˈprɛzədənt", "example": "The president will speak on TV tonight.", "translation": "总统今晚将在电视上讲话。", "cue": "president 是一个国家的总统，也可以是公司或组织的最高负责人。中间的 s 读得像 z。"},
+  {"word": "king", "pos": "名词", "meaning": "国王", "ipa": "kɪŋ", "example": "The old king had three sons.", "translation": "老国王有三个儿子。", "cue": "king 是国王，和 sing、ring 押韵。他的妻子是 queen。"},
+  {"word": "queen", "pos": "名词", "meaning": "女王；王后", "ipa": "kwin", "example": "The queen visited our city last year.", "translation": "女王去年来过我们的城市。", "cue": "queen 是女王或王后。qu 连在一起读，像 quick 的开头，ee 读长音。"},
+  {"word": "leader", "pos": "名词", "meaning": "领导者；领袖", "ipa": "ˈlidɚ", "example": "She is the leader of our team.", "translation": "她是我们队的领头人。", "cue": "lead 是带领，加 er 就是带头的人，和 teach 变 teacher 一样。"},
+  {"word": "capital", "pos": "名词", "meaning": "首都；大写字母", "ipa": "ˈkæpətəl", "example": "What is the capital of your country?", "translation": "你们国家的首都是哪里？", "cue": "capital 是首都。capital letter 是大写字母，名字的第一个字母要大写。"},
+  {"word": "national", "pos": "形容词", "meaning": "国家的；全国的", "ipa": "ˈnæʃənəl", "example": "Today is a national holiday.", "translation": "今天是全国性的假日。", "cue": "nation 是国家，加 al 变成形容词。注意开头的 a 读音变了，和 cat 里的一样。"},
+  {"word": "international", "pos": "形容词", "meaning": "国际的", "ipa": "ˌɪntɚˈnæʃənəl", "example": "My son goes to an international school.", "translation": "我儿子上的是国际学校。", "cue": "inter 是「之间」，national 是国家的，合起来是国与国之间的，就是国际的。"},
+  {"word": "united", "pos": "形容词", "meaning": "联合的；团结的", "ipa": "juˈnaɪtɪd", "example": "The team is united and strong.", "translation": "这支队伍团结又强大。", "cue": "united 是合在一起的。美国叫 the United States，就是联合起来的各州。"},
+  {"word": "state", "pos": "名词", "meaning": "州；国家；状态", "ipa": "steɪt", "example": "Which state do you live in?", "translation": "你住在哪个州？", "cue": "美国有五十个 state，就是五十个州。state 也可以指东西所处的状态。"},
+  {"word": "population", "pos": "名词", "meaning": "人口", "ipa": "ˌpɑpjəˈleɪʃən", "example": "The population of this city is growing.", "translation": "这个城市的人口在增长。", "cue": "和 people 意思有关，指一个地方的人数。说人口多少用 large 和 small。"},
+  {"word": "community", "pos": "名词", "meaning": "社区；群体", "ipa": "kəˈmjunəti", "example": "Our community has a small library.", "translation": "我们社区有一个小图书馆。", "cue": "community 是住在同一片地方，或者有共同点的一群人。重音在第二个音节。"},
+  {"word": "culture", "pos": "名词", "meaning": "文化", "ipa": "ˈkʌltʃɚ", "example": "I love learning about other cultures.", "translation": "我喜欢了解别的文化。", "cue": "culture 是文化。结尾 ture 的读音和 picture、future 的结尾一样。"}
+ ],
+ "dialogue": {
+  "title": "你的家乡",
+  "scene": "你在语言班认识了一位美国同学，课间聊起她的家乡。",
+  "lines": [
+   {"speaker": "A", "text": "Where are you from, Anna?", "translation": "安娜，你是哪里人？"},
+   {"speaker": "B", "text": "I'm from a small state in the United States.", "translation": "我来自美国的一个小州。"},
+   {"speaker": "A", "text": "Is your city the state capital?", "translation": "你的城市是州的首府吗？"},
+   {"speaker": "B", "text": "No, but it has a big international community.", "translation": "不是，不过那里有一个很大的国际社区。"},
+   {"speaker": "A", "text": "What is the population?", "translation": "人口有多少？"},
+   {"speaker": "B", "text": "About two million. We all love our national holidays.", "translation": "大约两百万。我们都很喜欢全国性的节日。"},
+   {"speaker": "A", "text": "I want to learn more about your culture.", "translation": "我想多了解一些你们的文化。"},
+   {"speaker": "B", "text": "Come and visit. I'll show you around.", "translation": "来玩吧。我带你到处看看。"}
+  ],
+  "questions": [
+   {"question": "安娜的城市有什么特点？", "options": ["是州的首府", "只有两万人", "有很大的国际社区"], "answer": 2},
+   {"question": "你想多了解什么？", "options": ["她那里的文化", "她的工作", "她的家人"], "answer": 0}
+  ]
+ }
+}

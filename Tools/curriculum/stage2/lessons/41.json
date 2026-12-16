@@ -1,0 +1,36 @@
+{
+ "lesson": 41,
+ "title": "各种职业",
+ "words": [
+  {"word": "engineer", "pos": "名词", "meaning": "工程师", "ipa": "ˌɛndʒəˈnɪr", "example": "My father is an engineer.", "translation": "我爸爸是工程师。", "cue": "engine 是发动机，加 er 就是工程师。重音在最后的 neer 上。"},
+  {"word": "architect", "pos": "名词", "meaning": "建筑师", "ipa": "ˈɑrkəˌtɛkt", "example": "An architect designed this museum.", "translation": "这座博物馆是一位建筑师设计的。", "cue": "这里的 ch 读 k 的音。设计房子的人，建筑师。"},
+  {"word": "lawyer", "pos": "名词", "meaning": "律师", "ipa": "ˈlɔjɚ", "example": "You should talk to a lawyer.", "translation": "你应该找律师谈谈。", "cue": "law 是法律，加 yer 就是懂法律的人，律师。"},
+  {"word": "pilot", "pos": "名词", "meaning": "飞行员", "ipa": "ˈpaɪlət", "example": "My uncle is a pilot.", "translation": "我叔叔是飞行员。", "cue": "pilot 是开飞机的人。pi 读得像 pie，后面的 lot 读得很轻。", "answers": ["飞机驾驶员"]},
+  {"word": "driver", "pos": "名词", "meaning": "司机", "ipa": "ˈdraɪvɚ", "example": "The bus driver was very friendly.", "translation": "那位公共汽车司机很友好。", "cue": "drive 加 r，开车的人。公共汽车司机是 bus driver。", "answers": ["驾驶员"]},
+  {"word": "officer", "pos": "名词", "meaning": "警官；军官", "ipa": "ˈɔfɪsɚ", "example": "The officer asked to see my passport.", "translation": "警官要求看我的护照。", "cue": "office 加 r。police officer 是警察，男女都可以用。", "answers": ["警察", "官员"]},
+  {"word": "policeman", "pos": "名词", "meaning": "警察", "ipa": "pəˈlismən", "example": "The policeman stopped the car.", "translation": "警察把那辆车拦了下来。", "cue": "police 加 man，指男警察。现在更常说 police officer。", "answers": ["男警察"]},
+  {"word": "soldier", "pos": "名词", "meaning": "士兵；军人", "ipa": "ˈsoʊldʒɚ", "example": "Her grandfather was a soldier.", "translation": "她爷爷当过兵。", "cue": "中间的 di 读成 j 的音，听起来像 sol-jer。", "answers": ["战士"]},
+  {"word": "detective", "pos": "名词", "meaning": "侦探", "ipa": "dɪˈtɛktɪv", "example": "The detective asked us some questions.", "translation": "侦探问了我们几个问题。", "cue": "detective 是查案子的人，侦探。侦探小说是 detective novel。", "answers": ["警探"]},
+  {"word": "businessman", "pos": "名词", "meaning": "商人", "ipa": "ˈbɪznəsˌmæn", "example": "Her father is a busy businessman.", "translation": "她爸爸是个很忙的商人。", "cue": "business 加 man，做生意的人。女的说 businesswoman。", "answers": ["生意人"]},
+  {"word": "assistant", "pos": "名词", "meaning": "助理；助手", "ipa": "əˈsɪstənt", "example": "Ask my assistant for the report.", "translation": "找我的助理要那份报告。", "cue": "assist 是帮助，加 ant 就是帮忙的人。shop assistant 是店员。"},
+  {"word": "boss", "pos": "名词", "meaning": "老板", "ipa": "bɔs", "example": "My boss is in a meeting now.", "translation": "我老板现在在开会。", "cue": "boss 是工作上管你的人，老板、上司。结尾两个 s。", "answers": ["上司", "领导"]}
+ ],
+ "dialogue": {
+  "title": "你是做什么的",
+  "scene": "你在朋友家吃饭，和刚认识的人聊起各自的工作。",
+  "lines": [
+   {"speaker": "A", "text": "What do you do, David?", "translation": "大卫，你是做什么的？"},
+   {"speaker": "B", "text": "I am an engineer. And you?", "translation": "我是工程师。你呢？"},
+   {"speaker": "A", "text": "I am a lawyer. My husband is a pilot.", "translation": "我是律师。我丈夫是飞行员。"},
+   {"speaker": "B", "text": "Wow! My brother is a police officer.", "translation": "哇！我哥哥是警察。"},
+   {"speaker": "A", "text": "Is his job hard?", "translation": "他的工作辛苦吗？"},
+   {"speaker": "B", "text": "Sometimes. But he loves it.", "translation": "有时候辛苦。不过他很喜欢。"},
+   {"speaker": "A", "text": "What about your wife?", "translation": "那你太太呢？"},
+   {"speaker": "B", "text": "She is an assistant. Her boss is a businessman from London.", "translation": "她是助理。她的老板是一位伦敦来的商人。"}
+  ],
+  "questions": [
+   {"question": "大卫是做什么的？", "options": ["律师", "工程师", "飞行员"], "answer": 1},
+   {"question": "大卫的哥哥做什么工作？", "options": ["警察", "助理", "商人"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 48,
+ "title": "开心不开心",
+ "words": [
+  {"word": "pleased", "pos": "形容词", "meaning": "高兴的；满意的", "ipa": "plizd", "example": "I'm pleased with my new job.", "translation": "我对新工作很满意。", "cue": "please 加 d。对什么满意说 pleased with，见面可以说 Pleased to meet you。"},
+  {"word": "unhappy", "pos": "形容词", "meaning": "不开心的", "ipa": "ʌnˈhæpi", "example": "He looks unhappy today.", "translation": "他今天看起来不开心。", "cue": "happy 前面加 un 就是反义词。un 开头常表示「不」。", "answers": ["不高兴的", "不快乐的", "难过的"]},
+  {"word": "sadly", "pos": "副词", "meaning": "难过地；可惜", "ipa": "ˈsædli", "example": "She looked at me sadly.", "translation": "她难过地看着我。", "cue": "sad 加 ly 变副词。放在句子开头是「可惜、遗憾的是」。", "answers": ["伤心地", "遗憾的是"]},
+  {"word": "happily", "pos": "副词", "meaning": "开心地", "ipa": "ˈhæpəli", "example": "The children played happily in the park.", "translation": "孩子们在公园里玩得很开心。", "cue": "happy 变副词，要把 y 改成 i 再加 ly。", "answers": ["高兴地", "快乐地", "幸福地"]},
+  {"word": "crazy", "pos": "形容词", "meaning": "疯狂的；荒唐的", "ipa": "ˈkreɪzi", "example": "That's a crazy idea!", "translation": "这主意太疯狂了！", "cue": "口语里常用，不一定是骂人。crazy about 是「特别迷」什么。", "answers": ["发疯的"]},
+  {"word": "lazy", "pos": "形容词", "meaning": "懒惰的", "ipa": "ˈleɪzi", "example": "My brother is too lazy to cook.", "translation": "我弟弟懒得做饭。", "cue": "lazy 和 crazy 结尾一样，都是 azy。a lazy Sunday 是懒洋洋的星期天。", "answers": ["懒的"]},
+  {"word": "lucky", "pos": "形容词", "meaning": "幸运的", "ipa": "ˈlʌki", "example": "You are lucky to have such good friends.", "translation": "你有这么好的朋友，真幸运。", "cue": "别人有好事，可以说 Lucky you，意思是「你运气真好」。", "answers": ["运气好的", "走运的"]},
+  {"word": "luck", "pos": "名词", "meaning": "运气", "ipa": "lʌk", "example": "Good luck with your test tomorrow!", "translation": "祝你明天考试顺利！", "cue": "Good luck 是「祝你好运」。luck 加 y 就是形容词 lucky。", "answers": ["好运"]},
+  {"word": "fun", "pos": "名词", "meaning": "乐趣；有趣的事", "ipa": "fʌn", "example": "We had so much fun at the beach.", "translation": "我们在海边玩得特别开心。", "cue": "have fun 是「玩得开心」。前面不加 a，可以说 so much fun。", "answers": ["快乐", "好玩"]},
+  {"word": "funny", "pos": "形容词", "meaning": "好笑的；滑稽的", "ipa": "ˈfʌni", "example": "Your dad is really funny.", "translation": "你爸爸真逗。", "cue": "funny 是让人笑，fun 是好玩。电影好笑用 funny，旅行好玩用 fun。", "answers": ["有趣的", "搞笑的"]},
+  {"word": "joke", "pos": "名词", "meaning": "笑话；玩笑", "ipa": "dʒoʊk", "example": "He told us a funny joke.", "translation": "他给我们讲了个好笑的笑话。", "cue": "讲笑话是 tell a joke。Just a joke 是「开个玩笑而已」。"},
+  {"word": "laughter", "pos": "名词", "meaning": "笑声", "ipa": "ˈlæftɚ", "example": "The room was full of laughter.", "translation": "房间里充满了笑声。", "cue": "laugh 是动词「笑」，加 ter 变名词。gh 在这里读成 f 的音。", "answers": ["笑"]}
+ ],
+ "dialogue": {
+  "title": "昨晚玩得怎么样",
+  "scene": "你昨晚去 Tom 家玩了，今天朋友来问你玩得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "Did you have fun at Tom's house last night?", "translation": "你昨晚在 Tom 家玩得开心吗？"},
+   {"speaker": "B", "text": "Yes! Tom told a very funny joke.", "translation": "开心！Tom 讲了个特别好笑的笑话。"},
+   {"speaker": "A", "text": "I could hear the laughter from the kitchen.", "translation": "我在厨房都听到笑声了。"},
+   {"speaker": "B", "text": "And I won the card game. I was so lucky!", "translation": "我打牌还赢了。运气太好了！"},
+   {"speaker": "A", "text": "Good for you! Was Anna there?", "translation": "真不错！Anna 去了吗？"},
+   {"speaker": "B", "text": "No. Sadly, she had to work.", "translation": "没有。可惜她得上班。"},
+   {"speaker": "A", "text": "Poor Anna. She must be unhappy about it.", "translation": "可怜的 Anna，她肯定不开心。"},
+   {"speaker": "B", "text": "Yes. Let's take her out for dinner tomorrow.", "translation": "是啊。我们明天请她出去吃晚饭吧。"}
+  ],
+  "questions": [
+   {"question": "B 为什么说自己运气好？", "options": ["讲了个好笑的笑话", "不用上班", "打牌赢了"], "answer": 2},
+   {"question": "Anna 为什么没去 Tom 家？", "options": ["她得上班", "她不开心", "她太懒了"], "answer": 0}
+  ]
+ }
+}

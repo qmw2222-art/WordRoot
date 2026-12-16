@@ -1,0 +1,36 @@
+{
+ "lesson": 27,
+ "title": "球类运动",
+ "words": [
+  {"word": "sport", "pos": "名词", "meaning": "体育运动", "ipa": "spɔrt", "example": "Do you play any sports?", "translation": "你平时做什么体育运动吗？", "cue": "各种球类、跑步、游泳都算 sport。问别人可以说 Do you play any sports。", "answers": ["运动", "体育"]},
+  {"word": "football", "pos": "名词", "meaning": "足球；美式橄榄球", "ipa": "ˈfʊtˌbɔl", "example": "The boys play football after school.", "translation": "男孩们放学后踢足球。", "cue": "foot 加 ball。在英国是足球，在美国是美式橄榄球，美国人管足球叫 soccer。", "answers": ["橄榄球"]},
+  {"word": "soccer", "pos": "名词", "meaning": "足球", "ipa": "ˈsɑkɚ", "example": "My daughter plays soccer on Saturdays.", "translation": "我女儿星期六踢足球。", "cue": "soccer 是美国人对足球的叫法。中间两个 c 读 k 的音。", "answers": ["英式足球"]},
+  {"word": "basketball", "pos": "名词", "meaning": "篮球", "ipa": "ˈbæskətˌbɔl", "example": "He is tall and good at basketball.", "translation": "他个子高，篮球打得好。", "cue": "basket 是篮子，加 ball，把球投进篮子里就是篮球。"},
+  {"word": "baseball", "pos": "名词", "meaning": "棒球", "ipa": "ˈbeɪsˌbɔl", "example": "My dad taught me to play baseball.", "translation": "我爸爸教会了我打棒球。", "cue": "base 是垒，加 ball 就是棒球。在美国非常流行。"},
+  {"word": "tennis", "pos": "名词", "meaning": "网球", "ipa": "ˈtɛnɪs", "example": "Do you want to play tennis this afternoon?", "translation": "今天下午想打网球吗？", "cue": "tennis 中间两个 n。球类运动都用 play，而且球名前不加 the。"},
+  {"word": "golf", "pos": "名词", "meaning": "高尔夫球", "ipa": "ɡɑlf", "example": "My uncle plays golf every weekend.", "translation": "我叔叔每个周末都打高尔夫。", "cue": "golf 的读音和中文的高尔夫很像。打高尔夫说 play golf。", "answers": ["高尔夫"]},
+  {"word": "hockey", "pos": "名词", "meaning": "冰球；曲棍球", "ipa": "ˈhɑki", "example": "Ice hockey is a very fast sport.", "translation": "冰球是一项速度很快的运动。", "cue": "美国人说 hockey 一般指冰球。全称是 ice hockey。", "answers": ["冰上曲棍球"]},
+  {"word": "team", "pos": "名词", "meaning": "队；团队", "ipa": "tim", "example": "Our team has eleven players.", "translation": "我们队有十一名队员。", "cue": "team 里的 ea 读长音。球队是 team，工作中的团队也是 team。", "answers": ["球队", "队伍"]},
+  {"word": "coach", "pos": "名词", "meaning": "教练", "ipa": "koʊtʃ", "example": "The coach told us to run faster.", "translation": "教练叫我们跑快点。", "cue": "coach 里的 oa 读得像 coat 里的。带 team 训练的人就是 coach。"},
+  {"word": "goal", "pos": "名词", "meaning": "进球；球门；目标", "ipa": "ɡoʊl", "example": "He kicked the ball into the goal.", "translation": "他把球踢进了球门。", "cue": "goal 是球门，球进了也叫 goal。平时说的人生目标也是这个词。", "answers": ["得分"]},
+  {"word": "score", "pos": "动词", "meaning": "得分；进球", "ipa": "skɔr", "example": "She scored twice in the first half.", "translation": "她上半场进了两个球。", "cue": "score 当名词是比分，问比分说 What's the score。进一个球是 score a goal。", "answers": ["比分", "分数"]}
+ ],
+ "dialogue": {
+  "title": "加入球队",
+  "scene": "你和同学 Jack 聊起各自喜欢的运动。",
+  "lines": [
+   {"speaker": "A", "text": "Do you play any sports, Jack?", "translation": "Jack，你平时做什么运动吗？"},
+   {"speaker": "B", "text": "Yes, I play soccer on the school team.", "translation": "做啊，我在校队踢足球。"},
+   {"speaker": "A", "text": "Are you good?", "translation": "你踢得好吗？"},
+   {"speaker": "B", "text": "I scored two goals last Saturday!", "translation": "我上星期六进了两个球！"},
+   {"speaker": "A", "text": "Wow! I like basketball more, but I'm not tall.", "translation": "哇！我更喜欢篮球，可是我个子不高。"},
+   {"speaker": "B", "text": "Come and play soccer with us. Our coach is very nice.", "translation": "来跟我们一起踢足球吧。我们教练人很好。"},
+   {"speaker": "A", "text": "Okay. When does the team meet?", "translation": "好啊。球队什么时候集合？"},
+   {"speaker": "B", "text": "Every Tuesday and Thursday after school.", "translation": "每个星期二和星期四放学后。"}
+  ],
+  "questions": [
+   {"question": "Jack 上星期六进了几个球？", "options": ["一个", "两个", "三个"], "answer": 1},
+   {"question": "球队什么时候集合？", "options": ["星期二和星期四放学后", "每个星期六上午", "每天晚上"], "answer": 0}
+  ]
+ }
+}

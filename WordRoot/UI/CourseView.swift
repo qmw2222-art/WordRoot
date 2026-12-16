@@ -51,7 +51,11 @@ struct CourseView: View {
         case listening(Int)
         case speaking(Int)
         case test(Int)
+        case stage2
+        case stage2Lesson(Int)
     }
+
+    private let stage2 = Stage2Course.bundled
 
     private let content = DailyContent.bundled
     @AppStorage(StudyJournal.storageKey) private var journalData = Data()
@@ -138,6 +142,7 @@ struct CourseView: View {
                         ForEach(CoursePhase.allCases) { phase in
                             phaseCard(phase)
                         }
+                        if let stage2 { stage2Card(stage2) }
                     }
                 }
                 .padding(.horizontal, 24)
@@ -202,6 +207,23 @@ struct CourseView: View {
                     }
                 case .speaking(let number):
                     SpeakingRoundView(day: number, lexicon: lexicon)
+                case .stage2:
+                    if let stage2 { Stage2ListView(course: stage2, lexicon: lexicon) }
+                case .stage2Lesson(let number):
+                    if let stage2, let lesson = stage2[number] {
+                        MembershipGate(free: lesson.isFree, context: "学第二阶段第 \(number) 课 · \(lesson.title)") {
+                            Stage2LessonView(
+                                lesson: lesson, lexicon: lexicon, hasNext: stage2[number + 1] != nil,
+                                nextLesson: {
+                                    // The next lesson takes this one's place, so Back still leads to the list.
+                                    guard path.last == route else { return }
+                                    path[path.count - 1] = .stage2Lesson(number + 1)
+                                },
+                                backToList: { if path.last == route { path.removeLast() } }
+                            )
+                            .id(number)
+                        }
+                    }
                 case .test(let stage):
                     AssessmentView(stage: stage, lexicon: lexicon,
                                    entryPool: stage == 0 ? AssessmentView.entrySample(from: course, lexicon: lexicon) : [])
@@ -476,6 +498,34 @@ struct CourseView: View {
         }
         .buttonStyle(.plain)
         .accessibilityIdentifier("course.phase.\(phase.rawValue)")
+    }
+
+    private func stage2Card(_ stage2: Stage2Course) -> some View {
+        NavigationLink(value: Route.stage2) {
+            VStack(spacing: 0) {
+                HStack(spacing: 13) {
+                    Image(systemName: "text.book.closed")
+                        .font(.title3.weight(.semibold))
+                        .frame(width: 44, height: 44)
+                        .background(MapStyle.tintSurface, in: RoundedRectangle(cornerRadius: 12))
+                        .accessibilityHidden(true)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("第二阶段 · 常用词").font(.headline)
+                        Text("\(stage2.lessons.count) 课 · 百日课之外的日常用词")
+                            .font(.footnote)
+                            .foregroundStyle(MapStyle.secondary)
+                    }
+                    Spacer(minLength: 5)
+                    Image(systemName: "chevron.right").font(.caption.weight(.semibold))
+                        .accessibilityHidden(true)
+                }
+                .foregroundStyle(MapStyle.pine)
+                .padding(.vertical, 9)
+                Divider()
+            }.contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityIdentifier("course.stage2")
     }
 
     private func phaseDays(_ phase: CoursePhase) -> some View {

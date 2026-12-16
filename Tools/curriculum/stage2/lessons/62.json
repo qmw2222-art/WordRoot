@@ -1,0 +1,36 @@
+{
+ "lesson": 62,
+ "title": "建造和保护",
+ "words": [
+  {"word": "build", "pos": "动词", "meaning": "建造", "ipa": "bɪld", "example": "They are building a new school.", "translation": "他们正在建一所新学校。", "cue": "学过的 building 去掉 ing 就是动词。u 不发音。过去式是 built。", "answers": ["修建", "盖"]},
+  {"word": "create", "pos": "动词", "meaning": "创造；创建", "ipa": "kriˈeɪt", "example": "She created a website for her shop.", "translation": "她给自己的店建了一个网站。", "cue": "学过的 creative 是「有创造力的」，动词 create 是从无到有地做出来。", "answers": ["创作"]},
+  {"word": "develop", "pos": "动词", "meaning": "发展；开发", "ipa": "dɪˈvɛləp", "example": "The company is developing a new app.", "translation": "这家公司正在开发一款新应用。", "cue": "学过的 development 去掉 ment 就是动词。结尾没有 e，重音在 vel 上。"},
+  {"word": "invent", "pos": "动词", "meaning": "发明", "ipa": "ɪnˈvɛnt", "example": "Who invented the telephone?", "translation": "电话是谁发明的？", "cue": "学过的 invention 是名词。invent 是造出世上原来没有的东西。"},
+  {"word": "discover", "pos": "动词", "meaning": "发现", "ipa": "dɪˈskʌvɚ", "example": "Scientists discovered a new planet.", "translation": "科学家发现了一颗新行星。", "cue": "dis 加 cover，把盖子揭开就发现了。指找到本来就存在的东西。"},
+  {"word": "destroy", "pos": "动词", "meaning": "毁坏；摧毁", "ipa": "dɪˈstrɔɪ", "example": "The fire destroyed the old house.", "translation": "大火烧毁了那座老房子。", "cue": "学过的 destruction 是它的名词。destroy 是彻底毁掉，比 break 严重得多。", "answers": ["破坏", "毁掉"]},
+  {"word": "protect", "pos": "动词", "meaning": "保护", "ipa": "prəˈtɛkt", "example": "We must protect the environment.", "translation": "我们必须保护环境。", "cue": "protect 某物 from 危险，就是让它不受伤害。重音在后面的 tect。"},
+  {"word": "prevent", "pos": "动词", "meaning": "防止；阻止", "ipa": "prɪˈvɛnt", "example": "Washing your hands helps prevent illness.", "translation": "洗手有助于预防疾病。", "cue": "pre 表示「提前」，提前挡住坏事。阻止某人做某事，中间加 from。", "answers": ["预防"]},
+  {"word": "avoid", "pos": "动词", "meaning": "避免；避开", "ipa": "əˈvɔɪd", "example": "I try to avoid driving at night.", "translation": "我尽量避免晚上开车。", "cue": "avoid 是躲开不想碰的人或事。后面的动词要用 ing 形式。", "answers": ["躲开"]},
+  {"word": "save", "pos": "动词", "meaning": "救；节省", "ipa": "seɪv", "example": "You can save money by cooking at home.", "translation": "在家做饭可以省钱。", "cue": "学过的 safe 是安全的，save 是让它安全。救人、省钱、存文件都用它。", "answers": ["挽救", "存", "储蓄"]},
+  {"word": "provide", "pos": "动词", "meaning": "提供", "ipa": "prəˈvaɪd", "example": "The hotel provides free breakfast.", "translation": "这家酒店提供免费早餐。", "cue": "provide 是把需要的东西准备好给人。常说 provide 某人 with 某物。"},
+  {"word": "publish", "pos": "动词", "meaning": "出版；发表", "ipa": "ˈpʌblɪʃ", "example": "She published her first novel last year.", "translation": "她去年出版了第一部小说。", "cue": "开头和学过的 public 一样，让公众都能看到，就是出版、发表。", "answers": ["发布"]}
+ ],
+ "dialogue": {
+  "title": "湖边要建工厂",
+  "scene": "你和朋友聊到有人想在湖边建工厂的消息。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear? They want to build a factory near the lake.", "translation": "你听说了吗？他们想在湖边建一座工厂。"},
+   {"speaker": "B", "text": "Really? That could destroy the forest.", "translation": "真的吗？那可能会毁掉森林。"},
+   {"speaker": "A", "text": "I know. We must protect it.", "translation": "是啊。我们必须保护它。"},
+   {"speaker": "B", "text": "Some people created a website to prevent it.", "translation": "有些人建了个网站来阻止这件事。"},
+   {"speaker": "A", "text": "Good. The newspaper published an article about it today.", "translation": "很好。今天报纸也登了一篇相关的文章。"},
+   {"speaker": "B", "text": "But the factory will provide many jobs.", "translation": "可是工厂会提供很多工作岗位。"},
+   {"speaker": "A", "text": "True. Maybe they can build it somewhere else.", "translation": "没错。也许他们可以建在别的地方。"},
+   {"speaker": "B", "text": "I hope so. That would save the lake.", "translation": "希望如此。那样湖就保住了。"}
+  ],
+  "questions": [
+   {"question": "他们想在哪里建工厂？", "options": ["市中心", "山顶上", "湖边"], "answer": 2},
+   {"question": "工厂能带来什么好处？", "options": ["很多工作岗位", "更便宜的电", "一条新路"], "answer": 0}
+  ]
+ }
+}

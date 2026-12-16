@@ -1,0 +1,36 @@
+{
+ "lesson": 68,
+ "title": "人和社会",
+ "words": [
+  {"word": "tradition", "pos": "名词", "meaning": "传统", "ipa": "trəˈdɪʃən", "example": "It is a family tradition to eat together.", "translation": "一起吃饭是我们家的传统。", "cue": "tradition 是一代一代传下来的做法。重音在中间的 di 上。"},
+  {"word": "traditional", "pos": "形容词", "meaning": "传统的", "ipa": "trəˈdɪʃənəl", "example": "We had a traditional dinner at her home.", "translation": "我们在她家吃了一顿传统的晚餐。", "cue": "tradition 加 al 变成形容词，和 nation 变 national 一样。"},
+  {"word": "charity", "pos": "名词", "meaning": "慈善；慈善机构", "ipa": "ˈtʃɛrəti", "example": "He gives money to charity every year.", "translation": "他每年都给慈善机构捐钱。", "cue": "charity 是帮助穷人和病人的组织，也指这种善事。give to charity 是捐钱做善事。"},
+  {"word": "social", "pos": "形容词", "meaning": "社会的；社交的", "ipa": "ˈsoʊʃəl", "example": "She has a busy social life.", "translation": "她的社交生活很忙。", "cue": "social 和跟人来往有关。中间的 ci 读音和 special 里的一样。"},
+  {"word": "human", "pos": "名词", "meaning": "人；人类的", "ipa": "ˈhjumən", "example": "Dogs can hear better than humans.", "translation": "狗的听力比人好。", "cue": "human 是和动物、机器相对的「人」。结尾是 man，但两个以上写 humans。"},
+  {"word": "individual", "pos": "名词", "meaning": "个人；单独的", "ipa": "ˌɪndəˈvɪdʒuəl", "example": "Each individual has a different story.", "translation": "每个人都有不同的故事。", "cue": "individual 是从一群人里单看的每一个人。重音在 vi 上，du 读得像 ju。"},
+  {"word": "member", "pos": "名词", "meaning": "成员；会员", "ipa": "ˈmɛmbɚ", "example": "I am a member of the sports club.", "translation": "我是这个体育俱乐部的会员。", "cue": "member 是团体里的一员。remember 里面就藏着这个词。常说 a member of。"},
+  {"word": "personal", "pos": "形容词", "meaning": "个人的；私人的", "ipa": "ˈpɝsənəl", "example": "Can I ask you a personal question?", "translation": "我能问你一个私人问题吗？", "cue": "person 加 al，表示属于某个人自己的，不是公家的，也不是工作上的。"},
+  {"word": "relationship", "pos": "名词", "meaning": "关系", "ipa": "rɪˈleɪʃənˌʃɪp", "example": "I have a good relationship with my boss.", "translation": "我和老板关系很好。", "cue": "结尾 ship 和 friendship 的一样。常说和谁有 a good relationship with。"},
+  {"word": "situation", "pos": "名词", "meaning": "情况；处境", "ipa": "ˌsɪtʃuˈeɪʃən", "example": "We are in a difficult situation.", "translation": "我们的处境很难。", "cue": "situation 是眼下所处的局面。前面用 in，说 in a difficult situation。"},
+  {"word": "opportunity", "pos": "名词", "meaning": "机会", "ipa": "ˌɑpɚˈtunəti", "example": "This job is a great opportunity for me.", "translation": "这份工作对我来说是个很好的机会。", "cue": "opportunity 是难得的好机会，比 chance 正式一些。重音在 tu 上，有两个 p。"},
+  {"word": "possibility", "pos": "名词", "meaning": "可能性", "ipa": "ˌpɑsəˈbɪləti", "example": "There is a possibility of rain tonight.", "translation": "今晚有可能下雨。", "cue": "possible 是可能的，变成名词就是 possibility。重音移到了 bi 上。"}
+ ],
+ "dialogue": {
+  "title": "周六来帮忙",
+  "scene": "你刚搬到一个新社区，第一次去参加慈善机构的活动。",
+  "lines": [
+   {"speaker": "A", "text": "Are you a member of this charity?", "translation": "你是这个慈善机构的成员吗？"},
+   {"speaker": "B", "text": "Yes. Helping others is a tradition in my family.", "translation": "是的。帮助别人是我们家的传统。"},
+   {"speaker": "A", "text": "I'm new here. It is a good opportunity to meet people.", "translation": "我刚来这里。这是个认识人的好机会。"},
+   {"speaker": "B", "text": "It is. We have a social evening every month.", "translation": "是啊。我们每个月都有一次联谊晚会。"},
+   {"speaker": "A", "text": "Is there a possibility I could help on weekends?", "translation": "我有可能在周末来帮忙吗？"},
+   {"speaker": "B", "text": "Of course. What is your work situation?", "translation": "当然可以。你工作上是什么情况？"},
+   {"speaker": "A", "text": "I work on weekdays, but Saturdays are free.", "translation": "我工作日上班，但周六有空。"},
+   {"speaker": "B", "text": "Great. See you on Saturday then.", "translation": "太好了。那周六见。"}
+  ],
+  "questions": [
+   {"question": "这个机构每个月有什么活动？", "options": ["一次旅行", "一次联谊晚会", "一次考试"], "answer": 1},
+   {"question": "你什么时候有空帮忙？", "options": ["周六", "工作日", "每天晚上"], "answer": 0}
+  ]
+ }
+}

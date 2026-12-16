@@ -105,6 +105,10 @@ private struct TestRun {
                 }
             } catch { container = nil; return }
         }
+        if ProcessInfo.processInfo.environment["WORDROOT_TEST_STAGE2"] == "finished-1", let isolated, let defaults {
+            do { try Self.restoreStage2Backup(in: isolated, defaults: defaults) }
+            catch { container = nil; return }
+        }
         container = isolated
         if let container, let due = ProcessInfo.processInfo.environment["WORDROOT_TEST_DUE_WORD"],
            ["basic.new", "basic.now", "basic.present", "basic.like", "book.book", "drink.drinkable"].contains(due) {
@@ -127,6 +131,31 @@ private struct TestRun {
                 try? context.save()
             }
         }
+    }
+
+    // A finished second-stage lesson goes through a backup round trip. Records outside the stage are refused.
+    @MainActor
+    private static func restoreStage2Backup(in container: ModelContainer, defaults: UserDefaults) throws {
+        let context = ModelContext(container)
+        guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
+        guard let lesson = Stage2Course.bundled?[1] else { throw CocoaError(.fileReadCorruptFile) }
+        func backup(version: Int? = nil, day: Int = lesson.recordID,
+                    studied: [String] = lesson.wordIDs) throws -> Data {
+            let row = CourseDaySnapshot(day: day, step: lesson.wordIDs.count, updatedAt: .now, completedAt: .now, studiedIDs: studied)
+            return try JSONEncoder().encode(LearningSnapshot(formatVersion: version ?? BackupService.formatVersion, exportedAt: .now,
+                                                             reviewCards: [], attempts: [], courseDays: [row]))
+        }
+        let refused = [try backup(version: 7), try backup(day: Stage2Course.records.upperBound),
+                       try backup(day: Stage2Course.records.upperBound + 1), try backup(studied: ["basic.come"])]
+        guard refused.allSatisfy({ (try? BackupService.validate($0)) == nil }) else { throw BackupError.invalidSnapshot }
+        try BackupService.restore(try backup(), into: context, defaults: defaults)
+        let exported = try BackupService.export(from: context, defaults: defaults)
+        let schema = Schema(WordRootApp.learningModels)
+        let target = try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)])
+        try BackupService.restore(exported, into: ModelContext(target), defaults: defaults)
+        let rows = try ModelContext(target).fetch(FetchDescriptor<CourseDayRecord>())
+        guard rows.count == 1, rows[0].day == lesson.recordID, rows[0].completedAt != nil,
+              rows[0].studiedIDs == lesson.wordIDs else { throw BackupError.invalidSnapshot }
     }
 
     // Exercise a real old backup and a mixed-version round trip in the isolated UI-test store.

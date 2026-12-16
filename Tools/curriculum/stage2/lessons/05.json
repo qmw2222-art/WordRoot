@@ -1,0 +1,36 @@
+{
+ "lesson": 5,
+ "title": "我自己，你自己",
+ "words": [
+  {"word": "myself", "pos": "代词", "meaning": "我自己", "ipa": "maɪˈsɛlf", "example": "I made this cake myself.", "translation": "这个蛋糕是我自己做的。", "cue": "my 加 self 就是我自己。强调亲自动手，就把 myself 放在句子最后。"},
+  {"word": "yourself", "pos": "代词", "meaning": "你自己", "ipa": "jʊrˈsɛlf", "example": "Did you paint the room yourself?", "translation": "这个房间是你自己刷的吗？", "cue": "your 加 self，你自己。对一个人说 yourself，对几个人说 yourselves。"},
+  {"word": "himself", "pos": "代词", "meaning": "他自己", "ipa": "hɪmˈsɛlf", "example": "He cut himself with a knife.", "translation": "他用刀割伤了自己。", "cue": "him 加 self，他自己。注意不是 his 加 self。"},
+  {"word": "herself", "pos": "代词", "meaning": "她自己", "ipa": "hɚˈsɛlf", "example": "She bought herself a new dress.", "translation": "她给自己买了一条新裙子。", "cue": "her 加 self，她自己。给自己买东西可以说 bought herself。"},
+  {"word": "itself", "pos": "代词", "meaning": "它自己", "ipa": "ɪtˈsɛlf", "example": "The door opens by itself.", "translation": "这扇门会自己打开。", "cue": "it 加 self，它自己。by itself 是自动地、没人碰它自己就。", "answers": ["它本身"]},
+  {"word": "ourselves", "pos": "代词", "meaning": "我们自己", "ipa": "aʊɚˈsɛlvz", "example": "We cooked dinner ourselves.", "translation": "晚饭是我们自己做的。", "cue": "our 加 selves，我们自己。人多了，self 要变成 selves。"},
+  {"word": "themselves", "pos": "代词", "meaning": "他们自己", "ipa": "ðɛmˈsɛlvz", "example": "The children can dress themselves now.", "translation": "孩子们现在会自己穿衣服了。", "cue": "them 加 selves，他们自己。和 ourselves 一样用 selves。", "answers": ["她们自己", "它们自己"]},
+  {"word": "hers", "pos": "代词", "meaning": "她的（东西）", "ipa": "hɝz", "example": "This bag is hers.", "translation": "这个包是她的。", "cue": "her 加 s 就是她的东西，后面不再跟名词，用法和 mine 一样。", "answers": ["她的"]},
+  {"word": "yours", "pos": "代词", "meaning": "你的（东西）", "ipa": "jʊrz", "example": "Is this umbrella yours?", "translation": "这把伞是你的吗？", "cue": "your 加 s，你的东西，后面不跟名词。中间没有撇号。", "answers": ["你的", "你们的"]},
+  {"word": "its", "pos": "限定词", "meaning": "它的", "ipa": "ɪts", "example": "The dog is eating its food.", "translation": "狗在吃它的食物。", "cue": "its 是它的，没有撇号。带撇号的 it's 是 it is，别写混。"},
+  {"word": "whose", "pos": "限定词", "meaning": "谁的", "ipa": "huz", "example": "Whose phone is this?", "translation": "这是谁的手机？", "cue": "whose 问东西是谁的，从 who 变来。读音和 who's 一样，意思不同。"},
+  {"word": "own", "pos": "形容词", "meaning": "自己的", "ipa": "oʊn", "example": "She has her own room.", "translation": "她有自己的房间。", "cue": "own 放在 my、her 这类词后面，强调是自己的，比如 my own room。"}
+ ],
+ "dialogue": {
+  "title": "这是谁的外套",
+  "scene": "你和同事 B 在办公室发现一件没人拿的外套。",
+  "lines": [
+   {"speaker": "A", "text": "Whose coat is this? Is it yours?", "translation": "这是谁的外套？是你的吗？"},
+   {"speaker": "B", "text": "No, mine is here. Maybe it is Lucy's.", "translation": "不是，我的在这儿。可能是 Lucy 的。"},
+   {"speaker": "A", "text": "No, hers is red. This one is blue.", "translation": "不是，她的是红色的。这件是蓝色的。"},
+   {"speaker": "B", "text": "Then it is Tom's. He always forgets his own things.", "translation": "那就是 Tom 的。他老是忘自己的东西。"},
+   {"speaker": "A", "text": "You are right. His name is inside.", "translation": "你说得对，里面有他的名字。"},
+   {"speaker": "B", "text": "I'll call him. He can come and get it himself.", "translation": "我给他打电话，让他自己来拿。"},
+   {"speaker": "A", "text": "Good. I made this cake myself. Do you want some?", "translation": "好。这个蛋糕是我自己做的，你要来点吗？"},
+   {"speaker": "B", "text": "Yes, please!", "translation": "好啊，谢谢！"}
+  ],
+  "questions": [
+   {"question": "那件蓝色外套是谁的？", "options": ["Lucy 的", "Tom 的", "你的"], "answer": 1},
+   {"question": "Lucy 的外套是什么颜色？", "options": ["蓝色", "黑色", "红色"], "answer": 2}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 20,
+ "title": "哪里不舒服",
+ "words": [
+  {"word": "ankle", "pos": "名词", "meaning": "脚踝", "ipa": "ˈæŋkəl", "example": "I have a pain in my left ankle.", "translation": "我左脚踝疼。", "cue": "ankle 是脚和腿连接的地方。崴脚最常伤到的就是 ankle。"},
+  {"word": "shoulder", "pos": "名词", "meaning": "肩膀", "ipa": "ˈʃoʊldɚ", "example": "He put his hand on my shoulder.", "translation": "他把手搭在我的肩膀上。", "cue": "shoulder 里的 ou 读得像 old 里的 o。人有两个 shoulders。"},
+  {"word": "headache", "pos": "名词", "meaning": "头痛", "ipa": "ˈhɛdˌeɪk", "example": "I have a bad headache today.", "translation": "我今天头痛得厉害。", "cue": "head 加 ache 就是头痛。ache 结尾读 k 的音。常说 have a headache。"},
+  {"word": "flu", "pos": "名词", "meaning": "流感", "ipa": "flu", "example": "My son is in bed with the flu.", "translation": "我儿子得了流感，正卧床休息。", "cue": "flu 比普通感冒重，常说 the flu。读音和 blue 押韵。"},
+  {"word": "illness", "pos": "名词", "meaning": "疾病", "ipa": "ˈɪlnəs", "example": "She missed work because of her illness.", "translation": "她因为生病没去上班。", "cue": "ill 是生病的，加 ness 变成名词 illness，指病本身。"},
+  {"word": "injury", "pos": "名词", "meaning": "伤；受伤", "ipa": "ˈɪndʒəri", "example": "He can't play because of a knee injury.", "translation": "他膝盖有伤，不能上场。", "cue": "injury 指摔伤、撞伤这类外伤，illness 指生病。复数是 injuries。"},
+  {"word": "hurt", "pos": "动词", "meaning": "疼；弄伤", "ipa": "hɝt", "example": "My back hurts when I sit down.", "translation": "我一坐下背就疼。", "cue": "哪里疼就说 my back hurts。hurt 的过去式还是 hurt，不变。", "answers": ["痛", "伤害"]},
+  {"word": "sick", "pos": "形容词", "meaning": "生病的；想吐的", "ipa": "sɪk", "example": "I feel sick, so I'm staying home.", "translation": "我不舒服，所以待在家里。", "cue": "sick 和 ill 意思接近，美国人更常用 sick。feel sick 也指想吐。", "answers": ["不舒服的"]},
+  {"word": "health", "pos": "名词", "meaning": "健康", "ipa": "hɛlθ", "example": "Walking every day is good for your health.", "translation": "每天走路对健康有好处。", "cue": "health 是名词，healthy 是形容词。结尾 th 要咬舌尖。"},
+  {"word": "patient", "pos": "名词", "meaning": "病人", "ipa": "ˈpeɪʃənt", "example": "The doctor has ten patients this morning.", "translation": "医生今天上午有十个病人。", "cue": "patient 中间的 ti 读得像 sh。医生看的人就是 patient。", "answers": ["患者"]},
+  {"word": "nurse", "pos": "名词", "meaning": "护士", "ipa": "nɝs", "example": "The nurse gave me some medicine.", "translation": "护士给了我一些药。", "cue": "在 hospital 里帮 doctor 照顾病人的就是 nurse。ur 读卷舌音。"},
+  {"word": "dentist", "pos": "名词", "meaning": "牙医", "ipa": "ˈdɛntɪst", "example": "I see the dentist twice a year.", "translation": "我一年看两次牙医。", "cue": "dent 和牙有关，结尾 ist 表示做这行的人。看牙说 see the dentist。", "answers": ["牙科医生"]}
+ ],
+ "dialogue": {
+  "title": "看医生",
+  "scene": "你身体不舒服，去诊所看医生。",
+  "lines": [
+   {"speaker": "A", "text": "Hello. What's the matter?", "translation": "你好。哪里不舒服？"},
+   {"speaker": "B", "text": "I have a headache, and my shoulder hurts.", "translation": "我头痛，肩膀也疼。"},
+   {"speaker": "A", "text": "Do you feel sick?", "translation": "你想吐吗？"},
+   {"speaker": "B", "text": "Yes. I think I have the flu.", "translation": "想。我觉得我得了流感。"},
+   {"speaker": "A", "text": "Let me look. Yes, it's the flu, but it's not serious.", "translation": "我看看。是流感，不过不严重。"},
+   {"speaker": "B", "text": "What should I do?", "translation": "我该怎么办？"},
+   {"speaker": "A", "text": "Take this medicine and rest for three days.", "translation": "吃这个药，休息三天。"},
+   {"speaker": "B", "text": "Thanks, doctor.", "translation": "谢谢医生。"}
+  ],
+  "questions": [
+   {"question": "病人哪里疼？", "options": ["脚踝", "肩膀", "牙"], "answer": 1},
+   {"question": "医生让病人做什么？", "options": ["吃药并休息三天", "去看牙医", "明天再来"], "answer": 0}
+  ]
+ }
+}

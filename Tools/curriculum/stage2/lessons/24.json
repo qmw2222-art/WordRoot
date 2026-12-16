@@ -1,0 +1,36 @@
+{
+ "lesson": 24,
+ "title": "山川湖海",
+ "words": [
+  {"word": "beach", "pos": "名词", "meaning": "海滩", "ipa": "bitʃ", "example": "The children are playing on the beach.", "translation": "孩子们在海滩上玩。", "cue": "beach 里的 ea 读长音。在海滩上用 on the beach。", "answers": ["沙滩"]},
+  {"word": "coast", "pos": "名词", "meaning": "海岸", "ipa": "koʊst", "example": "They live in a small town on the coast.", "translation": "他们住在海边的一个小镇上。", "cue": "coast 指陆地靠海的那一带，beach 只是其中有沙子的一块。和 coat 只差一个 s。", "answers": ["海边", "沿海"]},
+  {"word": "forest", "pos": "名词", "meaning": "森林", "ipa": "ˈfɔrəst", "example": "We walked through the forest for two hours.", "translation": "我们在森林里走了两个小时。", "cue": "很多 tree 长在一起就是 forest。重音在前面的 for 上。", "answers": ["树林"]},
+  {"word": "hill", "pos": "名词", "meaning": "小山", "ipa": "hɪl", "example": "Our house is at the top of a hill.", "translation": "我们家在一座小山的山顶上。", "cue": "hill 比 mountain 矮，走一会儿就能上去的那种小山。", "answers": ["山丘", "山坡"]},
+  {"word": "lake", "pos": "名词", "meaning": "湖", "ipa": "leɪk", "example": "We swim in the lake every summer.", "translation": "我们每年夏天都在湖里游泳。", "cue": "lake 和 cake、make 押韵。四面都是陆地的一大片水就是 lake。", "answers": ["湖泊"]},
+  {"word": "ocean", "pos": "名词", "meaning": "海洋", "ipa": "ˈoʊʃən", "example": "The ship crossed the ocean in ten days.", "translation": "那艘船十天横渡了大洋。", "cue": "ocean 里的 ce 读得像 sh。ocean 比 sea 大，美国人去海边也说 go to the ocean。", "answers": ["大海", "大洋"]},
+  {"word": "valley", "pos": "名词", "meaning": "山谷", "ipa": "ˈvæli", "example": "A river runs through the valley.", "translation": "一条河流过山谷。", "cue": "两座山之间低下去的地方就是 valley，里面常有一条 river。", "answers": ["谷"]},
+  {"word": "desert", "pos": "名词", "meaning": "沙漠", "ipa": "ˈdɛzɚt", "example": "It almost never rains in the desert.", "translation": "沙漠里几乎从不下雨。", "cue": "desert 重音在前，只有一个 s。别和饭后甜点 dessert 弄混，那个有两个 s。"},
+  {"word": "rock", "pos": "名词", "meaning": "岩石；石头", "ipa": "rɑk", "example": "She sat on a big rock by the sea.", "translation": "她坐在海边的一块大石头上。", "cue": "rock 通常比 stone 大。rock 也指摇滚乐。", "answers": ["石块", "摇滚乐"]},
+  {"word": "ground", "pos": "名词", "meaning": "地面", "ipa": "ɡraʊnd", "example": "The ground is still wet from the rain.", "translation": "下过雨，地面还是湿的。", "cue": "ground 指室外的地面，屋里的地板叫 floor。在地上是 on the ground。", "answers": ["地", "地上"]},
+  {"word": "nature", "pos": "名词", "meaning": "大自然", "ipa": "ˈneɪtʃɚ", "example": "I love nature, so I often walk in the forest.", "translation": "我热爱大自然，所以常去森林里散步。", "cue": "nature 前面不加 the。形容词 natural 是自然的，已经学过。", "answers": ["自然", "自然界"]},
+  {"word": "wild", "pos": "形容词", "meaning": "野生的", "ipa": "waɪld", "example": "There are wild horses in these hills.", "translation": "这片山里有野马。", "cue": "wild 里的 i 读得像字母 I。野生动物说 wild animals，相对的是家里养的。", "answers": ["野的", "野外的"]}
+ ],
+ "dialogue": {
+  "title": "夏天去哪儿",
+  "scene": "你和家人商量今年夏天去哪里度假。",
+  "lines": [
+   {"speaker": "A", "text": "Where do you want to go this summer?", "translation": "今年夏天你想去哪儿？"},
+   {"speaker": "B", "text": "I want to go to the beach and swim in the ocean.", "translation": "我想去海滩，在海里游泳。"},
+   {"speaker": "A", "text": "I like the mountains more. We can walk in the forest.", "translation": "我更喜欢山。我们可以在森林里散步。"},
+   {"speaker": "B", "text": "But I love the water!", "translation": "可是我喜欢水啊！"},
+   {"speaker": "A", "text": "I know a lake in a valley. You can swim, and I can walk.", "translation": "我知道山谷里有个湖。你可以游泳，我可以散步。"},
+   {"speaker": "B", "text": "Is it beautiful?", "translation": "那儿美吗？"},
+   {"speaker": "A", "text": "Very. There are green hills, a forest, and wild birds.", "translation": "很美。有青翠的小山、森林，还有野鸟。"},
+   {"speaker": "B", "text": "Okay, let's go to the lake.", "translation": "好，那我们就去湖边吧。"}
+  ],
+  "questions": [
+   {"question": "B 一开始想去哪里？", "options": ["沙漠", "山里", "海滩"], "answer": 2},
+   {"question": "他们最后决定去哪儿？", "options": ["山谷里的湖", "海边的小镇", "森林里的小屋"], "answer": 0}
+  ]
+ }
+}

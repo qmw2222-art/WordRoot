@@ -1,0 +1,36 @@
+{
+ "lesson": 7,
+ "title": "没有人，两个都",
+ "words": [
+  {"word": "nobody", "pos": "代词", "meaning": "没有人", "ipa": "ˈnoʊˌbɑdi", "example": "Nobody knows the answer.", "translation": "没有人知道答案。", "cue": "no 加 body，没有人。句子里已经有否定的意思，不要再加 not。", "answers": ["没人", "无人"]},
+  {"word": "no one", "pos": "代词", "meaning": "没有人", "ipa": "ˈnoʊ wʌn", "example": "No one was at home.", "translation": "家里一个人也没有。", "cue": "no one 要分开写成两个词，意思和 nobody 一样。", "answers": ["没人", "无人"]},
+  {"word": "nothing", "pos": "代词", "meaning": "没有东西；没有事", "ipa": "ˈnʌθɪŋ", "example": "There is nothing in the box.", "translation": "盒子里什么也没有。", "cue": "no 加 thing，什么也没有。注意这里 o 的读音和 nut 里的 u 一样。", "answers": ["什么也没有", "没什么"]},
+  {"word": "nowhere", "pos": "副词", "meaning": "无处；哪里都不", "ipa": "ˈnoʊˌwɛr", "example": "There is nowhere to sit.", "translation": "没有地方坐。", "cue": "no 加 where，没有地方。nowhere to sit 是没地方坐。", "answers": ["没有地方"]},
+  {"word": "none", "pos": "代词", "meaning": "一个也没有", "ipa": "nʌn", "example": "None of my friends can cook.", "translation": "我的朋友没有一个会做饭。", "cue": "none 是一个也没有，后面常跟 of。里面 o 的读音和 one 里的一样。", "answers": ["没有一个", "全无"]},
+  {"word": "neither", "pos": "限定词", "meaning": "两个都不", "ipa": "ˈniðɚ", "example": "Neither of us likes coffee.", "translation": "我们俩都不喜欢咖啡。", "cue": "neither 是两个都不，可以看成 not 加 either。两个都要是 both。", "answers": ["两者都不"]},
+  {"word": "either", "pos": "限定词", "meaning": "两者之一；也（不）", "ipa": "ˈiðɚ", "example": "You can take either bus.", "translation": "两路公共汽车你坐哪一路都行。", "cue": "either 是两个里随便哪一个。放在否定句末尾时是也不的意思。", "answers": ["任何一个", "两个中的一个"]},
+  {"word": "both", "pos": "限定词", "meaning": "两个都", "ipa": "boʊθ", "example": "Both of my sisters live here.", "translation": "我的两个姐姐都住在这里。", "cue": "both 是两个都，只用在两个人或两样东西上，三个以上用 all。", "answers": ["两者都", "两个"]},
+  {"word": "each", "pos": "限定词", "meaning": "每个", "ipa": "itʃ", "example": "Each child gets a book.", "translation": "每个孩子都拿到一本书。", "cue": "each 是每一个，一个一个地看，后面跟单数名词，比如 each child。", "answers": ["每一个", "各自"]},
+  {"word": "another", "pos": "限定词", "meaning": "另一个；再一个", "ipa": "əˈnʌðɚ", "example": "Can I have another cup of tea?", "translation": "我能再来一杯茶吗？", "cue": "an 和 other 连写成一个词，再来一个或换另一个，后面跟单数名词。", "answers": ["又一个"]},
+  {"word": "else", "pos": "副词", "meaning": "别的；其他", "ipa": "ɛls", "example": "Do you want anything else?", "translation": "你还要别的吗？", "cue": "else 放在 anything、something 这类词后面，表示别的。", "answers": ["其他的", "另外"]},
+  {"word": "several", "pos": "限定词", "meaning": "几个", "ipa": "ˈsɛvrəl", "example": "I called her several times.", "translation": "我给她打了好几次电话。", "cue": "several 是几个，比两个多但不算很多，后面跟复数名词。", "answers": ["好几个", "数个"]}
+ ],
+ "dialogue": {
+  "title": "喝点什么",
+  "scene": "你和朋友 Sam 在咖啡店点东西。",
+  "lines": [
+   {"speaker": "A", "text": "Do you want tea or coffee, Sam?", "translation": "Sam，你要茶还是咖啡？"},
+   {"speaker": "B", "text": "Neither, thanks. I had several cups at work.", "translation": "都不要，谢谢。我上班时喝了好几杯了。"},
+   {"speaker": "A", "text": "Then how about cake or fruit?", "translation": "那蛋糕或者水果呢？"},
+   {"speaker": "B", "text": "Both, please! I ate nothing this morning.", "translation": "两样都要！我早上什么都没吃。"},
+   {"speaker": "A", "text": "Okay. Anything else?", "translation": "好。还要别的吗？"},
+   {"speaker": "B", "text": "No, nothing else. Where can we sit?", "translation": "不要了。我们坐哪儿？"},
+   {"speaker": "A", "text": "It is full inside, but nobody is sitting outside.", "translation": "里面坐满了，不过外面没人坐。"},
+   {"speaker": "B", "text": "Good. Let's sit outside then.", "translation": "好，那我们坐外面吧。"}
+  ],
+  "questions": [
+   {"question": "Sam 为什么不要茶和咖啡？", "options": ["他上班时已经喝了好几杯", "他不喜欢喝", "这里的太贵了"], "answer": 0},
+   {"question": "他们最后坐在哪里？", "options": ["店里面", "店外面", "回办公室"], "answer": 1}
+  ]
+ }
+}

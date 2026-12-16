@@ -1,0 +1,36 @@
+{
+ "lesson": 57,
+ "title": "聊天和讨论",
+ "words": [
+  {"word": "chat", "pos": "动词", "meaning": "聊天", "ipa": "tʃæt", "example": "We chatted on the phone for an hour.", "translation": "我们在电话里聊了一个小时。", "cue": "chat 是轻松地闲聊，比 talk 更随意。过去式要双写 t，写成 chatted。", "answers": ["闲聊"]},
+  {"word": "conversation", "pos": "名词", "meaning": "谈话；对话", "ipa": "ˌkɑnvɚˈseɪʃən", "example": "I had a long conversation with my father.", "translation": "我和父亲长谈了一次。", "cue": "比 chat 正式一点，指一段完整的交谈。常说 have a conversation with 某人。", "answers": ["交谈"]},
+  {"word": "discuss", "pos": "动词", "meaning": "讨论", "ipa": "dɪˈskʌs", "example": "We need to discuss this problem.", "translation": "我们需要讨论一下这个问题。", "cue": "学过的 discussion 去掉 ion 就是动词。后面直接跟事情，不加 about。"},
+  {"word": "argue", "pos": "动词", "meaning": "争吵；争论", "ipa": "ˈɑrɡju", "example": "They argue about money every week.", "translation": "他们每个星期都为钱吵架。", "cue": "学过的 argument 是名词，动词 argue 结尾多一个 e。为某事吵说 argue about。", "answers": ["吵架"]},
+  {"word": "agree", "pos": "动词", "meaning": "同意", "ipa": "əˈɡri", "example": "I agree with you about the price.", "translation": "关于价格，我同意你的看法。", "cue": "同意某人的看法说 agree with。学过的 agreement 就是它加 ment。", "answers": ["赞成"]},
+  {"word": "disagree", "pos": "动词", "meaning": "不同意", "ipa": "ˌdɪsəˈɡri", "example": "My parents often disagree about food.", "translation": "我父母在吃的方面常常意见不一。", "cue": "agree 前面加 dis 就是相反的意思。dis 开头常表示「不」。", "answers": ["不赞成"]},
+  {"word": "comment", "pos": "名词", "meaning": "评论；意见", "ipa": "ˈkɑmɛnt", "example": "She left a comment on my blog.", "translation": "她在我的博客上留了一条评论。", "cue": "comment 是对某事说的一两句看法，网上的「评论」就是它。重音在前面。"},
+  {"word": "mention", "pos": "动词", "meaning": "提到", "ipa": "ˈmɛnʃən", "example": "He did not mention his new job.", "translation": "他没有提到他的新工作。", "cue": "mention 是顺口提一下，不细说。别人道谢时回 Don't mention it，就是「不客气」。", "answers": ["提及", "说起"]},
+  {"word": "reply", "pos": "动词", "meaning": "回复；回答", "ipa": "rɪˈplaɪ", "example": "She replied to my email in an hour.", "translation": "她一小时内就回了我的邮件。", "cue": "回邮件、回消息用 reply，后面加 to。过去式把 y 改成 ied。", "answers": ["答复"]},
+  {"word": "respond", "pos": "动词", "meaning": "回应；作出反应", "ipa": "rɪˈspɑnd", "example": "He did not respond to my question.", "translation": "他没有回应我的问题。", "cue": "respond 比 reply 正式，也指用行动回应。后面同样加 to。", "answers": ["回答", "反应"]},
+  {"word": "response", "pos": "名词", "meaning": "回答；反应", "ipa": "rɪˈspɑns", "example": "I am still waiting for a response.", "translation": "我还在等答复。", "cue": "respond 的名词，结尾的 d 换成 se，读成 s 的音。", "answers": ["回应", "答复"]},
+  {"word": "communicate", "pos": "动词", "meaning": "交流；沟通", "ipa": "kəˈmjunəˌkeɪt", "example": "We communicate with customers by email.", "translation": "我们通过电子邮件和顾客沟通。", "cue": "communicate 是互相传递想法。重音在 mu 上，和谁交流用 with。"}
+ ],
+ "dialogue": {
+  "title": "汤姆的计划",
+  "scene": "你和同事在办公室讨论汤姆发来的一份计划。",
+  "lines": [
+   {"speaker": "A", "text": "Did you reply to Tom's email?", "translation": "你回汤姆的邮件了吗？"},
+   {"speaker": "B", "text": "Not yet. I don't agree with his plan.", "translation": "还没有。我不同意他的计划。"},
+   {"speaker": "A", "text": "Why do you disagree?", "translation": "你为什么不同意？"},
+   {"speaker": "B", "text": "It costs too much. He didn't mention the price.", "translation": "花费太高了。他都没提价格。"},
+   {"speaker": "A", "text": "Then we should discuss it with him.", "translation": "那我们应该和他讨论一下。"},
+   {"speaker": "B", "text": "You're right. I don't want to argue by email.", "translation": "你说得对。我不想在邮件里争。"},
+   {"speaker": "A", "text": "Let's chat with him after lunch.", "translation": "我们午饭后跟他聊聊吧。"},
+   {"speaker": "B", "text": "Good idea. I'll respond to him now.", "translation": "好主意。我现在就回他。"}
+  ],
+  "questions": [
+   {"question": "同事为什么不同意汤姆的计划？", "options": ["花费太高", "时间太长", "人手不够"], "answer": 0},
+   {"question": "他们打算什么时候和汤姆聊？", "options": ["明天早上", "现在马上", "午饭后"], "answer": 2}
+  ]
+ }
+}

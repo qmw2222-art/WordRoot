@@ -1,0 +1,36 @@
+{
+ "lesson": 35,
+ "title": "上网",
+ "words": [
+  {"word": "online", "pos": "副词", "meaning": "在网上；在线的", "ipa": "ˌɑnˈlaɪn", "example": "I buy most of my clothes online.", "translation": "我的衣服大多是在网上买的。", "cue": "on 加 line，在线上就是在网上。网上购物是 shop online。", "answers": ["在线", "网上的", "上网"]},
+  {"word": "website", "pos": "名词", "meaning": "网站", "ipa": "ˈwɛbˌsaɪt", "example": "Our school has a new website.", "translation": "我们学校有一个新网站。", "cue": "web 是网，site 是地点，网上的一个地点就是网站，连着写成一个词。"},
+  {"word": "web", "pos": "名词", "meaning": "网络；蜘蛛网", "ipa": "wɛb", "example": "I found this photo on the web.", "translation": "我在网上找到了这张照片。", "cue": "本来是蜘蛛织的网。互联网像一张大网，所以在网上说 on the web。", "answers": ["互联网", "网"]},
+  {"word": "site", "pos": "名词", "meaning": "网站；地点", "ipa": "saɪt", "example": "This site has free music for kids.", "translation": "这个网站有给孩子听的免费音乐。", "cue": "website 的简短说法。它本来的意思是地点，i 读成字母 I 的音。", "answers": ["场所", "位置"]},
+  {"word": "blog", "pos": "名词", "meaning": "博客", "ipa": "blɑɡ", "example": "She writes a blog about food.", "translation": "她写一个关于美食的博客。", "cue": "中文的「博客」就是照 blog 的读音来的。写博客是 write a blog。", "answers": ["网络日志"]},
+  {"word": "link", "pos": "名词", "meaning": "链接；联系", "ipa": "lɪŋk", "example": "I'll send you the link tonight.", "translation": "我今晚把链接发给你。", "cue": "link 把两样东西连起来。网页上一点就跳到别处的那行字就是 link。", "answers": ["连接", "关联"]},
+  {"word": "network", "pos": "名词", "meaning": "网络", "ipa": "ˈnɛtˌwɝk", "example": "The network is very slow today.", "translation": "今天网络很慢。", "cue": "net 是网，work 是工作，连在一起工作的一张网就是网络。", "answers": ["网", "网络系统"]},
+  {"word": "profile", "pos": "名词", "meaning": "个人资料；简介", "ipa": "ˈproʊfaɪl", "example": "Put a nice photo on your profile.", "translation": "在你的个人资料上放一张好看的照片。", "cue": "网站上介绍你自己的那一页叫 profile。重音在前面，i 读成字母 I 的音。", "answers": ["个人简介", "个人主页", "资料"]},
+  {"word": "user", "pos": "名词", "meaning": "用户；使用者", "ipa": "ˈjuzɚ", "example": "The app has two million users.", "translation": "这个应用有两百万用户。", "cue": "use 加 r 就是使用的人。注册网站时填的用户名叫 user name。"},
+  {"word": "video", "pos": "名词", "meaning": "视频；录像", "ipa": "ˈvɪdioʊ", "example": "I watched a video about cooking fish.", "translation": "我看了一个教做鱼的视频。", "cue": "三个音节，重音在最前面。看视频是 watch a video，复数直接加 s。", "answers": ["影片", "录影"]},
+  {"word": "data", "pos": "名词", "meaning": "数据；流量", "ipa": "ˈdeɪtə", "example": "I have no data left on my phone.", "translation": "我手机没有流量了。", "cue": "第一个 a 读成字母 A 的音。手机上网用的流量也叫 data。", "answers": ["资料", "手机流量"]},
+  {"word": "search", "pos": "动词", "meaning": "搜索；搜寻", "ipa": "sɝtʃ", "example": "Search for the hotel's name online.", "translation": "在网上搜一下这家酒店的名字。", "cue": "搜某样东西要加 for，说 search for。ear 在这里读得和 bird 中间的音一样。", "answers": ["查找", "寻找", "搜查"]}
+ ],
+ "dialogue": {
+  "title": "网上找菜谱",
+  "scene": "你想在网上找一个做鱼的菜谱，朋友给你推荐了一个网站。",
+  "lines": [
+   {"speaker": "A", "text": "I want to cook fish tonight, but I don't know how.", "translation": "我今晚想做鱼，可是不知道怎么做。"},
+   {"speaker": "B", "text": "Just search online. I know a good website.", "translation": "上网搜一下就行。我知道一个不错的网站。"},
+   {"speaker": "A", "text": "Is it a food blog?", "translation": "是美食博客吗？"},
+   {"speaker": "B", "text": "Yes. There is a short video for every dish.", "translation": "是的。每道菜都有一个短视频。"},
+   {"speaker": "A", "text": "Great. Can you send me the link?", "translation": "太好了。你能把链接发给我吗？"},
+   {"speaker": "B", "text": "OK. Do you have enough data on your phone?", "translation": "好。你手机流量够吗？"},
+   {"speaker": "A", "text": "No, but I can use the network at home.", "translation": "不够，不过我可以用家里的网络。"},
+   {"speaker": "B", "text": "Good. The site is free for every user.", "translation": "好。这个网站对所有用户都免费。"}
+  ],
+  "questions": [
+   {"question": "A 今晚想做什么菜？", "options": ["鸡肉", "汤", "鱼"], "answer": 2},
+   {"question": "A 打算怎么上网看视频？", "options": ["用手机流量", "用家里的网络", "去朋友家"], "answer": 1}
+  ]
+ }
+}

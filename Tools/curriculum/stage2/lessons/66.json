@@ -1,0 +1,35 @@
+{
+ "lesson": 66,
+ "title": "出事了",
+ "words": [
+  {"word": "accident", "pos": "名词", "meaning": "事故；意外", "ipa": "ˈæksədənt", "example": "There was an accident on the road this morning.", "translation": "今天早上路上出了一起事故。", "cue": "accident 是没想到会发生的事，多指车祸。by accident 是不小心、碰巧。"},
+  {"word": "disaster", "pos": "名词", "meaning": "灾难", "ipa": "dɪˈzæstɚ", "example": "The fire was a disaster for the town.", "translation": "那场大火对这个镇来说是一场灾难。", "cue": "disaster 是大灾难，中间的 s 读得像 z。口语里也说一件事搞砸了。"},
+  {"word": "criminal", "pos": "名词", "meaning": "罪犯", "ipa": "ˈkrɪmənəl", "example": "The police are looking for the criminal.", "translation": "警察正在找那个罪犯。", "cue": "crime 是犯罪，criminal 是犯了罪的人。注意第一个 i 读短音，和 crime 不同。"},
+  {"word": "thief", "pos": "名词", "meaning": "小偷", "ipa": "θif", "example": "A thief took my bag on the train.", "translation": "火车上有个小偷拿走了我的包。", "cue": "thief 是偷东西的人，开头要咬舌尖。两个以上的小偷写成 thieves。"},
+  {"word": "kill", "pos": "动词", "meaning": "杀死", "ipa": "kɪl", "example": "The cold weather killed all my plants.", "translation": "天太冷，把我的花草全冻死了。", "cue": "kill 是弄死，人、动物、植物都能用。和 hill、will 押韵，结尾两个 l。"},
+  {"word": "evidence", "pos": "名词", "meaning": "证据", "ipa": "ˈɛvədəns", "example": "The police have no evidence against him.", "translation": "警方没有对他不利的证据。", "cue": "evidence 是能证明一件事的东西。它不能数，不加 s，也不说 an evidence。"},
+  {"word": "case", "pos": "名词", "meaning": "案件；情况；盒子", "ipa": "keɪs", "example": "The police are working on the case.", "translation": "警方正在办这个案子。", "cue": "case 可以是一个案子，也可以是一种情况。in that case 是「那样的话」。"},
+  {"word": "missing", "pos": "形容词", "meaning": "失踪的；丢失的", "ipa": "ˈmɪsɪŋ", "example": "Two pages are missing from this book.", "translation": "这本书少了两页。", "cue": "miss 加 ing，表示本来该在的人或东西不见了，找不到了。"},
+  {"word": "lost", "pos": "形容词", "meaning": "迷路的；丢失的", "ipa": "lɔst", "example": "We got lost in the old town.", "translation": "我们在老城区迷路了。", "cue": "lost 是 lose 的过去式，也当形容词用。get lost 是迷路，lost keys 是丢了的钥匙。"},
+  {"word": "crowd", "pos": "名词", "meaning": "人群", "ipa": "kraʊd", "example": "A crowd stood outside the shop.", "translation": "一群人站在商店外面。", "cue": "crowd 是挤在一起的一大群人。ow 读音和 now 里的一样。"},
+  {"word": "unfortunately", "pos": "副词", "meaning": "不幸地；遗憾的是", "ipa": "ʌnˈfɔrtʃənətli", "example": "Unfortunately, I can't come tonight.", "translation": "很遗憾，我今晚来不了。", "cue": "开头的 un 表示「不」，整个词是不走运。常放在句子开头，用来说坏消息。"}
+ ],
+ "dialogue": {
+  "title": "手机不见了",
+  "scene": "你在车站被偷了手机，回来后朋友看你脸色不好，问你怎么了。",
+  "lines": [
+   {"speaker": "A", "text": "You look sad. What happened?", "translation": "你看起来很难过。怎么了？"},
+   {"speaker": "B", "text": "A thief took my phone at the station.", "translation": "有个小偷在车站拿走了我的手机。"},
+   {"speaker": "A", "text": "Oh no! Was there a big crowd?", "translation": "天哪！当时人很多吗？"},
+   {"speaker": "B", "text": "Yes. A minute later my phone was missing.", "translation": "是的。一分钟后我的手机就不见了。"},
+   {"speaker": "A", "text": "Did you tell the police?", "translation": "你报警了吗？"},
+   {"speaker": "B", "text": "Yes, but unfortunately there is no evidence.", "translation": "报了，但可惜没有证据。"},
+   {"speaker": "A", "text": "Maybe the station cameras can help with your case.", "translation": "也许车站的摄像头能帮上你这个案子。"},
+   {"speaker": "B", "text": "I hope so. All my photos are lost.", "translation": "希望如此。我的照片全没了。"}
+  ],
+  "questions": [
+   {"question": "手机是在哪里被偷的？", "options": ["在车站", "在商店", "在家里"], "answer": 0},
+   {"question": "警察那边情况怎么样？", "options": ["已经抓到小偷", "还没有证据", "找回了手机"], "answer": 1}
+  ]
+ }
+}

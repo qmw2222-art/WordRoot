@@ -1,0 +1,36 @@
+{
+ "lesson": 53,
+ "title": "说得更准",
+ "words": [
+  {"word": "actually", "pos": "副词", "meaning": "其实；实际上", "ipa": "ˈæktʃuəli", "example": "I actually like cold weather.", "translation": "我其实挺喜欢冷天的。", "cue": "用来纠正别人的想法，「其实是这样」。它不是「现在」的意思。", "answers": ["事实上", "说实话"]},
+  {"word": "already", "pos": "副词", "meaning": "已经", "ipa": "ɔlˈrɛdi", "example": "I have already eaten lunch.", "translation": "我已经吃过午饭了。", "cue": "写成一个词，只有一个 l。分开写的 all ready 是「全都准备好了」。", "answers": ["早已"]},
+  {"word": "certainly", "pos": "副词", "meaning": "当然；肯定", "ipa": "ˈsɝtənli", "example": "I will certainly help you move.", "translation": "我肯定会帮你搬家。", "cue": "别人请你帮忙，回答 Certainly 就是「当然可以」，比 sure 客气。", "answers": ["一定", "无疑"]},
+  {"word": "definitely", "pos": "副词", "meaning": "肯定；一定", "ipa": "ˈdɛfənətli", "example": "She is definitely the best singer here.", "translation": "她绝对是这里唱得最好的。", "cue": "百分之百确定。拼写里藏着 finite，中间是 i，别写成 a。", "answers": ["绝对", "当然"]},
+  {"word": "especially", "pos": "副词", "meaning": "尤其；特别", "ipa": "ɪˈspɛʃəli", "example": "I love fruit, especially apples.", "translation": "我爱吃水果，尤其是苹果。", "cue": "special 前面加 e，后面加 ly。从一堆里挑出最突出的那个。", "answers": ["特别是", "格外"]},
+  {"word": "exactly", "pos": "副词", "meaning": "正好；确切地", "ipa": "ɪɡˈzæktli", "example": "The train left at exactly nine o'clock.", "translation": "火车九点整准时开走了。", "cue": "一点不差。别人说到你心里了，回一句 Exactly，就是「没错」。", "answers": ["恰好", "准确地", "没错"]},
+  {"word": "finally", "pos": "副词", "meaning": "终于；最后", "ipa": "ˈfaɪnəli", "example": "We finally found the hotel.", "translation": "我们终于找到了那家旅馆。", "cue": "final 加 ly，两个 l。等了很久才发生，就是「终于」。", "answers": ["总算"]},
+  {"word": "immediately", "pos": "副词", "meaning": "立刻；马上", "ipa": "ɪˈmidiətli", "example": "Please call me immediately.", "translation": "请马上给我打电话。", "cue": "一秒也不等。重音在 me 上，开头是两个 m。", "answers": ["立即"]},
+  {"word": "nearly", "pos": "副词", "meaning": "差不多；几乎", "ipa": "ˈnɪrli", "example": "I nearly missed the bus this morning.", "translation": "我今天早上差点没赶上公共汽车。", "cue": "near 是「近」，nearly 就是「快到了、差一点」，和 almost 一样。", "answers": ["将近", "差点"]},
+  {"word": "normally", "pos": "副词", "meaning": "通常；正常地", "ipa": "ˈnɔrməli", "example": "I normally get up at seven.", "translation": "我通常七点起床。", "cue": "normal 加 ly，说平时的习惯，和 usually 差不多。", "answers": ["一般", "平常"]},
+  {"word": "probably", "pos": "副词", "meaning": "很可能；大概", "ipa": "ˈprɑbəbli", "example": "It will probably rain tomorrow.", "translation": "明天很可能会下雨。", "cue": "把握比 maybe 大，但还不是 definitely。中间是两个 b。", "answers": ["可能", "多半"]},
+  {"word": "recently", "pos": "副词", "meaning": "最近", "ipa": "ˈrisəntli", "example": "Have you seen any good movies recently?", "translation": "你最近看过什么好电影吗？", "cue": "说不久以前的事，常放在句子最后。中间的 c 读成 s 的音。", "answers": ["近来", "不久前"]}
+ ],
+ "dialogue": {
+  "title": "你到哪儿了",
+  "scene": "你在餐厅等 Ben 吃晚饭，他还没到，你打电话问他。",
+  "lines": [
+   {"speaker": "A", "text": "Hi Ben, where are you? It's nearly eight.", "translation": "喂，Ben，你在哪儿？都快八点了。"},
+   {"speaker": "B", "text": "Sorry! I've already left the office.", "translation": "对不起！我已经离开办公室了。"},
+   {"speaker": "A", "text": "You're normally early. Why are you late today?", "translation": "你平时都很早到。今天怎么晚了？"},
+   {"speaker": "B", "text": "Actually, I had a long meeting. I've been busy recently.", "translation": "其实是开了个很长的会。我最近很忙。"},
+   {"speaker": "A", "text": "I see. When exactly will you be here?", "translation": "明白了。你到底几点能到？"},
+   {"speaker": "B", "text": "Probably in ten minutes.", "translation": "大概十分钟后。"},
+   {"speaker": "A", "text": "Good. I'll order the food immediately.", "translation": "好。我马上点菜。"},
+   {"speaker": "B", "text": "Thanks! I'm definitely hungry.", "translation": "谢谢！我确实饿了。"}
+  ],
+  "questions": [
+   {"question": "Ben 为什么来晚了？", "options": ["没赶上公共汽车", "忘了时间", "开了个很长的会"], "answer": 2},
+   {"question": "Ben 大概多久能到？", "options": ["十分钟", "八分钟", "一个小时"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 3,
+ "title": "十二个月",
+ "words": [
+  {"word": "January", "pos": "名词", "meaning": "一月", "ipa": "ˈdʒænjuˌɛri", "example": "My birthday is in January.", "translation": "我的生日在一月。", "cue": "January 是一月，一年的第一个月。月份的第一个字母都要大写。"},
+  {"word": "February", "pos": "名词", "meaning": "二月", "ipa": "ˈfɛbjuˌɛri", "example": "February is a short month.", "translation": "二月是个很短的月份。", "cue": "February 是二月，最短的一个月。拼写里 b 后面有个 r，别漏写。"},
+  {"word": "March", "pos": "名词", "meaning": "三月", "ipa": "mɑrtʃ", "example": "My sister is getting married in March.", "translation": "我姐姐三月结婚。", "cue": "March 是三月。三月、四月和学过的 May 五月都是 spring 春天。"},
+  {"word": "April", "pos": "名词", "meaning": "四月", "ipa": "ˈeɪprəl", "example": "It often rains here in April.", "translation": "这里四月经常下雨。", "cue": "April 是四月，开头的 A 就读字母 A 的音。"},
+  {"word": "June", "pos": "名词", "meaning": "六月", "ipa": "dʒun", "example": "School ends in June.", "translation": "学校六月放假。", "cue": "June 是六月，夏天开始。和 July 七月都以 Ju 开头，别弄混。"},
+  {"word": "July", "pos": "名词", "meaning": "七月", "ipa": "dʒʊˈlaɪ", "example": "It is very hot in July.", "translation": "七月非常热。", "cue": "July 是七月，重音在后面的 ly。June 短，July 长一点。"},
+  {"word": "August", "pos": "名词", "meaning": "八月", "ipa": "ˈɔɡəst", "example": "We always go to the sea in August.", "translation": "我们八月总是去海边。", "cue": "August 是八月，开头 Au 的读音和 all 的开头一样。"},
+  {"word": "September", "pos": "名词", "meaning": "九月", "ipa": "sɛpˈtɛmbɚ", "example": "School starts again in September.", "translation": "学校九月重新开学。", "cue": "September 是九月。九月到十二月的月份都以 ber 结尾。"},
+  {"word": "October", "pos": "名词", "meaning": "十月", "ipa": "ɑkˈtoʊbɚ", "example": "The leaves turn yellow in October.", "translation": "十月树叶变黄。", "cue": "October 是十月。说在几月用 in，比如 in October。"},
+  {"word": "November", "pos": "名词", "meaning": "十一月", "ipa": "noʊˈvɛmbɚ", "example": "The days get short in November.", "translation": "十一月白天变短了。", "cue": "November 是十一月，重音在中间的 vem。"},
+  {"word": "December", "pos": "名词", "meaning": "十二月", "ipa": "dɪˈsɛmbɚ", "example": "We have a big family dinner in December.", "translation": "我们十二月有一顿家庭大餐。", "cue": "December 是十二月，一年的最后一个月，冬天来了。"},
+  {"word": "season", "pos": "名词", "meaning": "季节", "ipa": "ˈsizən", "example": "Which season do you like best?", "translation": "你最喜欢哪个季节？", "cue": "season 是季节。一年有四个 season，春夏秋冬。"}
+ ],
+ "dialogue": {
+  "title": "生日在几月",
+  "scene": "你和朋友 Anna 聊生日和喜欢的季节。",
+  "lines": [
+   {"speaker": "A", "text": "When is your birthday, Anna?", "translation": "Anna，你的生日是什么时候？"},
+   {"speaker": "B", "text": "It is in July. How about you?", "translation": "在七月。你呢？"},
+   {"speaker": "A", "text": "Mine is in December. It is always cold.", "translation": "我的在十二月，总是很冷。"},
+   {"speaker": "B", "text": "Do you like winter?", "translation": "你喜欢冬天吗？"},
+   {"speaker": "A", "text": "No. I like spring best. April and May are beautiful here.", "translation": "不喜欢。我最喜欢春天，这里的四月和五月很美。"},
+   {"speaker": "B", "text": "My season is summer. We go to the sea every August.", "translation": "我喜欢的季节是夏天。我们每年八月都去海边。"},
+   {"speaker": "A", "text": "That sounds nice. But I am only free in October.", "translation": "听起来不错。可是我只有十月有空。"},
+   {"speaker": "B", "text": "Then come with us in October. The sea is still warm!", "translation": "那十月跟我们一起去吧，海水还是暖的！"}
+  ],
+  "questions": [
+   {"question": "Anna 的生日在几月？", "options": ["七月", "十二月", "八月"], "answer": 0},
+   {"question": "你最喜欢哪个季节？", "options": ["夏天", "冬天", "春天"], "answer": 2}
+  ]
+ }
+}

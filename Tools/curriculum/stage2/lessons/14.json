@@ -1,0 +1,36 @@
+{
+ "lesson": 14,
+ "title": "在厨房",
+ "words": [
+  {"word": "kitchen", "pos": "名词", "meaning": "厨房", "ipa": "ˈkɪtʃən", "example": "We eat breakfast in the kitchen.", "translation": "我们在厨房吃早饭。", "cue": "中间的 tch 读成一个音。和 chicken 长得像，kitchen 是 k 开头。"},
+  {"word": "fridge", "pos": "名词", "meaning": "冰箱", "ipa": "frɪdʒ", "example": "The milk is in the fridge.", "translation": "牛奶在冰箱里。", "cue": "refrigerator 的简称，口语里几乎都说 fridge。结尾 dge 和 bridge 一样。", "answers": ["电冰箱"]},
+  {"word": "cupboard", "pos": "名词", "meaning": "橱柜；碗柜", "ipa": "ˈkʌbɚd", "example": "The cups are in the cupboard.", "translation": "杯子在橱柜里。", "cue": "cup 加 board，本来是放杯子的木板。中间的 p 不发音。", "answers": ["柜子", "碗橱", "壁橱"]},
+  {"word": "bowl", "pos": "名词", "meaning": "碗", "ipa": "boʊl", "example": "I had a bowl of rice.", "translation": "我吃了一碗米饭。", "cue": "ow 读得和 no 里的 o 一样。a bowl of soup 是一碗汤。", "answers": ["一碗"]},
+  {"word": "dish", "pos": "名词", "meaning": "盘子；一道菜", "ipa": "dɪʃ", "example": "It is your turn to wash the dishes.", "translation": "该你洗碗了。", "cue": "the dishes 指吃完饭要洗的碗盘，wash the dishes 是洗碗。dish 还指一道菜。", "answers": ["碟子", "菜", "菜肴", "碗盘"]},
+  {"word": "boil", "pos": "动词", "meaning": "烧开；用水煮", "ipa": "bɔɪl", "example": "I will boil some water for tea.", "translation": "我去烧点水泡茶。", "cue": "已学的 boiling 就是它加 ing。水烧开、用水煮东西都用它，比如 boil an egg。", "answers": ["煮", "煮沸", "沸腾", "水煮"]},
+  {"word": "cooking", "pos": "名词", "meaning": "做饭；烹饪", "ipa": "ˈkʊkɪŋ", "example": "My dad does all the cooking.", "translation": "我们家的饭都是我爸爸做。", "cue": "cook 加 ing 变成名词，指「做饭」这件事。do the cooking 就是负责做饭。", "answers": ["烹调", "做菜"]},
+  {"word": "recipe", "pos": "名词", "meaning": "食谱；菜谱", "ipa": "ˈrɛsəpi", "example": "This is my grandmother's recipe.", "translation": "这是我奶奶的菜谱。", "cue": "要读成三个音节，结尾的 e 也要读出来。重音在最前面。", "answers": ["做法", "配方", "烹饪方法"]},
+  {"word": "chef", "pos": "名词", "meaning": "厨师；主厨", "ipa": "ʃɛf", "example": "He is a chef at a hotel.", "translation": "他是一家酒店的厨师。", "cue": "从法语来的词，ch 读得和 she 的开头一样。chef 是职业厨师，cook 是任何做饭的人。", "answers": ["厨师长", "大厨"]},
+  {"word": "delicious", "pos": "形容词", "meaning": "美味的", "ipa": "dɪˈlɪʃəs", "example": "This soup is delicious.", "translation": "这汤真好喝。", "cue": "夸东西好吃就用它。它本身已经是「非常好吃」，前面一般不再加 very。", "answers": ["好吃的", "可口的", "好吃", "好喝的"]},
+  {"word": "fresh", "pos": "形容词", "meaning": "新鲜的", "ipa": "frɛʃ", "example": "I buy fresh bread every morning.", "translation": "我每天早上买新鲜面包。", "cue": "fresh fruit 是新鲜水果，fresh air 是新鲜空气。结尾和 fish 一样。", "answers": ["新鲜"]},
+  {"word": "bin", "pos": "名词", "meaning": "垃圾桶", "ipa": "bɪn", "example": "Put it in the bin, please.", "translation": "请把它扔进垃圾桶。", "cue": "英国把垃圾桶叫 bin，美国叫 trash can。元音读得短，读长了就成了 bean。", "answers": ["垃圾箱"]}
+ ],
+ "dialogue": {
+  "title": "一起做晚饭",
+  "scene": "你在朋友家的厨房里帮忙做晚饭。",
+  "lines": [
+   {"speaker": "A", "text": "Your kitchen is so clean!", "translation": "你的厨房真干净！"},
+   {"speaker": "B", "text": "Thanks. Can you get the eggs from the fridge?", "translation": "谢谢。你能从冰箱里拿一下鸡蛋吗？"},
+   {"speaker": "A", "text": "Here they are. What are we cooking?", "translation": "给你。我们做什么？"},
+   {"speaker": "B", "text": "Egg soup. It is my mom's recipe.", "translation": "鸡蛋汤，是我妈妈的做法。"},
+   {"speaker": "A", "text": "Shall I boil the water?", "translation": "要我烧水吗？"},
+   {"speaker": "B", "text": "Yes, please. The bowls are in the cupboard.", "translation": "好的，麻烦了。碗在橱柜里。"},
+   {"speaker": "A", "text": "Wow, it smells delicious.", "translation": "哇，闻起来真香。"},
+   {"speaker": "B", "text": "I am not a chef, but I love cooking.", "translation": "我不是厨师，但我很爱做饭。"}
+  ],
+  "questions": [
+   {"question": "鸡蛋放在哪里？", "options": ["冰箱里", "橱柜里", "桌子上"], "answer": 0},
+   {"question": "这道汤是谁的做法？", "options": ["B 自己的", "一位厨师的", "B 妈妈的"], "answer": 2}
+  ]
+ }
+}

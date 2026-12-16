@@ -1,0 +1,36 @@
+{
+ "lesson": 65,
+ "title": "变多变少",
+ "words": [
+  {"word": "add", "pos": "动词", "meaning": "加；添加", "ipa": "æd", "example": "Add a little salt to the soup.", "translation": "往汤里加一点盐。", "cue": "add 是往里加东西，常说 add A to B，把 A 加到 B 里。注意有两个 d。"},
+  {"word": "count", "pos": "动词", "meaning": "数；计算", "ipa": "kaʊnt", "example": "Can you count from one to ten?", "translation": "你能从一数到十吗？", "cue": "count 是一个一个地数。里面的 ou 读音和 out 里的一样。"},
+  {"word": "raise", "pos": "动词", "meaning": "举起；提高", "ipa": "reɪz", "example": "Raise your hand if you know the answer.", "translation": "知道答案的请举手。", "cue": "raise 是把别的东西抬高，后面要跟东西，比如 raise your hand。"},
+  {"word": "rise", "pos": "动词", "meaning": "上升；升起", "ipa": "raɪz", "example": "Prices rise every year.", "translation": "物价每年都在涨。", "cue": "rise 是自己往上升，后面不跟东西。raise 是把别的东西抬高，别弄混。"},
+  {"word": "grow", "pos": "动词", "meaning": "生长；增长；种植", "ipa": "ɡroʊ", "example": "Children grow so fast.", "translation": "孩子长得真快。", "cue": "grow 是慢慢长大、变多。ow 读音和 know 里的一样。grow up 是长大成人。"},
+  {"word": "reach", "pos": "动词", "meaning": "到达；够到", "ipa": "ritʃ", "example": "I can't reach the top shelf.", "translation": "我够不到最上面那层架子。", "cue": "reach 是伸手够到，也指到达某地。到达时后面直接跟地点，不加 to。"},
+  {"word": "affect", "pos": "动词", "meaning": "影响", "ipa": "əˈfɛkt", "example": "The weather can affect how you feel.", "translation": "天气会影响你的感受。", "cue": "affect 是动词，去影响。a 开头的是动作，e 开头的 effect 是名词，指效果。"},
+  {"word": "compare", "pos": "动词", "meaning": "比较", "ipa": "kəmˈpɛr", "example": "Compare the prices before you buy.", "translation": "买之前先比一比价格。", "cue": "compare 是把两样东西放在一起比。常说 compare A with B。"},
+  {"word": "connect", "pos": "动词", "meaning": "连接", "ipa": "kəˈnɛkt", "example": "This road connects the two towns.", "translation": "这条路把两个镇连了起来。", "cue": "connect 是把两头接起来，手机连网也用它。重音在后面，有两个 n。"},
+  {"word": "connected", "pos": "形容词", "meaning": "相连的；有联系的", "ipa": "kəˈnɛktɪd", "example": "The two rooms are connected by a door.", "translation": "这两个房间有一扇门相通。", "cue": "connect 加 ed，表示已经连上了。说两件事有关系，也用 connected。"},
+  {"word": "identify", "pos": "动词", "meaning": "认出；确认", "ipa": "aɪˈdɛntəˌfaɪ", "example": "Can you identify the man in the photo?", "translation": "你能认出照片里的那个男人吗？", "cue": "ID 卡的 ID 就是从这一类词来的。identify 是认出这是谁、这是什么。"},
+  {"word": "focus", "pos": "动词", "meaning": "集中注意力；重点", "ipa": "ˈfoʊkəs", "example": "I can't focus with all this noise.", "translation": "这么吵，我没法集中注意力。", "cue": "focus 是把注意力集中到一点上。常说 focus on，后面跟要专心做的事。"}
+ ],
+ "dialogue": {
+  "title": "小店的账",
+  "scene": "你和朋友合开了一家小餐馆，周末一起看这周的生意。",
+  "lines": [
+   {"speaker": "A", "text": "Did you count the money from this week?", "translation": "这周的钱你数过了吗？"},
+   {"speaker": "B", "text": "Yes. We made more than last week.", "translation": "数了。比上周挣得多。"},
+   {"speaker": "A", "text": "Good. How does it compare with last year?", "translation": "不错。和去年比怎么样？"},
+   {"speaker": "B", "text": "It is a little lower. Food prices keep rising.", "translation": "低了一点。食材的价格一直在涨。"},
+   {"speaker": "A", "text": "Should we raise our prices too?", "translation": "我们也要涨价吗？"},
+   {"speaker": "B", "text": "Not yet. That could affect how many people come.", "translation": "先别涨。那可能会影响来的客人数量。"},
+   {"speaker": "A", "text": "Then let's add some new dishes and grow slowly.", "translation": "那我们就加几个新菜，慢慢做大。"},
+   {"speaker": "B", "text": "Good idea. Let's focus on lunch first.", "translation": "好主意。我们先把重点放在午餐上。"}
+  ],
+  "questions": [
+   {"question": "这周的生意和上周比怎么样？", "options": ["比上周差", "比上周好", "和上周一样"], "answer": 1},
+   {"question": "他们决定先怎么做？", "options": ["马上涨价", "关掉餐馆", "加几个新菜"], "answer": 2}
+  ]
+ }
+}

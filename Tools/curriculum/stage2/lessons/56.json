@@ -1,0 +1,36 @@
+{
+ "lesson": 56,
+ "title": "见面和聚会",
+ "words": [
+  {"word": "goodbye", "pos": "感叹词", "meaning": "再见", "ipa": "ˌɡʊdˈbaɪ", "example": "She said goodbye and went home.", "translation": "她说了再见就回家了。", "cue": "good 加 bye 就是 goodbye。口语里常只说 bye，goodbye 更正式一点。"},
+  {"word": "greet", "pos": "动词", "meaning": "问候；迎接", "ipa": "ɡrit", "example": "He greets everyone with a smile.", "translation": "他微笑着跟每个人打招呼。", "cue": "greet 是见面时打招呼。拼写像 great，但中间是两个 e。"},
+  {"word": "thank", "pos": "动词", "meaning": "感谢", "ipa": "θæŋk", "example": "I want to thank you for your help.", "translation": "我想感谢你的帮助。", "cue": "学过的 thanks 去掉 s 就是动词。常说 thank you for 再加一件事。", "answers": ["谢谢"]},
+  {"word": "invite", "pos": "动词", "meaning": "邀请", "ipa": "ɪnˈvaɪt", "example": "They invited us to dinner.", "translation": "他们邀请我们去吃晚饭。", "cue": "invite 某人 to 某个活动。重音在后面的 vite。"},
+  {"word": "invitation", "pos": "名词", "meaning": "邀请；请柬", "ipa": "ˌɪnvɪˈteɪʃən", "example": "Thank you for the invitation.", "translation": "谢谢你的邀请。", "cue": "invite 去掉 e 加 ation 变成名词，重音移到 ta 上。"},
+  {"word": "party", "pos": "名词", "meaning": "聚会；派对", "ipa": "ˈpɑrti", "example": "We are having a party on Saturday.", "translation": "我们星期六要开个派对。", "cue": "中文的「派对」就是从 party 音译来的。开派对说 have a party。"},
+  {"word": "celebrate", "pos": "动词", "meaning": "庆祝", "ipa": "ˈsɛləˌbreɪt", "example": "We celebrate her birthday every year.", "translation": "我们每年都给她庆祝生日。", "cue": "开头的 c 读成 s 的音。过生日、过节、赢了比赛都用 celebrate。"},
+  {"word": "gift", "pos": "名词", "meaning": "礼物", "ipa": "ɡɪft", "example": "I bought a small gift for her.", "translation": "我给她买了一件小礼物。", "cue": "gift 是礼物，和学过的 present 意思一样，商店里多写 gift。"},
+  {"word": "guy", "pos": "名词", "meaning": "家伙；男人", "ipa": "ɡaɪ", "example": "He is a really nice guy.", "translation": "他这个人真的很不错。", "cue": "guy 是口语里的「男人」，和 buy 押韵。you guys 是「你们大家」，男女都能用。", "answers": ["小伙子"]},
+  {"word": "lady", "pos": "名词", "meaning": "女士", "ipa": "ˈleɪdi", "example": "That lady is my teacher.", "translation": "那位女士是我的老师。", "cue": "lady 是对女人的礼貌说法。复数把 y 改成 ies，写成 ladies。", "answers": ["夫人"]},
+  {"word": "sir", "pos": "名词", "meaning": "先生", "ipa": "sɝ", "example": "Can I help you, sir?", "translation": "先生，需要帮忙吗？", "cue": "sir 是对不知道名字的男士的尊称，店员和服务员常用，后面不加姓。"},
+  {"word": "neighbor", "pos": "名词", "meaning": "邻居", "ipa": "ˈneɪbɚ", "example": "Our new neighbor is very friendly.", "translation": "我们的新邻居很友好。", "cue": "中间的 gh 不发音。这是美式拼写，英国写成 neighbour。"}
+ ],
+ "dialogue": {
+  "title": "周六的派对",
+  "scene": "你在楼下遇到邻居安娜，邀请她周六来家里参加派对。",
+  "lines": [
+   {"speaker": "A", "text": "Hi, Anna. We are having a party on Saturday.", "translation": "嗨，安娜。我们星期六要开个派对。"},
+   {"speaker": "B", "text": "A party? What are you celebrating?", "translation": "派对？你们要庆祝什么？"},
+   {"speaker": "A", "text": "My wife's birthday. I want to invite you.", "translation": "我妻子的生日。我想邀请你来。"},
+   {"speaker": "B", "text": "Thank you for the invitation! Should I bring a gift?", "translation": "谢谢你的邀请！我要带礼物吗？"},
+   {"speaker": "A", "text": "No, just come. Our new neighbor is coming too.", "translation": "不用，人来就行。我们的新邻居也会来。"},
+   {"speaker": "B", "text": "The guy with the big dog?", "translation": "那个养大狗的男的？"},
+   {"speaker": "A", "text": "Yes, that's him. See you on Saturday!", "translation": "对，就是他。星期六见！"},
+   {"speaker": "B", "text": "Great. Goodbye!", "translation": "太好了。再见！"}
+  ],
+  "questions": [
+   {"question": "派对是为了庆祝什么？", "options": ["搬新家", "妻子的生日", "找到新工作"], "answer": 1},
+   {"question": "安娜需要带礼物吗？", "options": ["不用，人来就行", "要带一件小礼物", "要带一瓶酒"], "answer": 0}
+  ]
+ }
+}

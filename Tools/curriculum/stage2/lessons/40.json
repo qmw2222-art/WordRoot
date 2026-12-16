@@ -1,0 +1,36 @@
+{
+ "lesson": 40,
+ "title": "学会和学对",
+ "words": [
+  {"word": "explain", "pos": "动词", "meaning": "解释；说明", "ipa": "ɪkˈspleɪn", "example": "Can you explain this word to me?", "translation": "你能给我解释一下这个词吗？", "cue": "explain 是把事情讲明白。向某人解释说 explain to me，别漏了 to。", "answers": ["讲解"]},
+  {"word": "explanation", "pos": "名词", "meaning": "解释；说明", "ipa": "ˌɛkspləˈneɪʃən", "example": "Thanks for the clear explanation.", "translation": "谢谢你讲得这么清楚。", "cue": "explain 变名词时中间的 i 没有了，写成 explanation。", "answers": ["讲解"]},
+  {"word": "repeat", "pos": "动词", "meaning": "重复；再说一遍", "ipa": "rɪˈpit", "example": "Could you repeat that, please?", "translation": "请你再说一遍好吗？", "cue": "re 表示「再」，repeat 就是再说一遍或再做一遍。", "answers": ["重说", "重做"]},
+  {"word": "correct", "pos": "形容词", "meaning": "正确的；改正", "ipa": "kəˈrɛkt", "example": "Your answer is correct.", "translation": "你的答案是正确的。", "cue": "correct 是「对的」，也可以当动词，改正错误。反义词是 wrong。", "answers": ["对的", "纠正"]},
+  {"word": "correctly", "pos": "副词", "meaning": "正确地", "ipa": "kəˈrɛktli", "example": "She answered every question correctly.", "translation": "她每道题都答对了。", "cue": "correct 加 ly 变成副词，说明事情做得对。", "answers": ["对"]},
+  {"word": "mistake", "pos": "名词", "meaning": "错误", "ipa": "mɪˈsteɪk", "example": "I made a mistake in my essay.", "translation": "我的作文里有一个错误。", "cue": "犯错用 make，说 make a mistake，不说 do a mistake。", "answers": ["错", "失误"]},
+  {"word": "improve", "pos": "动词", "meaning": "提高；改善", "ipa": "ɪmˈpruv", "example": "I want to improve my spelling.", "translation": "我想提高我的拼写水平。", "cue": "improve 是变得更好或让它更好。中间的 o 读成 oo 的音。", "answers": ["改进", "进步"]},
+  {"word": "progress", "pos": "名词", "meaning": "进步；进展", "ipa": "ˈprɑɡrɛs", "example": "You are making good progress.", "translation": "你进步很大。", "cue": "进步说 make progress。progress 不可数，前面不加 a。"},
+  {"word": "pronounce", "pos": "动词", "meaning": "发音；读", "ipa": "prəˈnaʊns", "example": "How do you pronounce this word?", "translation": "这个词怎么读？", "cue": "pronounce 是动词。名词是 pronunciation，中间没有 o，很容易拼错。", "answers": ["读出"]},
+  {"word": "meaning", "pos": "名词", "meaning": "意思；含义", "ipa": "ˈminɪŋ", "example": "What is the meaning of this phrase?", "translation": "这个短语是什么意思？", "cue": "mean 是「意思是」，加 ing 变成名词，意思、含义。", "answers": ["意义"]},
+  {"word": "understanding", "pos": "名词", "meaning": "理解；了解", "ipa": "ˌʌndɚˈstændɪŋ", "example": "He has a good understanding of math.", "translation": "他对数学理解得很好。", "cue": "understand 加 ing，当名词是「理解」。说一个人 understanding 是说他体谅别人。", "answers": ["领会"]},
+  {"word": "guess", "pos": "动词", "meaning": "猜", "ipa": "ɡɛs", "example": "Can you guess my age?", "translation": "你能猜出我的年龄吗？", "cue": "gu 后面的 u 不发音。I guess so 是「我猜是吧」。", "answers": ["猜测", "猜想"]}
+ ],
+ "dialogue": {
+  "title": "这个词怎么读",
+  "scene": "你在英语课上碰到一个生词，向老师请教。",
+  "lines": [
+   {"speaker": "A", "text": "Excuse me, how do you pronounce this word?", "translation": "打扰一下，这个词怎么读？"},
+   {"speaker": "B", "text": "Listen first, then repeat after me.", "translation": "先听，然后跟我读。"},
+   {"speaker": "A", "text": "OK. And what is its meaning?", "translation": "好的。那它是什么意思？"},
+   {"speaker": "B", "text": "Try to guess. Read the sentence again.", "translation": "试着猜一猜。把这句话再读一遍。"},
+   {"speaker": "A", "text": "Does it mean very big?", "translation": "是「非常大」的意思吗？"},
+   {"speaker": "B", "text": "Yes, that is correct! No mistakes today.", "translation": "对，完全正确！今天一个错都没有。"},
+   {"speaker": "A", "text": "Thanks for the explanation.", "translation": "谢谢你的讲解。"},
+   {"speaker": "B", "text": "You're welcome. You are making great progress.", "translation": "不客气。你进步很大。"}
+  ],
+  "questions": [
+   {"question": "老师让你怎么弄明白词的意思？", "options": ["再读一遍句子，自己猜", "查词典", "问同学"], "answer": 0},
+   {"question": "你猜的意思对吗？", "options": ["不对", "对了", "老师没有说"], "answer": 1}
+  ]
+ }
+}

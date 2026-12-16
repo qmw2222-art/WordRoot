@@ -1,0 +1,36 @@
+{
+ "lesson": 26,
+ "title": "天气和环境",
+ "words": [
+  {"word": "storm", "pos": "名词", "meaning": "暴风雨", "ipa": "stɔrm", "example": "There was a big storm last night.", "translation": "昨晚有一场大暴风雨。", "cue": "又有 wind 又有 rain，还打雷，就是 storm。下暴雪是 snow storm。", "answers": ["风暴"]},
+  {"word": "temperature", "pos": "名词", "meaning": "温度；体温", "ipa": "ˈtɛmprətʃɚ", "example": "The temperature is very low today.", "translation": "今天气温很低。", "cue": "词很长，口语里常读成三个音节。发烧可以说 have a temperature。", "answers": ["气温"]},
+  {"word": "climate", "pos": "名词", "meaning": "气候", "ipa": "ˈklaɪmət", "example": "The climate here is warm and dry.", "translation": "这里的气候温暖干燥。", "cue": "weather 是今天的天气，climate 是一个地方常年的气候。"},
+  {"word": "environment", "pos": "名词", "meaning": "环境", "ipa": "ɪnˈvaɪrənmənt", "example": "We must take care of the environment.", "translation": "我们必须爱护环境。", "cue": "重音在 vi 上。说自然环境时前面加 the，写的时候别漏了中间的 n。", "answers": ["自然环境"]},
+  {"word": "pollution", "pos": "名词", "meaning": "污染", "ipa": "pəˈluʃən", "example": "Air pollution is a serious problem in big cities.", "translation": "空气污染是大城市里的一个严重问题。", "cue": "结尾的 tion 读得像 shun。空气污染是 air pollution。"},
+  {"word": "recycle", "pos": "动词", "meaning": "回收利用", "ipa": "ˌriˈsaɪkəl", "example": "We recycle paper and glass at home.", "translation": "我们在家把纸和玻璃分出来回收。", "cue": "开头的 re 表示再一次，cycle 是循环，让东西再用一次就是 recycle。", "answers": ["回收", "循环利用"]},
+  {"word": "plastic", "pos": "名词", "meaning": "塑料", "ipa": "ˈplæstɪk", "example": "Please don't use plastic bags.", "translation": "请不要用塑料袋。", "cue": "plastic 也能当形容词用，塑料袋是 plastic bag，塑料瓶是 plastic bottle。", "answers": ["塑料的"]},
+  {"word": "rubbish", "pos": "名词", "meaning": "垃圾", "ipa": "ˈrʌbɪʃ", "example": "Put the rubbish in the bin.", "translation": "把垃圾扔进垃圾桶。", "cue": "rubbish 是英国的说法，美国人说 garbage 或者 trash。中间两个 b。", "answers": ["废物"]},
+  {"word": "gas", "pos": "名词", "meaning": "燃气；气体；汽油", "ipa": "ɡæs", "example": "We cook with gas at home.", "translation": "我们在家用燃气做饭。", "cue": "gas 是气体，也是做饭的燃气。美国人说给车加的汽油也是 gas。", "answers": ["煤气", "天然气"]},
+  {"word": "petrol", "pos": "名词", "meaning": "汽油", "ipa": "ˈpɛtrəl", "example": "The car needs more petrol.", "translation": "这辆车该加油了。", "cue": "petrol 是英国的说法，美国人说 gas。加油站在美国叫 gas station。"},
+  {"word": "electricity", "pos": "名词", "meaning": "电", "ipa": "ɪˌlɛkˈtrɪsəti", "example": "This car runs on electricity.", "translation": "这辆车是用电的。", "cue": "electric 是用电的，加 ity 变成名词电。重音移到 tri 上，c 读 s 的音。", "answers": ["电力"]},
+  {"word": "planet", "pos": "名词", "meaning": "行星；地球", "ipa": "ˈplænət", "example": "We have only one planet to live on.", "translation": "我们只有一个星球可以住。", "cue": "Earth 是一颗 planet。说 the planet 常常就是指我们的地球。", "answers": ["星球"]}
+ ],
+ "dialogue": {
+  "title": "今年的天气真怪",
+  "scene": "你和同事聊起昨晚的暴风雨，说到怎样保护环境。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear the storm last night?", "translation": "昨晚的暴风雨你听到了吗？"},
+   {"speaker": "B", "text": "Yes! The weather is strange this year.", "translation": "听到了！今年的天气很怪。"},
+   {"speaker": "A", "text": "It's the climate. The temperature goes up every year.", "translation": "是气候的问题。气温每年都在升高。"},
+   {"speaker": "B", "text": "What can we do to help the environment?", "translation": "我们能为环境做点什么呢？"},
+   {"speaker": "A", "text": "We can recycle plastic and not waste electricity.", "translation": "我们可以回收塑料，不浪费电。"},
+   {"speaker": "B", "text": "I walk to work now, so I don't buy gas.", "translation": "我现在走路上班，所以不用买汽油了。"},
+   {"speaker": "A", "text": "Good. It's the only planet we have.", "translation": "很好。我们只有这一个地球。"},
+   {"speaker": "B", "text": "You're right. Let's start today.", "translation": "你说得对。我们今天就开始吧。"}
+  ],
+  "questions": [
+   {"question": "他们觉得天气为什么变怪了？", "options": ["因为昨晚有暴风雨", "因为气温每年都在升高", "因为垃圾太多"], "answer": 1},
+   {"question": "B 现在怎么去上班？", "options": ["开电动车", "坐公共汽车", "走路"], "answer": 2}
+  ]
+ }
+}

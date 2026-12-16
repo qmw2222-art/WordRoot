@@ -1,0 +1,36 @@
+{
+ "lesson": 2,
+ "title": "十几和大数",
+ "words": [
+  {"word": "fourteen", "pos": "数词", "meaning": "十四", "ipa": "ˌfɔrˈtin", "example": "My daughter is fourteen years old.", "translation": "我女儿十四岁。", "cue": "four 加 teen 就是十四。注意 forty 四十没有 u，fourteen 有。"},
+  {"word": "sixteen", "pos": "数词", "meaning": "十六", "ipa": "ˌsɪkˈstin", "example": "There are sixteen people in my office.", "translation": "我办公室里有十六个人。", "cue": "six 加 teen，十六。重音在后面的 teen，这样和 sixty 六十分开。"},
+  {"word": "seventeen", "pos": "数词", "meaning": "十七", "ipa": "ˌsɛvənˈtin", "example": "Our train leaves in seventeen minutes.", "translation": "我们的火车十七分钟后开。", "cue": "seven 加 teen，十七。听清结尾：teen 是十几，ty 是几十。"},
+  {"word": "nineteen", "pos": "数词", "meaning": "十九", "ipa": "ˌnaɪnˈtin", "example": "He left home at nineteen.", "translation": "他十九岁就离开了家。", "cue": "nine 加 teen，十九，是最后一个带 teen 的数，再往后就是 twenty。"},
+  {"word": "zero", "pos": "数词", "meaning": "零", "ipa": "ˈzɪroʊ", "example": "It is zero degrees outside today.", "translation": "今天外面零度。", "cue": "zero 就是零。说温度时常用，zero degrees 是零度。"},
+  {"word": "million", "pos": "数词", "meaning": "百万", "ipa": "ˈmɪljən", "example": "Eight million people live in this city.", "translation": "这座城市住着八百万人。", "cue": "million 是一百万。前面有数字时不加 s，说 two million。", "answers": ["一百万"]},
+  {"word": "billion", "pos": "数词", "meaning": "十亿", "ipa": "ˈbɪljən", "example": "The company made two billion dollars last year.", "translation": "这家公司去年赚了二十亿美元。", "cue": "billion 是十亿，比 million 大一千倍，只是开头换成了 b。"},
+  {"word": "half", "pos": "名词", "meaning": "一半", "ipa": "hæf", "example": "I ate half of the cake.", "translation": "我吃了半个蛋糕。", "cue": "half 是一半，字母 l 不发音。half an hour 是半小时。", "answers": ["半", "半个"]},
+  {"word": "quarter", "pos": "名词", "meaning": "四分之一；一刻钟", "ipa": "ˈkwɔrtɚ", "example": "A quarter of the children walk to school.", "translation": "四分之一的孩子走路上学。", "cue": "quarter 是四分之一。一小时的四分之一是十五分钟，所以也指一刻钟。"},
+  {"word": "double", "pos": "形容词", "meaning": "双倍的；双人的", "ipa": "ˈdʌbəl", "example": "I'd like a double room, please.", "translation": "我想要一间双人房。", "cue": "double 是双倍的。订旅馆时 a double room 是双人间。", "answers": ["两倍的", "双的"]},
+  {"word": "twice", "pos": "副词", "meaning": "两次；两倍", "ipa": "twaɪs", "example": "I go swimming twice a week.", "translation": "我每周游泳两次。", "cue": "twice 是两次，开头 tw 和 two 一样。三次以上才说 three times。"},
+  {"word": "pair", "pos": "名词", "meaning": "一双；一对", "ipa": "pɛr", "example": "I need a new pair of shoes.", "translation": "我需要一双新鞋。", "cue": "成双的东西用 a pair of，比如 a pair of shoes，一双鞋。", "answers": ["一副", "一条"]}
+ ],
+ "dialogue": {
+  "title": "买鞋和袜子",
+  "scene": "你在鞋店买鞋，和店员算价钱。",
+  "lines": [
+   {"speaker": "A", "text": "Hi. How much is this pair of shoes?", "translation": "你好，这双鞋多少钱？"},
+   {"speaker": "B", "text": "They are sixty dollars, but today they are half price.", "translation": "六十美元，不过今天半价。"},
+   {"speaker": "A", "text": "Great. So one pair is thirty dollars?", "translation": "太好了。那一双就是三十美元？"},
+   {"speaker": "B", "text": "Yes. And socks are four dollars a pair.", "translation": "对。袜子四美元一双。"},
+   {"speaker": "A", "text": "I'll take the shoes and four pairs of socks.", "translation": "我要这双鞋，再要四双袜子。"},
+   {"speaker": "B", "text": "Okay. That is forty-six dollars.", "translation": "好的，一共四十六美元。"},
+   {"speaker": "A", "text": "Here is fifty. I come here twice a month!", "translation": "给你五十。我一个月来这儿两次呢！"},
+   {"speaker": "B", "text": "Thanks. Here is four dollars back. See you again!", "translation": "谢谢。找你四美元。欢迎再来！"}
+  ],
+  "questions": [
+   {"question": "这双鞋今天卖多少钱？", "options": ["六十美元", "三十美元", "十六美元"], "answer": 1},
+   {"question": "你多久来一次这家店？", "options": ["一个月两次", "一周两次", "一年两次"], "answer": 0}
+  ]
+ }
+}

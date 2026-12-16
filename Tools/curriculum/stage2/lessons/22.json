@@ -1,0 +1,36 @@
+{
+ "lesson": 22,
+ "title": "家里的东西",
+ "words": [
+  {"word": "apartment", "pos": "名词", "meaning": "公寓", "ipa": "əˈpɑrtmənt", "example": "We live in a small apartment in the city.", "translation": "我们住在城里的一套小公寓里。", "cue": "apartment 是楼里的一套房子，美国这么说，英国人说 flat。", "answers": ["公寓房", "套房"]},
+  {"word": "furniture", "pos": "名词", "meaning": "家具", "ipa": "ˈfɝnɪtʃɚ", "example": "All the furniture in this room is new.", "translation": "这个房间里的家具都是新的。", "cue": "furniture 不能加 s，一件家具说 a piece of furniture。"},
+  {"word": "carpet", "pos": "名词", "meaning": "地毯", "ipa": "ˈkɑrpət", "example": "There is a red carpet on the floor.", "translation": "地板上铺着一块红地毯。", "cue": "car 加 pet 拼起来就是 carpet，铺在 floor 上的地毯。"},
+  {"word": "lamp", "pos": "名词", "meaning": "灯；台灯", "ipa": "læmp", "example": "Please turn on the lamp by the bed.", "translation": "请把床边的灯打开。", "cue": "lamp 是台灯、落地灯这样一盏一盏的灯，light 泛指所有的灯和光。"},
+  {"word": "mirror", "pos": "名词", "meaning": "镜子", "ipa": "ˈmɪrɚ", "example": "She looked at herself in the mirror.", "translation": "她照了照镜子。", "cue": "mirror 中间两个 r。照镜子说 look in the mirror。"},
+  {"word": "desk", "pos": "名词", "meaning": "书桌；办公桌", "ipa": "dɛsk", "example": "My computer is on the desk.", "translation": "我的电脑在书桌上。", "cue": "desk 是工作、学习用的桌子，table 是吃饭用的桌子。", "answers": ["桌子"]},
+  {"word": "chair", "pos": "名词", "meaning": "椅子", "ipa": "tʃɛr", "example": "Sit on this chair next to me.", "translation": "坐我旁边这把椅子吧。", "cue": "chair 里的 air 和 hair 里的读法一样。chair 有靠背，一个人坐。"},
+  {"word": "shower", "pos": "名词", "meaning": "淋浴；阵雨", "ipa": "ˈʃaʊɚ", "example": "I take a shower every morning.", "translation": "我每天早上冲个澡。", "cue": "洗淋浴说 take a shower，泡澡说 take a bath。", "answers": ["洗澡", "淋浴间"]},
+  {"word": "towel", "pos": "名词", "meaning": "毛巾", "ipa": "ˈtaʊəl", "example": "Can you bring me a clean towel?", "translation": "能给我拿条干净毛巾吗？", "cue": "towel 里的 ow 读得像 how 里的。洗完 shower 就要用 towel。", "answers": ["浴巾"]},
+  {"word": "stair", "pos": "名词", "meaning": "楼梯", "ipa": "stɛr", "example": "The kids ran up the stairs.", "translation": "孩子们跑上了楼梯。", "cue": "楼梯有很多级，所以几乎总用复数 stairs。读音和 hair 押韵。", "answers": ["台阶"]},
+  {"word": "upstairs", "pos": "副词", "meaning": "在楼上；往楼上", "ipa": "ˌʌpˈstɛrz", "example": "The bedrooms are upstairs.", "translation": "卧室在楼上。", "cue": "up 加 stairs，顺着楼梯往上就是楼上。前面不用加 to，直接说 go upstairs。", "answers": ["楼上"]},
+  {"word": "downstairs", "pos": "副词", "meaning": "在楼下；往楼下", "ipa": "ˌdaʊnˈstɛrz", "example": "I'll wait for you downstairs.", "translation": "我在楼下等你。", "cue": "down 加 stairs 就是楼下，和 upstairs 是一对。", "answers": ["楼下"]}
+ ],
+ "dialogue": {
+  "title": "参观新家",
+  "scene": "你搬了新家，朋友 Lucy 第一次来做客。",
+  "lines": [
+   {"speaker": "A", "text": "Welcome to my new apartment, Lucy!", "translation": "Lucy，欢迎来我的新公寓！"},
+   {"speaker": "B", "text": "Wow, it's lovely. Is the furniture new?", "translation": "哇，真漂亮。家具是新的吗？"},
+   {"speaker": "A", "text": "Only the desk and the chairs. The lamp was my grandmother's.", "translation": "只有书桌和椅子是新的。那盏灯是我奶奶的。"},
+   {"speaker": "B", "text": "I love the mirror on the wall. Where is the bathroom?", "translation": "我喜欢墙上那面镜子。卫生间在哪儿？"},
+   {"speaker": "A", "text": "It's upstairs, next to my bedroom.", "translation": "在楼上，我卧室旁边。"},
+   {"speaker": "B", "text": "You have stairs in your apartment? That's great!", "translation": "你的公寓里还有楼梯？太棒了！"},
+   {"speaker": "A", "text": "Yes. The kitchen is downstairs, and the bedroom is upstairs.", "translation": "对。厨房在楼下，卧室在楼上。"},
+   {"speaker": "B", "text": "It's a really nice place.", "translation": "这地方真不错。"}
+  ],
+  "questions": [
+   {"question": "哪些家具是新的？", "options": ["灯和镜子", "书桌和椅子", "地毯和毛巾"], "answer": 1},
+   {"question": "卫生间在哪里？", "options": ["楼下厨房旁边", "公寓外面", "楼上卧室旁边"], "answer": 2}
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "lesson": 70,
+ "title": "地区和部分",
+ "words": [
+  {"word": "area", "pos": "名词", "meaning": "地区；区域；面积", "ipa": "ˈɛriə", "example": "This is a quiet area of the city.", "translation": "这是城里比较安静的一片地方。", "cue": "area 是一片地方，大小都可以用。三个音节，开头读得和 air 一样。"},
+  {"word": "region", "pos": "名词", "meaning": "地区；区域", "ipa": "ˈridʒən", "example": "This region is famous for its wine.", "translation": "这个地区以葡萄酒闻名。", "cue": "region 比 area 大，指一个国家里的一大片地区。g 读得和 j 一样。"},
+  {"word": "continent", "pos": "名词", "meaning": "大陆；洲", "ipa": "ˈkɑntənənt", "example": "Which continent do you want to visit?", "translation": "你想去哪个大洲看看？", "cue": "continent 是大洲，世界上有七个。重音在最前面，后面两个音节读得很轻。"},
+  {"word": "world", "pos": "名词", "meaning": "世界", "ipa": "wɝld", "example": "She wants to travel around the world.", "translation": "她想环游世界。", "cue": "world 比 word 多一个 l，读的时候舌头先卷起来再抵到上面。前面常加 the。"},
+  {"word": "background", "pos": "名词", "meaning": "背景", "ipa": "ˈbækˌɡraʊnd", "example": "There are mountains in the background of the photo.", "translation": "照片的背景里有山。", "cue": "back 是后面，ground 是地面，合起来是后面的那一层，就是背景。也指人的出身。"},
+  {"word": "context", "pos": "名词", "meaning": "上下文；背景", "ipa": "ˈkɑntɛkst", "example": "You can guess the word from the context.", "translation": "你可以根据上下文猜出这个词。", "cue": "text 是文字，context 是一个词前后的文字，就是上下文。不认识的词可以靠它猜。"},
+  {"word": "source", "pos": "名词", "meaning": "来源", "ipa": "sɔrs", "example": "What is the source of this information?", "translation": "这条信息的来源是什么？", "cue": "source 是东西从哪里来。读音和 horse 押韵，注意别和调味的 sauce 弄混。"},
+  {"word": "section", "pos": "名词", "meaning": "部分；区域", "ipa": "ˈsɛkʃən", "example": "Read the first section of the book.", "translation": "读一读这本书的第一部分。", "cue": "section 是从整体里分出来的一块，书的一节、商店的一个区都能用。"},
+  {"word": "sheet", "pos": "名词", "meaning": "一张（纸）；床单", "ipa": "ʃit", "example": "Write your name on this sheet of paper.", "translation": "把你的名字写在这张纸上。", "cue": "a sheet of paper 是一张纸。ee 要读长音，和 sheep 里的一样，别读短了。", "answers": ["一张纸", "一张", "纸"]},
+  {"word": "item", "pos": "名词", "meaning": "物品；项目", "ipa": "ˈaɪtəm", "example": "I have ten items in my basket.", "translation": "我的篮子里有十件东西。", "cue": "item 是清单上的一项，或者买的一件东西。开头的 i 读得和 I 一样。"},
+  {"word": "pattern", "pos": "名词", "meaning": "图案；模式", "ipa": "ˈpætɚn", "example": "I like the pattern on your shirt.", "translation": "我喜欢你衬衫上的图案。", "cue": "pattern 是重复出现的花样，也指事情反复出现的规律。中间有两个 t。"}
+ ],
+ "dialogue": {
+  "title": "一份地理报告",
+  "scene": "你在图书馆遇到同学，她正在准备一份地理课的报告。",
+  "lines": [
+   {"speaker": "A", "text": "What is your report about?", "translation": "你的报告是关于什么的？"},
+   {"speaker": "B", "text": "A region in the north of our continent.", "translation": "我们这个大洲北部的一个地区。"},
+   {"speaker": "A", "text": "Nice. Did you find a good source?", "translation": "不错。你找到好的资料来源了吗？"},
+   {"speaker": "B", "text": "Yes. This sheet shows each area on the map.", "translation": "找到了。这张纸上标出了地图上的每个区域。"},
+   {"speaker": "A", "text": "What is in the first section?", "translation": "第一部分写的是什么？"},
+   {"speaker": "B", "text": "Some background about the people there.", "translation": "关于当地人的一些背景。"},
+   {"speaker": "A", "text": "I see a pattern. Most people live near the sea.", "translation": "我看出一个规律。大多数人都住在海边。"},
+   {"speaker": "B", "text": "Right. It is the same around the world.", "translation": "对。全世界都是这样。"}
+  ],
+  "questions": [
+   {"question": "报告的第一部分讲什么？", "options": ["当地的天气", "当地的食物", "当地人的背景"], "answer": 2},
+   {"question": "你发现了什么规律？", "options": ["大多数人住在山上", "大多数人住在海边", "大多数人住在北方"], "answer": 1}
+  ]
+ }
+}

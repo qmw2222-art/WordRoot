@@ -1,0 +1,36 @@
+{
+ "lesson": 55,
+ "title": "把话连起来",
+ "words": [
+  {"word": "although", "pos": "连词", "meaning": "虽然；尽管", "ipa": "ɔlˈðoʊ", "example": "We went out although it was raining.", "translation": "虽然下着雨，我们还是出去了。", "cue": "中文说「虽然，但是」，英语用了 although 就不再加 but。", "answers": ["即使"]},
+  {"word": "however", "pos": "副词", "meaning": "然而；不过", "ipa": "haʊˈɛvɚ", "example": "The room is small. However, it is clean.", "form": "However", "translation": "房间很小。不过很干净。", "cue": "how 加 ever。意思像 but，更正式，常放在新句子开头，后面加逗号。", "answers": ["但是", "可是"]},
+  {"word": "instead", "pos": "副词", "meaning": "而是；作为替代", "ipa": "ɪnˈstɛd", "example": "There was no coffee, so I had tea instead.", "translation": "没有咖啡了，所以我改喝了茶。", "cue": "不要这个，换成那个。常放在句子最后；instead of 后面接被换掉的东西。", "answers": ["代替", "反而", "改为"]},
+  {"word": "anyway", "pos": "副词", "meaning": "反正；不管怎样", "ipa": "ˈɛniweɪ", "example": "It was raining, but we went anyway.", "translation": "当时在下雨，可我们还是去了。", "cue": "any 加 way。聊天想换话题或者收尾时，也常用 Anyway 开头。", "answers": ["无论如何", "还是"]},
+  {"word": "since", "pos": "介词", "meaning": "自从；既然", "ipa": "sɪns", "example": "I have lived here since 2010.", "translation": "我从 2010 年起就住在这里。", "cue": "since 后面接开始的时间点，for 后面接一段时间。它还能表示「既然、因为」。", "answers": ["从…以来", "因为", "由于"]},
+  {"word": "until", "pos": "介词", "meaning": "直到", "ipa": "ənˈtɪl", "example": "I waited for her until midnight.", "translation": "我等她一直等到半夜。", "cue": "一直持续到某个时间为止。结尾只有一个 l，口语里常缩成 till。", "answers": ["到…为止", "直到…为止"]},
+  {"word": "during", "pos": "介词", "meaning": "在…期间", "ipa": "ˈdʊrɪŋ", "example": "Please don't talk during the movie.", "translation": "看电影的时候请不要说话。", "cue": "during 后面接名词，像 during the meeting。后面要接句子就用 while。", "answers": ["在…的时候", "期间"]},
+  {"word": "except", "pos": "介词", "meaning": "除了…之外", "ipa": "ɪkˈsɛpt", "example": "The store is open every day except Sunday.", "translation": "这家店除了星期天每天都营业。", "cue": "把一个排除在外，别的都算。别和 accept 接受弄混，读音很像。", "answers": ["除了", "除…以外"]},
+  {"word": "according to", "pos": "短语", "meaning": "根据；按照", "ipa": "əˈkɔrdɪŋ tu", "example": "According to the map, the station is near.", "form": "According to", "translation": "根据地图，车站就在附近。", "cue": "说明消息是哪儿来的，后面接人、新闻或地图。不说 according to me。", "answers": ["据…所说", "依照"]},
+  {"word": "firstly", "pos": "副词", "meaning": "首先；第一", "ipa": "ˈfɝstli", "example": "Firstly, we need to find a hotel.", "form": "Firstly", "translation": "首先，我们得找一家旅馆。", "cue": "first 加 ly，用来一条一条讲理由，放在句子开头，后面加逗号。", "answers": ["第一点"]},
+  {"word": "secondly", "pos": "副词", "meaning": "其次；第二", "ipa": "ˈsɛkəndli", "example": "Secondly, the price is too high.", "form": "Secondly", "translation": "其次，价格太高了。", "cue": "second 加 ly，跟在 firstly 后面讲第二条理由。", "answers": ["第二点"]},
+  {"word": "fortunately", "pos": "副词", "meaning": "幸好；幸运的是", "ipa": "ˈfɔrtʃənətli", "example": "Fortunately, nobody was hurt.", "form": "Fortunately", "translation": "幸好没有人受伤。", "cue": "和 luckily 一个意思，更正式。前面加 un 就成了「不幸的是」。", "answers": ["幸运地", "幸亏", "还好"]}
+ ],
+ "dialogue": {
+  "title": "周日的计划变了",
+  "scene": "你和朋友本来打算星期天去海边，可是天气预报说要下雨。",
+  "lines": [
+   {"speaker": "A", "text": "Are we still going to the beach on Sunday?", "translation": "我们星期天还去海边吗？"},
+   {"speaker": "B", "text": "According to the news, it will rain until evening.", "translation": "新闻上说，雨要一直下到傍晚。"},
+   {"speaker": "A", "text": "Oh. Let's see a movie instead.", "translation": "哦，那我们改去看电影吧。"},
+   {"speaker": "B", "text": "Good idea, although the theater will be crowded.", "translation": "好主意，虽然电影院人会很多。"},
+   {"speaker": "A", "text": "Fortunately, I can book the tickets now.", "translation": "幸好我现在就能订票。"},
+   {"speaker": "B", "text": "Great. I'm free all day except the morning.", "translation": "太好了。我除了上午，全天都有空。"},
+   {"speaker": "A", "text": "Then let's go in the afternoon.", "translation": "那我们下午去吧。"},
+   {"speaker": "B", "text": "OK. We can have dinner after the movie anyway.", "translation": "好。反正看完电影还能一起吃晚饭。"}
+  ],
+  "questions": [
+   {"question": "他们为什么不去海边了？", "options": ["海边人太多", "星期天要下雨", "订不到票"], "answer": 1},
+   {"question": "B 星期天什么时候没空？", "options": ["上午", "下午", "晚上"], "answer": 0}
+  ]
+ }
+}

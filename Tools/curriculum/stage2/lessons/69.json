@@ -1,0 +1,36 @@
+{
+ "lesson": 69,
+ "title": "办法和结果",
+ "words": [
+  {"word": "ability", "pos": "名词", "meaning": "能力", "ipa": "əˈbɪləti", "example": "She has the ability to learn fast.", "translation": "她有很快学会东西的能力。", "cue": "able 是能够的，变成名词就是 ability。常说 the ability to 做某事。"},
+  {"word": "advantage", "pos": "名词", "meaning": "优势；好处", "ipa": "ədˈvæntɪdʒ", "example": "Speaking two languages is a big advantage.", "translation": "会说两种语言是个很大的优势。", "cue": "advantage 是比别人强的地方。结尾 age 读得很轻，和 village 的结尾一样。"},
+  {"word": "benefit", "pos": "名词", "meaning": "好处；益处", "ipa": "ˈbɛnəfɪt", "example": "Exercise has many health benefits.", "translation": "运动对健康有很多好处。", "cue": "benefit 是一件事带来的好处。也可以当动词，表示对谁有好处。"},
+  {"word": "success", "pos": "名词", "meaning": "成功", "ipa": "səkˈsɛs", "example": "The party was a great success.", "translation": "聚会办得非常成功。", "cue": "success 有两个 c 和两个 s，重音在后面。第一个 c 读 k，第二个 c 读 s。"},
+  {"word": "solution", "pos": "名词", "meaning": "解决办法", "ipa": "səˈluʃən", "example": "We need a solution to this problem.", "translation": "我们需要一个解决这个问题的办法。", "cue": "solution 是解决的办法。后面用 to，比如 a solution to the problem。"},
+  {"word": "strategy", "pos": "名词", "meaning": "策略", "ipa": "ˈstrætədʒi", "example": "The team has a new strategy for the game.", "translation": "球队为这场比赛定了新策略。", "cue": "strategy 是为了达到目标定下的整体打法，比 plan 更大。重音在最前面。"},
+  {"word": "method", "pos": "名词", "meaning": "方法", "ipa": "ˈmɛθəd", "example": "This is a good method for learning words.", "translation": "这是一个学单词的好方法。", "cue": "method 是做一件事的具体方法。中间的 th 要咬舌尖。"},
+  {"word": "option", "pos": "名词", "meaning": "选择；选项", "ipa": "ˈɑpʃən", "example": "We have two options for dinner.", "translation": "晚饭我们有两个选择。", "cue": "option 是可以挑的一个选项。have no option 就是没得选。"},
+  {"word": "alternative", "pos": "名词", "meaning": "替代选择；可替代的", "ipa": "ɔlˈtɝnətɪv", "example": "Is there an alternative to driving?", "translation": "除了开车，还有别的办法吗？", "cue": "alternative 是另一个可以换着用的办法。重音在 ter 上，后面常跟 to。"},
+  {"word": "factor", "pos": "名词", "meaning": "因素", "ipa": "ˈfæktɚ", "example": "Price is an important factor for me.", "translation": "价格对我来说是个重要的因素。", "cue": "factor 是影响结果的一个原因。开头和 fact 一样，结尾 or 读得和 er 一样。"},
+  {"word": "feature", "pos": "名词", "meaning": "特点；功能", "ipa": "ˈfitʃɚ", "example": "The camera is the best feature of this phone.", "translation": "相机是这部手机最好的功能。", "cue": "feature 是一样东西突出的特点，手机的功能也叫 feature。和 future 只差元音。"},
+  {"word": "result", "pos": "名词", "meaning": "结果", "ipa": "rɪˈzʌlt", "example": "I got my test results today.", "translation": "我今天拿到了考试结果。", "cue": "result 是结果，s 读得像 z，重音在后面。as a result 是「结果、因此」。"}
+ ],
+ "dialogue": {
+  "title": "想个办法",
+  "scene": "你和同事开会，商量怎么让公司的手机应用多赚一点钱。",
+  "lines": [
+   {"speaker": "A", "text": "We are not making enough money. We need a solution.", "translation": "我们挣的钱不够。得想个解决办法。"},
+   {"speaker": "B", "text": "One option is to lower our prices.", "translation": "一个选择是降价。"},
+   {"speaker": "A", "text": "That has one advantage. But is there an alternative?", "translation": "那有一个好处。不过还有别的办法吗？"},
+   {"speaker": "B", "text": "We could add a new feature to the app.", "translation": "我们可以给应用加一个新功能。"},
+   {"speaker": "A", "text": "Good. Price is not the only factor.", "translation": "好。价格不是唯一的因素。"},
+   {"speaker": "B", "text": "Right. A better app will benefit everyone.", "translation": "对。应用更好，对大家都有好处。"},
+   {"speaker": "A", "text": "Let's try this strategy for three months.", "translation": "这个策略我们先试三个月。"},
+   {"speaker": "B", "text": "OK. Then we can look at the results.", "translation": "好。到时候我们再看结果。"}
+  ],
+  "questions": [
+   {"question": "同事先提出的办法是什么？", "options": ["降价", "换工作", "多招人"], "answer": 0},
+   {"question": "他们最后决定怎么做？", "options": ["马上涨价", "什么都不做", "加新功能，试三个月"], "answer": 2}
+  ]
+ }
+}

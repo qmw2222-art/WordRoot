@@ -1,0 +1,36 @@
+{
+ "lesson": 52,
+ "title": "比一比",
+ "words": [
+  {"word": "best", "pos": "形容词", "meaning": "最好的", "ipa": "bɛst", "example": "This is the best restaurant in town.", "translation": "这是城里最好的餐厅。", "cue": "good 的最高级，不说 goodest。前面一般带 the，像 my best friend。", "answers": ["最棒的", "最好"]},
+  {"word": "better", "pos": "形容词", "meaning": "更好的", "ipa": "ˈbɛtɚ", "example": "I feel much better today.", "translation": "我今天感觉好多了。", "cue": "good 和 well 的比较级。三个连起来记：good，better，best。", "answers": ["较好的", "更好"]},
+  {"word": "worse", "pos": "形容词", "meaning": "更差的；更糟的", "ipa": "wɝs", "example": "The weather is getting worse.", "translation": "天气越来越糟了。", "cue": "bad 的比较级，不说 badder。get worse 是「变得更糟」。", "answers": ["更坏的", "更糟"]},
+  {"word": "worst", "pos": "形容词", "meaning": "最差的；最糟的", "ipa": "wɝst", "example": "It was the worst day of my life.", "translation": "那是我这辈子最糟的一天。", "cue": "bad，worse，worst。结尾的 st 和 best 一样，都是「最」。", "answers": ["最坏的", "最糟"]},
+  {"word": "less", "pos": "限定词", "meaning": "更少的", "ipa": "lɛs", "example": "You should eat less sugar.", "translation": "你应该少吃点糖。", "cue": "little 的比较级，和 more 相反。less sugar 是少一点糖。", "answers": ["较少的", "更少"]},
+  {"word": "least", "pos": "限定词", "meaning": "最少的", "ipa": "list", "example": "I have the least free time in my family.", "translation": "我是家里空闲时间最少的人。", "cue": "little，less，least。还有个常用说法 at least，意思是「至少」。", "answers": ["最少", "最小的"]},
+  {"word": "few", "pos": "限定词", "meaning": "很少的；没几个", "ipa": "fju", "example": "Few people know about this place.", "translation": "没几个人知道这个地方。", "cue": "few 是「没几个」，a few 是「有几个」，差一个 a 意思就反了。", "answers": ["很少", "几乎没有的", "不多的"]},
+  {"word": "similar", "pos": "形容词", "meaning": "相似的", "ipa": "ˈsɪməlɚ", "example": "Your bag is similar to mine.", "translation": "你的包和我的很像。", "cue": "像但不完全一样。和什么相似说 similar to，完全一样才是 the same。", "answers": ["类似的", "相像的"]},
+  {"word": "typical", "pos": "形容词", "meaning": "典型的", "ipa": "ˈtɪpɪkəl", "example": "It was a typical Monday morning.", "translation": "那是一个再典型不过的星期一早晨。", "cue": "从 type 变来，最能代表这一类的。注意开头 ty 读得和 tip 一样。", "answers": ["有代表性的"]},
+  {"word": "usual", "pos": "形容词", "meaning": "通常的；平常的", "ipa": "ˈjuʒuəl", "example": "Let's meet at the usual time.", "translation": "我们老时间见吧。", "cue": "usually 去掉 ly 就是它。as usual 是「像往常一样」。", "answers": ["惯常的", "往常的"]},
+  {"word": "unusual", "pos": "形容词", "meaning": "不寻常的；少见的", "ipa": "ʌnˈjuʒuəl", "example": "It's unusual to see snow here.", "translation": "这里很少能看到雪。", "cue": "usual 前面加 un，变成「不平常」。和 unhappy 是一个办法。", "answers": ["罕见的", "不平常的"]},
+  {"word": "ordinary", "pos": "形容词", "meaning": "普通的；平常的", "ipa": "ˈɔrdənɛri", "example": "It was just an ordinary day.", "translation": "那只是很普通的一天。", "cue": "没什么特别，和 special 相反。开头是元音，前面用 an。", "answers": ["平凡的", "一般的"]}
+ ],
+ "dialogue": {
+  "title": "哪部手机好",
+  "scene": "你在手机店挑手机，请店员帮你比较两部手机。",
+  "lines": [
+   {"speaker": "A", "text": "Which phone is better, this one or that one?", "translation": "这部手机和那部，哪个更好？"},
+   {"speaker": "B", "text": "They are similar, but this one costs less.", "translation": "两部差不多，不过这部便宜一些。"},
+   {"speaker": "A", "text": "Is the camera worse?", "translation": "它的相机差一些吗？"},
+   {"speaker": "B", "text": "No. I think it's the best camera in the store.", "translation": "不差。我觉得它是店里最好的相机。"},
+   {"speaker": "A", "text": "Really? That's unusual for a cheap phone.", "translation": "真的吗？便宜的手机这样可不多见。"},
+   {"speaker": "B", "text": "Yes. Few phones are this good.", "translation": "是的。没几部手机有这么好。"},
+   {"speaker": "A", "text": "Great. Do you have it in black?", "translation": "太好了。有黑色的吗？"},
+   {"speaker": "B", "text": "Of course. Black is the usual color people buy.", "translation": "当然有。大家一般都买黑色。"}
+  ],
+  "questions": [
+   {"question": "这部手机和那部比怎么样？", "options": ["更贵", "更便宜", "更大"], "answer": 1},
+   {"question": "店员怎么评价这部手机的相机？", "options": ["店里最好的", "比那部差", "很普通"], "answer": 0}
+  ]
+ }
+}

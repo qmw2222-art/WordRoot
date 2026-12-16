@@ -1,0 +1,36 @@
+{
+ "lesson": 25,
+ "title": "动物和农场",
+ "words": [
+  {"word": "elephant", "pos": "名词", "meaning": "大象", "ipa": "ˈɛləfənt", "example": "An elephant has a very long nose.", "translation": "大象的鼻子很长。", "cue": "elephant 里的 ph 读 f 的音。陆地上最大的动物。", "answers": ["象"]},
+  {"word": "lion", "pos": "名词", "meaning": "狮子", "ipa": "ˈlaɪən", "example": "The lion is sleeping under a tree.", "translation": "狮子正在树下睡觉。", "cue": "lion 读两个音节，i 读得像字母 I。别和 line 弄混。"},
+  {"word": "bear", "pos": "名词", "meaning": "熊", "ipa": "bɛr", "example": "We saw a brown bear in the forest.", "translation": "我们在森林里看到一头棕熊。", "cue": "bear 和 hair 押韵，不要读成 beer。beer 是啤酒。"},
+  {"word": "frog", "pos": "名词", "meaning": "青蛙", "ipa": "frɔɡ", "example": "A small green frog jumped into the lake.", "translation": "一只绿色的小青蛙跳进了湖里。", "cue": "frog 和 dog 押韵。绿色、会跳、住在水边的小动物。", "answers": ["蛙"]},
+  {"word": "mouse", "pos": "名词", "meaning": "老鼠；鼠标", "ipa": "maʊs", "example": "The cat is looking for a mouse.", "translation": "猫正在找老鼠。", "cue": "mouse 和 house 押韵。复数很特别，是 mice。电脑的鼠标也叫 mouse。", "answers": ["鼠"]},
+  {"word": "spider", "pos": "名词", "meaning": "蜘蛛", "ipa": "ˈspaɪdɚ", "example": "There is a big spider on the wall.", "translation": "墙上有一只大蜘蛛。", "cue": "spider 里的 i 读得像字母 I。它有八条腿，不算 insect。"},
+  {"word": "pet", "pos": "名词", "meaning": "宠物", "ipa": "pɛt", "example": "Do you have any pets at home?", "translation": "你家里养宠物吗？", "cue": "养在家里做伴的 cat 和 dog 都是 pet。问别人可以说 Do you have a pet。"},
+  {"word": "feed", "pos": "动词", "meaning": "喂；喂养", "ipa": "fid", "example": "I feed the cat twice a day.", "translation": "我一天喂两次猫。", "cue": "feed 和 food 是一家，给 food 就是 feed。过去式是 fed。", "answers": ["喂食", "饲养"]},
+  {"word": "farmer", "pos": "名词", "meaning": "农民；农场主", "ipa": "ˈfɑrmɚ", "example": "The farmer gets up early every day.", "translation": "那位农民每天都起得很早。", "cue": "farm 加 er 就是在农场干活的人，和 teacher、worker 一个道理。", "answers": ["农夫"]},
+  {"word": "farming", "pos": "名词", "meaning": "农业；务农", "ipa": "ˈfɑrmɪŋ", "example": "Farming is hard work in winter.", "translation": "冬天干农活很辛苦。", "cue": "farm 加 ing，指种地、养牲口这一行。", "answers": ["种田", "农活", "耕作"]},
+  {"word": "village", "pos": "名词", "meaning": "村庄", "ipa": "ˈvɪlɪdʒ", "example": "My grandparents live in a small village.", "translation": "我爷爷奶奶住在一个小村子里。", "cue": "village 比 town 小。结尾的 age 读得很轻，像 ij。", "answers": ["村子", "乡村"]},
+  {"word": "fishing", "pos": "名词", "meaning": "钓鱼；捕鱼", "ipa": "ˈfɪʃɪŋ", "example": "We go fishing at the lake on Sundays.", "translation": "我们星期天去湖边钓鱼。", "cue": "fish 加 ing。去钓鱼说 go fishing，和 go shopping 一个说法。"}
+ ],
+ "dialogue": {
+  "title": "叔叔的农场",
+  "scene": "你问朋友 Amy 上个周末去了哪里。",
+  "lines": [
+   {"speaker": "A", "text": "Where did you go last weekend, Amy?", "translation": "Amy，你上周末去哪儿了？"},
+   {"speaker": "B", "text": "I went to my uncle's farm. It's in a small village.", "translation": "我去了我叔叔的农场。在一个小村子里。"},
+   {"speaker": "A", "text": "Is he a farmer?", "translation": "他是农民吗？"},
+   {"speaker": "B", "text": "Yes. He has cows, sheep, and a pet dog.", "translation": "是的。他养了牛、羊，还有一只宠物狗。"},
+   {"speaker": "A", "text": "Did you help him?", "translation": "你帮他干活了吗？"},
+   {"speaker": "B", "text": "Yes. I helped him feed the chickens every morning.", "translation": "帮了。我每天早上帮他喂鸡。"},
+   {"speaker": "A", "text": "That sounds great. What did you do in the afternoon?", "translation": "听起来真不错。下午你们做什么？"},
+   {"speaker": "B", "text": "We went fishing in the river.", "translation": "我们去河里钓鱼。"}
+  ],
+  "questions": [
+   {"question": "Amy 的叔叔住在哪里？", "options": ["大城市里", "一个小村子里", "海边"], "answer": 1},
+   {"question": "Amy 每天早上做什么？", "options": ["帮叔叔喂鸡", "去河里钓鱼", "遛狗"], "answer": 0}
+  ]
+ }
+}

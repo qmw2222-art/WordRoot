@@ -1,0 +1,36 @@
+{
+ "lesson": 45,
+ "title": "路上的车",
+ "words": [
+  {"word": "van", "pos": "名词", "meaning": "厢式货车；面包车", "ipa": "væn", "example": "We moved the furniture in a van.", "translation": "我们用一辆厢式货车搬了家具。", "cue": "van 比 car 大，比 truck 小，后面可以装货，也可以坐很多人。", "answers": ["货车", "小货车"]},
+  {"word": "truck", "pos": "名词", "meaning": "卡车", "ipa": "trʌk", "example": "A big truck is in front of us.", "translation": "我们前面有一辆大卡车。", "cue": "truck 是拉货的大车。美国说 truck，英国说 lorry。", "answers": ["货车"]},
+  {"word": "lorry", "pos": "名词", "meaning": "卡车", "ipa": "ˈlɔri", "example": "The lorry carries food to the shops.", "translation": "这辆卡车把食品运到商店去。", "cue": "lorry 是英国的说法，美国人说 truck。两个词是同一种车。", "answers": ["货车"]},
+  {"word": "motorcycle", "pos": "名词", "meaning": "摩托车", "ipa": "ˈmoʊtɚˌsaɪkəl", "example": "He rides a motorcycle to work.", "translation": "他骑摩托车上班。", "cue": "motor 是马达，cycle 是轮子转。带马达的 bicycle 就是摩托车。"},
+  {"word": "vehicle", "pos": "名词", "meaning": "车辆", "ipa": "ˈviəkəl", "example": "A truck is a big vehicle.", "translation": "卡车是一种大型车辆。", "cue": "car、bus、truck 这些路上跑的车统称 vehicle。中间的 h 不发音。", "answers": ["交通工具", "车"]},
+  {"word": "traffic", "pos": "名词", "meaning": "交通；车流", "ipa": "ˈtræfɪk", "example": "The traffic is very bad this morning.", "translation": "今天早上路上堵得很厉害。", "cue": "traffic 不可数。堵车说 a traffic jam，红绿灯是 traffic light。", "answers": ["路况"]},
+  {"word": "railway", "pos": "名词", "meaning": "铁路", "ipa": "ˈreɪlˌweɪ", "example": "The railway station is near the park.", "translation": "火车站在公园附近。", "cue": "rail 是铁轨，way 是路。英国说 railway，美国多说 railroad。", "answers": ["铁道"]},
+  {"word": "platform", "pos": "名词", "meaning": "站台", "ipa": "ˈplætˌfɔrm", "example": "The train leaves from platform three.", "translation": "火车从三号站台开出。", "cue": "火车站里上下车的站台。几号站台就在 platform 后面加数字。", "answers": ["月台", "平台"]},
+  {"word": "underground", "pos": "名词", "meaning": "地铁；地下的", "ipa": "ˈʌndɚˌɡraʊnd", "example": "We took the underground to the museum.", "translation": "我们坐地铁去了博物馆。", "cue": "under 加 ground，地面以下。英国把地铁叫 the underground，美国说 subway。", "answers": ["地下"]},
+  {"word": "route", "pos": "名词", "meaning": "路线", "ipa": "rut", "example": "This is the fastest route to the airport.", "translation": "这是去机场最快的路线。", "cue": "route 是从一个地方到另一个地方走的路线。常见读法和 root 一样。", "answers": ["线路", "路"]},
+  {"word": "parking", "pos": "名词", "meaning": "停车；停车位", "ipa": "ˈpɑrkɪŋ", "example": "Parking is free on Sundays.", "translation": "星期天停车免费。", "cue": "park 当动词是停车，加 ing 就是停车这件事。No parking 是禁止停车。"},
+  {"word": "mile", "pos": "名词", "meaning": "英里", "ipa": "maɪl", "example": "The beach is two miles from here.", "translation": "海滩离这里两英里。", "cue": "美国路牌用 mile，一英里大约是一点六公里。"}
+ ],
+ "dialogue": {
+  "title": "赶火车",
+  "scene": "你坐朋友的车去火车站，路上堵车了。",
+  "lines": [
+   {"speaker": "A", "text": "Why are we so slow?", "translation": "我们怎么开得这么慢？"},
+   {"speaker": "B", "text": "The traffic is bad. There is a big truck in front of us.", "translation": "路上很堵。我们前面有一辆大卡车。"},
+   {"speaker": "A", "text": "Is there another route to the station?", "translation": "去车站还有别的路线吗？"},
+   {"speaker": "B", "text": "Yes, but it is five miles longer.", "translation": "有，不过要多走五英里。"},
+   {"speaker": "A", "text": "Our train leaves at nine from platform two.", "translation": "我们的火车九点从二号站台开。"},
+   {"speaker": "B", "text": "It's OK. We have time.", "translation": "没事。我们来得及。"},
+   {"speaker": "A", "text": "Is there parking at the station?", "translation": "车站有地方停车吗？"},
+   {"speaker": "B", "text": "Yes, and it is free.", "translation": "有，而且是免费的。"}
+  ],
+  "questions": [
+   {"question": "为什么车开得很慢？", "options": ["车坏了", "路上堵，前面有辆大卡车", "走错路了"], "answer": 1},
+   {"question": "火车从几号站台开？", "options": ["五号", "九号", "二号"], "answer": 2}
+  ]
+ }
+}

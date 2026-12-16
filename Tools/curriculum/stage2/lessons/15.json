@@ -1,0 +1,36 @@
+{
+ "lesson": 15,
+ "title": "蔬菜水果",
+ "words": [
+  {"word": "banana", "pos": "名词", "meaning": "香蕉", "ipa": "bəˈnænə", "example": "I eat a banana every morning.", "translation": "我每天早上吃一根香蕉。", "cue": "三个 a 夹着 b 和两个 n。重音在中间，前后两个 a 都读得很轻。"},
+  {"word": "lemon", "pos": "名词", "meaning": "柠檬", "ipa": "ˈlɛmən", "example": "I like lemon in my tea.", "translation": "我喜欢在茶里放柠檬。", "cue": "中文的「柠檬」就是照它的读音来的。重音在前，后面的 on 读得很轻。"},
+  {"word": "tomato", "pos": "名词", "meaning": "西红柿", "ipa": "təˈmeɪˌtoʊ", "example": "These tomatoes are very sweet.", "translation": "这些西红柿很甜。", "cue": "和 potato 的结尾一样，复数都加 es。美国读音中间是 may。", "answers": ["番茄"]},
+  {"word": "carrot", "pos": "名词", "meaning": "胡萝卜", "ipa": "ˈkɛrət", "example": "I put a carrot in the soup.", "translation": "我在汤里放了一根胡萝卜。", "cue": "两个 r，一个 t。开头读得像 care，不像 car。", "answers": ["红萝卜"]},
+  {"word": "onion", "pos": "名词", "meaning": "洋葱", "ipa": "ˈʌnjən", "example": "I always cry when I cut onions.", "translation": "我一切洋葱就流眼泪。", "cue": "开头的 o 读得和 up 的开头一样，不读成 oh。切它的时候会让人 cry。", "answers": ["葱头"]},
+  {"word": "bean", "pos": "名词", "meaning": "豆子", "ipa": "bin", "example": "We had rice and beans for lunch.", "translation": "我们午饭吃了米饭和豆子。", "cue": "ea 读长音，读短了就成了 bin。green beans 是四季豆，coffee beans 是咖啡豆。", "answers": ["豆", "豆类", "菜豆"]},
+  {"word": "pepper", "pos": "名词", "meaning": "胡椒粉；辣椒", "ipa": "ˈpɛpɚ", "example": "Can you pass the salt and pepper?", "translation": "能把盐和胡椒粉递给我吗？", "cue": "salt and pepper 是餐桌上的盐和胡椒粉。它也指辣椒，green pepper 是青椒。", "answers": ["胡椒", "甜椒", "青椒"]},
+  {"word": "vegetable", "pos": "名词", "meaning": "蔬菜", "ipa": "ˈvɛdʒtəbəl", "example": "Kids need to eat more vegetables.", "translation": "小孩要多吃蔬菜。", "cue": "结尾正好是 table。口语里只读三个音节，中间那个 e 不读。", "answers": ["菜", "青菜"]},
+  {"word": "salad", "pos": "名词", "meaning": "沙拉", "ipa": "ˈsæləd", "example": "I had a salad for lunch.", "translation": "我午饭吃了一份沙拉。", "cue": "「沙拉」就是它的音译。重音在前，结尾有个轻轻的 d，别丢掉。", "answers": ["色拉", "凉拌菜"]},
+  {"word": "juice", "pos": "名词", "meaning": "果汁", "ipa": "dʒus", "example": "Do you want some apple juice?", "translation": "你想喝点苹果汁吗？", "cue": "ui 和 fruit 里一样，读长长的「乌」。orange juice 是橙汁。", "answers": ["汁", "果蔬汁"]},
+  {"word": "jam", "pos": "名词", "meaning": "果酱", "ipa": "dʒæm", "example": "She put jam on her bread.", "translation": "她在面包上抹了果酱。", "cue": "抹面包的果酱，美国也常说 jelly。traffic jam 是堵车，车像果酱一样挤成一团。"},
+  {"word": "cream", "pos": "名词", "meaning": "奶油", "ipa": "krim", "example": "Do you want cream in your coffee?", "translation": "你的咖啡要加奶油吗？", "cue": "ea 读长音，和 bean 一样。前面放上 ice 就是冰淇淋，下一课会学到。", "answers": ["忌廉", "乳霜"]}
+ ],
+ "dialogue": {
+  "title": "在菜摊前",
+  "scene": "你在菜市场的摊位前买蔬菜和水果。",
+  "lines": [
+   {"speaker": "A", "text": "Hello. Are these tomatoes fresh?", "translation": "你好。这些西红柿新鲜吗？"},
+   {"speaker": "B", "text": "Yes, they came in this morning.", "translation": "新鲜，今天早上刚到的。"},
+   {"speaker": "A", "text": "Good. I want six tomatoes and two onions.", "translation": "好。我要六个西红柿和两个洋葱。"},
+   {"speaker": "B", "text": "Do you need any fruit? The bananas are very sweet.", "translation": "要水果吗？香蕉很甜。"},
+   {"speaker": "A", "text": "No, thanks. But I need a lemon for the salad.", "translation": "不用了，谢谢。不过我要一个柠檬做沙拉。"},
+   {"speaker": "B", "text": "Here you are. Anything else?", "translation": "给你。还要别的吗？"},
+   {"speaker": "A", "text": "Some carrots, please. My kids love them.", "translation": "再来点胡萝卜。我的孩子们很爱吃。"},
+   {"speaker": "B", "text": "OK. That is nine dollars.", "translation": "好的，一共九美元。"}
+  ],
+  "questions": [
+   {"question": "A 买了几个西红柿？", "options": ["两个", "六个", "九个"], "answer": 1},
+   {"question": "A 买柠檬做什么用？", "options": ["做沙拉", "泡茶", "做果汁"], "answer": 0}
+  ]
+ }
+}

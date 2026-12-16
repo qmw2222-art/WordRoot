@@ -124,6 +124,7 @@ enum BackupService {
         }
         let courseDays = snapshot.courseDays ?? []
         let course = (try? DailyCourse.bundled.get())?.preservingLegacyRecords(Set(courseDays.map(\.day)))
+        let stage2 = Stage2Course.bundled
         guard Set(snapshot.reviewCards.map(\.id)).count == snapshot.reviewCards.count,
               Set(snapshot.attempts.map(\.id)).count == snapshot.attempts.count,
               snapshot.reviewCards.allSatisfy({
@@ -138,6 +139,12 @@ enum BackupService {
               Set(courseDays.map(\.day)).count == courseDays.count,
               courseDays.allSatisfy({
                   if CourseDay.dayRange.contains($0.day) { return (0...5).contains($0.step) }
+                  if Stage2Course.records.contains($0.day) {
+                      guard snapshot.formatVersion >= 8, let lesson = stage2?.lesson(forRecord: $0.day) else { return false }
+                      let ids = $0.studiedIDs ?? []
+                      return (0...lesson.wordIDs.count).contains($0.step)
+                          && Set(ids).count == ids.count && Set(ids).isSubset(of: lesson.wordIDs)
+                  }
                   guard snapshot.formatVersion >= 3, let unit = course?.day(forRecord: $0.day) else { return false }
                   if CourseDay.dailyStartRecords.contains($0.day), snapshot.formatVersion < 7 || $0.studiedIDs == nil {
                       return false

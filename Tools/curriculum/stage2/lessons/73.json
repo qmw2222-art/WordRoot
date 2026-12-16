@@ -1,0 +1,36 @@
+{
+ "lesson": 73,
+ "title": "确切地说",
+ "words": [
+  {"word": "asleep", "pos": "形容词", "meaning": "睡着的", "ipa": "əˈslip", "example": "The baby is asleep in her bed.", "translation": "宝宝在她的小床上睡着了。", "cue": "sleep 前面加 a，表示正睡着。只放在 is、fall 后面，不放在名词前面。"},
+  {"word": "fair", "pos": "形容词", "meaning": "公平的；合理的", "ipa": "fɛr", "example": "It's not fair that I do all the work.", "translation": "活儿全让我干，这不公平。", "cue": "fair 是公平，读音和 hair 押韵。孩子常喊 It's not fair，就是「不公平」。"},
+  {"word": "final", "pos": "形容词", "meaning": "最后的；最终的", "ipa": "ˈfaɪnəl", "example": "This is the final week of school.", "translation": "这是学校的最后一周。", "cue": "final 是最后的、不会再变的。加 ly 变成 finally，就是「终于」。"},
+  {"word": "major", "pos": "形容词", "meaning": "主要的；重大的", "ipa": "ˈmeɪdʒɚ", "example": "Traffic is a major problem in this city.", "translation": "交通是这座城市的一个大问题。", "cue": "major 是大的、重要的，和 minor 相反。在美国，大学里的专业也叫 major。"},
+  {"word": "negative", "pos": "形容词", "meaning": "负面的；消极的；否定的", "ipa": "ˈnɛɡətɪv", "example": "Try not to be so negative.", "translation": "别这么消极。", "cue": "negative 开头的 ne 和 no、not、never 是一家的，都带「不」的意思。"},
+  {"word": "positive", "pos": "形容词", "meaning": "积极的；正面的", "ipa": "ˈpɑzətɪv", "example": "She is always positive about the future.", "translation": "她对未来总是很乐观。", "cue": "positive 和 negative 相反，是往好处想。中间的 s 读得像 z。"},
+  {"word": "specific", "pos": "形容词", "meaning": "具体的；特定的", "ipa": "spəˈsɪfɪk", "example": "Can you give me a specific example?", "translation": "你能给我举一个具体的例子吗？", "cue": "specific 是说得很具体、不笼统。重音在中间的 ci 上，两个 c 读音不同。"},
+  {"word": "particular", "pos": "形容词", "meaning": "特定的；特别的", "ipa": "pɚˈtɪkjəlɚ", "example": "Is there a particular color you like?", "translation": "你有特别喜欢的颜色吗？", "cue": "particular 指好多里面特别的那一个。in particular 是「尤其、特别是」。"},
+  {"word": "exact", "pos": "形容词", "meaning": "确切的；精确的", "ipa": "ɪɡˈzækt", "example": "I don't know the exact time.", "translation": "我不知道确切的时间。", "cue": "exact 是一点不差的。x 在这里读得像 gz，和 example 里的一样。"},
+  {"word": "based", "pos": "形容词", "meaning": "以…为基础的；位于…的", "ipa": "beɪst", "example": "The movie is based on a true story.", "translation": "这部电影是根据真实故事改编的。", "cue": "based on 是「根据、以什么为基础」。说公司 based in 某地，是总部在那里。", "answers": ["基于", "以什么为基础", "位于"]},
+  {"word": "included", "pos": "形容词", "meaning": "包括在内的", "ipa": "ɪnˈkludɪd", "example": "Breakfast is included in the price.", "translation": "价格里包含早餐。", "cue": "include 加 d，放在东西后面，表示这个已经算在里面了，不用另外付钱。"},
+  {"word": "including", "pos": "介词", "meaning": "包括", "ipa": "ɪnˈkludɪŋ", "example": "Six people came, including my brother.", "translation": "来了六个人，包括我哥哥。", "cue": "including 放在东西前面，用来举出其中的一部分。included 则放在后面。"}
+ ],
+ "dialogue": {
+  "title": "订一日游",
+  "scene": "你在旅行社的柜台，想订一个周六的城市一日游。",
+  "lines": [
+   {"speaker": "A", "text": "I'd like to book the city tour, please.", "translation": "我想订城市一日游。"},
+   {"speaker": "B", "text": "Sure. Is there a particular day you want?", "translation": "好的。您想订具体哪一天？"},
+   {"speaker": "A", "text": "Saturday. What is the exact price?", "translation": "周六。确切的价格是多少？"},
+   {"speaker": "B", "text": "Forty dollars, including lunch.", "translation": "四十美元，含午餐。"},
+   {"speaker": "A", "text": "Is the museum ticket included too?", "translation": "博物馆的门票也包括在内吗？"},
+   {"speaker": "B", "text": "Yes. The price is based on a group of ten.", "translation": "是的。这个价格是按十人团算的。"},
+   {"speaker": "A", "text": "That sounds fair. When is the final day to pay?", "translation": "听起来很合理。最晚哪天付款？"},
+   {"speaker": "B", "text": "Friday. People are very positive about this tour.", "translation": "周五。大家对这条线路的评价都很好。"}
+  ],
+  "questions": [
+   {"question": "四十美元里包括什么？", "options": ["只有车费", "午餐和博物馆门票", "晚餐和酒店"], "answer": 1},
+   {"question": "最晚哪天付款？", "options": ["周六", "周四", "周五"], "answer": 2}
+  ]
+ }
+}

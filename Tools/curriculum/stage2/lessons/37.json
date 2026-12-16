@@ -1,0 +1,35 @@
+{
+ "lesson": 37,
+ "title": "读书写字",
+ "words": [
+  {"word": "novel", "pos": "名词", "meaning": "小说", "ipa": "ˈnɑvəl", "example": "I am reading a long novel this month.", "translation": "这个月我在读一本很长的小说。", "cue": "novel 专指长篇小说，一整本书讲一个故事。重音在前面。", "answers": ["长篇小说"]},
+  {"word": "author", "pos": "名词", "meaning": "作者；作家", "ipa": "ˈɔθɚ", "example": "Who is the author of this novel?", "translation": "这本小说的作者是谁？", "cue": "au 读得和 draw 里的 aw 一样，th 要咬舌头。写这本书的人就是 author。"},
+  {"word": "title", "pos": "名词", "meaning": "标题；书名", "ipa": "ˈtaɪtəl", "example": "I forgot the title of the book.", "translation": "我忘了那本书的书名。", "cue": "书名、电影名、文章的标题都叫 title。i 读成字母 I 的音。", "answers": ["题目", "名称"]},
+  {"word": "essay", "pos": "名词", "meaning": "作文；短文", "ipa": "ˈɛseɪ", "example": "We have to write an essay about our town.", "translation": "我们得写一篇关于家乡小镇的作文。", "cue": "读起来像字母 S 加字母 A。学生在课上写的作文就是 essay。", "answers": ["文章", "论文", "散文"]},
+  {"word": "diary", "pos": "名词", "meaning": "日记", "ipa": "ˈdaɪəri", "example": "She writes in her diary every night.", "translation": "她每天晚上写日记。", "cue": "日记天天写，可以联想 day。注意是 i 在 a 前面，读成三个音节。", "answers": ["日记本"]},
+  {"word": "sentence", "pos": "名词", "meaning": "句子", "ipa": "ˈsɛntəns", "example": "Please read the first sentence again.", "translation": "请把第一句再读一遍。", "cue": "一个句子以大写字母开头，以句号结尾。几个 word 连起来就成了 sentence。"},
+  {"word": "phrase", "pos": "名词", "meaning": "短语；词组", "ipa": "freɪz", "example": "What does this phrase mean?", "translation": "这个短语是什么意思？", "cue": "ph 读成 f 的音，结尾 s 读成 z。比 word 长、比 sentence 短的就是 phrase。", "answers": ["说法", "用语"]},
+  {"word": "spell", "pos": "动词", "meaning": "拼写", "ipa": "spɛl", "example": "How do you spell your last name?", "translation": "你的姓怎么拼？", "cue": "问别人一个词怎么拼写，就说 How do you spell it。结尾是两个 l。", "answers": ["拼", "拼出"]},
+  {"word": "spelling", "pos": "名词", "meaning": "拼写；拼法", "ipa": "ˈspɛlɪŋ", "example": "Check your spelling before you send the email.", "translation": "发邮件之前检查一下拼写。", "cue": "spell 加 ing 变成名词。拼错了叫 spelling mistake。"},
+  {"word": "text", "pos": "名词", "meaning": "短信；文本；课文", "ipa": "tɛkst", "example": "Send me a text when you get home.", "translation": "到家了给我发条短信。", "cue": "结尾 xt 要把 k、s、t 三个音都读出来。也可以当动词，text me 就是给我发短信。", "answers": ["文字", "正文", "信息"]},
+  {"word": "topic", "pos": "名词", "meaning": "话题；主题", "ipa": "ˈtɑpɪk", "example": "Let's talk about another topic.", "translation": "我们聊点别的话题吧。", "cue": "开头是 top，可以想成排在最上面、大家要谈的那件事。", "answers": ["题目", "论题"]},
+  {"word": "column", "pos": "名词", "meaning": "专栏；栏；列", "ipa": "ˈkɑləm", "example": "He writes a weekly column for the newspaper.", "translation": "他每周给这家报纸写一篇专栏。", "cue": "结尾的 n 不发音。报纸上竖着排的一栏、表格里的一列，都叫 column。", "answers": ["柱子", "纵列"]}
+ ],
+ "dialogue": {
+  "title": "英语作文",
+  "scene": "你在写英语课的作文，请同学帮你看一看。",
+  "lines": [
+   {"speaker": "A", "text": "Can you look at my essay? It's for school.", "translation": "你能看看我的作文吗？是学校要交的。"},
+   {"speaker": "B", "text": "OK. What is the topic?", "translation": "好。主题是什么？"},
+   {"speaker": "A", "text": "My favorite novel and its author.", "translation": "我最喜欢的小说和它的作者。"},
+   {"speaker": "B", "text": "The first sentence is good, but check your spelling here.", "translation": "第一句写得不错，不过检查一下这里的拼写。"},
+   {"speaker": "A", "text": "Oh, how do you spell that word?", "translation": "哦，那个词怎么拼？"},
+   {"speaker": "B", "text": "Let me write it for you. And you need a title at the top.", "translation": "我写给你看。还有，你需要在最上面加个标题。"},
+   {"speaker": "A", "text": "Thanks. I'll send you a text when I finish.", "translation": "谢谢你。我写完了给你发短信。"}
+  ],
+  "questions": [
+   {"question": "作文的主题是什么？", "options": ["最喜欢的小说和作者", "我的日记", "一份报纸专栏"], "answer": 0},
+   {"question": "B 说作文还缺什么？", "options": ["第一句话", "一张照片", "一个标题"], "answer": 2}
+  ]
+ }
+}

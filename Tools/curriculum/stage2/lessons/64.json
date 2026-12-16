@@ -1,0 +1,36 @@
+{
+ "lesson": 64,
+ "title": "安排和办成",
+ "words": [
+  {"word": "arrange", "pos": "动词", "meaning": "安排；整理", "ipa": "əˈreɪndʒ", "example": "I arranged a meeting for Monday.", "translation": "我安排了星期一开会。", "cue": "arrange 是事先把时间地点定好。也指把东西摆整齐，比如 arrange flowers。", "answers": ["布置"]},
+  {"word": "arrangement", "pos": "名词", "meaning": "安排", "ipa": "əˈreɪndʒmənt", "example": "We made arrangements for the trip.", "translation": "我们为这次旅行做了安排。", "cue": "arrange 加 ment 变成名词。做安排说 make arrangements，常用复数。", "answers": ["布置"]},
+  {"word": "organize", "pos": "动词", "meaning": "组织；整理", "ipa": "ˈɔrɡəˌnaɪz", "example": "She organized a party for her mother.", "translation": "她为妈妈组织了一场派对。", "cue": "学过的 organization 是组织机构，动词是 organize。英国拼写结尾是 ise。", "answers": ["安排"]},
+  {"word": "prepare", "pos": "动词", "meaning": "准备", "ipa": "prɪˈpɛr", "example": "I need to prepare for the exam.", "translation": "我得为考试做准备。", "cue": "pre 表示「提前」。prepare for 是为某事做准备，prepare dinner 是做晚饭。", "answers": ["预备"]},
+  {"word": "manage", "pos": "动词", "meaning": "管理；设法做到", "ipa": "ˈmænɪdʒ", "example": "She manages a small hotel.", "translation": "她管理着一家小旅馆。", "cue": "学过的 manager 去掉 r 就是动词。manage to 做某事，是费了劲终于做成。", "answers": ["经营"]},
+  {"word": "apply", "pos": "动词", "meaning": "申请", "ipa": "əˈplaɪ", "example": "He applied for a job at the bank.", "translation": "他申请了银行的一份工作。", "cue": "apply for 是申请工作、签证。学过的 app 是 application 的缩写，和它同根。"},
+  {"word": "accept", "pos": "动词", "meaning": "接受", "ipa": "əkˈsɛpt", "example": "Do you accept credit cards?", "translation": "你们收信用卡吗？", "cue": "accept 是同意收下。别和 except 混：ac 开头是接受，ex 开头是除了。", "answers": ["收下", "同意"]},
+  {"word": "allow", "pos": "动词", "meaning": "允许", "ipa": "əˈlaʊ", "example": "Dogs are not allowed in the restaurant.", "translation": "狗不允许进餐厅。", "cue": "ow 读成 now 里的音。常用被动：be allowed to 做某事，就是可以做。", "answers": ["准许"]},
+  {"word": "involve", "pos": "动词", "meaning": "涉及；需要", "ipa": "ɪnˈvɑlv", "example": "The job involves working at night.", "translation": "这份工作需要上夜班。", "cue": "involve 是把人或事卷进来，「包含」某项内容。后面的动词用 ing 形式。", "answers": ["包含", "牵涉"]},
+  {"word": "achieve", "pos": "动词", "meaning": "实现；达到", "ipa": "əˈtʃiv", "example": "She worked hard to achieve her goal.", "translation": "她努力工作来实现自己的目标。", "cue": "achieve 是经过努力做成了。和 believe 一样，i 在 e 前面。", "answers": ["取得", "完成"]},
+  {"word": "succeed", "pos": "动词", "meaning": "成功", "ipa": "səkˈsid", "example": "I hope you succeed in your new job.", "translation": "希望你在新工作中取得成功。", "cue": "学过的 successful 是形容词，动词是 succeed。两个 c 两个 e，别漏写。"},
+  {"word": "fail", "pos": "动词", "meaning": "失败；不及格", "ipa": "feɪl", "example": "He failed his driving test.", "translation": "他驾照考试没通过。", "cue": "fail 和 succeed 相反。考试没过说 fail the exam。读音和 mail 押韵。", "answers": ["没通过"]}
+ ],
+ "dialogue": {
+  "title": "星期五的面试",
+  "scene": "你申请了一份酒店的工作，和朋友聊面试的事。",
+  "lines": [
+   {"speaker": "A", "text": "I applied for a job at a hotel last week.", "translation": "我上星期申请了一家酒店的工作。"},
+   {"speaker": "B", "text": "Great! Did they accept you?", "translation": "太好了！他们录用你了吗？"},
+   {"speaker": "A", "text": "Not yet. They arranged an interview for Friday.", "translation": "还没有。他们安排了星期五面试。"},
+   {"speaker": "B", "text": "Then you need to prepare well. What does the job involve?", "translation": "那你得好好准备。这份工作要做些什么？"},
+   {"speaker": "A", "text": "I would organize events and manage a small team.", "translation": "我要组织活动，还要管理一个小团队。"},
+   {"speaker": "B", "text": "You can do it. I know you'll succeed.", "translation": "你能行的。我知道你会成功。"},
+   {"speaker": "A", "text": "Thanks. I just hope I don't fail the interview.", "translation": "谢谢。我只希望面试别搞砸。"},
+   {"speaker": "B", "text": "You won't. Call me after it.", "translation": "不会的。面试完给我打电话。"}
+  ],
+  "questions": [
+   {"question": "面试安排在哪一天？", "options": ["星期五", "星期一", "星期三"], "answer": 0},
+   {"question": "这份工作要做什么？", "options": ["打扫房间", "组织活动、管理团队", "在前台接电话"], "answer": 1}
+  ]
+ }
+}

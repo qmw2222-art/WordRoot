@@ -1,0 +1,36 @@
+{
+ "lesson": 21,
+ "title": "健康的习惯",
+ "words": [
+  {"word": "diet", "pos": "名词", "meaning": "日常饮食；节食", "ipa": "ˈdaɪət", "example": "Fruit is an important part of my diet.", "translation": "水果是我日常饮食的重要部分。", "cue": "diet 指平时吃的东西。说 on a diet 就是在节食减肥。", "answers": ["饮食"]},
+  {"word": "exercise", "pos": "动词", "meaning": "锻炼；练习", "ipa": "ˈɛksɚˌsaɪz", "example": "I exercise for thirty minutes every morning.", "translation": "我每天早上锻炼三十分钟。", "cue": "exercise 既是动词也是名词。做运动可以说 do exercise。", "answers": ["运动"]},
+  {"word": "gym", "pos": "名词", "meaning": "健身房", "ipa": "dʒɪm", "example": "She goes to the gym after work.", "translation": "她下班后去健身房。", "cue": "gym 开头的 g 读得像 j，中间的 y 读短音。去健身说 go to the gym。"},
+  {"word": "habit", "pos": "名词", "meaning": "习惯", "ipa": "ˈhæbɪt", "example": "Reading before bed is a good habit.", "translation": "睡前看书是个好习惯。", "cue": "好习惯是 a good habit，坏习惯是 a bad habit。"},
+  {"word": "smoking", "pos": "名词", "meaning": "吸烟", "ipa": "ˈsmoʊkɪŋ", "example": "Smoking is bad for your health.", "translation": "吸烟有害健康。", "cue": "smoke 是烟，也是吸烟，加 ing 指吸烟这件事。No smoking 是禁止吸烟。", "answers": ["抽烟"]},
+  {"word": "cigarette", "pos": "名词", "meaning": "香烟", "ipa": "ˌsɪɡəˈrɛt", "example": "He smokes ten cigarettes a day.", "translation": "他一天抽十支烟。", "cue": "cigarette 是一支一支的香烟。开头的 c 读 s 的音，结尾 e 不发音。", "answers": ["烟"]},
+  {"word": "drug", "pos": "名词", "meaning": "药物；毒品", "ipa": "drʌɡ", "example": "This drug helps with the pain.", "translation": "这种药能止痛。", "cue": "drug 既指药，也指毒品，看上下文。日常吃的药更常说 medicine。", "answers": ["药"]},
+  {"word": "stress", "pos": "名词", "meaning": "压力", "ipa": "strɛs", "example": "Too much stress can make you sick.", "translation": "压力太大会让人生病。", "cue": "工作压力大可以说 too much stress at work。结尾两个 s。"},
+  {"word": "relax", "pos": "动词", "meaning": "放松", "ipa": "rɪˈlæks", "example": "I listen to music to relax.", "translation": "我听音乐放松。", "cue": "重音在后面的 lax 上。别人太紧张时，可以对他说一声 Relax。", "answers": ["休息"]},
+  {"word": "weak", "pos": "形容词", "meaning": "虚弱的；弱的", "ipa": "wik", "example": "I still feel weak after the flu.", "translation": "流感过后我还是觉得没力气。", "cue": "weak 是 strong 的反义词。读音和 week 一样，拼写不同。", "answers": ["没力气的"]},
+  {"word": "virus", "pos": "名词", "meaning": "病毒", "ipa": "ˈvaɪrəs", "example": "The flu is caused by a virus.", "translation": "流感是由病毒引起的。", "cue": "virus 里的 i 读得像字母 I。电脑病毒也叫 virus。"},
+  {"word": "energy", "pos": "名词", "meaning": "精力；能量", "ipa": "ˈɛnɚdʒi", "example": "Children have so much energy.", "translation": "小孩子精力真旺盛。", "cue": "energy 里的 g 读得像 j。累得没劲就说 I have no energy。", "answers": ["活力", "能源"]}
+ ],
+ "dialogue": {
+  "title": "换个活法",
+  "scene": "你的朋友 Ben 看起来很累，你们聊起生活习惯。",
+  "lines": [
+   {"speaker": "A", "text": "You look tired, Ben. Are you okay?", "translation": "Ben，你看起来很累。还好吗？"},
+   {"speaker": "B", "text": "I have too much stress at work, and I have no energy.", "translation": "我工作压力太大，一点精力都没有。"},
+   {"speaker": "A", "text": "Do you exercise?", "translation": "你锻炼吗？"},
+   {"speaker": "B", "text": "No. And my diet is bad. I eat chips every night.", "translation": "不锻炼。我吃得也不好，每天晚上都吃薯片。"},
+   {"speaker": "A", "text": "Come to the gym with me. It helps me relax.", "translation": "跟我去健身房吧。那能让我放松。"},
+   {"speaker": "B", "text": "Okay. I want to change my habits.", "translation": "好。我想改改我的习惯。"},
+   {"speaker": "A", "text": "Good. Let's start tomorrow morning.", "translation": "很好。我们明天早上就开始。"},
+   {"speaker": "B", "text": "All right. See you at the gym.", "translation": "行。健身房见。"}
+  ],
+  "questions": [
+   {"question": "Ben 为什么没有精力？", "options": ["工作压力太大", "得了流感", "昨晚没睡觉"], "answer": 0},
+   {"question": "朋友建议 Ben 做什么？", "options": ["去看医生", "少抽烟", "一起去健身房"], "answer": 2}
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "lesson": 32,
+ "title": "画画和艺术",
+ "words": [
+  {"word": "artist", "pos": "名词", "meaning": "艺术家；画家", "ipa": "ˈɑrtɪst", "example": "The artist works in a small room.", "translation": "这位艺术家在一个小房间里工作。", "cue": "art 是艺术，加 ist 就是做艺术的人。画家、歌手都可以叫 artist。"},
+  {"word": "painter", "pos": "名词", "meaning": "画家；油漆工", "ipa": "ˈpeɪntɚ", "example": "My grandfather was a painter.", "translation": "我爷爷是一位画家。", "cue": "paint 加 er，用颜料画画的人。给房子刷漆的工人也叫 painter。"},
+  {"word": "painting", "pos": "名词", "meaning": "画；油画；绘画", "ipa": "ˈpeɪntɪŋ", "example": "There is a painting of a horse on the wall.", "translation": "墙上有一幅画着马的画。", "cue": "paint 加 ing。一幅用颜料画出来的画就是 a painting。"},
+  {"word": "draw", "pos": "动词", "meaning": "画", "ipa": "drɔ", "example": "Can you draw a cat for me?", "translation": "你能给我画一只猫吗？", "cue": "用笔画线条是 draw，用颜料上色是 paint。过去式是 drew。", "answers": ["画画", "绘画"]},
+  {"word": "drawing", "pos": "名词", "meaning": "图画；素描", "ipa": "ˈdrɔɪŋ", "example": "Her drawing of the garden is beautiful.", "translation": "她画的花园很美。", "cue": "draw 加 ing。用铅笔或钢笔画的画叫 drawing，用颜料画的叫 painting。", "answers": ["画"]},
+  {"word": "image", "pos": "名词", "meaning": "图像；形象", "ipa": "ˈɪmɪdʒ", "example": "The image on my phone is not clear.", "translation": "我手机上的图像不清楚。", "cue": "重音在前面，结尾 age 读得很轻。屏幕上看到的图片都可以叫 image。", "answers": ["图片", "影像"]},
+  {"word": "photo", "pos": "名词", "meaning": "照片", "ipa": "ˈfoʊtoʊ", "example": "Can you take a photo of us?", "translation": "你能给我们拍张照吗？", "cue": "ph 读成 f 的音。拍照是 take a photo，photo 是 photograph 的简短说法。", "answers": ["相片"]},
+  {"word": "poster", "pos": "名词", "meaning": "海报", "ipa": "ˈpoʊstɚ", "example": "He put a movie poster on his wall.", "translation": "他在墙上贴了一张电影海报。", "cue": "o 读成字母 O 的音。贴在墙上的大张宣传画就是 poster。"},
+  {"word": "creative", "pos": "形容词", "meaning": "有创造力的；创造性的", "ipa": "kriˈeɪtɪv", "example": "She is a very creative cook.", "translation": "她是个很有创意的厨师。", "cue": "重音在中间的 a 上，读成字母 A 的音。夸人点子多、有新意，就说 creative。", "answers": ["有创意的"]},
+  {"word": "original", "pos": "形容词", "meaning": "原来的；原创的", "ipa": "əˈrɪdʒənəl", "example": "Is this the original painting?", "translation": "这是原画吗？", "cue": "重音在第二个音节 ri 上。最早的那一份、不是照别人做的，都叫 original。", "answers": ["最初的", "原始的"]},
+  {"word": "festival", "pos": "名词", "meaning": "节日；艺术节", "ipa": "ˈfɛstəvəl", "example": "The music festival starts on Friday.", "translation": "音乐节星期五开始。", "cue": "音乐节是 music festival，电影节是 film festival。春节叫 Spring Festival。"},
+  {"word": "dancer", "pos": "名词", "meaning": "舞者；舞蹈演员", "ipa": "ˈdænsɚ", "example": "She wants to be a dancer.", "translation": "她想当一名舞蹈演员。", "cue": "dance 加 r 就是跳舞的人，和 sing 变 singer、paint 变 painter 一样。", "answers": ["跳舞的人"]}
+ ],
+ "dialogue": {
+  "title": "逛艺术节",
+  "scene": "你和朋友在艺术节上看画，想买一幅带回家。",
+  "lines": [
+   {"speaker": "A", "text": "Look at this painting. I love the colors.", "translation": "看这幅画。我很喜欢这些颜色。"},
+   {"speaker": "B", "text": "Me too. Who is the artist?", "translation": "我也是。画家是谁？"},
+   {"speaker": "A", "text": "A young painter from this town. She is here at the festival.", "translation": "本地的一位年轻画家。她就在艺术节现场。"},
+   {"speaker": "B", "text": "She is very creative. Is this the original?", "translation": "她很有创造力。这是原作吗？"},
+   {"speaker": "A", "text": "Yes, but it is too expensive for me. I'll buy the poster.", "translation": "是的，不过对我来说太贵了。我买张海报吧。"},
+   {"speaker": "B", "text": "Good idea. Can I take a photo of you with it?", "translation": "好主意。我能给你和它拍张合照吗？"},
+   {"speaker": "A", "text": "Yes, please. Then let's go and see the drawings.", "translation": "好啊。然后我们去看素描吧。"}
+  ],
+  "questions": [
+   {"question": "A 最后决定买什么？", "options": ["原画", "一张照片", "海报"], "answer": 2},
+   {"question": "A 为什么不买原画？", "options": ["太贵了", "颜色不好看", "画家不在"], "answer": 0}
+  ]
+ }
+}

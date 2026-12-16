@@ -91,8 +91,11 @@ struct StudyCard<Usage: View>: View {
         self.showsExample = showsExample; self.usage = usage(); self.inferenceRevealed = inferenceRevealed
     }
 
+    /// Lesson cards read themselves aloud; cards opened elsewhere wait for a tap.
+    private var guided: Bool { ["course", "family", "stage2"].contains(prefix) }
+
     private var firstListen: Bool {
-        (prefix == "course" || prefix == "family") && firstWord.waiting(automatic: autoGuide, screenReader: voiceOver)
+        guided && firstWord.waiting(automatic: autoGuide, screenReader: voiceOver)
     }
 
     var body: some View {
@@ -116,7 +119,7 @@ struct StudyCard<Usage: View>: View {
             if old == soundID, new != soundID { firstWord.show() }
         }
         .task(id: soundID) {
-            guard prefix == "course" || prefix == "family", autoGuide else { firstWord.show(); return }
+            guard guided, autoGuide else { firstWord.show(); return }
             if speaker.activeID != soundID { failed = !speaker.toggleGuide(id: soundID, lines: inferenceRevealed == false ? word.clueNarration : word.studyNarration) }
             if failed { firstWord.show() }
         }
@@ -202,6 +205,8 @@ struct StudyCard<Usage: View>: View {
     }
 
     private var partOfSpeechNote: String? {
+        // Second-stage cards stay plain: no part of speech and no formation line.
+        if word.isStage2 { return nil }
         let shown = !word.id.hasPrefix("basic.") || ["名词", "动词", "介词", "形容词", "副词"].contains(word.partOfSpeech)
         return shown ? word.partOfSpeech : nil
     }
@@ -262,7 +267,7 @@ struct StudyCard<Usage: View>: View {
             if let parts = word.parts, let combined = word.combined {
                 WordPartsView(word: word, parts: parts, combined: combined, formation: word.formation, soundID: soundID, prefix: prefix)
             }
-            if word.parts == nil && !word.id.hasPrefix("basic.") {
+            if word.parts == nil && !word.id.hasPrefix("basic.") && !word.isStage2 {
                 Text(word.formation).font(.title3.weight(.medium)).foregroundStyle(MapStyle.pine)
                     .accessibilityIdentifier(prefix + ".formation")
             }

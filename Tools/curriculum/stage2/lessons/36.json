@@ -1,0 +1,36 @@
+{
+ "lesson": 36,
+ "title": "新闻媒体",
+ "words": [
+  {"word": "newspaper", "pos": "名词", "meaning": "报纸", "ipa": "ˈnuzˌpeɪpɚ", "example": "My father reads the newspaper every morning.", "translation": "我爸爸每天早上看报纸。", "cue": "news 是新闻，paper 是纸，印着新闻的纸就是报纸。口语里也只说 paper。"},
+  {"word": "magazine", "pos": "名词", "meaning": "杂志", "ipa": "ˈmæɡəˌzin", "example": "I bought a magazine for the train ride.", "translation": "我买了本杂志在火车上看。", "cue": "结尾的 zine 读成长音「辛」，不要读成 line 那样。", "answers": ["期刊"]},
+  {"word": "article", "pos": "名词", "meaning": "文章", "ipa": "ˈɑrtɪkəl", "example": "I read an article about healthy food.", "translation": "我读了一篇关于健康饮食的文章。", "cue": "报纸、杂志、网站上的一篇文章就是 an article，开头和 art 一样读。", "answers": ["报道"]},
+  {"word": "journalist", "pos": "名词", "meaning": "记者；新闻工作者", "ipa": "ˈdʒɝnəlɪst", "example": "She works as a journalist for a magazine.", "translation": "她在一家杂志社当记者。", "cue": "和 artist 一样用 ist 表示人。our 在这里读得和 bird 中间的音一样。"},
+  {"word": "reporter", "pos": "名词", "meaning": "记者", "ipa": "rɪˈpɔrtɚ", "example": "A reporter asked him some questions.", "translation": "一位记者问了他几个问题。", "cue": "report 加 er。去现场跑新闻的记者叫 reporter，journalist 的范围更大。", "answers": ["通讯员"]},
+  {"word": "report", "pos": "名词", "meaning": "报告；报道", "ipa": "rɪˈpɔrt", "example": "I have to write a report by Friday.", "translation": "我星期五之前得写一份报告。", "cue": "重音在后面的 port 上。工作报告和新闻报道都是 report，也可以当动词。", "answers": ["汇报"]},
+  {"word": "radio", "pos": "名词", "meaning": "收音机；广播", "ipa": "ˈreɪdioʊ", "example": "I listen to the radio in the car.", "translation": "我在车里听广播。", "cue": "三个音节，a 读成字母 A 的音。听广播是 listen to the radio。", "answers": ["电台", "无线电"]},
+  {"word": "television", "pos": "名词", "meaning": "电视；电视机", "ipa": "ˈtɛləˌvɪʒən", "example": "We bought a new television last week.", "translation": "我们上星期买了一台新电视。", "cue": "tele 是远，vision 是看到的画面，从远处传来的画面就是电视。"},
+  {"word": "TV", "pos": "名词", "meaning": "电视", "ipa": "ˌtiˈvi", "example": "What's on TV tonight?", "translation": "今晚电视上有什么节目？", "cue": "television 的简写，读两个字母 T 和 V。看电视是 watch TV，不加 the。", "answers": ["电视机"]},
+  {"word": "program", "pos": "名词", "meaning": "节目；程序；计划", "ipa": "ˈproʊˌɡræm", "example": "This TV program is about animals.", "translation": "这个电视节目是讲动物的。", "cue": "电视节目、电脑程序、活动计划都是 program。这是美式拼法，英国人结尾多写 me。", "answers": ["项目", "方案"]},
+  {"word": "media", "pos": "名词", "meaning": "媒体", "ipa": "ˈmidiə", "example": "The story was all over the media.", "translation": "这件事各家媒体都在报道。", "cue": "报纸、电视、网络合起来叫 the media。me 读长音，像中文的「米」。", "answers": ["传媒"]},
+  {"word": "interview", "pos": "名词", "meaning": "采访；面试", "ipa": "ˈɪntɚˌvju", "example": "I have a job interview tomorrow morning.", "translation": "我明天上午有一场工作面试。", "cue": "inter 是相互，view 是看，面对面互相看着谈。记者采访和找工作面试都用它。", "answers": ["访谈", "面谈"]}
+ ],
+ "dialogue": {
+  "title": "上电视了",
+  "scene": "你的朋友开了一家小餐馆，她告诉你有记者来采访了她。",
+  "lines": [
+   {"speaker": "A", "text": "Listen! A reporter came to my restaurant today.", "translation": "你听我说！今天有位记者来我的餐馆了。"},
+   {"speaker": "B", "text": "Really? From a newspaper?", "translation": "真的吗？是报社的？"},
+   {"speaker": "A", "text": "No, from a TV program about food.", "translation": "不是，是一个电视美食节目的。"},
+   {"speaker": "B", "text": "Wow! Did she interview you?", "translation": "哇！她采访你了吗？"},
+   {"speaker": "A", "text": "Yes, for ten minutes. It was great.", "translation": "采访了，有十分钟。感觉很棒。"},
+   {"speaker": "B", "text": "When can I see it on television?", "translation": "我什么时候能在电视上看到？"},
+   {"speaker": "A", "text": "Next Sunday night. There will be an article in a magazine, too.", "translation": "下星期天晚上。杂志上还会有一篇文章。"},
+   {"speaker": "B", "text": "You are in the media now! I'll watch it.", "translation": "你现在上媒体了！我一定看。"}
+  ],
+  "questions": [
+   {"question": "那位记者是哪里来的？", "options": ["一家报社", "一个电视节目", "一家电台"], "answer": 1},
+   {"question": "节目什么时候播出？", "options": ["下星期天晚上", "今天晚上", "明天上午"], "answer": 0}
+  ]
+ }
+}

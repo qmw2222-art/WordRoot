@@ -1,0 +1,36 @@
+{
+ "lesson": 49,
+ "title": "真不错",
+ "words": [
+  {"word": "amazing", "pos": "形容词", "meaning": "令人惊叹的；太棒了", "ipa": "əˈmeɪzɪŋ", "example": "The food at that restaurant is amazing.", "translation": "那家餐厅的菜好吃极了。", "cue": "比 very good 强得多，好到让人吃惊。重音在中间的 ma 上。", "answers": ["了不起的", "惊人的"]},
+  {"word": "brilliant", "pos": "形容词", "meaning": "极好的；聪明的", "ipa": "ˈbrɪljənt", "example": "What a brilliant idea!", "translation": "这主意太妙了！", "cue": "夸主意、夸人聪明都能用。英国人爱说 Brilliant 表示太棒了，美国人多说 great。", "answers": ["出色的", "绝妙的"]},
+  {"word": "excellent", "pos": "形容词", "meaning": "优秀的；极好的", "ipa": "ˈɛksələnt", "example": "The service at this hotel is excellent.", "translation": "这家旅馆的服务非常好。", "cue": "老师写在作业上的 Excellent 就是「优秀」。重音在开头。", "answers": ["出色的", "杰出的"]},
+  {"word": "fantastic", "pos": "形容词", "meaning": "极好的；太棒了", "ipa": "fænˈtæstɪk", "example": "We had a fantastic weekend at the beach.", "translation": "我们在海边过了一个特别棒的周末。", "cue": "口语里表示「太棒了」。重音在中间的 tas 上。", "answers": ["了不起的", "精彩的"]},
+  {"word": "wonderful", "pos": "形容词", "meaning": "美妙的；极好的", "ipa": "ˈwʌndɚfəl", "example": "We had a wonderful dinner last night.", "translation": "我们昨晚吃了一顿特别棒的晚餐。", "cue": "wonder 加 ful。结尾的 ful 只写一个 l，beautiful 也是这样。", "answers": ["精彩的", "很棒的"]},
+  {"word": "perfect", "pos": "形容词", "meaning": "完美的", "ipa": "ˈpɝfɪkt", "example": "The weather is perfect for a walk.", "translation": "这天气正适合散步。", "cue": "一点毛病都没有。别人提议正合你意时，回一句 Perfect 就行。", "answers": ["理想的", "正合适的"]},
+  {"word": "ideal", "pos": "形容词", "meaning": "理想的；最合适的", "ipa": "aɪˈdiəl", "example": "This small house is ideal for two people.", "translation": "这座小房子最适合两个人住。", "cue": "idea 后面加一个 l。适合谁、适合做什么，说 ideal for。"},
+  {"word": "cool", "pos": "形容词", "meaning": "凉爽的；很酷的", "ipa": "kul", "example": "It gets cool here in the evening.", "translation": "这里傍晚会变凉快。", "cue": "比 cold 暖一点，凉快舒服。口语里说 Cool 是「真酷、挺好」。", "answers": ["凉的", "酷的", "凉快的"]},
+  {"word": "popular", "pos": "形容词", "meaning": "受欢迎的；流行的", "ipa": "ˈpɑpjəlɚ", "example": "This song is very popular with young people.", "translation": "这首歌在年轻人中很受欢迎。", "cue": "流行音乐 pop music 的 pop 就是它的缩写。受谁欢迎用 popular with。"},
+  {"word": "famous", "pos": "形容词", "meaning": "著名的", "ipa": "ˈfeɪməs", "example": "The city is famous for its food.", "translation": "这座城市以美食闻名。", "cue": "因为什么出名，说 famous for。popular 是受欢迎，famous 是名气大。", "answers": ["有名的", "出名的"]},
+  {"word": "successful", "pos": "形容词", "meaning": "成功的", "ipa": "səkˈsɛsfəl", "example": "She is a successful writer.", "translation": "她是一位成功的作家。", "cue": "拼写要小心：两个 c、两个 s，结尾 ful 一个 l。", "answers": ["有成就的"]},
+  {"word": "interesting", "pos": "形容词", "meaning": "有趣的", "ipa": "ˈɪntrəstɪŋ", "example": "I read an interesting story last night.", "translation": "我昨晚读了一个有趣的故事。", "cue": "和 boring 相反，是让人想了解下去的有意思。通常读成三个音节。", "answers": ["有意思的"]}
+ ],
+ "dialogue": {
+  "title": "那家新餐厅",
+  "scene": "你刚去过一家新开的餐厅，朋友问你感觉怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How was the new restaurant?", "translation": "那家新餐厅怎么样？"},
+   {"speaker": "B", "text": "It was fantastic! The fish was perfect.", "translation": "太棒了！鱼做得很完美。"},
+   {"speaker": "A", "text": "I hear it's very popular now.", "translation": "我听说它现在很火。"},
+   {"speaker": "B", "text": "Yes. The cook is famous, and the service is excellent.", "translation": "是的。厨师很有名，服务也非常好。"},
+   {"speaker": "A", "text": "Sounds wonderful. Is it expensive?", "translation": "听起来真不错。贵吗？"},
+   {"speaker": "B", "text": "Not really. It's ideal for a family dinner.", "translation": "不太贵，很适合一家人去吃晚饭。"},
+   {"speaker": "A", "text": "Cool! Let's go there on Saturday.", "translation": "好啊！我们星期六去吧。"},
+   {"speaker": "B", "text": "Brilliant idea. I'll book a table.", "translation": "好主意。我来订位。"}
+  ],
+  "questions": [
+   {"question": "B 觉得那家餐厅怎么样？", "options": ["太贵了", "非常棒", "很普通"], "answer": 1},
+   {"question": "他们打算星期六做什么？", "options": ["在家做鱼", "去见那位厨师", "去那家餐厅吃饭"], "answer": 2}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 16,
+ "title": "吃点喝点",
+ "words": [
+  {"word": "chicken", "pos": "名词", "meaning": "鸡肉；鸡", "ipa": "ˈtʃɪkən", "example": "We are having chicken for dinner.", "translation": "我们晚饭吃鸡肉。", "cue": "活的鸡和鸡肉都是 chicken。和 kitchen 长得像，这个是 ch 开头。"},
+  {"word": "beef", "pos": "名词", "meaning": "牛肉", "ipa": "bif", "example": "Do you want beef or chicken?", "translation": "你要牛肉还是鸡肉？", "cue": "cow 是活的牛，端上桌的牛肉叫 beef。两个 e 读长音。"},
+  {"word": "sandwich", "pos": "名词", "meaning": "三明治", "ipa": "ˈsændwɪtʃ", "example": "I made a cheese sandwich for lunch.", "translation": "我午饭做了一个奶酪三明治。", "cue": "「三明治」就是它的音译。开头是 sand，结尾是 wich，中间的 d 常常读不出来。", "answers": ["三文治"]},
+  {"word": "chocolate", "pos": "名词", "meaning": "巧克力", "ipa": "ˈtʃɔklət", "example": "She gave me a box of chocolates.", "translation": "她送了我一盒巧克力。", "cue": "「巧克力」是音译。口语只读两个音节，中间的 o 不读，结尾不读成 late。", "answers": ["朱古力"]},
+  {"word": "biscuit", "pos": "名词", "meaning": "饼干", "ipa": "ˈbɪskət", "example": "I had a biscuit with my tea.", "translation": "我喝茶的时候吃了一块饼干。", "cue": "英国的 biscuit 是饼干，美国叫 cookie。字母 u 不发音，结尾读得像 kit。", "answers": ["小圆饼", "曲奇"]},
+  {"word": "chip", "pos": "名词", "meaning": "薯片；薯条", "ipa": "tʃɪp", "example": "We had fish and chips by the sea.", "translation": "我们在海边吃了炸鱼薯条。", "cue": "英国的 chips 是炸薯条，美国的 chips 是薯片，薯条在美国叫 fries。", "answers": ["炸薯条", "炸薯片", "炸土豆片"]},
+  {"word": "ice cream", "pos": "名词", "meaning": "冰淇淋", "ipa": "ˈaɪs ˌkrim", "example": "The kids want ice cream after dinner.", "translation": "孩子们晚饭后想吃冰淇淋。", "cue": "ice 是冰，cream 是奶油，两个词分开写，重音在 ice 上。", "answers": ["冰激凌", "雪糕"]},
+  {"word": "sauce", "pos": "名词", "meaning": "酱汁；调味汁", "ipa": "sɔs", "example": "This sauce is good with chicken.", "translation": "这种酱汁配鸡肉很好吃。", "cue": "au 读得和 thought 中间一样，结尾的 e 不读。tomato sauce 是番茄酱汁。", "answers": ["酱", "酱料", "沙司", "调味酱"]},
+  {"word": "beer", "pos": "名词", "meaning": "啤酒", "ipa": "bɪr", "example": "He drinks a beer after work.", "translation": "他下班后喝一杯啤酒。", "cue": "「啤酒」的「啤」就是照它读的，读音和 near 押韵。一杯啤酒可以直接说 a beer。", "answers": ["一杯啤酒"]},
+  {"word": "bar", "pos": "名词", "meaning": "酒吧；吧台", "ipa": "bɑr", "example": "We met at a bar near the station.", "translation": "我们在车站附近的一家酒吧见了面。", "cue": "「酒吧」的「吧」就是它的音译，读音和 car 押韵。a chocolate bar 是一条巧克力。", "answers": ["条", "块"]},
+  {"word": "pub", "pos": "名词", "meaning": "酒馆", "ipa": "pʌb", "example": "They go to the pub on Fridays.", "translation": "他们每到星期五都去酒馆。", "cue": "英国街头的小酒馆，能喝酒也能吃饭。美国一般就说 bar。", "answers": ["酒吧", "小酒馆"]},
+  {"word": "cafe", "pos": "名词", "meaning": "咖啡馆", "ipa": "kæˈfeɪ", "example": "There is a nice cafe near my office.", "translation": "我办公室附近有一家不错的咖啡馆。", "cue": "卖 coffee 和简单饭菜的小店。重音在后面，fe 读得和 day 押韵。", "answers": ["咖啡店", "咖啡厅", "小餐馆"]}
+ ],
+ "dialogue": {
+  "title": "吃点什么",
+  "scene": "你和朋友坐在咖啡馆里商量吃什么。",
+  "lines": [
+   {"speaker": "A", "text": "I am hungry. What do you want to eat?", "translation": "我饿了。你想吃什么？"},
+   {"speaker": "B", "text": "A chicken sandwich and some chips. And you?", "translation": "一个鸡肉三明治，再来点薯片。你呢？"},
+   {"speaker": "A", "text": "I will have the beef with tomato sauce.", "translation": "我要番茄酱汁牛肉。"},
+   {"speaker": "B", "text": "Good idea. Do you want a beer?", "translation": "好主意。你要啤酒吗？"},
+   {"speaker": "A", "text": "No, thanks. Just water for me.", "translation": "不了，谢谢。我喝水就行。"},
+   {"speaker": "B", "text": "Shall we have ice cream after that?", "translation": "吃完以后我们再来点冰淇淋好吗？"},
+   {"speaker": "A", "text": "Yes! I want chocolate ice cream.", "translation": "好啊！我要巧克力冰淇淋。"},
+   {"speaker": "B", "text": "Me too. I love this cafe.", "translation": "我也要。我很喜欢这家咖啡馆。"}
+  ],
+  "questions": [
+   {"question": "B 想吃什么？", "options": ["鸡肉三明治和薯片", "番茄酱汁牛肉", "巧克力"], "answer": 0},
+   {"question": "A 想喝什么？", "options": ["啤酒", "咖啡", "水"], "answer": 2}
+  ]
+ }
+}

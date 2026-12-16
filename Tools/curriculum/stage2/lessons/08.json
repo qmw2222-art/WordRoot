@@ -1,0 +1,35 @@
+{
+ "lesson": 8,
+ "title": "常用的小词",
+ "words": [
+  {"word": "belong", "pos": "动词", "meaning": "属于", "ipa": "bɪˈlɔŋ", "example": "This book belongs to me.", "translation": "这本书是我的。", "cue": "belong 后面要加 to，belong to me 就是属于我、是我的。"},
+  {"word": "possession", "pos": "名词", "meaning": "所有物；财产", "ipa": "pəˈzɛʃən", "example": "Please take all your possessions with you.", "translation": "请带好您所有的随身物品。", "cue": "possession 是自己拥有的东西，常用复数。中间和后面各有两个 s。", "answers": ["个人物品", "拥有"]},
+  {"word": "matter", "pos": "动词", "meaning": "要紧；问题", "ipa": "ˈmætɚ", "example": "The price doesn't matter to me.", "translation": "价钱对我来说无所谓。", "cue": "It doesn't matter 是没关系。What's the matter 是问怎么了。", "answers": ["有关系", "事情", "重要"]},
+  {"word": "miss", "pos": "动词", "meaning": "错过；想念", "ipa": "mɪs", "example": "I miss my family very much.", "translation": "我非常想念家人。", "cue": "miss 有两个常用意思：没赶上车是 miss the bus，想念你是 miss you。", "answers": ["没赶上"]},
+  {"word": "lie", "pos": "动词", "meaning": "躺；说谎", "ipa": "laɪ", "example": "The cat likes to lie in the sun.", "translation": "这只猫喜欢躺在太阳下。", "cue": "lie 是躺着。它还有说谎的意思，要看上下文来分。", "answers": ["躺下", "撒谎"]},
+  {"word": "fit", "pos": "动词", "meaning": "合身；适合", "ipa": "fɪt", "example": "These shoes don't fit me.", "translation": "这双鞋我穿不合脚。", "cue": "fit 说的是大小合适。衣服鞋子大小不对，就说 don't fit me。", "answers": ["合适", "合脚"]},
+  {"word": "solve", "pos": "动词", "meaning": "解决", "ipa": "sɑlv", "example": "We can solve this problem together.", "translation": "我们可以一起解决这个问题。", "cue": "solve 常和 problem 搭配，solve a problem 是解决问题。", "answers": ["解答"]},
+  {"word": "react", "pos": "动词", "meaning": "反应", "ipa": "riˈækt", "example": "How did she react to the news?", "translation": "她听到这个消息有什么反应？", "cue": "re 加 act，对一件事做出反应，后面用 to。名词是学过的 reaction。", "answers": ["做出反应"]},
+  {"word": "likely", "pos": "形容词", "meaning": "很可能的", "ipa": "ˈlaɪkli", "example": "It is likely to rain tonight.", "translation": "今晚很可能下雨。", "cue": "like 加 ly，但意思是很可能。be likely to 是很可能会。", "answers": ["可能的", "很可能"]},
+  {"word": "rather", "pos": "副词", "meaning": "宁愿；相当", "ipa": "ˈræðɚ", "example": "I would rather stay home tonight.", "translation": "我今晚宁愿待在家里。", "cue": "I would rather 是我宁愿、我更想，后面直接跟动词。", "answers": ["宁可"]},
+  {"word": "yet", "pos": "副词", "meaning": "还（没）；已经", "ipa": "jɛt", "example": "I have not finished my homework yet.", "translation": "我还没做完作业。", "cue": "yet 用在否定句和问句的末尾，not yet 是还没有。", "answers": ["还", "尚未"]}
+ ],
+ "dialogue": {
+  "title": "这件外套是谁的",
+  "scene": "你在办公室拿着一件外套问同事。",
+  "lines": [
+   {"speaker": "A", "text": "Does this coat belong to you?", "translation": "这件外套是你的吗？"},
+   {"speaker": "B", "text": "No. It doesn't fit me. It is too small.", "translation": "不是。我穿不合身，太小了。"},
+   {"speaker": "A", "text": "Maybe it is Emma's. Is she here yet?", "translation": "可能是 Emma 的。她来了吗？"},
+   {"speaker": "B", "text": "Not yet. She missed her bus this morning.", "translation": "还没有。她今天早上没赶上公共汽车。"},
+   {"speaker": "A", "text": "Then I'll put it on her table.", "translation": "那我把它放在她桌上。"},
+   {"speaker": "B", "text": "Good idea. She is likely to arrive soon.", "translation": "好主意。她很可能马上就到。"},
+   {"speaker": "A", "text": "What's the matter? You look tired.", "translation": "你怎么了？看起来很累。"},
+   {"speaker": "B", "text": "I have a problem at work, and I can't solve it.", "translation": "工作上有个问题，我解决不了。"}
+  ],
+  "questions": [
+   {"question": "这件外套为什么不是 B 的？", "options": ["他穿太小了", "太贵了", "颜色不对"], "answer": 0},
+   {"question": "Emma 今天早上怎么了？", "options": ["她生病了", "她来得很早", "她没赶上公共汽车"], "answer": 2}
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "lesson": 18,
+ "title": "穿什么",
+ "words": [
+  {"word": "clothes", "pos": "名词", "meaning": "衣服", "ipa": "kloʊðz", "example": "I need to buy some new clothes.", "translation": "我得买些新衣服。", "cue": "只有复数形式，不说 a clothes。已学的 cloth 是布，别混。口语常读得和 close 一样。", "answers": ["衣物", "服装"]},
+  {"word": "clothing", "pos": "名词", "meaning": "服装；衣物", "ipa": "ˈkloʊðɪŋ", "example": "You need warm clothing in winter.", "translation": "冬天需要保暖的衣物。", "cue": "比 clothes 正式，是衣服的总称，不加 s。商店招牌上常见 men's clothing。", "answers": ["衣服", "衣着"]},
+  {"word": "jacket", "pos": "名词", "meaning": "夹克；短外套", "ipa": "ˈdʒækət", "example": "Take a jacket. It is cold outside.", "translation": "带件外套吧，外面冷。", "cue": "「夹克」就是它的音译。比 coat 短，一般只到腰。", "answers": ["外套", "上衣", "夹克衫"]},
+  {"word": "jeans", "pos": "名词", "meaning": "牛仔裤", "ipa": "dʒinz", "example": "She wears jeans to work.", "translation": "她穿牛仔裤上班。", "cue": "和 trousers 一样总是复数，一条牛仔裤说 a pair of jeans。"},
+  {"word": "T-shirt", "pos": "名词", "meaning": "T恤衫", "ipa": "ˈtiˌʃɝt", "example": "He is wearing a white T-shirt.", "translation": "他穿着一件白色T恤。", "cue": "摊开来像字母 T 的 shirt。中文的「T恤」就是它，T 要大写。", "answers": ["T恤", "短袖", "短袖衫", "体恤"]},
+  {"word": "sweater", "pos": "名词", "meaning": "毛衣", "ipa": "ˈswɛtɚ", "example": "My grandmother made this sweater for me.", "translation": "这件毛衣是我奶奶给我织的。", "cue": "ea 读短音，和 weather 中间一样。英国多说 jumper。", "answers": ["针织衫", "毛线衣", "套头衫"]},
+  {"word": "pants", "pos": "名词", "meaning": "裤子", "ipa": "pænts", "example": "These pants are too long for me.", "translation": "这条裤子我穿太长了。", "cue": "美国说 pants 就是裤子，和已学的 trousers 一样。在英国 pants 指内裤，要小心。", "answers": ["长裤"]},
+  {"word": "suit", "pos": "名词", "meaning": "西装；套装", "ipa": "sut", "example": "He wears a suit to the office.", "translation": "他穿西装去办公室。", "cue": "ui 和 juice 里一样读长长的「乌」。上衣和裤子成套的才叫 suit。", "answers": ["西服", "一套衣服"]},
+  {"word": "tie", "pos": "名词", "meaning": "领带；系", "ipa": "taɪ", "example": "I do not like wearing a tie.", "translation": "我不喜欢打领带。", "cue": "读音和 die 押韵。当名词是领带，当动词是「系」，tie your shoes 是系鞋带。", "answers": ["打结", "绑", "系上"]},
+  {"word": "belt", "pos": "名词", "meaning": "腰带；皮带", "ipa": "bɛlt", "example": "I need a belt for these jeans.", "translation": "我需要一条腰带配这条牛仔裤。", "cue": "系在腰上的带子。坐车、坐飞机要系的安全带叫 seat belt。", "answers": ["带子", "裤带"]},
+  {"word": "uniform", "pos": "名词", "meaning": "制服；校服", "ipa": "ˈjunəˌfɔrm", "example": "All the kids wear a uniform at school.", "translation": "所有孩子在学校都穿校服。", "cue": "uni 是「一」，form 是「样式」，大家穿成一个样子。开头读 you，前面用 a 不用 an。", "answers": ["工作服"]},
+  {"word": "trainer", "pos": "名词", "meaning": "运动鞋；教练", "ipa": "ˈtreɪnɚ", "example": "I need new trainers for running.", "translation": "我需要一双新的跑步鞋。", "cue": "英国把运动鞋叫 trainers，美国叫 sneakers。在美国 trainer 多指健身教练。", "answers": ["跑鞋", "球鞋", "教员", "训练员"]}
+ ],
+ "dialogue": {
+  "title": "买上班穿的衣服",
+  "scene": "你在服装店里，请店员帮你挑上班穿的衣服。",
+  "lines": [
+   {"speaker": "A", "text": "Hello. I need some clothes for my new job.", "translation": "你好。我换了新工作，需要买些衣服。"},
+   {"speaker": "B", "text": "Do you need a suit?", "translation": "您需要西装吗？"},
+   {"speaker": "A", "text": "No, we do not wear suits. Just a jacket and pants.", "translation": "不用，我们不穿西装。一件夹克和一条裤子就行。"},
+   {"speaker": "B", "text": "This gray jacket is nice. Try it on.", "translation": "这件灰色夹克不错，您试试。"},
+   {"speaker": "A", "text": "It fits well. How much is it?", "translation": "很合身。多少钱？"},
+   {"speaker": "B", "text": "Ninety dollars. Do you want a tie or a belt too?", "translation": "九十美元。您还要领带或者腰带吗？"},
+   {"speaker": "A", "text": "A belt, please. I never wear a tie.", "translation": "要一条腰带。我从来不打领带。"},
+   {"speaker": "B", "text": "OK. The belts are over here.", "translation": "好的，腰带在这边。"}
+  ],
+  "questions": [
+   {"question": "A 为什么要买衣服？", "options": ["因为有了新工作", "因为要参加婚礼", "因为天气变冷了"], "answer": 0},
+   {"question": "除了夹克和裤子，A 还要了什么？", "options": ["领带", "毛衣", "腰带"], "answer": 2}
+  ]
+ }
+}

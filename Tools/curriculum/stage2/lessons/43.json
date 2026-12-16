@@ -1,0 +1,35 @@
+{
+ "lesson": 43,
+ "title": "办公和工具",
+ "words": [
+  {"word": "document", "pos": "名词", "meaning": "文件；文档", "ipa": "ˈdɑkjəmənt", "example": "Please print this document for me.", "translation": "请帮我把这份文件打印出来。", "cue": "document 是正式的文件，纸的、电脑里的都算。口语里简称 doc。"},
+  {"word": "mail", "pos": "名词", "meaning": "邮件；信件", "ipa": "meɪl", "example": "Is there any mail for me today?", "translation": "今天有我的信吗？", "cue": "美国把信和包裹都叫 mail。电子的就是 email。和 male 读音一样。", "answers": ["信", "邮寄"]},
+  {"word": "post", "pos": "动词", "meaning": "发布；邮寄", "ipa": "poʊst", "example": "She posts photos online every day.", "translation": "她每天都在网上发照片。", "cue": "在网上发东西叫 post。英国也用 post 表示寄信，美国寄信说 mail。", "answers": ["发帖", "帖子", "寄"]},
+  {"word": "code", "pos": "名词", "meaning": "密码；代码", "ipa": "koʊd", "example": "What is the code for the door?", "translation": "这扇门的密码是多少？", "cue": "code 是一串有特别意思的数字或字母，比如开门的密码，电脑的代码。", "answers": ["编码", "代号"]},
+  {"word": "blank", "pos": "形容词", "meaning": "空白的", "ipa": "blæŋk", "example": "Write your name in the blank space.", "translation": "把你的名字写在空白处。", "cue": "blank 是上面什么都没写的。和 black 只差一个字母，别看错。", "answers": ["空的", "空白"]},
+  {"word": "tool", "pos": "名词", "meaning": "工具", "ipa": "tul", "example": "A hammer is a useful tool.", "translation": "锤子是一种有用的工具。", "cue": "tool 是干活用的工具。oo 读长音，和 school、cool 一样。"},
+  {"word": "equipment", "pos": "名词", "meaning": "设备；器材", "ipa": "ɪˈkwɪpmənt", "example": "The gym has new equipment.", "translation": "健身房有新器材。", "cue": "equipment 不可数，不加 s。说一件设备用 a piece of equipment。", "answers": ["装备"]},
+  {"word": "wooden", "pos": "形容词", "meaning": "木制的", "ipa": "ˈwʊdən", "example": "They live in a small wooden house.", "translation": "他们住在一座小木屋里。", "cue": "wood 是木头，加 en 就是木头做的。类似的还有 golden，金子做的。", "answers": ["木头的", "木头做的"]},
+  {"word": "piece", "pos": "名词", "meaning": "一块；一张；一片", "ipa": "pis", "example": "Can I have a piece of cake?", "translation": "我可以吃一块蛋糕吗？", "cue": "a piece of 后面接不可数的东西，比如 a piece of paper。和 peace 读音一样。", "answers": ["块", "张", "片", "一件"]},
+  {"word": "advertise", "pos": "动词", "meaning": "做广告", "ipa": "ˈædvɚˌtaɪz", "example": "They advertise their cars on TV.", "translation": "他们在电视上给自己的汽车做广告。", "cue": "advertise 是做广告。广告本身叫 advertisement，口语里简称 ad。", "answers": ["打广告", "宣传"]},
+  {"word": "advertising", "pos": "名词", "meaning": "广告业；广告", "ipa": "ˈædvɚˌtaɪzɪŋ", "example": "She works in advertising.", "translation": "她在广告行业工作。", "cue": "advertise 去 e 加 ing，指广告这个行业或做广告这件事，不可数。", "answers": ["广告宣传"]}
+ ],
+ "dialogue": {
+  "title": "新设备到了",
+  "scene": "你在办公室，问同事新买的设备到了没有。",
+  "lines": [
+   {"speaker": "A", "text": "Sam, did the new equipment come today?", "translation": "山姆，新设备今天到了吗？"},
+   {"speaker": "B", "text": "Yes, it came in the mail this morning.", "translation": "到了，今天早上寄来的。"},
+   {"speaker": "A", "text": "Great. Is there a document in the box?", "translation": "太好了。箱子里有文件吗？"},
+   {"speaker": "B", "text": "Yes, but one page is blank.", "translation": "有，不过有一页是空白的。"},
+   {"speaker": "A", "text": "That's strange. Do we need any tools for it?", "translation": "真奇怪。装它需要什么工具吗？"},
+   {"speaker": "B", "text": "No. We just need a code from the website.", "translation": "不用。只需要网站上的一个代码。"},
+   {"speaker": "A", "text": "OK. I'll post a photo of it online.", "translation": "好。我把它的照片发到网上。"},
+   {"speaker": "B", "text": "Good idea. That is free advertising for us!", "translation": "好主意。这可是给我们免费做广告！"}
+  ],
+  "questions": [
+   {"question": "新设备是怎么到的？", "options": ["同事带来的", "自己去店里买的", "今天早上寄来的"], "answer": 2},
+   {"question": "用这台设备还需要什么？", "options": ["网站上的一个代码", "几件工具", "一份新文件"], "answer": 0}
+  ]
+ }
+}

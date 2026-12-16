@@ -1,0 +1,36 @@
+{
+ "lesson": 72,
+ "title": "新的旧的",
+ "words": [
+  {"word": "ancient", "pos": "形容词", "meaning": "古代的；古老的", "ipa": "ˈeɪnʃənt", "example": "We visited an ancient city in the mountains.", "translation": "我们参观了山里的一座古城。", "cue": "ancient 比 old 老得多，指几千年前的。开头的 a 读得和字母 A 一样。"},
+  {"word": "modern", "pos": "形容词", "meaning": "现代的", "ipa": "ˈmɑdɚn", "example": "They live in a modern apartment.", "translation": "他们住在一套现代化的公寓里。", "cue": "modern 是现代的、新式的，和 ancient 相反。中文的「摩登」就是它的读音。"},
+  {"word": "recent", "pos": "形容词", "meaning": "最近的", "ipa": "ˈrisənt", "example": "This is a recent photo of my family.", "translation": "这是我家人最近的一张照片。", "cue": "recent 是不久前的。加 ly 变成 recently，就是「最近」。c 读 s。"},
+  {"word": "local", "pos": "形容词", "meaning": "当地的；本地的", "ipa": "ˈloʊkəl", "example": "We ate at a local restaurant.", "translation": "我们在一家当地的餐馆吃了饭。", "cue": "local 是本地的、家门口的。local food 是当地菜，local people 是本地人。"},
+  {"word": "available", "pos": "形容词", "meaning": "可用的；有空的", "ipa": "əˈveɪləbəl", "example": "Is this seat available?", "translation": "这个座位有人吗？", "cue": "available 是东西现在能买到、能用，也指人有空。订房订票时常听到。"},
+  {"word": "closed", "pos": "形容词", "meaning": "关着的；不营业的", "ipa": "kloʊzd", "example": "The bank is closed on Sundays.", "translation": "银行星期天不开门。", "cue": "close 加 d，表示已经关了，和 open 相反。商店门上常挂着这个词。"},
+  {"word": "empty", "pos": "形容词", "meaning": "空的", "ipa": "ˈɛmpti", "example": "My cup is empty.", "translation": "我的杯子空了。", "cue": "empty 是里面什么都没有，和 full 相反。中间的 p 读得很轻。"},
+  {"word": "heavy", "pos": "形容词", "meaning": "重的", "ipa": "ˈhɛvi", "example": "This box is too heavy for me.", "translation": "这个箱子对我来说太重了。", "cue": "heavy 是重，和 light 相反。ea 读短音，和 head 里的一样。heavy rain 是大雨。"},
+  {"word": "large", "pos": "形容词", "meaning": "大的", "ipa": "lɑrdʒ", "example": "I'd like a large coffee, please.", "translation": "请给我一杯大杯咖啡。", "cue": "large 和 big 差不多，说尺寸和数量时更常用。衣服上的 L 就是 large。"},
+  {"word": "rich", "pos": "形容词", "meaning": "富有的", "ipa": "rɪtʃ", "example": "He is rich, but he is not happy.", "translation": "他很有钱，但并不快乐。", "cue": "rich 是有钱，和 poor 相反。结尾 ch 的读音和 much 的结尾一样。"},
+  {"word": "real", "pos": "形容词", "meaning": "真的；真实的", "ipa": "ril", "example": "Is that a real flower?", "translation": "那是真花吗？", "cue": "real 是真的、不是假的。加 ly 变成 really，就是你早就会的「真的、非常」。"},
+  {"word": "sure", "pos": "形容词", "meaning": "确定的；当然", "ipa": "ʃʊr", "example": "Are you sure this is the right bus?", "translation": "你确定是这路公共汽车吗？", "cue": "sure 开头的 s 读得像 sh。单说一句 Sure，就是「当然可以」。"}
+ ],
+ "dialogue": {
+  "title": "博物馆今天不开",
+  "scene": "你在外地旅行，到游客中心问博物馆今天开不开门。",
+  "lines": [
+   {"speaker": "A", "text": "Excuse me, is the museum of ancient art open today?", "translation": "请问，古代艺术博物馆今天开门吗？"},
+   {"speaker": "B", "text": "Sorry, it is closed. But the modern art museum is open.", "translation": "抱歉，今天闭馆。不过现代艺术博物馆开着。"},
+   {"speaker": "A", "text": "Are tickets still available?", "translation": "还有票吗？"},
+   {"speaker": "B", "text": "Sure. It is almost empty in the morning.", "translation": "当然有。上午那里几乎没人。"},
+   {"speaker": "A", "text": "Great. Is there a local restaurant near it?", "translation": "太好了。附近有当地的餐馆吗？"},
+   {"speaker": "B", "text": "Yes, a large one. The food is real home cooking.", "translation": "有，很大的一家。做的是地道的家常菜。"},
+   {"speaker": "A", "text": "Can I leave this heavy bag here?", "translation": "我可以把这个很重的包放在这儿吗？"},
+   {"speaker": "B", "text": "Sure, no problem.", "translation": "当然，没问题。"}
+  ],
+  "questions": [
+   {"question": "今天哪个博物馆开门？", "options": ["古代艺术博物馆", "两个都不开", "现代艺术博物馆"], "answer": 2},
+   {"question": "你想把什么留在游客中心？", "options": ["一个很重的包", "一张门票", "一把雨伞"], "answer": 0}
+  ]
+ }
+}

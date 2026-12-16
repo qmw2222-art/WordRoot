@@ -1,0 +1,35 @@
+{
+ "lesson": 9,
+ "title": "次序和位置",
+ "words": [
+  {"word": "third", "pos": "序数词", "meaning": "第三", "ipa": "θɝd", "example": "My office is on the third floor.", "translation": "我的办公室在三楼。", "cue": "third 是第三，从 three 变来，开头和 thirteen、thirty 一样。", "answers": ["第三个"]},
+  {"word": "fourth", "pos": "序数词", "meaning": "第四", "ipa": "fɔrθ", "example": "This is my fourth cup of coffee today.", "translation": "这是我今天的第四杯咖啡。", "cue": "four 加 th 就是第四。从第四开始，序数词大多是加 th。", "answers": ["第四个"]},
+  {"word": "fifth", "pos": "序数词", "meaning": "第五", "ipa": "fɪfθ", "example": "May is the fifth month of the year.", "translation": "五月是一年的第五个月。", "cue": "five 变成 fif 再加 th，第五，和 fifteen、fifty 一样用 fif。", "answers": ["第五个"]},
+  {"word": "next", "pos": "形容词", "meaning": "下一个的", "ipa": "nɛkst", "example": "The next train leaves at ten.", "translation": "下一班火车十点开。", "cue": "next 是下一个。next week 是下周，next to 是紧挨着。", "answers": ["下一个", "接下来的"]},
+  {"word": "bottom", "pos": "名词", "meaning": "底部", "ipa": "ˈbɑtəm", "example": "The keys are at the bottom of my bag.", "translation": "钥匙在我包的最底下。", "cue": "bottom 是底部，和 top 相反。at the bottom of 是在什么的最下面。", "answers": ["底", "最下面"]},
+  {"word": "center", "pos": "名词", "meaning": "中心", "ipa": "ˈsɛntɚ", "example": "Our hotel is in the center of town.", "translation": "我们的旅馆在镇中心。", "cue": "center 是中心、正中间。这是美式拼写，英国写成 centre。", "answers": ["中央", "中间"]},
+  {"word": "into", "pos": "介词", "meaning": "到…里面；进入", "ipa": "ˈɪntu", "example": "She walked into the room.", "translation": "她走进了房间。", "cue": "in 加 to，从外面进到里面。in 只是在里面，into 有进去的动作。", "answers": ["进", "到里面"]},
+  {"word": "cross", "pos": "动词", "meaning": "穿过；越过", "ipa": "krɔs", "example": "Look left before you cross the road.", "translation": "过马路前先看左边。", "cue": "cross 是从一边走到另一边。学过的 across 是介词，cross 是动词。", "answers": ["横穿", "过"]},
+  {"word": "gap", "pos": "名词", "meaning": "缝隙；差距", "ipa": "ɡæp", "example": "There is a gap between the door and the floor.", "translation": "门和地板之间有一条缝。", "cue": "gap 是两样东西中间空出来的地方，也可以指差距。", "answers": ["缺口", "间隙", "空隙"]},
+  {"word": "further", "pos": "副词", "meaning": "更远；进一步", "ipa": "ˈfɝðɚ", "example": "The station is a little further down the road.", "translation": "车站沿着这条路再往前一点。", "cue": "further 是 far 的比较级，更远，也可以表示进一步。", "answers": ["更远地", "再往前"]},
+  {"word": "fast", "pos": "形容词", "meaning": "快的；快", "ipa": "fæst", "example": "He drives too fast.", "translation": "他开车太快了。", "cue": "fast 是快，形容词和副词一个样，不要加 ly。跑得快是 run fast。", "answers": ["快速的", "迅速"]}
+ ],
+ "dialogue": {
+  "title": "图书馆怎么走",
+  "scene": "你在街上向路人问去图书馆的路。",
+  "lines": [
+   {"speaker": "A", "text": "Excuse me, where is the library?", "translation": "打扰一下，图书馆在哪儿？"},
+   {"speaker": "B", "text": "It is in the center of town. Go down this street.", "translation": "在镇中心。沿着这条街走。"},
+   {"speaker": "A", "text": "Is it far?", "translation": "远吗？"},
+   {"speaker": "B", "text": "No. Cross the bridge and take the third street on the left.", "translation": "不远。过了桥，在第三条街左转。"},
+   {"speaker": "A", "text": "The third street. And then?", "translation": "第三条街。然后呢？"},
+   {"speaker": "B", "text": "Walk a little further. The library is next to the bank.", "translation": "再往前走一点。图书馆就在银行旁边。"},
+   {"speaker": "A", "text": "Thanks! I'll walk fast. It closes at five.", "translation": "谢谢！我得走快点，它五点关门。"},
+   {"speaker": "B", "text": "You are welcome.", "translation": "不客气。"}
+  ],
+  "questions": [
+   {"question": "图书馆在哪里？", "options": ["在镇中心，银行旁边", "在车站旁边", "在桥下面"], "answer": 0},
+   {"question": "你为什么要走快点？", "options": ["快下雨了", "图书馆五点关门", "你很饿"], "answer": 1}
+  ]
+ }
+}
