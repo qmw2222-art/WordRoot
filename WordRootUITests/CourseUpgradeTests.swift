@@ -51,12 +51,14 @@ final class CourseUpgradeTests: XCTestCase {
         tap("course.start")
         XCTAssertEqual(app.staticTexts["course.root"].label, "press")
         // Build 51: five rare press derivatives left the lesson and taxi, airport joined it (20 → 17).
+        // Build 57: depress, impressive and expression left too, and airport waits for day 61 (17 → 13).
         let branches = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'course.branch.'"))
-        XCTAssertEqual(branches.count, 17)
-        for advanced in ["press.pressing", "press.expressive", "press.compress", "press.compression", "press.suppress"] {
+        XCTAssertEqual(branches.count, 13)
+        for advanced in ["press.pressing", "press.expressive", "press.compress", "press.compression", "press.suppress",
+                         "press.depress", "press.impressive", "press.expression", "basic.airport"] {
             XCTAssertFalse(app.buttons["course.branch." + advanced].exists, advanced)
         }
-        for core in ["basic.taxi", "basic.airport"] { XCTAssertTrue(app.buttons["course.branch." + core].exists, core) }
+        for kept in ["basic.taxi", "press.pressure", "press.depression"] { XCTAssertTrue(app.buttons["course.branch." + kept].exists, kept) }
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.word"].label, "press")
         XCTAssertTrue(app.staticTexts["course.context.line"].label.contains("button"))
@@ -87,12 +89,13 @@ final class CourseUpgradeTests: XCTestCase {
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.word"].label, "for")
         var seen = Set(["rebook", "night", "for"])
-        // Build 51 added the core words them, our, their to this lesson (11 → 14).
-        for _ in 0..<11 {
+        // Build 51 added the core words them, our, their to this lesson (11 → 14). In build 57 tall waits for day 69.
+        for _ in 0..<10 {
             tap("course.next")
             XCTAssertTrue(seen.insert(app.staticTexts["course.word"].label).inserted)
         }
-        XCTAssertEqual(seen.count, 14)
+        XCTAssertEqual(seen.count, 13)
+        XCTAssertFalse(seen.contains("tall"))
         XCTAssertTrue(seen.isSuperset(of: ["them", "our", "their"]))
         tap("course.next")
         XCTAssertTrue(app.staticTexts["course.done"].label.contains("第 41 天学完了"))

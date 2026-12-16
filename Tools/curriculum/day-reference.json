@@ -198,10 +198,6 @@
     "meaning": "有；吃喝"
    },
    {
-    "word": "help",
-    "meaning": "帮助"
-   },
-   {
     "word": "are",
     "meaning": "是"
    },
@@ -538,6 +534,22 @@
    {
     "word": "portable",
     "meaning": "便于携带的；便携的"
+   },
+   {
+    "word": "exporter",
+    "meaning": "出口商"
+   },
+   {
+    "word": "importer",
+    "meaning": "进口商"
+   },
+   {
+    "word": "transportation",
+    "meaning": "交通、运输"
+   },
+   {
+    "word": "portability",
+    "meaning": "便携性；可携带性"
    },
    {
     "word": "small",
@@ -918,16 +930,8 @@
     "meaning": "明天"
    },
    {
-    "word": "yesterday",
-    "meaning": "昨天"
-   },
-   {
     "word": "sleep",
     "meaning": "睡眠"
-   },
-   {
-    "word": "normal",
-    "meaning": "正常的"
    },
    {
     "word": "bye",
@@ -977,20 +981,12 @@
     "meaning": "在……之前"
    },
    {
-    "word": "after",
-    "meaning": "在……之后"
-   },
-   {
     "word": "clock",
     "meaning": "钟"
    },
    {
     "word": "run",
     "meaning": "跑步"
-   },
-   {
-    "word": "swim",
-    "meaning": "游泳"
    },
    {
     "word": "up",
@@ -1007,10 +1003,6 @@
    {
     "word": "would",
     "meaning": "想；会"
-   },
-   {
-    "word": "big",
-    "meaning": "大的"
    }
   ]
  },
@@ -1107,10 +1099,6 @@
     "meaning": "参加试演；试音"
    },
    {
-    "word": "audit",
-    "meaning": "审计；正式审查"
-   },
-   {
     "word": "while",
     "meaning": "在……期间"
    },
@@ -1194,14 +1182,6 @@
     "meaning": "木材"
    },
    {
-    "word": "material",
-    "meaning": "材料"
-   },
-   {
-    "word": "hollow",
-    "meaning": "中空的"
-   },
-   {
     "word": "bent",
     "meaning": "弯的"
    },
@@ -1269,10 +1249,6 @@
     "meaning": "月亮"
    },
    {
-    "word": "star",
-    "meaning": "星星"
-   },
-   {
     "word": "bus",
     "meaning": "公共汽车"
    },
@@ -1304,24 +1280,12 @@
     "meaning": "表达；表示"
    },
    {
-    "word": "expression",
-    "meaning": "表达；表情"
-   },
-   {
     "word": "impress",
     "meaning": "给…留下深刻印象"
    },
    {
     "word": "impression",
     "meaning": "印象"
-   },
-   {
-    "word": "impressive",
-    "meaning": "令人印象深刻的"
-   },
-   {
-    "word": "depress",
-    "meaning": "使减少；压低"
    },
    {
     "word": "depression",
@@ -1354,10 +1318,6 @@
    {
     "word": "taxi",
     "meaning": "出租车"
-   },
-   {
-    "word": "airport",
-    "meaning": "机场"
    }
   ]
  },
@@ -1411,26 +1371,6 @@
     "meaning": "柔软的"
    },
    {
-    "word": "needle",
-    "meaning": "针"
-   },
-   {
-    "word": "thread",
-    "meaning": "线"
-   },
-   {
-    "word": "stitch",
-    "meaning": "一针"
-   },
-   {
-    "word": "skin",
-    "meaning": "皮肤"
-   },
-   {
-    "word": "lift",
-    "meaning": "抬起"
-   },
-   {
     "word": "grip",
     "meaning": "紧握"
    },
@@ -1464,10 +1404,6 @@
    {
     "word": "workplace",
     "meaning": "工作场所"
-   },
-   {
-    "word": "work",
-    "meaning": "工作"
    },
    {
     "word": "office",
@@ -1533,20 +1469,12 @@
     "meaning": "行动；措施"
    },
    {
-    "word": "reaction",
-    "meaning": "反应；回应"
-   },
-   {
     "word": "active",
     "meaning": "活跃的；积极参与的"
    },
    {
     "word": "activity",
     "meaning": "活动；活动内容"
-   },
-   {
-    "word": "activate",
-    "meaning": "启动；使生效"
    },
    {
     "word": "interact",
@@ -1571,10 +1499,6 @@
    {
     "word": "desire",
     "meaning": "愿望"
-   },
-   {
-    "word": "behavior",
-    "meaning": "行为"
    },
    {
     "word": "cash",
@@ -1608,16 +1532,8 @@
     "meaning": "信号；示意"
    },
    {
-    "word": "signal",
-    "meaning": "发信号；示意"
-   },
-   {
     "word": "signature",
     "meaning": "签名；署名"
-   },
-   {
-    "word": "significant",
-    "meaning": "重要的；显著的"
    },
    {
     "word": "that",
@@ -1715,10 +1631,6 @@
     "meaning": "鞭子"
    },
    {
-    "word": "luggage",
-    "meaning": "行李"
-   },
-   {
     "word": "ask",
     "meaning": "问；请求"
    }
@@ -1740,10 +1652,6 @@
    {
     "word": "direction",
     "meaning": "方向"
-   },
-   {
-    "word": "redirect",
-    "meaning": "重新引导"
    },
    {
     "word": "turn",
@@ -1782,14 +1690,6 @@
     "meaning": "建筑"
    },
    {
-    "word": "branch",
-    "meaning": "树枝"
-   },
-   {
-    "word": "angle",
-    "meaning": "角度"
-   },
-   {
     "word": "tell",
     "meaning": "告诉"
    },
@@ -1821,10 +1721,6 @@
     "meaning": "视力；构想"
    },
    {
-    "word": "visual",
-    "meaning": "视觉的；图像的"
-   },
-   {
     "word": "preview",
     "meaning": "预览；预告"
    },
@@ -1837,24 +1733,8 @@
     "meaning": "复习；评审"
    },
    {
-    "word": "review",
-    "meaning": "复习；审阅"
-   },
-   {
     "word": "revise",
     "meaning": "修订；修改"
-   },
-   {
-    "word": "revision",
-    "meaning": "修订；修改稿"
-   },
-   {
-    "word": "supervise",
-    "meaning": "监督；指导"
-   },
-   {
-    "word": "supervisor",
-    "meaning": "主管；监督者"
    },
    {
     "word": "there",
@@ -1896,14 +1776,6 @@
     "meaning": "更喜欢；宁愿"
    },
    {
-    "word": "preference",
-    "meaning": "偏好；优先选择"
-   },
-   {
-    "word": "differ",
-    "meaning": "不同；有差异"
-   },
-   {
     "word": "difference",
     "meaning": "差别；差异"
    },
@@ -1918,14 +1790,6 @@
    {
     "word": "transfer",
     "meaning": "转移；转交"
-   },
-   {
-    "word": "refer",
-    "meaning": "提到；指的是"
-   },
-   {
-    "word": "reference",
-    "meaning": "提及；引用"
    },
    {
     "word": "like",
@@ -1979,15 +1843,7 @@
     "meaning": "产品"
    },
    {
-    "word": "production",
-    "meaning": "生产；产量"
-   },
-   {
     "word": "reduce",
-    "meaning": "减少；降低"
-   },
-   {
-    "word": "reduction",
     "meaning": "减少；降低"
    },
    {
@@ -1997,26 +1853,6 @@
    {
     "word": "introduction",
     "meaning": "引入；首次使用"
-   },
-   {
-    "word": "educate",
-    "meaning": "教育；使掌握知识"
-   },
-   {
-    "word": "educational",
-    "meaning": "教育的；有教育意义的"
-   },
-   {
-    "word": "conduct",
-    "meaning": "开展；组织进行"
-   },
-   {
-    "word": "conductor",
-    "meaning": "指挥"
-   },
-   {
-    "word": "conduct",
-    "meaning": "行为；举止"
    },
    {
     "word": "milk",
@@ -2074,10 +1910,6 @@
     "meaning": "独立的；不依赖的"
    },
    {
-    "word": "independence",
-    "meaning": "独立；自主"
-   },
-   {
     "word": "pending",
     "meaning": "尚未决定的；待处理的"
    },
@@ -2133,16 +1965,8 @@
     "meaning": "照片"
    },
    {
-    "word": "autograph",
-    "meaning": "亲笔签名"
-   },
-   {
     "word": "graph",
     "meaning": "图表；曲线图"
-   },
-   {
-    "word": "graphic",
-    "meaning": "图像的；图示的"
    },
    {
     "word": "graphics",
@@ -2155,10 +1979,6 @@
    {
     "word": "paragraph",
     "meaning": "段落"
-   },
-   {
-    "word": "paragraph",
-    "meaning": "划分段落"
    },
    {
     "word": "color",
@@ -2224,10 +2044,6 @@
     "meaning": "技术；科技"
    },
    {
-    "word": "psychology",
-    "meaning": "心理学"
-   },
-   {
     "word": "analogy",
     "meaning": "类比；相似之处"
    },
@@ -2277,10 +2093,6 @@
    {
     "word": "dictionary",
     "meaning": "词典；字典"
-   },
-   {
-    "word": "dictate",
-    "meaning": "支配；规定"
    },
    {
     "word": "predict",
@@ -2480,26 +2292,6 @@
     "meaning": "发动机；马达"
    },
    {
-    "word": "motivate",
-    "meaning": "激励；促使"
-   },
-   {
-    "word": "motivation",
-    "meaning": "动力；积极性"
-   },
-   {
-    "word": "motivated",
-    "meaning": "有动力的；积极的"
-   },
-   {
-    "word": "promote",
-    "meaning": "促进；晋升"
-   },
-   {
-    "word": "promotion",
-    "meaning": "晋升；促销；推广"
-   },
-   {
     "word": "step",
     "meaning": "一步"
    },
@@ -2591,10 +2383,6 @@
     "meaning": "拉伸"
    },
    {
-    "word": "twist",
-    "meaning": "扭转"
-   },
-   {
     "word": "her",
     "meaning": "她；她的"
    },
@@ -2640,10 +2428,6 @@
    {
     "word": "journey",
     "meaning": "旅程"
-   },
-   {
-    "word": "summer",
-    "meaning": "夏天"
    },
    {
     "word": "warm",
@@ -2713,10 +2497,6 @@
     "meaning": "任何"
    },
    {
-    "word": "tall",
-    "meaning": "高的"
-   },
-   {
     "word": "wide",
     "meaning": "宽的"
    },
@@ -2747,10 +2527,6 @@
    "Is there public transportation to the station?"
   ],
   "newWords": [
-   {
-    "word": "transportation",
-    "meaning": "交通、运输"
-   },
    {
     "word": "way",
     "meaning": "方式"
@@ -2863,22 +2639,6 @@
     "meaning": "强壮的"
    },
    {
-    "word": "heart",
-    "meaning": "心脏"
-   },
-   {
-    "word": "care",
-    "meaning": "照料"
-   },
-   {
-    "word": "throat",
-    "meaning": "喉咙"
-   },
-   {
-    "word": "breath",
-    "meaning": "一口气"
-   },
-   {
     "word": "tired",
     "meaning": "累的"
    }
@@ -2942,20 +2702,8 @@
     "meaning": "棉花"
    },
    {
-    "word": "silk",
-    "meaning": "丝绸"
-   },
-   {
     "word": "wool",
     "meaning": "羊毛"
-   },
-   {
-    "word": "leather",
-    "meaning": "皮革"
-   },
-   {
-    "word": "stocking",
-    "meaning": "长袜"
    }
   ]
  },
@@ -3017,10 +2765,6 @@
     "meaning": "底部"
    },
    {
-    "word": "slope",
-    "meaning": "坡"
-   },
-   {
     "word": "front",
     "meaning": "正面"
    }
@@ -3078,6 +2822,14 @@
    {
     "word": "weekend",
     "meaning": "周末"
+   },
+   {
+    "word": "normal",
+    "meaning": "正常的"
+   },
+   {
+    "word": "yesterday",
+    "meaning": "昨天"
    }
   ]
  },
@@ -3133,10 +2885,6 @@
    {
     "word": "mist",
     "meaning": "薄雾"
-   },
-   {
-    "word": "thick",
-    "meaning": "浓的"
    },
    {
     "word": "fly",
@@ -3208,10 +2956,6 @@
    {
     "word": "Wednesday",
     "meaning": "星期三"
-   },
-   {
-    "word": "Thursday",
-    "meaning": "星期四"
    }
   ]
  },
@@ -3253,10 +2997,6 @@
     "meaning": "粉"
    },
    {
-    "word": "form",
-    "meaning": "表格"
-   },
-   {
     "word": "Friday",
     "meaning": "星期五"
    },
@@ -3271,6 +3011,14 @@
    {
     "word": "hundred",
     "meaning": "百"
+   },
+   {
+    "word": "after",
+    "meaning": "在……之后"
+   },
+   {
+    "word": "big",
+    "meaning": "大的"
    }
   ]
  },
@@ -3334,10 +3082,6 @@
    {
     "word": "crack",
     "meaning": "裂缝"
-   },
-   {
-    "word": "thousand",
-    "meaning": "千"
    }
   ]
  },
@@ -3391,40 +3135,12 @@
     "meaning": "杯子"
    },
    {
-    "word": "drink",
-    "meaning": "饮料"
-   },
-   {
     "word": "wine",
     "meaning": "葡萄酒"
    },
    {
-    "word": "steam",
-    "meaning": "蒸汽"
-   },
-   {
-    "word": "cork",
-    "meaning": "软木塞"
-   },
-   {
-    "word": "boiling",
-    "meaning": "正在沸腾"
-   },
-   {
     "word": "salt",
     "meaning": "盐"
-   },
-   {
-    "word": "fat",
-    "meaning": "脂肪多的"
-   },
-   {
-    "word": "bite",
-    "meaning": "一口"
-   },
-   {
-    "word": "bitter",
-    "meaning": "苦的"
    },
    {
     "word": "butter",
@@ -3480,6 +3196,18 @@
    {
     "word": "wife",
     "meaning": "妻子"
+   },
+   {
+    "word": "swim",
+    "meaning": "游泳"
+   },
+   {
+    "word": "hollow",
+    "meaning": "中空的"
+   },
+   {
+    "word": "material",
+    "meaning": "材料"
    }
   ]
  },
@@ -3586,10 +3314,6 @@
    {
     "word": "square",
     "meaning": "正方形"
-   },
-   {
-    "word": "field",
-    "meaning": "田野"
    },
    {
     "word": "grass",
@@ -3714,10 +3438,6 @@
     "meaning": "承诺；投入做某事"
    },
    {
-    "word": "commitment",
-    "meaning": "承诺；投入"
-   },
-   {
     "word": "rule",
     "meaning": "规则"
    },
@@ -3799,6 +3519,10 @@
    {
     "word": "problem",
     "meaning": "问题；麻烦"
+   },
+   {
+    "word": "star",
+    "meaning": "星星"
    }
   ]
  },
@@ -3838,10 +3562,6 @@
    {
     "word": "suspect",
     "meaning": "怀疑；猜想"
-   },
-   {
-    "word": "prospect",
-    "meaning": "前景；可能性"
    },
    {
     "word": "perspective",
@@ -3889,10 +3609,6 @@
    {
     "word": "interruption",
     "meaning": "打断；中断"
-   },
-   {
-    "word": "abrupt",
-    "meaning": "突然的；唐突的"
    },
    {
     "word": "bankrupt",
@@ -3974,14 +3690,6 @@
     "meaning": "假装；佯装"
    },
    {
-    "word": "tend",
-    "meaning": "倾向于；往往会"
-   },
-   {
-    "word": "tendency",
-    "meaning": "倾向；趋势"
-   },
-   {
     "word": "person",
     "meaning": "人"
    },
@@ -4051,6 +3759,22 @@
    {
     "word": "expensive",
     "meaning": "贵的"
+   },
+   {
+    "word": "airport",
+    "meaning": "机场"
+   },
+   {
+    "word": "lift",
+    "meaning": "抬起"
+   },
+   {
+    "word": "skin",
+    "meaning": "皮肤"
+   },
+   {
+    "word": "stitch",
+    "meaning": "一针"
    }
   ]
  },
@@ -4108,10 +3832,6 @@
     "meaning": "移动"
    },
    {
-    "word": "shake",
-    "meaning": "摇动"
-   },
-   {
     "word": "wheel",
     "meaning": "轮子"
    },
@@ -4141,6 +3861,22 @@
    {
     "word": "reverse",
     "meaning": "反向的；相反的"
+   },
+   {
+    "word": "version",
+    "meaning": "版本；改编本"
+   },
+   {
+    "word": "conversion",
+    "meaning": "转换；改造"
+   },
+   {
+    "word": "reverse",
+    "meaning": "倒转；把顺序调换"
+   },
+   {
+    "word": "diverse",
+    "meaning": "多种多样的；不同的"
    },
    {
     "word": "position",
@@ -4200,10 +3936,6 @@
    {
     "word": "religion",
     "meaning": "宗教"
-   },
-   {
-    "word": "society",
-    "meaning": "社会"
    },
    {
     "word": "far",
@@ -4293,10 +4025,6 @@
     "meaning": "大多数；最"
    },
    {
-    "word": "without",
-    "meaning": "没有；不带"
-   },
-   {
     "word": "inside",
     "meaning": "在里面"
    }
@@ -4334,10 +4062,6 @@
    {
     "word": "instructor",
     "meaning": "教练；指导员"
-   },
-   {
-    "word": "destruction",
-    "meaning": "破坏；毁坏"
    },
    {
     "word": "wall",
@@ -4397,10 +4121,6 @@
    {
     "word": "subscription",
     "meaning": "订阅；订阅服务"
-   },
-   {
-    "word": "prescribe",
-    "meaning": "开处方；规定"
    },
    {
     "word": "prescription",
@@ -4480,6 +4200,22 @@
    {
     "word": "welcome",
     "meaning": "欢迎"
+   },
+   {
+    "word": "thread",
+    "meaning": "线"
+   },
+   {
+    "word": "needle",
+    "meaning": "针"
+   },
+   {
+    "word": "behavior",
+    "meaning": "行为"
+   },
+   {
+    "word": "luggage",
+    "meaning": "行李"
    }
   ]
  },
@@ -4527,6 +4263,22 @@
    {
     "word": "excuse",
     "meaning": "原谅"
+   },
+   {
+    "word": "angle",
+    "meaning": "角度"
+   },
+   {
+    "word": "branch",
+    "meaning": "树枝"
+   },
+   {
+    "word": "twist",
+    "meaning": "扭转"
+   },
+   {
+    "word": "summer",
+    "meaning": "夏天"
    }
   ]
  },
@@ -4542,10 +4294,6 @@
    {
     "word": "credit",
     "meaning": "信用；赊购机会"
-   },
-   {
-    "word": "credit",
-    "meaning": "把功劳归给；认为由…带来"
    },
    {
     "word": "credential",
@@ -4582,6 +4330,18 @@
    {
     "word": "quality",
     "meaning": "质量"
+   },
+   {
+    "word": "tall",
+    "meaning": "高的"
+   },
+   {
+    "word": "breath",
+    "meaning": "一口气"
+   },
+   {
+    "word": "throat",
+    "meaning": "喉咙"
    }
   ]
  },
@@ -4627,18 +4387,6 @@
     "meaning": "提取；取出"
    },
    {
-    "word": "subtract",
-    "meaning": "减去；扣除"
-   },
-   {
-    "word": "tractor",
-    "meaning": "拖拉机"
-   },
-   {
-    "word": "abstract",
-    "meaning": "摘要"
-   },
-   {
     "word": "bee",
     "meaning": "蜜蜂"
    },
@@ -4678,6 +4426,14 @@
     "meaning": "添加地理位置标签"
    },
    {
+    "word": "geology",
+    "meaning": "地质学"
+   },
+   {
+    "word": "geologist",
+    "meaning": "地质学家"
+   },
+   {
     "word": "river",
     "meaning": "河"
    },
@@ -4700,6 +4456,18 @@
    {
     "word": "root",
     "meaning": "根"
+   },
+   {
+    "word": "care",
+    "meaning": "照料"
+   },
+   {
+    "word": "heart",
+    "meaning": "心脏"
+   },
+   {
+    "word": "stocking",
+    "meaning": "长袜"
    }
   ]
  },
@@ -4735,14 +4503,6 @@
    {
     "word": "inject",
     "meaning": "注射；注入"
-   },
-   {
-    "word": "injection",
-    "meaning": "注射；一针"
-   },
-   {
-    "word": "subject",
-    "meaning": "使经受；使遭受"
    },
    {
     "word": "turn down",
@@ -4818,6 +4578,22 @@
    {
     "word": "gun",
     "meaning": "枪"
+   },
+   {
+    "word": "leather",
+    "meaning": "皮革"
+   },
+   {
+    "word": "silk",
+    "meaning": "丝绸"
+   },
+   {
+    "word": "slope",
+    "meaning": "坡"
+   },
+   {
+    "word": "thick",
+    "meaning": "浓的"
    }
   ]
  },
@@ -4865,6 +4641,22 @@
    {
     "word": "bird",
     "meaning": "鸟"
+   },
+   {
+    "word": "Thursday",
+    "meaning": "星期四"
+   },
+   {
+    "word": "thousand",
+    "meaning": "千"
+   },
+   {
+    "word": "bitter",
+    "meaning": "苦的"
+   },
+   {
+    "word": "bite",
+    "meaning": "一口"
    }
   ]
  },
@@ -4924,6 +4716,10 @@
    {
     "word": "paste",
     "meaning": "糨糊"
+   },
+   {
+    "word": "fat",
+    "meaning": "脂肪多的"
    }
   ]
  },
@@ -4983,6 +4779,10 @@
    {
     "word": "sticky",
     "meaning": "黏的"
+   },
+   {
+    "word": "boiling",
+    "meaning": "正在沸腾"
    }
   ]
  },
@@ -5042,6 +4842,10 @@
    {
     "word": "scissors",
     "meaning": "剪刀"
+   },
+   {
+    "word": "cork",
+    "meaning": "软木塞"
    }
   ]
  },
@@ -5101,6 +4905,10 @@
    {
     "word": "such",
     "meaning": "这样的"
+   },
+   {
+    "word": "steam",
+    "meaning": "蒸汽"
    }
   ]
  },
@@ -5160,6 +4968,10 @@
    {
     "word": "delicate",
     "meaning": "精细的"
+   },
+   {
+    "word": "drink",
+    "meaning": "饮料"
    }
   ]
  },
@@ -5183,10 +4995,6 @@
    {
     "word": "protest",
     "meaning": "抗议"
-   },
-   {
-    "word": "respect",
-    "meaning": "尊重"
    },
    {
     "word": "peace",
@@ -5219,6 +5027,14 @@
    {
     "word": "chalk",
     "meaning": "粉笔"
+   },
+   {
+    "word": "field",
+    "meaning": "田野"
+   },
+   {
+    "word": "shake",
+    "meaning": "摇动"
    }
   ]
  },
@@ -5238,10 +5054,6 @@
    {
     "word": "pathetic",
     "meaning": "可怜的；令人同情的"
-   },
-   {
-    "word": "pathetic",
-    "meaning": "差劲的；令人失望的"
    },
    {
     "word": "pathogen",
@@ -5278,6 +5090,14 @@
    {
     "word": "general",
     "meaning": "一般的"
+   },
+   {
+    "word": "society",
+    "meaning": "社会"
+   },
+   {
+    "word": "without",
+    "meaning": "没有；不带"
    }
   ]
  },
@@ -5582,26 +5402,6 @@
   ],
   "newWords": [
    {
-    "word": "version",
-    "meaning": "版本；改编本"
-   },
-   {
-    "word": "conversion",
-    "meaning": "转换；改造"
-   },
-   {
-    "word": "reverse",
-    "meaning": "撤销；推翻决定"
-   },
-   {
-    "word": "reverse",
-    "meaning": "倒转；把顺序调换"
-   },
-   {
-    "word": "diverse",
-    "meaning": "多种多样的；不同的"
-   },
-   {
     "word": "system",
     "meaning": "系统"
    },
@@ -5744,32 +5544,12 @@
     "meaning": "羊"
    },
    {
-    "word": "goat",
-    "meaning": "山羊"
-   },
-   {
     "word": "birth",
     "meaning": "出生"
    },
    {
-    "word": "feather",
-    "meaning": "羽毛"
-   },
-   {
-    "word": "snake",
-    "meaning": "蛇"
-   },
-   {
     "word": "monkey",
     "meaning": "猴子"
-   },
-   {
-    "word": "rat",
-    "meaning": "老鼠"
-   },
-   {
-    "word": "fowl",
-    "meaning": "家禽"
    }
   ]
  },
@@ -5821,6 +5601,18 @@
    {
     "word": "fire",
     "meaning": "火"
+   },
+   {
+    "word": "fowl",
+    "meaning": "家禽"
+   },
+   {
+    "word": "rat",
+    "meaning": "老鼠"
+   },
+   {
+    "word": "snake",
+    "meaning": "蛇"
    }
   ]
  },
@@ -5833,14 +5625,6 @@
    "Is this stone natural?"
   ],
   "newWords": [
-   {
-    "word": "geology",
-    "meaning": "地质学"
-   },
-   {
-    "word": "geologist",
-    "meaning": "地质学家"
-   },
    {
     "word": "coal",
     "meaning": "煤"
@@ -5947,6 +5731,14 @@
    {
     "word": "smoke",
     "meaning": "烟"
+   },
+   {
+    "word": "feather",
+    "meaning": "羽毛"
+   },
+   {
+    "word": "goat",
+    "meaning": "山羊"
    }
   ]
  },
@@ -6061,22 +5853,6 @@
    {
     "word": "brain",
     "meaning": "大脑"
-   },
-   {
-    "word": "tongue",
-    "meaning": "舌头"
-   },
-   {
-    "word": "chin",
-    "meaning": "下巴"
-   },
-   {
-    "word": "neck",
-    "meaning": "脖子"
-   },
-   {
-    "word": "tooth",
-    "meaning": "牙齿"
    },
    {
     "word": "worm",
@@ -6199,6 +5975,14 @@
    {
     "word": "living",
     "meaning": "正在居住"
+   },
+   {
+    "word": "tooth",
+    "meaning": "牙齿"
+   },
+   {
+    "word": "neck",
+    "meaning": "脖子"
    }
   ]
  },
@@ -6254,6 +6038,14 @@
    {
     "word": "tail",
     "meaning": "尾巴"
+   },
+   {
+    "word": "chin",
+    "meaning": "下巴"
+   },
+   {
+    "word": "tongue",
+    "meaning": "舌头"
    }
   ]
  },
@@ -6321,18 +6113,6 @@
    "Yes. Could you carry this parcel to the ticket desk?"
   ],
   "newWords": [
-   {
-    "word": "importer",
-    "meaning": "进口商"
-   },
-   {
-    "word": "exporter",
-    "meaning": "出口商"
-   },
-   {
-    "word": "portability",
-    "meaning": "便携性；可携带性"
-   },
    {
     "word": "parcel",
     "meaning": "包裹"

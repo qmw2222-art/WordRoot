@@ -65,7 +65,9 @@ enum CourseUpgradeFixture {
         if name == "reset-from-v7" {
             let data = try BackupService.export(from: context, defaults: defaults)
             let current = try BackupService.validate(data)
-            let earlier = LearningSnapshot(formatVersion: 7, exportedAt: .now, reviewCards: current.reviewCards,
+            // An earlier backup holds no spoken practice. A lesson of the build-57 edition never came in a format before 9.
+            let trimmed = (current.courseDays ?? []).contains { CourseDay.trimmedRecords.contains($0.day) }
+            let earlier = LearningSnapshot(formatVersion: trimmed ? BackupService.formatVersion : 7, exportedAt: .now, reviewCards: current.reviewCards,
                                           attempts: current.attempts, courseDays: current.courseDays)
             try BackupService.restore(JSONEncoder().encode(earlier), into: context, defaults: defaults)
             return
@@ -142,7 +144,7 @@ enum CourseUpgradeFixture {
             // Every word of the course is still taught by some lesson, and no kept lesson changed.
             let upgraded = course.preservingLegacyRecords(records)
             guard Set(upgraded.days.flatMap(\.lessonIDs)).isSuperset(of: course.days.flatMap(\.lessonIDs)),
-                  upgraded.days.dropFirst(count).allSatisfy({ CourseDay.pacedRecords.contains($0.recordID) }) else {
+                  upgraded.days.dropFirst(count).allSatisfy({ CourseDay.trimmedRecords.contains($0.recordID) }) else {
                 throw BackupError.invalidSnapshot
             }
             try context.save()

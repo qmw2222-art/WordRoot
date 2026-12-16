@@ -67,6 +67,10 @@ private struct TestRun {
             do { try CourseUpgradeFixture.prepare(fixture, container: isolated, defaults: defaults) }
             catch { print("Invalid isolated course fixture: \(error)"); container = nil; return }
         }
+        if let fixture = ProcessInfo.processInfo.environment["WORDROOT_TEST_TRIM"], let isolated, let defaults {
+            do { try TrimmedCourseFixture.prepare(fixture, container: isolated, defaults: defaults) }
+            catch { print("Invalid trimmed course fixture: \(error)"); container = nil; return }
+        }
         if ProcessInfo.processInfo.environment["WORDROOT_TEST_LEGACY_DAY"] == "wash-v22",
            let isolated, let defaults {
             do { try Self.restoreMixedCourse(in: isolated, defaults: defaults) }
@@ -87,7 +91,9 @@ private struct TestRun {
                     let studied = done ? first.lessonIDs : Array(first.lessonIDs.prefix(max(0, step - 1)))
                     if isBackup {
                         let day = CourseDaySnapshot(day: first.recordID, step: step, updatedAt: .now, completedAt: nil, studiedIDs: studied)
-                        let snapshot = LearningSnapshot(formatVersion: returning ? 6 : 7, exportedAt: .now, reviewCards: [], attempts: [], courseDays: [day])
+                        // A lesson of the current edition needs the current format; the build-24 one came in format 6.
+                        let version = returning ? 6 : BackupService.formatVersion
+                        let snapshot = LearningSnapshot(formatVersion: version, exportedAt: .now, reviewCards: [], attempts: [], courseDays: [day])
                         try BackupService.restore(JSONEncoder().encode(snapshot), into: context, defaults: defaults)
                         let exported = try BackupService.export(from: context, defaults: defaults)
                         let target = try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)])

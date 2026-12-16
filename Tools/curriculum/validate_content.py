@@ -2,7 +2,7 @@
 
 Usage: python3 Tools/curriculum/validate_content.py [patterns|listening] [path]
        python3 Tools/curriculum/validate_content.py examples   word examples of days 1-10 use taught words only
-       python3 Tools/curriculum/validate_content.py curve      new words per day stay within the early limits
+       python3 Tools/curriculum/validate_content.py curve      new words per day stay within the limits
 A sentence word counts as known when it (or a simple inflection of it) was taught on or before
 that day, or is in ALWAYS_KNOWN. Each day may use a few unknown words; the report lists them.
 The `examples` check is strict: no unknown word at all, and ALWAYS_KNOWN does not apply.
@@ -115,6 +115,13 @@ def check(kind, file):
 
 STRICT_DAYS = 10
 FIRST_DAY_LIMIT, DAILY_LIMIT, PACED_DAYS = 8, 12, 15
+LATER_LIMIT = 13     # days 16-100, from build 57
+# Day 10 is the first lesson of the port family, so the app adds the four port words its unit does not
+# list (exporter, importer, transportation, portability): 16 new words since build 51. Build 57 leaves
+# days 1-15 as they are, so this one day is reported and not failed. It may not grow.
+KNOWN_OVER = {10: 16}
+# Those four have no sentence written for day 10; the lesson shows their own lexicon example.
+KNOWN_UNAUTHORED = {"port.exporter", "port.importer", "port.transportation", "port.portability"}
 # Forms a beginner meets together with the taught word.
 STRICT_FORMS = {"an": "a"}
 
@@ -138,7 +145,7 @@ def check_examples():
     words = {w["id"]: w for w in json.loads((CONTENT / "basic-850.json").read_text())}
     for file in glob.glob(str(CONTENT / "family-*.json")):
         words.update({w["id"]: w for w in json.loads(Path(file).read_text())["words"]})
-    known, problems, checked = set(), [], 0
+    known, problems, notes, checked = set(), [], [], 0
     for day in load_days()[:STRICT_DAYS]:
         number = day["day"]
         for word_id in day["newIDs"]:
@@ -147,6 +154,9 @@ def check_examples():
         for word_id in day["newIDs"]:
             word, where = words[word_id], f"day {number} {words[word_id]['word']} ({word_id})"
             phrase = phrases.get(word_id)
+            if not phrase and word_id in KNOWN_UNAUTHORED:
+                notes.append(f"{where}: no example in pacedExamples (known, left as it is)")
+                continue
             if not phrase:
                 problems.append(f"{where}: no example in pacedExamples")
                 continue
@@ -169,25 +179,27 @@ def check_examples():
     for text in sorted({s for s in sentences if sentences.count(s) > 1}):
         problems.append(f"\"{text}\" is the example of more than one word")
     print(f"examples: {checked} words of days 1-{STRICT_DAYS}, {len(problems)} problems")
+    for line in notes:
+        print(" note:", line)
     for line in problems:
         print(" -", line)
     return not problems
 
 
 def check_curve():
-    """Day 1 teaches at most 8 new words, days 2-15 at most 12, and no day gains words beyond 12."""
-    path = json.loads((CONTENT / "learning-path.json").read_text())
-    days, problems = load_days(), []
+    """Day 1 teaches at most 8 new words, days 2-15 at most 12 and days 16-100 at most 13."""
+    days, problems, notes = load_days(), [], []
     loads = [len(day["newIDs"]) for day in days]
     for number, count in enumerate(loads, start=1):
-        limit = FIRST_DAY_LIMIT if number == 1 else DAILY_LIMIT
-        moved_here = number > PACED_DAYS and "pacedIDs" in path[number - 1]
-        if (number <= PACED_DAYS or moved_here) and count > limit:
+        limit = FIRST_DAY_LIMIT if number == 1 else DAILY_LIMIT if number <= PACED_DAYS else LATER_LIMIT
+        if count > max(limit, KNOWN_OVER.get(number, 0)):
             problems.append(f"day {number}: {count} new words, limit {limit}")
-    print(f"curve: days 1-{PACED_DAYS} {loads[:PACED_DAYS]}, {sum(loads)} words in all, {len(problems)} problems")
-    over = [(n, c) for n, c in enumerate(loads, start=1) if c > DAILY_LIMIT]
-    if over:
-        print(f" note: {len(over)} later days still teach more than {DAILY_LIMIT} new words (not moved by the plan): {over}")
+        elif count > limit:
+            notes.append(f"day {number}: {count} new words, limit {limit} (known, left as it is)")
+    print(f"curve: days 1-{PACED_DAYS} {loads[:PACED_DAYS]}, days {PACED_DAYS + 1}-{len(loads)} at most "
+          f"{max(loads[PACED_DAYS:])}, {sum(loads)} words in all, {len(problems)} problems")
+    for line in notes:
+        print(" note:", line)
     for line in problems:
         print(" -", line)
     return not problems

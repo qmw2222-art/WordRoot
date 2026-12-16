@@ -4268,6 +4268,18 @@
     "coreIDs": [
       "basic.bye",
       "basic.could"
+    ],
+    "trimmedIDs": [
+      "basic.morning",
+      "basic.when",
+      "basic.early",
+      "basic.late",
+      "basic.week",
+      "basic.every",
+      "basic.tomorrow",
+      "basic.sleep",
+      "basic.bye",
+      "basic.could"
     ]
   },
   {
@@ -4307,6 +4319,18 @@
     "coreIDs": [
       "basic.would",
       "basic.big"
+    ],
+    "trimmedIDs": [
+      "basic.hour",
+      "basic.minute",
+      "basic.at",
+      "basic.before",
+      "basic.clock",
+      "basic.run",
+      "basic.up",
+      "basic.past",
+      "basic.till",
+      "basic.would"
     ]
   },
   {
@@ -4445,6 +4469,18 @@
     "coreIDs": [
       "basic.more",
       "basic.hotel"
+    ],
+    "trimmedIDs": [
+      "basic.use",
+      "basic.thing",
+      "basic.metal",
+      "basic.other",
+      "basic.waste",
+      "basic.only",
+      "basic.wood",
+      "basic.bent",
+      "basic.more",
+      "basic.hotel"
     ]
   },
   {
@@ -4480,6 +4516,18 @@
       }
     ],
     "coreIDs": [
+      "basic.bus",
+      "basic.car"
+    ],
+    "trimmedIDs": [
+      "basic.off",
+      "basic.clear",
+      "basic.bright",
+      "basic.window",
+      "basic.bulb",
+      "basic.electric",
+      "basic.sun",
+      "basic.moon",
       "basic.bus",
       "basic.car"
     ]
@@ -4550,6 +4598,15 @@
     "coreIDs": [
       "basic.taxi",
       "basic.airport"
+    ],
+    "trimmedIDs": [
+      "basic.door",
+      "basic.push",
+      "basic.pull",
+      "basic.button",
+      "basic.by",
+      "basic.broken",
+      "basic.taxi"
     ]
   },
   {
@@ -4589,6 +4646,18 @@
       }
     ],
     "coreIDs": [
+      "basic.restaurant",
+      "basic.breakfast"
+    ],
+    "trimmedIDs": [
+      "basic.arm",
+      "basic.pocket",
+      "basic.finger",
+      "basic.thumb",
+      "basic.ring",
+      "basic.glove",
+      "basic.soft",
+      "basic.grip",
       "basic.restaurant",
       "basic.breakfast"
     ]
@@ -4670,6 +4739,15 @@
       }
     ],
     "coreIDs": [
+      "basic.cash",
+      "basic.dollar"
+    ],
+    "trimmedIDs": [
+      "basic.now",
+      "basic.ready",
+      "basic.start",
+      "basic.act",
+      "basic.desire",
       "basic.cash",
       "basic.dollar"
     ]
@@ -4759,6 +4837,18 @@
     "coreIDs": [
       "basic.luggage",
       "basic.ask"
+    ],
+    "trimmedIDs": [
+      "basic.stop",
+      "basic.road",
+      "basic.street",
+      "basic.across",
+      "basic.town",
+      "basic.walk",
+      "basic.distance",
+      "basic.horse",
+      "basic.whip",
+      "basic.ask"
     ]
   },
   {
@@ -4797,6 +4887,20 @@
       }
     ],
     "coreIDs": [
+      "basic.tell",
+      "basic.speak"
+    ],
+    "trimmedIDs": [
+      "basic.turn",
+      "basic.left",
+      "basic.right",
+      "basic.straight",
+      "basic.bridge",
+      "basic.between",
+      "basic.church",
+      "basic.opposite",
+      "basic.building",
+      "basic.road",
       "basic.tell",
       "basic.speak"
     ]
@@ -5321,6 +5425,19 @@
     "coreIDs": [
       "basic.her",
       "basic.him"
+    ],
+    "trimmedIDs": [
+      "basic.fold",
+      "basic.cover",
+      "basic.box",
+      "basic.cord",
+      "basic.knot",
+      "basic.tight",
+      "basic.loose",
+      "basic.elastic",
+      "basic.stretch",
+      "basic.her",
+      "basic.him"
     ]
   },
   {
@@ -5375,6 +5492,18 @@
     "coreIDs": [
       "basic.his",
       "basic.us"
+    ],
+    "trimmedIDs": [
+      "basic.will",
+      "basic.come",
+      "basic.weather",
+      "basic.journey",
+      "basic.warm",
+      "basic.umbrella",
+      "basic.spade",
+      "basic.plow",
+      "basic.his",
+      "basic.us"
     ]
   },
   {
@@ -5427,6 +5556,18 @@
       }
     ],
     "coreIDs": [
+      "basic.them",
+      "basic.our",
+      "basic.their"
+    ],
+    "trimmedIDs": [
+      "basic.for",
+      "basic.night",
+      "basic.private",
+      "basic.free",
+      "basic.any",
+      "basic.wide",
+      "basic.request",
       "basic.them",
       "basic.our",
       "basic.their"
@@ -5510,6 +5651,21 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.hospital",
+      "basic.ill",
+      "basic.pain",
+      "basic.medical",
+      "basic.chest",
+      "basic.stomach",
+      "basic.serious",
+      "basic.awake",
+      "basic.bone",
+      "basic.conscious",
+      "basic.feeble",
+      "basic.strong",
+      "basic.tired"
     ]
   },
   {
@@ -5547,6 +5703,18 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.weight",
+      "basic.cart",
+      "basic.measure",
+      "basic.shirt",
+      "basic.trousers",
+      "basic.sock",
+      "basic.canvas",
+      "basic.pin",
+      "basic.cotton",
+      "basic.wool"
     ]
   },
   {
@@ -5582,6 +5750,18 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.place",
+      "basic.open",
+      "basic.shut",
+      "basic.east",
+      "basic.west",
+      "basic.north",
+      "basic.south",
+      "basic.side",
+      "basic.base",
+      "basic.front"
     ]
   },
   {
@@ -5616,6 +5796,18 @@
       "basic.afternoon",
       "basic.evening",
       "basic.weekend"
+    ],
+    "trimmedIDs": [
+      "basic.group",
+      "basic.all",
+      "basic.board",
+      "basic.carriage",
+      "basic.tonight",
+      "basic.afternoon",
+      "basic.evening",
+      "basic.weekend",
+      "basic.normal",
+      "basic.yesterday"
     ]
   },
   {
@@ -5652,6 +5844,18 @@
       }
     ],
     "coreIDs": [
+      "basic.monday"
+    ],
+    "trimmedIDs": [
+      "basic.plane",
+      "basic.flight",
+      "basic.air",
+      "basic.wing",
+      "basic.cloud",
+      "basic.over",
+      "basic.sky",
+      "basic.mist",
+      "basic.fly",
       "basic.monday"
     ]
   },
@@ -5690,6 +5894,18 @@
       "basic.tuesday",
       "basic.wednesday",
       "basic.thursday"
+    ],
+    "trimmedIDs": [
+      "basic.land",
+      "basic.down",
+      "basic.island",
+      "basic.sea",
+      "basic.smooth",
+      "basic.sudden",
+      "basic.slip",
+      "basic.fall",
+      "basic.tuesday",
+      "basic.wednesday"
     ]
   },
   {
@@ -5725,6 +5941,19 @@
       "basic.saturday",
       "basic.sunday",
       "basic.hundred"
+    ],
+    "trimmedIDs": [
+      "basic.list",
+      "basic.different",
+      "basic.comb",
+      "basic.powder",
+      "basic.form",
+      "basic.friday",
+      "basic.saturday",
+      "basic.sunday",
+      "basic.hundred",
+      "basic.after",
+      "basic.big"
     ]
   },
   {
@@ -5763,6 +5992,19 @@
     ],
     "coreIDs": [
       "basic.thousand"
+    ],
+    "trimmedIDs": [
+      "basic.lock",
+      "basic.drawer",
+      "basic.table",
+      "basic.mine",
+      "basic.chain",
+      "basic.hook",
+      "basic.hammer",
+      "basic.nail",
+      "basic.screw",
+      "basic.crack",
+      "basic.bed"
     ]
   },
   {
@@ -5804,6 +6046,18 @@
         ],
         "translation": "你们这里供应热餐吗？"
       }
+    ],
+    "trimmedIDs": [
+      "basic.meal",
+      "basic.plate",
+      "basic.fork",
+      "basic.spoon",
+      "basic.knife",
+      "basic.tray",
+      "basic.cup",
+      "basic.wine",
+      "basic.salt",
+      "basic.butter"
     ]
   },
   {
@@ -5841,6 +6095,22 @@
       "basic.child",
       "basic.children",
       "basic.wife"
+    ],
+    "trimmedIDs": [
+      "basic.amount",
+      "basic.tax",
+      "basic.debt",
+      "basic.poor",
+      "basic.full",
+      "basic.bit",
+      "basic.money",
+      "basic.twenty",
+      "basic.child",
+      "basic.children",
+      "basic.wife",
+      "basic.swim",
+      "basic.hollow",
+      "basic.material"
     ]
   },
   {
@@ -5918,6 +6188,22 @@
       }
     ],
     "coreIDs": [
+      "basic.bank",
+      "basic.supermarket",
+      "basic.city",
+      "basic.job"
+    ],
+    "trimmedIDs": [
+      "basic.top",
+      "basic.map",
+      "basic.middle",
+      "basic.scale",
+      "basic.range",
+      "basic.net",
+      "basic.line",
+      "basic.square",
+      "basic.grass",
+      "basic.left",
       "basic.bank",
       "basic.supermarket",
       "basic.city",
@@ -6042,6 +6328,18 @@
       "basic.address",
       "basic.age",
       "basic.problem"
+    ],
+    "trimmedIDs": [
+      "basic.through",
+      "basic.limit",
+      "basic.sail",
+      "basic.wave",
+      "basic.sharp",
+      "basic.password",
+      "basic.address",
+      "basic.age",
+      "basic.problem",
+      "basic.star"
     ]
   },
   {
@@ -6217,6 +6515,21 @@
       "basic.easy",
       "basic.difficult",
       "basic.expensive"
+    ],
+    "trimmedIDs": [
+      "basic.reason",
+      "basic.cause",
+      "basic.power",
+      "basic.burst",
+      "basic.support",
+      "basic.busy",
+      "basic.easy",
+      "basic.difficult",
+      "basic.expensive",
+      "basic.airport",
+      "basic.lift",
+      "basic.skin",
+      "basic.stitch"
     ]
   },
   {
@@ -6256,6 +6569,21 @@
       }
     ],
     "coreIDs": [
+      "basic.fine"
+    ],
+    "trimmedIDs": [
+      "basic.oil",
+      "basic.engine",
+      "basic.brake",
+      "basic.driving",
+      "basic.pump",
+      "basic.machine",
+      "basic.control",
+      "basic.lead",
+      "basic.wire",
+      "basic.spring",
+      "basic.move",
+      "basic.wheel",
       "basic.fine"
     ]
   },
@@ -6329,6 +6657,21 @@
       "basic.sometimes",
       "basic.often",
       "basic.usually"
+    ],
+    "trimmedIDs": [
+      "basic.guide",
+      "basic.view",
+      "basic.history",
+      "basic.old",
+      "basic.arch",
+      "basic.religion",
+      "basic.far",
+      "basic.look",
+      "basic.roof",
+      "basic.never",
+      "basic.sometimes",
+      "basic.often",
+      "basic.usually"
     ]
   },
   {
@@ -6368,6 +6711,21 @@
       "basic.just",
       "basic.most",
       "basic.without",
+      "basic.inside"
+    ],
+    "trimmedIDs": [
+      "basic.damage",
+      "basic.insurance",
+      "basic.condition",
+      "basic.necessary",
+      "basic.blade",
+      "basic.cut",
+      "basic.toe",
+      "basic.knee",
+      "basic.safe",
+      "basic.wound",
+      "basic.just",
+      "basic.most",
       "basic.inside"
     ]
   },
@@ -6503,6 +6861,22 @@
       "basic.study",
       "basic.teach",
       "basic.welcome"
+    ],
+    "trimmedIDs": [
+      "basic.till",
+      "basic.last",
+      "basic.though",
+      "basic.expansion",
+      "basic.roll",
+      "basic.month",
+      "basic.choose",
+      "basic.study",
+      "basic.teach",
+      "basic.welcome",
+      "basic.thread",
+      "basic.needle",
+      "basic.behavior",
+      "basic.luggage"
     ]
   },
   {
@@ -6538,6 +6912,21 @@
     ],
     "coreIDs": [
       "basic.excuse"
+    ],
+    "trimmedIDs": [
+      "basic.regret",
+      "basic.kind",
+      "basic.quite",
+      "basic.very",
+      "basic.shame",
+      "basic.fight",
+      "basic.feeling",
+      "basic.fear",
+      "basic.excuse",
+      "basic.angle",
+      "basic.branch",
+      "basic.twist",
+      "basic.summer"
     ]
   },
   {
@@ -6584,6 +6973,17 @@
         ],
         "translation": "我在这个国家可以用信用卡吗？"
       }
+    ],
+    "trimmedIDs": [
+      "basic.country",
+      "basic.male",
+      "basic.female",
+      "basic.married",
+      "basic.nation",
+      "basic.quality",
+      "basic.tall",
+      "basic.breath",
+      "basic.throat"
     ]
   },
   {
@@ -6660,6 +7060,18 @@
         ],
         "translation": "我们给这张河流照片标上位置吧。"
       }
+    ],
+    "trimmedIDs": [
+      "basic.river",
+      "basic.mountain",
+      "basic.sand",
+      "basic.ant",
+      "basic.insect",
+      "basic.bee",
+      "basic.root",
+      "basic.care",
+      "basic.heart",
+      "basic.stocking"
     ]
   },
   {
@@ -6753,6 +7165,18 @@
         ],
         "translation": "把这些事件按发生时间排序。"
       }
+    ],
+    "trimmedIDs": [
+      "basic.event",
+      "basic.present",
+      "basic.death",
+      "basic.army",
+      "basic.military",
+      "basic.gun",
+      "basic.leather",
+      "basic.silk",
+      "basic.slope",
+      "basic.thick"
     ]
   },
   {
@@ -6798,6 +7222,17 @@
         ],
         "translation": "我能向那位生物学家请教这株植物吗？"
       }
+    ],
+    "trimmedIDs": [
+      "basic.plant",
+      "basic.animal",
+      "basic.leaf",
+      "basic.stem",
+      "basic.bird",
+      "basic.thursday",
+      "basic.thousand",
+      "basic.bitter",
+      "basic.bite"
     ]
   },
   {
@@ -6926,6 +7361,21 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.join",
+      "basic.agreement",
+      "basic.discussion",
+      "basic.same",
+      "basic.ice",
+      "basic.pot",
+      "basic.library",
+      "basic.oven",
+      "basic.level",
+      "basic.dirty",
+      "basic.cat",
+      "basic.paste",
+      "basic.fat"
     ]
   },
   {
@@ -7020,6 +7470,21 @@
         ],
         "translation": "填纸质表格时请用这种格式。"
       }
+    ],
+    "trimmedIDs": [
+      "basic.news",
+      "basic.detail",
+      "basic.statement",
+      "basic.current",
+      "basic.connection",
+      "basic.letter",
+      "basic.shelf",
+      "basic.quiet",
+      "basic.brush",
+      "basic.paper",
+      "basic.dear",
+      "basic.sticky",
+      "basic.boiling"
     ]
   },
   {
@@ -7068,6 +7533,21 @@
       "basic.then",
       "basic.dust",
       "basic.scissors"
+    ],
+    "trimmedIDs": [
+      "basic.effect",
+      "basic.probable",
+      "basic.certain",
+      "basic.test",
+      "basic.observation",
+      "basic.existence",
+      "basic.low",
+      "basic.high",
+      "basic.enough",
+      "basic.then",
+      "basic.dust",
+      "basic.scissors",
+      "basic.cork"
     ]
   },
   {
@@ -7150,6 +7630,21 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.school",
+      "basic.learning",
+      "basic.new",
+      "basic.education",
+      "basic.teaching",
+      "basic.knowledge",
+      "basic.experience",
+      "basic.young",
+      "basic.note",
+      "basic.orange",
+      "basic.polish",
+      "basic.such",
+      "basic.steam"
     ]
   },
   {
@@ -7248,6 +7743,22 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.approval",
+      "basic.decision",
+      "basic.responsible",
+      "basic.authority",
+      "basic.division",
+      "basic.copy",
+      "basic.send",
+      "basic.letter",
+      "basic.end",
+      "basic.kettle",
+      "basic.drop",
+      "basic.wax",
+      "basic.delicate",
+      "basic.drink"
     ]
   },
   {
@@ -7296,6 +7807,22 @@
       "basic.opinion",
       "basic.smell",
       "basic.chalk"
+    ],
+    "trimmedIDs": [
+      "basic.point",
+      "basic.argument",
+      "basic.protest",
+      "basic.respect",
+      "basic.peace",
+      "basic.war",
+      "basic.government",
+      "basic.political",
+      "basic.relation",
+      "basic.opinion",
+      "basic.smell",
+      "basic.chalk",
+      "basic.field",
+      "basic.shake"
     ]
   },
   {
@@ -7400,6 +7927,18 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.sad",
+      "basic.angry",
+      "basic.friend",
+      "basic.wet",
+      "basic.berry",
+      "basic.cushion",
+      "basic.drain",
+      "basic.general",
+      "basic.society",
+      "basic.without"
     ]
   },
   {
@@ -8002,6 +8541,21 @@
         ],
         "translation": "我女儿正在读一本传记。"
       }
+    ],
+    "trimmedIDs": [
+      "basic.daughter",
+      "basic.growth",
+      "basic.development",
+      "basic.son",
+      "basic.dead",
+      "basic.cow",
+      "basic.grain",
+      "basic.seed",
+      "basic.fertile",
+      "basic.pig",
+      "basic.sheep",
+      "basic.birth",
+      "basic.monkey"
     ]
   },
   {
@@ -8103,6 +8657,23 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.watch",
+      "basic.equal",
+      "basic.unit",
+      "basic.second",
+      "basic.future",
+      "basic.year",
+      "basic.event",
+      "basic.regular",
+      "basic.dry",
+      "basic.ball",
+      "basic.dark",
+      "basic.fire",
+      "basic.fowl",
+      "basic.rat",
+      "basic.snake"
     ]
   },
   {
@@ -8189,6 +8760,22 @@
       "basic.chief",
       "basic.prison",
       "basic.smoke"
+    ],
+    "trimmedIDs": [
+      "basic.work",
+      "basic.business",
+      "basic.offer",
+      "basic.secretary",
+      "basic.representative",
+      "basic.organization",
+      "basic.purpose",
+      "basic.important",
+      "basic.industry",
+      "basic.chief",
+      "basic.prison",
+      "basic.smoke",
+      "basic.feather",
+      "basic.goat"
     ]
   },
   {
@@ -8313,6 +8900,21 @@
         ],
         "translation": "病原体可能导致疾病。"
       }
+    ],
+    "trimmedIDs": [
+      "basic.disease",
+      "basic.healthy",
+      "basic.body",
+      "basic.blood",
+      "basic.muscle",
+      "basic.nerve",
+      "basic.chemical",
+      "basic.substance",
+      "basic.natural",
+      "basic.digestion",
+      "basic.poison",
+      "basic.brain",
+      "basic.worm"
     ]
   },
   {
@@ -8398,6 +9000,22 @@
       "basic.stick",
       "basic.dog",
       "basic.living"
+    ],
+    "trimmedIDs": [
+      "basic.writing",
+      "basic.print",
+      "basic.prose",
+      "basic.space",
+      "basic.ink",
+      "basic.black",
+      "basic.white",
+      "basic.paint",
+      "basic.gray",
+      "basic.stick",
+      "basic.dog",
+      "basic.living",
+      "basic.tooth",
+      "basic.neck"
     ]
   },
   {
@@ -8482,6 +9100,23 @@
           }
         ]
       }
+    ],
+    "trimmedIDs": [
+      "basic.suggestion",
+      "basic.addition",
+      "basic.error",
+      "basic.wise",
+      "basic.foolish",
+      "basic.almost",
+      "basic.round",
+      "basic.flat",
+      "basic.new",
+      "basic.look",
+      "basic.meat",
+      "basic.rough",
+      "basic.tail",
+      "basic.chin",
+      "basic.tongue"
     ]
   },
   {

@@ -2,7 +2,8 @@ import Foundation
 
 enum WordSense {
     // These pairs describe the same use. Homographs such as cook (chef / prepare food) stay separate.
-    static let aliases = ["basic.wash": "wash.wash", "basic.form": "form.form.0"].merging(americanStage2) { first, _ in first }
+    static let aliases = ["basic.wash": "wash.wash", "basic.form": "form.form.0", "basic.help": "help.help",
+                          "basic.work": "work.work", "basic.respect": "spect.respect"].merging(americanStage2) { first, _ in first }
     /// Build 55 taught these second-stage words under their British names. Records made then follow the American word.
     /// lorry, petrol and pub join the word that was already taught beside them.
     static let americanStage2 = [

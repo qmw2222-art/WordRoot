@@ -65,7 +65,7 @@ enum BackupError: Error {
 
 @MainActor
 enum BackupService {
-    static let formatVersion = 8
+    static let formatVersion = 9
 
     static func export(from context: ModelContext, defaults: UserDefaults = .standard) throws -> Data {
         let cards = try context.fetch(FetchDescriptor<ReviewCardRecord>()).map {
@@ -149,6 +149,8 @@ enum BackupService {
                           && Set(ids).count == ids.count && Set(ids.map(WordSense.canonical)).isSubset(of: lesson.wordIDs)
                   }
                   guard snapshot.formatVersion >= 3, let unit = course?.day(forRecord: $0.day) else { return false }
+                  // Build 57 wrote the first backups that can hold a lesson of its edition.
+                  if CourseDay.trimmedRecords.contains($0.day), snapshot.formatVersion < 9 { return false }
                   if CourseDay.dailyStartRecords.contains($0.day), snapshot.formatVersion < 7 || $0.studiedIDs == nil {
                       return false
                   }

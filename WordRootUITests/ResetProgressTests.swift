@@ -69,8 +69,8 @@ final class ResetProgressTests: XCTestCase {
         app.tabBars.buttons["课程"].tap()
         XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 1 天")
         XCTAssertEqual(app.staticTexts["course.completedCount"].label, "已完成 0 / 100 天")
-        // With no records left the learner is on the build-51 course: 1333 − 178 advanced + 161 core words.
-        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1316 个词")
+        // With no records left the learner is on the build-57 course: 1262 words, with 229 family words left to the map.
+        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1262 个词")
         XCTAssertTrue(app.buttons["course.start"].label.contains("跟我学第一课"))
 
         app.tabBars.buttons["记录"].tap()
@@ -82,7 +82,7 @@ final class ResetProgressTests: XCTestCase {
         XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 1 天")
         XCTAssertEqual(app.staticTexts["course.currentWord"].label, "drink")
         XCTAssertEqual(app.staticTexts["course.currentGroupName"].label, "drink 词族")
-        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1316 个词")
+        XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1262 个词")
     }
 
     /// The delete action is the last row of Settings and sits below the fold since the study-plan rows were added.

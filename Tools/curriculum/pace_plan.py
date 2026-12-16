@@ -41,7 +41,8 @@ my your food where from near what can store how much money do keep want we in pu
 okay one the say about why slow two three on see so bad together know they take bag you give of she me these those
 first number today think four five six seven eight nine ten hi house mother father brother sister boy girl""".split())
 NUMBERS = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
-# Two ids for one use; the app teaches it once.
+# Two ids for one use; the app teaches it once. The build-53 plan was made with these two and must
+# keep giving the same `pacedIDs`; the aliases added since are in day_reference.py and trim_plan.py.
 ALIASES = {"basic.wash": "wash.wash", "basic.form": "form.form.0"}
 EARLY_USE_WEIGHT = 2.0      # used in days 1-25
 LATER_USE_WEIGHT = 0.5      # used in days 26-75

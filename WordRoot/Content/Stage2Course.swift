@@ -17,7 +17,7 @@ struct Stage2Lesson: Decodable, Identifiable {
 
 /// The common words the 100-day course leaves out, grouped by everyday scene.
 struct Stage2Course {
-    /// Learning records of the 100-day course end at 5100. Lesson N of this stage is stored as 20000 + N.
+    /// Learning records of the 100-day course end at 6100. Lesson N of this stage is stored as 20000 + N.
     static let recordOffset = 20000
     static let records = 20001...20999
     static let freeLesson = 1

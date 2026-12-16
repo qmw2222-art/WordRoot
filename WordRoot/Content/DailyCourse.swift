@@ -52,12 +52,15 @@ struct DailyCourse {
     private let dailyStartDays: [CourseDay]?
     // The build-51 edition, before the first two weeks were evened out.
     private let coreDays: [CourseDay]?
+    // The build-53 edition, before days 16-100 were brought down to 13 new words a day.
+    private let pacedDays: [CourseDay]?
 
     init(days: [CourseDay], previousDays: [CourseDay]? = nil, dailyStartDays: [CourseDay]? = nil,
-         coreDays: [CourseDay]? = nil) {
+         coreDays: [CourseDay]? = nil, pacedDays: [CourseDay]? = nil) {
         self.previousDays = previousDays
         self.dailyStartDays = dailyStartDays
         self.coreDays = coreDays
+        self.pacedDays = pacedDays
         displayDayByRecord = Dictionary(uniqueKeysWithValues: days.map { ($0.recordID, $0.id) })
         self.days = days
         var firstDay: [String: Int] = [:]
@@ -92,20 +95,38 @@ struct DailyCourse {
         return Self(days: lessons)
     }
 
-    // Lessons opened before the first two weeks were evened out stay exactly as they were. Unopened
-    // lessons follow the new plan. A word that no remaining lesson would teach joins the next ones.
+    // A lesson opened in an earlier edition stays exactly as it was. Unopened lessons follow the
+    // newest plan. A word that no remaining lesson would teach joins the next ones.
     private func preservingOpenedLessons(_ records: Set<Int>) -> Self {
+        guard let pacedDays, let coreDays, pacedDays.count == days.count, coreDays.count == days.count else { return self }
+        // The course as builds 53-56 showed it to this learner.
+        let shown = Self(days: pacedDays, dailyStartDays: dailyStartDays, coreDays: coreDays).preservingCoreLessons(records).days
+        let opened = days.indices.filter { records.contains(shown[$0].recordID) }
+        return keeping(Dictionary(uniqueKeysWithValues: opened.map { ($0, shown[$0]) })) {
+            Set(pacedDays[$0].lessonIDs).intersection(coreDays[$0].lessonIDs)
+        }
+    }
+
+    // Build 53: lessons opened before the first two weeks were evened out stay as they were.
+    private func preservingCoreLessons(_ records: Set<Int>) -> Self {
         let earlierRecords = records.filter { CourseDay.dailyStartRecords.contains($0) || CourseDay.coreRecords.contains($0) }
         guard !earlierRecords.isEmpty, let coreDays, coreDays.count == days.count else { return self }
         let earlier = Self(days: coreDays, dailyStartDays: dailyStartDays).preservingDailyStartRecords(records).days
-        let kept = Set(days.indices.filter { earlierRecords.contains(earlier[$0].recordID) })
+        let opened = days.indices.filter { earlierRecords.contains(earlier[$0].recordID) }
+        return keeping(Dictionary(uniqueKeysWithValues: opened.map { ($0, earlier[$0]) })) { Set(coreDays[$0].lessonIDs) }
+    }
+
+    // `opened` replaces the lessons at its indices. `revisited` gives the words a lesson already had
+    // before the plan changed: they are meant to come up again there and stay.
+    private func keeping(_ opened: [Int: CourseDay], revisited: (Int) -> Set<String>) -> Self {
+        let kept = Set(opened.keys)
         guard !kept.isEmpty else { return self }
         var lessons = days
-        for i in kept { lessons[i] = earlier[i] }
-        let taught = Set(kept.flatMap { earlier[$0].lessonIDs })
+        for (i, lesson) in opened { lessons[i] = lesson }
+        let taught = Set(opened.values.flatMap(\.lessonIDs))
         // A word that moved into an unopened lesson is not taught twice.
         for i in lessons.indices where !kept.contains(i) {
-            let before = Set(coreDays[i].lessonIDs)
+            let before = revisited(i)
             let bridge = WordSense.canonical(lessons[i].bridge.basicID)
             lessons[i].plannedBasicIDs?.removeAll {
                 let id = WordSense.canonical($0)
@@ -216,9 +237,11 @@ struct DailyCourse {
             let coreIDs: [String]?
             let pacedIDs: [String]?
             let pacedExamples: [LessonPhrase]?
+            let trimmedIDs: [String]?
         }
         guard let url = bundle.url(forResource: "learning-path", withExtension: "json"),
-              let advancedURL = bundle.url(forResource: "advanced-words", withExtension: "json") else {
+              let advancedURL = bundle.url(forResource: "advanced-words", withExtension: "json"),
+              let trimmedURL = bundle.url(forResource: "advanced-words-trimmed", withExtension: "json") else {
             throw CocoaError(.fileNoSuchFile)
         }
         let path = try JSONDecoder().decode([PathEntry].self, from: Data(contentsOf: url))
@@ -248,10 +271,12 @@ struct DailyCourse {
             }
             unit.plannedFamilyIDs = entry.familyIDs
             unit.plannedBasicIDs = entry.basicIDs
-            unit.starterExamples = entry.examples?.map { phrase in
+            // Two ids that became one word (help) each had a sentence. The word keeps the first.
+            var targeted = Set<String>()
+            unit.starterExamples = entry.examples?.compactMap { phrase in
                 var copy = phrase
-                copy.ids = WordSense.distinct(phrase.ids)
-                return copy
+                copy.ids = WordSense.distinct(phrase.ids).filter { targeted.insert($0).inserted }
+                return copy.ids.isEmpty ? nil : copy
             }
             let ids = unit.lessonIDs
             if let examples = unit.starterExamples {
@@ -334,7 +359,41 @@ struct DailyCourse {
         guard Set(paced.flatMap(\.lessonIDs)) == Set(current.flatMap(\.lessonIDs)) else {
             throw CocoaError(.fileReadCorruptFile)
         }
-        return Self(days: paced, previousDays: previous, dailyStartDays: ordered, coreDays: current)
+        // Build 57 on: days 16-100 teach at most 13 new words. More derivatives and second senses stay in
+        // the map only, and the everyday words that still do not fit wait for a later day with room.
+        // The editions above keep their own lists: a saved step counts the cards of the list it was made with.
+        let trimmedWords = Set(try JSONDecoder().decode([String].self, from: Data(contentsOf: trimmedURL)))
+        guard trimmedWords.isSubset(of: lexicon.familySenseIDs), trimmedWords.isDisjoint(with: advanced) else {
+            throw CocoaError(.fileReadCorruptFile)
+        }
+        met = []
+        let trimmed = try zip(path, paced).map { entry, earlier -> CourseDay in
+            var day = earlier
+            day.trimmedEdition = true
+            day.plannedFamilyIDs = earlier.taughtFamilyIDs.filter { !trimmedWords.contains($0) }
+            if let ids = entry.trimmedIDs {
+                guard ids.allSatisfy({ lexicon.basicWords[WordSense.canonical($0)] != nil }) else {
+                    throw CocoaError(.fileReadCorruptFile)
+                }
+                day.plannedBasicIDs = ids
+            }
+            let ids = day.lessonIDs
+            day.starterExamples = day.starterExamples?.compactMap { phrase in
+                var copy = phrase
+                copy.ids = copy.ids.filter(ids.contains)
+                return copy.ids.isEmpty ? nil : copy
+            }
+            met.formUnion(ids)
+            guard Set(ids).count == ids.count, ids.contains(day.bridge.familyID),
+                  met.contains(WordSense.canonical(day.bridge.basicID)) else {
+                throw CocoaError(.fileReadCorruptFile)
+            }
+            return day
+        }
+        guard Set(trimmed.flatMap(\.lessonIDs)) == Set(paced.flatMap(\.lessonIDs)).subtracting(trimmedWords) else {
+            throw CocoaError(.fileReadCorruptFile)
+        }
+        return Self(days: trimmed, previousDays: previous, dailyStartDays: ordered, coreDays: current, pacedDays: paced)
     }
 }
 
@@ -365,6 +424,9 @@ struct CourseDay: Decodable, Identifiable {
     static let coreRecords = 4001...4100
     // Build 53 on: the first two weeks teach fewer new words a day.
     static let pacedRecords = 5001...5100
+    // Build 57 on: days 16-100 teach at most 13 new words a day.
+    static let trimmedRecords = 6001...6100
+    var trimmedEdition: Bool?
     var pacedEdition: Bool?
     var coreEdition: Bool?
     var coreIDs: [String]?
@@ -375,6 +437,7 @@ struct CourseDay: Decodable, Identifiable {
     var plannedFamilyIDs: [String]?
     var unitID: Int { sourceUnit ?? id }
     var recordID: Int {
+        if trimmedEdition == true { return 6000 + unitID }
         if pacedEdition == true { return 5000 + unitID }
         if coreEdition == true { return 4000 + unitID }
         if dailyStart == true { return 3000 + unitID }
