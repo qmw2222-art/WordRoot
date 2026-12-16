@@ -139,14 +139,23 @@ private struct TestRun {
         let context = ModelContext(container)
         guard try context.fetchCount(FetchDescriptor<CourseDayRecord>()) == 0 else { return }
         guard let lesson = Stage2Course.bundled?[1] else { throw CocoaError(.fileReadCorruptFile) }
-        func backup(version: Int? = nil, day: Int = lesson.recordID,
-                    studied: [String] = lesson.wordIDs) throws -> Data {
-            let row = CourseDaySnapshot(day: day, step: lesson.wordIDs.count, updatedAt: .now, completedAt: .now, studiedIDs: studied)
-            return try JSONEncoder().encode(LearningSnapshot(formatVersion: version ?? BackupService.formatVersion, exportedAt: .now,
-                                                             reviewCards: [], attempts: [], courseDays: [row]))
+        func backup(version: Int? = nil, day: Int = lesson.recordID, step: Int = lesson.wordIDs.count,
+                    studied: [String] = lesson.wordIDs, dueReview: Data? = nil) throws -> Data {
+            let row = CourseDaySnapshot(day: day, step: step, updatedAt: .now, completedAt: .now, studiedIDs: studied)
+            var snapshot = LearningSnapshot(formatVersion: version ?? BackupService.formatVersion, exportedAt: .now,
+                                            reviewCards: [], attempts: [], courseDays: [row])
+            snapshot.dueReview = dueReview
+            return try JSONEncoder().encode(snapshot)
+        }
+        // A due-review round left halfway may hold second-stage words. Such a backup still restores.
+        let options = Array(lesson.wordIDs.prefix(4))
+        let round = FamilyPracticeProgress(questions: [ListeningQuestion(wordID: options[0], options: options)],
+                                           nextIndex: 0, missed: [], spelling: false)
+        guard (try? BackupService.validate(try backup(dueReview: JSONEncoder().encode(round)))) != nil else {
+            throw BackupError.invalidSnapshot
         }
         let refused = [try backup(version: 7), try backup(day: Stage2Course.records.upperBound),
-                       try backup(day: Stage2Course.records.upperBound + 1), try backup(studied: ["basic.come"])]
+                       try backup(day: Stage2Course.records.upperBound + 1), try backup(studied: ["basic.come"]), try backup(step: 0)]
         guard refused.allSatisfy({ (try? BackupService.validate($0)) == nil }) else { throw BackupError.invalidSnapshot }
         try BackupService.restore(try backup(), into: context, defaults: defaults)
         let exported = try BackupService.export(from: context, defaults: defaults)

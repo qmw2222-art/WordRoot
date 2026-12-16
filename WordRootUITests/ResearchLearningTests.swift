@@ -41,14 +41,15 @@ final class ResearchLearningTests: XCTestCase {
         XCTAssertTrue(headline.label.contains("熟词") && headline.label.contains("drink"), headline.label)
         tap("map.directory")
         XCTAssertTrue(app.navigationBars["全部词族"].exists)
-        let port = app.buttons["directory.family.port"]
-        if !port.isHittable {
-            let search = app.searchFields.firstMatch
-            search.tap()
-            search.typeText("port")
-        }
+        // The floating search field can sit on top of a row, so narrow the list before tapping.
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 6))
+        search.tap()
+        search.typeText("port")
         tap("directory.family.port")
-        XCTAssertTrue(headline.label.contains("词根") && headline.label.contains("port"), headline.label)
+        let rooted = NSPredicate(format: "label CONTAINS '词根' AND label CONTAINS 'port'")
+        let changed = XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: rooted, object: headline)], timeout: 8)
+        XCTAssertEqual(changed, .completed, headline.label)
         app.terminate()
         app.launch()
         app.tabBars.buttons["地图"].tap()

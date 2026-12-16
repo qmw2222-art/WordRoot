@@ -142,7 +142,9 @@ enum BackupService {
                   if Stage2Course.records.contains($0.day) {
                       guard snapshot.formatVersion >= 8, let lesson = stage2?.lesson(forRecord: $0.day) else { return false }
                       let ids = $0.studiedIDs ?? []
+                      // A finished lesson has been through every card.
                       return (0...lesson.wordIDs.count).contains($0.step)
+                          && ($0.completedAt == nil || $0.step == lesson.wordIDs.count)
                           && Set(ids).count == ids.count && Set(ids).isSubset(of: lesson.wordIDs)
                   }
                   guard snapshot.formatVersion >= 3, let unit = course?.day(forRecord: $0.day) else { return false }

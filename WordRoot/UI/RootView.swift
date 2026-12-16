@@ -143,6 +143,20 @@ private struct HistoryView: View {
                                 }.padding(.vertical, 4)
                             } else if CourseDay.dayRange.contains(record.day) {
                                 Text("旧版场景课 · 第 \(record.day) 天").foregroundStyle(.secondary)
+                            } else if let lesson = Stage2Course.bundled?.lesson(forRecord: record.day) {
+                                Label {
+                                    VStack(alignment: .leading, spacing: 4) {
+                                        Text("第二阶段 · 第 \(lesson.lesson) 课 · \(lesson.title)").font(.headline)
+                                        Text(record.completedAt != nil ? "已完成" : "学习中")
+                                            .font(.footnote).foregroundStyle(MapStyle.secondary)
+                                    }
+                                } icon: {
+                                    Image(systemName: record.completedAt != nil ? "checkmark.circle" : "book")
+                                        .foregroundStyle(MapStyle.accent)
+                                }
+                                .padding(.vertical, 4)
+                                .accessibilityElement(children: .combine)
+                                .accessibilityIdentifier("history.stage2.\(lesson.lesson)")
                             }
                         }
                     }.listRowBackground(MapStyle.page)

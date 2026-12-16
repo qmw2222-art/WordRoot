@@ -52,7 +52,8 @@ struct FamilyPracticeProgress: Codable {
         let allowed: Set<String>
         if key == Self.homeReviewKey {
             guard (1...Self.homeRoundLimit).contains(targets.count) else { return false }
-            allowed = lexicon.familySenseIDs.union(lexicon.basicWords.keys)
+            // Second-stage words come due like any other, so a saved round may hold them.
+            allowed = lexicon.familySenseIDs.union(lexicon.basicWords.keys).union(lexicon.stage2Words.keys)
         } else {
             guard let familyID = key.components(separatedBy: "|").first,
                   let family = lexicon.family(id: familyID),

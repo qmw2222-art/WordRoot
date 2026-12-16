@@ -21,9 +21,11 @@ final class Stage2CourseTests: XCTestCase {
         XCTAssertEqual(element("stage2.lesson.1").value as? String, "")
         XCTAssertTrue(element("stage2.lesson.1").label.contains("数到一百"))
         XCTAssertEqual(element("stage2.lesson.2").value as? String, "开通后学习")
+        snapshot("list")
         element("stage2.lesson.2").tap()
         XCTAssertTrue(app.buttons["membership.buy.lifetime"].waitForExistence(timeout: 12))
         XCTAssertFalse(app.staticTexts["stage2.word"].exists)
+        snapshot("gate")
     }
 
     func testFirstLessonGoesFromCardsToPracticeToDialogueAndIsRecorded() {
@@ -87,6 +89,10 @@ final class Stage2CourseTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["history.week"].waitForExistence(timeout: 6))
         XCTAssertTrue(app.staticTexts["history.week"].label.hasPrefix("学了 1 天"), app.staticTexts["history.week"].label)
         XCTAssertTrue(app.staticTexts["句型 0 课 · 听对话 0 段 · 开口说 0 轮"].exists)
+        let row = element("history.stage2.1")
+        XCTAssertTrue(row.waitForExistence(timeout: 6))
+        XCTAssertTrue(row.label.contains("数到一百") && row.label.contains("已完成"), row.label)
+        snapshot("history")
     }
 
     func testRestoredLessonStaysFinishedAndNextLessonReplacesIt() async throws {
