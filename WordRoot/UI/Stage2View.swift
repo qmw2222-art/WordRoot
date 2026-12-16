@@ -191,7 +191,7 @@ struct Stage2LessonView: View {
     private func save(step: Int, studied: String?, finished: Bool) -> Bool {
         let row = record ?? CourseDayRecord(day: lesson.recordID)
         if row.modelContext == nil { context.insert(row) }
-        var covered = Set(row.studiedIDs ?? [])
+        var covered = Set((row.studiedIDs ?? []).map(WordSense.canonical))
         if let studied { covered.insert(studied) }
         if finished { covered.formUnion(lesson.wordIDs) }
         row.studiedIDs = lesson.wordIDs.filter(covered.contains)

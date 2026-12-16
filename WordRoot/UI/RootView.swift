@@ -24,6 +24,7 @@ struct RootView: View {
     private func mergeEarlierRecords() {
         do {
             try CourseReview.mergeLegacySenses(in: context)
+            try Stage2Course.bundled?.adoptRenamedWords(in: context)
             if context.hasChanges { try context.save() }
         } catch {
             context.rollback()

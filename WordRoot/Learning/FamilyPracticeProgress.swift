@@ -53,7 +53,9 @@ struct FamilyPracticeProgress: Codable {
         if key == Self.homeReviewKey {
             guard (1...Self.homeRoundLimit).contains(targets.count) else { return false }
             // Second-stage words come due like any other, so a saved round may hold them.
+            // A round saved before a second-stage word was renamed still holds its old id.
             allowed = lexicon.familySenseIDs.union(lexicon.basicWords.keys).union(lexicon.stage2Words.keys)
+                .union(WordSense.americanStage2.keys)
         } else {
             guard let familyID = key.components(separatedBy: "|").first,
                   let family = lexicon.family(id: familyID),

@@ -1,4 +1,5 @@
 import Foundation
+import SwiftData
 
 /// One lesson of the second stage: eleven or twelve common words and a dialogue that uses them.
 struct Stage2Lesson: Decodable, Identifiable {
@@ -20,6 +21,8 @@ struct Stage2Course {
     static let recordOffset = 20000
     static let records = 20001...20999
     static let freeLesson = 1
+    /// No lesson has ever held more cards than this. A lesson that lost a word may have a stored step this high.
+    static let largestLesson = 12
 
     let lessons: [Stage2Lesson]
 
@@ -29,6 +32,22 @@ struct Stage2Course {
 
     func lesson(forRecord record: Int) -> Stage2Lesson? {
         Self.records.contains(record) ? self[record - Self.recordOffset] : nil
+    }
+
+    /// Records written before a word was renamed or merged take the current word, and a step past the last card is pulled back.
+    func adoptRenamedWords(in context: ModelContext) throws {
+        let range = Self.records
+        let rows = try context.fetch(FetchDescriptor<CourseDayRecord>(
+            predicate: #Predicate { $0.day >= range.lowerBound && $0.day <= range.upperBound }))
+        for row in rows {
+            guard let lesson = lesson(forRecord: row.day) else { continue }
+            if let ids = row.studiedIDs {
+                let covered = Set(ids.map(WordSense.canonical))
+                let current = lesson.wordIDs.filter(covered.contains)
+                if current != ids { row.studiedIDs = current }
+            }
+            if row.step > lesson.wordIDs.count { row.step = lesson.wordIDs.count }
+        }
     }
 
     /// Nil when the stage is missing or damaged: its entry is hidden and the 100-day course is unaffected.

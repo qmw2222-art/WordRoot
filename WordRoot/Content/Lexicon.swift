@@ -2,7 +2,16 @@ import Foundation
 
 enum WordSense {
     // These pairs describe the same use. Homographs such as cook (chef / prepare food) stay separate.
-    static let aliases = ["basic.wash": "wash.wash", "basic.form": "form.form.0"]
+    static let aliases = ["basic.wash": "wash.wash", "basic.form": "form.form.0"].merging(americanStage2) { first, _ in first }
+    /// Build 55 taught these second-stage words under their British names. Records made then follow the American word.
+    /// lorry, petrol and pub join the word that was already taught beside them.
+    static let americanStage2 = [
+        "stage2.biscuit": "stage2.cookie", "stage2.cinema": "stage2.movie-theater", "stage2.rubbish": "stage2.garbage",
+        "stage2.bin": "stage2.trash", "stage2.trainer": "stage2.sneaker", "stage2.mobile": "stage2.cell-phone",
+        "stage2.term": "stage2.semester", "stage2.railway": "stage2.railroad", "stage2.underground": "stage2.subway",
+        "stage2.towards": "stage2.toward", "stage2.any-more": "stage2.anymore", "stage2.washing": "stage2.laundry",
+        "stage2.lorry": "stage2.truck", "stage2.petrol": "stage2.gas", "stage2.pub": "stage2.bar",
+    ]
     static func canonical(_ id: String) -> String { aliases[id] ?? id }
 
     static func distinct(_ ids: [String]) -> [String] {

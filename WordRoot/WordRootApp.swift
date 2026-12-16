@@ -165,6 +165,46 @@ private struct TestRun {
         let rows = try ModelContext(target).fetch(FetchDescriptor<CourseDayRecord>())
         guard rows.count == 1, rows[0].day == lesson.recordID, rows[0].completedAt != nil,
               rows[0].studiedIDs == lesson.wordIDs else { throw BackupError.invalidSnapshot }
+        try adoptBritishRecords(schema: schema, defaults: defaults)
+    }
+
+    // A backup from build 55, which taught lorry, railway and underground in lesson 45, restores under the American words.
+    @MainActor
+    private static func adoptBritishRecords(schema: Schema, defaults: UserDefaults) throws {
+        guard let course = Stage2Course.bundled, let lesson = course[45],
+              lesson.wordIDs.contains("stage2.truck"), lesson.wordIDs.contains("stage2.railroad") else {
+            throw CocoaError(.fileReadCorruptFile)
+        }
+        let old = lesson.wordIDs.flatMap { id -> [String] in
+            switch id {
+            case "stage2.truck": ["stage2.truck", "stage2.lorry"]
+            case "stage2.railroad": ["stage2.railway"]
+            case "stage2.subway": ["stage2.underground"]
+            default: [id]
+            }
+        }
+        let state = try JSONEncoder().encode(ReviewScheduleState(now: .now))
+        let cards = ["stage2.truck", "stage2.lorry", "stage2.railway"].map {
+            ReviewCardSnapshot(id: $0 + ":" + LearningAbility.meaningRecall.rawValue, senseID: $0,
+                               abilityRawValue: LearningAbility.meaningRecall.rawValue, isWeakCard: $0 == "stage2.lorry",
+                               stateData: state, updatedAt: .now)
+        }
+        let row = CourseDaySnapshot(day: lesson.recordID, step: old.count, updatedAt: .now, completedAt: .now, studiedIDs: old)
+        let snapshot = LearningSnapshot(formatVersion: BackupService.formatVersion, exportedAt: .now,
+                                        reviewCards: cards, attempts: [], courseDays: [row])
+        let store = try ModelContainer(for: schema, configurations: [ModelConfiguration(schema: schema, isStoredInMemoryOnly: true)])
+        let context = ModelContext(store)
+        try BackupService.restore(JSONEncoder().encode(snapshot), into: context, defaults: defaults)
+        try CourseReview.mergeLegacySenses(in: context)
+        try course.adoptRenamedWords(in: context)
+        try context.save()
+        let rows = try context.fetch(FetchDescriptor<CourseDayRecord>())
+        let kept = try context.fetch(FetchDescriptor<ReviewCardRecord>())
+        guard rows.count == 1, rows[0].studiedIDs == lesson.wordIDs, rows[0].step == lesson.wordIDs.count,
+              rows[0].completedAt != nil,
+              Set(kept.map(\.senseID)) == ["stage2.truck", "stage2.railroad"], kept.count == 2,
+              kept.first(where: { $0.senseID == "stage2.truck" })?.isWeakCard == true,
+              old.allSatisfy({ (try? Lexicon.bundled.get())?.word(id: $0) != nil }) else { throw BackupError.invalidSnapshot }
     }
 
     // Exercise a real old backup and a mixed-version round trip in the isolated UI-test store.
