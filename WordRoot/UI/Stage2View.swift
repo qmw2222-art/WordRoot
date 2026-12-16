@@ -136,7 +136,8 @@ struct Stage2LessonView: View {
                 Button { study(word, at: index) } label: {
                     Text(index + 1 < words.count ? "下一个" : "开始练习").font(.headline).frame(maxWidth: .infinity, minHeight: 52)
                 }
-                .buttonStyle(.borderedProminent).tint(MapStyle.accent).accessibilityIdentifier("stage2.next")
+                .buttonStyle(.borderedProminent).tint(MapStyle.accent).foregroundStyle(MapStyle.onAccent)
+                    .accessibilityIdentifier("stage2.next")
             }
             .padding(.horizontal, 20).padding(.vertical, 10)
             .frame(maxWidth: 620).frame(maxWidth: .infinity)
@@ -155,7 +156,8 @@ struct Stage2LessonView: View {
                     Button(action: nextLesson) {
                         Text("学下一课").font(.headline).frame(maxWidth: .infinity, minHeight: 52)
                     }
-                    .buttonStyle(.borderedProminent).tint(MapStyle.accent).accessibilityIdentifier("stage2.nextLesson")
+                    .buttonStyle(.borderedProminent).tint(MapStyle.accent).foregroundStyle(MapStyle.onAccent)
+                    .accessibilityIdentifier("stage2.nextLesson")
                 }
                 Button(action: backToList) {
                     Text("回到课程列表").font(.headline).frame(maxWidth: .infinity, minHeight: 48)
