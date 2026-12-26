@@ -347,7 +347,7 @@
      "translation": "你要是来我的城市，真的应该去湖边的那条老街看看。"
     },
     {
-     "text": "It's located in the center, about ten minutes from the train station on foot.",
+     "text": "It's located in the center of the city, about ten minutes from the train station on foot.",
      "translation": "它在市中心，从火车站走路大约十分钟。"
     },
     {
@@ -374,7 +374,7 @@
   "sentences": [
    {
     "text": "You won't believe what happened on my walk last Sunday.",
-    "translation": "上星期天我出去走路的时候出了件事，说出来你们都不信。"
+    "translation": "上星期天我出去散步的时候出了件事，说出来你们都不信。"
    },
    {
     "text": "I was in the countryside with my sister, on a path by a river.",
@@ -722,7 +722,7 @@
     },
     {
      "text": "You'll soon find that it gets easier.",
-     "translation": "你很快就会发现，它变得越来越容易了。"
+     "translation": "你很快就会发现，学起来越来越容易了。"
     }
    ]
   }
@@ -1008,7 +1008,7 @@
    },
    {
     "text": "On Sunday, the town museum opens a photography exhibition about local history.",
-    "translation": "星期天，城里的博物馆将开办一个关于本地历史的摄影展。"
+    "translation": "星期天，城里的博物馆将举办一个关于本地历史的摄影展。"
    },
    {
     "text": "It's indoors, so the rain won't be a problem.",
@@ -1061,34 +1061,34 @@
    }
   ],
   "writing": {
-   "prompt": "朋友周末要来你的城市，写几句话向他推荐一个好去处。",
+   "prompt": "给朋友写几句话，说说这个周末的天气和你的打算。",
    "hints": [
-    "You should visit …",
-    "It's famous for …",
-    "The best time to go is …",
-    "It costs …",
-    "I'm sure you'll …"
+    "This weekend, the weather will be …",
+    "On Saturday, I'm going to …",
+    "On Sunday, I'd like to …",
+    "If it rains, …",
+    "I hope …"
    ],
    "sample": [
     {
-     "text": "When you come this weekend, you should visit the night market near the river.",
-     "translation": "你这个周末来的时候，应该去逛逛河边的夜市。"
+     "text": "This weekend, the weather will be warm and dry on Saturday and wet on Sunday.",
+     "translation": "这个周末，星期六暖和、不下雨，星期天有雨。"
     },
     {
-     "text": "It's famous for its street food and small shops.",
-     "translation": "那里的街头小吃和小店很有名。"
+     "text": "On Saturday, I'm going to ride my bike along the river with my brother.",
+     "translation": "星期六，我打算和弟弟沿着河边骑车。"
     },
     {
-     "text": "The best time to go is in the evening, when all the lights are on.",
-     "translation": "最好傍晚去，那时候灯全都亮了。"
+     "text": "On Sunday, I'd like to visit the new photography exhibition at the museum.",
+     "translation": "星期天，我想去博物馆看那个新的摄影展。"
     },
     {
-     "text": "It costs nothing to walk around, and the food is cheap.",
-     "translation": "逛一逛不花钱，吃的也很便宜。"
+     "text": "If it rains, that won't matter, because the exhibition is indoors.",
+     "translation": "就算下雨也没关系，因为展览在室内。"
     },
     {
-     "text": "I'm sure you'll love it.",
-     "translation": "我敢肯定你会喜欢的。"
+     "text": "I hope you have a great weekend too.",
+     "translation": "希望你周末也过得愉快。"
     }
    ]
   }
@@ -1331,7 +1331,7 @@
     },
     {
      "text": "On the other hand, I'd love one day at home, because the trip to work takes an hour.",
-     "translation": "不过话说回来，我很希望有一天能在家，因为上班路上要花一个小时。"
+     "translation": "不过话说回来，我很希望每周能有一天在家，因为上班路上要花一个小时。"
     },
     {
      "text": "Overall, I think a little of both would suit me best.",
@@ -1577,7 +1577,7 @@
      "translation": "在我家，到了一周快结束的时候，我们常常要扔掉一些蔬菜。"
     },
     {
-     "text": "This happens because I buy too many when they look fresh and cheap.",
+     "text": "This happens because I buy too many when they're fresh and cheap.",
      "translation": "之所以会这样，是因为看到菜又新鲜又便宜，我就会买得太多。"
     },
     {
@@ -2094,7 +2094,7 @@
    },
    {
     "text": "I'm Sam, and I'm in charge today, so please give me two minutes.",
-    "translation": "我是萨姆，今天由我负责，请给我两分钟时间。"
+    "translation": "我是山姆，今天由我负责，请给我两分钟时间。"
    },
    {
     "text": "We'll split into three teams, for the park, the stream, and the streets around the school.",
