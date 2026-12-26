@@ -70,11 +70,15 @@ struct ReadingLessonView: View {
     @State private var showChinese = false
     @State private var choices: [Int: Int] = [:]
     @State private var checked = false
+    /// The questions were answered on an earlier visit, and how many were right then.
+    @State private var earlierScore: Int?
     @State private var attempt: String?
     @State private var audioFailed = false
     @State private var sampleFailed = false
 
     private var correctCount: Int { passage.questions.indices.filter { choices[$0] == passage.questions[$0].answer }.count }
+    /// The topic waits for the questions the first time only.
+    private var revealed: Bool { checked || earlierScore != nil }
 
     var body: some View {
         ScrollView {
@@ -103,8 +107,13 @@ struct ReadingLessonView: View {
                 if audioFailed { Text("声音暂时无法播放，请再点一次。").font(.footnote).foregroundStyle(MapStyle.secondary) }
                 text
                 Divider()
+                if !checked, let earlierScore {
+                    Text("这一篇读过了，上次答对 \(earlierScore) / \(passage.questions.count) 题。说一说在下面，题目可以再做一遍。")
+                        .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                        .accessibilityIdentifier("reading.earlier")
+                }
                 questions
-                if checked {
+                if revealed {
                     Divider()
                     topic
                 }
@@ -115,6 +124,7 @@ struct ReadingLessonView: View {
         .background(MapStyle.page.ignoresSafeArea())
         .navigationTitle("\(passage.level) · 第 \(passage.number) 篇").navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar).toolbar(.hidden, for: .tabBar)
+        .onAppear(perform: restore)
         .onDisappear { if let id = speaker.activeID, id.hasPrefix("reading.") { speaker.stop(id: id) } }
     }
 
@@ -157,6 +167,9 @@ struct ReadingLessonView: View {
                             .overlay(RoundedRectangle(cornerRadius: 10).stroke(MapStyle.line))
                         }
                         .buttonStyle(.plain)
+                        // The tint and the marks are for the eye. VoiceOver is told the same.
+                        .accessibilityAddTraits(choices[number] == index ? .isSelected : [])
+                        .accessibilityValue(!checked ? "" : (index == question.answer ? "正确答案" : (choices[number] == index ? "选错了" : "")))
                         .accessibilityIdentifier("reading.q\(number).option\(index)")
                     }
                 }
@@ -232,6 +245,13 @@ struct ReadingLessonView: View {
             $0.readingDoneAt = $0.readingDoneAt ?? .now
             $0.readingCorrect = max($0.readingCorrect ?? 0, score)
         }.encoded
+    }
+
+    /// Coming back to a passage: the topic does not wait for the questions a second time.
+    private func restore() {
+        guard !checked, let log = StudyJournal.decode(journalData).days[ReadingCourse.journalDay(of: passage)],
+              log.readingDoneAt != nil else { return }
+        earlierScore = log.readingCorrect ?? 0
     }
 
     /// Talking about the topic counts as a round of speaking. Looking at the sample does not.

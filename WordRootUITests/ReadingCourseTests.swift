@@ -66,6 +66,30 @@ final class ReadingCourseTests: XCTestCase {
         XCTAssertEqual(element("reading.completedCount.B1").label, "B1 · 已完成 1 / 10 篇")
     }
 
+    /// Nothing is typed here, so this also runs on a phone.
+    func testReadPassageOpensWithItsTopicTheSecondTime() {
+        app.launch()
+        openReading()
+        element("reading.passage.2").tap()
+        XCTAssertTrue(app.staticTexts["reading.title"].waitForExistence(timeout: 8))
+        XCTAssertFalse(app.staticTexts["reading.topic"].exists)
+        for question in 0..<3 { tap("reading.q\(question).option0") }
+        tap("reading.check")
+        XCTAssertTrue(app.staticTexts["reading.score"].waitForExistence(timeout: 4))
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(element("reading.passage.2").waitForExistence(timeout: 6))
+        XCTAssertEqual(element("reading.passage.2").value as? String, "已读，还没说")
+
+        // The questions were answered once: the topic does not wait for them again.
+        element("reading.passage.2").tap()
+        let earlier = app.staticTexts["reading.earlier"]
+        XCTAssertTrue(earlier.waitForExistence(timeout: 8))
+        XCTAssertTrue(earlier.label.hasPrefix("这一篇读过了，上次答对 "), earlier.label)
+        XCTAssertTrue(app.staticTexts["reading.topic"].exists)
+        XCTAssertTrue(app.buttons["reading.check"].exists)
+        snapshot("second-visit")
+    }
+
     private func openReading() {
         let entry = app.buttons["course.reading"]
         XCTAssertTrue(entry.waitForExistence(timeout: 15))
@@ -81,12 +105,7 @@ final class ReadingCourseTests: XCTestCase {
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 8), id, file: file, line: line)
-        // Short drags: a full swipe can jump over a button on a small screen.
-        for _ in 0..<14 where !button.isHittable {
-            app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.7))
-                .press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.4)))
-        }
-        XCTAssertTrue(button.isHittable, id, file: file, line: line)
+        XCTAssertTrue(app.bringUp(button), id, file: file, line: line)
         button.tap()
     }
 

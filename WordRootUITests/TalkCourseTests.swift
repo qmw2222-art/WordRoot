@@ -54,11 +54,21 @@ final class TalkCourseTests: XCTestCase {
         XCTAssertFalse(app.buttons["talks.submit"].isEnabled)
         let draft = element("talks.draft")
         XCTAssertTrue(draft.waitForExistence(timeout: 4))
-        for _ in 0..<20 where !draft.isHittable { dragUp() }
+        XCTAssertTrue(app.bringUp(draft))
         draft.tap()
         draft.typeText("I will be home at nine thirty tomorrow.")
-        // The keyboard covers the button under the draft, and Return only starts a new line.
+        // The keyboard covers the button under the draft, and Return only starts a new line:
+        // a bar above the keyboard counts the words and puts the keyboard away.
+        XCTAssertEqual(app.staticTexts["talks.typing"].label, "已写 8 个词")
         tap("talks.keyboardDone")
+
+        // Sentences that were begun are still in the box after leaving the talk and coming back.
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(element("talks.talk.1").waitForExistence(timeout: 6))
+        XCTAssertEqual(element("talks.talk.1").value as? String, "听过，还没写")
+        element("talks.talk.1").tap()
+        XCTAssertTrue(draft.waitForExistence(timeout: 8))
+        XCTAssertEqual(draft.value as? String, "I will be home at nine thirty tomorrow.")
         tap("talks.submit")
         let count = app.staticTexts["talks.count"]
         XCTAssertTrue(count.waitForExistence(timeout: 4))
@@ -71,12 +81,46 @@ final class TalkCourseTests: XCTestCase {
         XCTAssertTrue(element("talks.talk.1").waitForExistence(timeout: 6))
         XCTAssertEqual(element("talks.talk.1").value as? String, "已完成")
         XCTAssertEqual(element("talks.completedCount.B1").label, "B1 · 已完成 1 / 10 段")
+
+        // What was written is shown again beside the sample, and can be written once more.
+        element("talks.talk.1").tap()
+        let kept = app.staticTexts["talks.written"]
+        XCTAssertTrue(kept.waitForExistence(timeout: 8))
+        XCTAssertEqual(kept.label, "I will be home at nine thirty tomorrow.")
+        XCTAssertTrue(app.staticTexts["talks.sample"].exists)
+        XCTAssertTrue(app.buttons["talks.rewrite"].exists)
+    }
+
+    /// Nothing is typed here, so this also runs on a phone.
+    func testHeardTalkOpensWithItsTextAndWritingTheSecondTime() {
+        app.launch()
+        openTalks()
+        element("talks.talk.2").tap()
+        XCTAssertTrue(app.staticTexts["talks.title"].waitForExistence(timeout: 8))
+        XCTAssertEqual(app.buttons["talks.play"].label, "听一遍")
+        for question in 0..<3 { tap("talks.q\(question).option0") }
+        tap("talks.check")
+        XCTAssertTrue(app.staticTexts["talks.score"].waitForExistence(timeout: 4))
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(element("talks.talk.2").waitForExistence(timeout: 6))
+        XCTAssertEqual(element("talks.talk.2").value as? String, "听过，还没写")
+
+        // The questions were answered once: what was said and the writing do not wait for them again.
+        element("talks.talk.2").tap()
+        let earlier = app.staticTexts["talks.earlier"]
+        XCTAssertTrue(earlier.waitForExistence(timeout: 8))
+        XCTAssertTrue(earlier.label.hasPrefix("这一段听过了，上次答对 "), earlier.label)
+        XCTAssertEqual(app.buttons["talks.play"].label, "再听一遍")
+        XCTAssertTrue(app.staticTexts["talks.sentence.0"].exists)
+        XCTAssertTrue(app.staticTexts["talks.prompt"].exists)
+        XCTAssertTrue(app.buttons["talks.check"].exists)
+        snapshot("second-visit")
     }
 
     private func openTalks() {
         let entry = app.buttons["course.talks"]
         XCTAssertTrue(entry.waitForExistence(timeout: 15))
-        for _ in 0..<20 where !entry.isHittable { dragUp() }
+        XCTAssertTrue(app.bringUp(entry))
         entry.tap()
         XCTAssertTrue(element("talks.talk.1").waitForExistence(timeout: 8))
     }
@@ -85,17 +129,10 @@ final class TalkCourseTests: XCTestCase {
         app.descendants(matching: .any).matching(identifier: id).firstMatch
     }
 
-    /// A short drag: a full swipe can jump over a button on a small screen.
-    private func dragUp() {
-        app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.7))
-            .press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.4)))
-    }
-
     private func tap(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
         let button = app.buttons[id].firstMatch
         XCTAssertTrue(button.waitForExistence(timeout: 8), id, file: file, line: line)
-        for _ in 0..<20 where !button.isHittable { dragUp() }
-        XCTAssertTrue(button.isHittable, id, file: file, line: line)
+        XCTAssertTrue(app.bringUp(button), id, file: file, line: line)
         button.tap()
     }
 

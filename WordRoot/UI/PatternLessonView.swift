@@ -142,5 +142,7 @@ struct PatternLessonView: View {
                 .font(.title2).foregroundStyle(MapStyle.accent).frame(width: 44, height: 44)
         }
         .buttonStyle(.plain).accessibilityLabel(label)
+        // The icon alone tells a sighted learner that the voice is speaking.
+        .accessibilityValue(speaker.activeID == id ? "播放中" : "")
     }
 }
