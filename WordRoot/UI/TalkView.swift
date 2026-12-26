@@ -73,6 +73,7 @@ struct TalkLessonView: View {
     @State private var draft = ""
     @State private var written: String?
     @State private var audioFailed = false
+    @FocusState private var writingFocused: Bool
 
     private var correctCount: Int { talk.questions.indices.filter { choices[$0] == talk.questions[$0].answer }.count }
     private var draftWords: Int { SpokenText.words(draft).count }
@@ -213,7 +214,17 @@ struct TalkLessonView: View {
                     .padding(12)
                     .background(MapStyle.surface, in: RoundedRectangle(cornerRadius: 10))
                     .overlay(RoundedRectangle(cornerRadius: 10).stroke(MapStyle.line))
+                    .focused($writingFocused)
                     .accessibilityIdentifier("talks.draft")
+                    // Return starts a new line here, so the keyboard needs its own way out:
+                    // the button below the draft sits behind it.
+                    .toolbar {
+                        ToolbarItemGroup(placement: .keyboard) {
+                            Spacer()
+                            Button("完成") { writingFocused = false }
+                                .accessibilityIdentifier("talks.keyboardDone")
+                        }
+                    }
                 Button(action: submit) { Text("写好了，看参考写法").font(.headline).frame(maxWidth: .infinity, minHeight: 52) }
                     .buttonStyle(.borderedProminent).tint(MapStyle.accent)
                     .disabled(draftWords == 0)

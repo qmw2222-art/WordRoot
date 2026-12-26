@@ -57,6 +57,8 @@ final class TalkCourseTests: XCTestCase {
         for _ in 0..<20 where !draft.isHittable { dragUp() }
         draft.tap()
         draft.typeText("I will be home at nine thirty tomorrow.")
+        // The keyboard covers the button under the draft, and Return only starts a new line.
+        tap("talks.keyboardDone")
         tap("talks.submit")
         let count = app.staticTexts["talks.count"]
         XCTAssertTrue(count.waitForExistence(timeout: 4))
