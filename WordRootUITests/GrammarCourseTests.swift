@@ -58,6 +58,38 @@ final class GrammarCourseTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["句型 1 课 · 听对话 0 段 · 开口说 0 轮"].exists)
     }
 
+    /// "She's" stands for "she has" in this lesson. Said as "she is" it is the mistake the lesson is about,
+    /// so it must not count as right.
+    func testShortFormOfHasIsRightAndIsInItsPlaceIsNot() {
+        app.launch()
+        openGrammar()
+        element("grammar.lesson.1").tap()
+        XCTAssertTrue(app.staticTexts["pattern.title"].waitForExistence(timeout: 8))
+        tap("pattern.startDrills")
+        for _ in 1...4 {
+            tap("pattern.drill.reveal")
+            tap("pattern.drill.next")
+        }
+        XCTAssertEqual(app.staticTexts["pattern.drill.prompt"].label, "她从来没学过开车。")
+        type("She's never learned to drive")
+        XCTAssertEqual(app.staticTexts["pattern.drill.result"].label, "说对了")
+        tap("pattern.drill.next")
+        tap("pattern.drill.reveal")
+        tap("pattern.drill.next")
+        XCTAssertEqual(app.staticTexts["pattern.drill.prompt"].label, "她在这家公司工作五年了。")
+        type("She is worked at this company for five years")
+        XCTAssertEqual(app.staticTexts["pattern.drill.result"].label, "对照一下")
+    }
+
+    private func type(_ sentence: String, file: StaticString = #filePath, line: UInt = #line) {
+        let field = app.textFields["speak.typed"]
+        XCTAssertTrue(field.waitForExistence(timeout: 8), file: file, line: line)
+        for _ in 0..<6 where !field.isHittable { app.swipeUp() }
+        field.tap()
+        field.typeText(sentence + "\n")
+        XCTAssertTrue(app.staticTexts["pattern.drill.result"].waitForExistence(timeout: 6), file: file, line: line)
+    }
+
     private func openGrammar() {
         let entry = app.buttons["course.grammar"]
         XCTAssertTrue(entry.waitForExistence(timeout: 15))

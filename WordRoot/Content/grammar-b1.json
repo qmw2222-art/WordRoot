@@ -73,7 +73,6 @@
     "prompt": "她从来没学过开车。",
     "answer": "She has never learned to drive.",
     "accept": [
-     "She's never learned to drive.",
      "She has never learned how to drive."
     ]
    },
@@ -89,7 +88,6 @@
     "answer": "She has worked at this company for five years.",
     "accept": [
      "She has worked for this company for five years.",
-     "She's worked at this company for five years.",
      "She has been working at this company for five years."
     ]
    },
@@ -808,8 +806,7 @@
     "answer": "She said she had already had lunch.",
     "accept": [
      "She said that she had already had lunch.",
-     "She said she had already eaten lunch.",
-     "She said she'd already had lunch."
+     "She said she had already eaten lunch."
     ]
    },
    {

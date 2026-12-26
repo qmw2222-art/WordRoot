@@ -15,6 +15,12 @@ The sentences of a B1 lesson use only words taught by the end of the B1 words (s
 1-121 of the second stage); a B2 lesson may use every word of the second stage. So a lesson
 practices the grammar and not new vocabulary. The B2 lessons are numbered on from the B1 lessons.
 
+An answer writes "had" and "has" in full. The app compares what the learner said with the answers
+after spelling contractions out (SpokenText in WordRoot/Plan/DailyContent.swift), and in an answer it
+reads "I'd" as "I would" and "she's" as "she is". "I'd never been there" in an answer would therefore
+count "I would never been there" as right. What the learner says is read both ways, so "I'd never
+been there" is still right when the answer says "I had never been there".
+
   python3 Tools/curriculum/check_grammar.py                       check the bundled files
   python3 Tools/curriculum/check_grammar.py --file F              check a B1 draft: consecutive lessons
   python3 Tools/curriculum/check_grammar.py --level b2 --file F   check a B2 draft
@@ -49,6 +55,38 @@ IRREGULAR = {"became": "become", "began": "begin", "begun": "begin", "bitten": "
              "spent": "spend", "spoken": "speak", "stole": "steal", "stolen": "steal", "sung": "sing",
              "swam": "swim", "swum": "swim", "threw": "throw", "thrown": "throw", "woke": "wake",
              "woken": "wake", "won": "win", "worn": "wear"}
+
+
+# Words after which the app reads 's as "is" (the list of SpokenText.subjects).
+SUBJECTS = {"he", "she", "it", "that", "there", "here", "what", "where", "who", "when", "how", "why"}
+ADVERBS = {"already", "also", "always", "ever", "even", "just", "never", "not", "only", "really", "still"}
+# Past participles that are not also the plain verb: after "I'd" one of them means "I had".
+AFTER_HAD = (set(IRREGULAR) | {"been", "brought", "done", "eaten", "felt", "given", "gone", "got", "had",
+                               "heard", "kept", "left", "made", "met", "paid", "said", "sat", "seen",
+                               "sent", "taken", "told", "written"})
+# After "she's" most participles can follow "is" as well ("it's made of wood"). These follow "has".
+AFTER_HAS = {"been", "got", "gotten", "had"}
+# Words in -ed that are not a past participle, or that follow "is" as a describing word.
+NOT_PAST = {"bleed", "breed", "exceed", "feed", "need", "proceed", "speed", "succeed"}
+DESCRIBING = {"allowed", "bored", "called", "closed", "crowded", "excited", "interested", "located", "married",
+              "pleased", "relaxed", "retired", "scared", "supposed", "surprised", "tired", "used", "worried"}
+
+
+def short_for_had_or_has(text):
+    """The contractions of an answer that stand for "had" or "has": "I'd" or "she's" before a past participle."""
+    words = re.findall(r"[a-z']+", text.lower().replace("’", "'"))
+    found = []
+    for index, word in enumerate(words):
+        stem, mark, ending = word.rpartition("'")
+        if not mark or not stem or ending not in ("d", "s") or (ending == "s" and stem not in SUBJECTS):
+            continue
+        after = next((w for w in words[index + 1:] if w not in ADVERBS), "")
+        regular = after.endswith("ed") and after not in NOT_PAST
+        if ending == "d" and (after in AFTER_HAD or regular):
+            found.append(word)
+        if ending == "s" and (after in AFTER_HAS or regular and after not in DESCRIBING):
+            found.append(word)
+    return found
 
 
 def known_words(level):
@@ -110,6 +148,10 @@ def check(lessons, level, first, seen, problems):
                 continue
             for other in accept:
                 check_english(other, known, spot, problems)
+            for text in [answer] + accept:
+                for word in short_for_had_or_has(text):
+                    problems.append(f"{spot}: \"{text}\" has {word} for had or has: write it in full, "
+                                    "the app reads 'd as would and 's as is")
             seen.setdefault(answer, []).append(spot)
 
 

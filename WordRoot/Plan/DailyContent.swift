@@ -12,9 +12,11 @@ struct SentencePattern: Decodable, Identifiable {
         let answer: String
         let accept: [String]?
 
+        /// What was said may hold "I'd" or "she's", which can each be spelled out two ways; it is right when
+        /// one of them is an answer. The answers are written so that their first spelling is the one meant.
         func accepts(_ attempt: String) -> Bool {
-            let said = SpokenText.normalized(attempt)
-            return !said.isEmpty && ([answer] + (accept ?? [])).contains { SpokenText.normalized($0) == said }
+            let said = Set(SpokenText.readings(attempt).map { $0.joined(separator: " ") })
+            return said != [""] && ([answer] + (accept ?? [])).contains { said.contains(SpokenText.normalized($0)) }
         }
     }
 
@@ -75,34 +77,64 @@ struct DailyContent {
 }
 
 enum SpokenText {
-    private static let expansions = [
-        "i'm": "i am", "it's": "it is", "that's": "that is", "what's": "what is", "where's": "where is",
-        "he's": "he is", "she's": "she is", "you're": "you are", "we're": "we are", "they're": "they are",
-        "don't": "do not", "doesn't": "does not", "didn't": "did not", "can't": "cannot", "isn't": "is not",
-        "aren't": "are not", "wasn't": "was not", "weren't": "were not", "won't": "will not", "i'd": "i would",
-        "i'll": "i will", "let's": "let us", "there's": "there is", "i've": "i have", "can not": "cannot"
-    ]
+    /// Contractions that do not follow the endings below.
+    private static let irregular = ["can't": ["cannot"], "won't": ["will", "not"], "shan't": ["shall", "not"], "let's": ["let", "us"]]
+    /// Endings with one way to spell them out.
+    private static let endings = [("n't", "not"), ("'ve", "have"), ("'ll", "will"), ("'re", "are"), ("'m", "am")]
+    /// After these words 's is "is" or "has". After any other word it marks an owner and stays as it is.
+    private static let subjects: Set<String> = ["he", "she", "it", "that", "there", "here", "what", "where", "who", "when", "how", "why"]
+    /// A sentence with many "I'd" and "she's" would double its readings again and again; past this the first spelling stands.
+    private static let maxReadings = 16
+
+    /// The ways to spell out one lowercased word, the usual one first. Most words have one way.
+    private static func spellings(of word: String) -> [[String]] {
+        if let whole = irregular[word] { return [whole] }
+        for (ending, full) in endings where word.hasSuffix(ending) && word.count > ending.count {
+            return [[String(word.dropLast(ending.count)), full]]
+        }
+        let stem = String(word.dropLast(2))
+        if word.hasSuffix("'d"), !stem.isEmpty { return [[stem, "would"], [stem, "had"]] }
+        if word.hasSuffix("'s"), subjects.contains(stem) { return [[stem, "is"], [stem, "has"]] }
+        return [[word]]
+    }
+
+    /// Every way to read a sentence once its contractions are spelled out, in lowercased words. "I'm" is
+    /// "I am"; "I'd" is "I would" or "I had", and "she's" is "she is" or "she has", so a sentence with one
+    /// of those has two readings. The first reading takes "would" and "is".
+    static func readings(_ text: String) -> [[String]] {
+        let lowered = text.lowercased().replacingOccurrences(of: "’", with: "'")
+        var readings: [[String]] = [[]]
+        for word in lowered.split(whereSeparator: { !($0.isLetter || $0.isNumber || $0 == "'") }) {
+            let all = spellings(of: String(word))
+            let used = readings.count * all.count > maxReadings ? [all[0]] : all
+            readings = used.flatMap { spelling in readings.map { $0 + spelling } }
+        }
+        return readings.map { words in
+            // "can not" is "cannot".
+            words.reduce(into: [String]()) { joined, word in
+                if word == "not", joined.last == "can" { joined[joined.count - 1] = "cannot" } else { joined.append(word) }
+            }
+        }
+    }
 
     /// Lowercased words with contractions spelled out, so "I'm" and "I am" compare equal.
-    static func words(_ text: String) -> [String] {
-        var lowered = text.lowercased().replacingOccurrences(of: "’", with: "'")
-        for (short, long) in expansions { lowered = lowered.replacingOccurrences(of: short, with: long) }
-        return lowered.split { !($0.isLetter || $0.isNumber || $0 == "'") }.map(String.init)
-    }
+    static func words(_ text: String) -> [String] { readings(text)[0] }
 
     static func normalized(_ text: String) -> String { words(text).joined(separator: " ") }
 
-    /// The share of the target's words heard in order in what was said.
+    /// The share of the target's words heard in order in what was said, in the reading of it that fits best.
     static func coverage(of target: String, in said: String) -> Double {
-        let wanted = words(target), heard = words(said)
+        let wanted = words(target)
         guard !wanted.isEmpty else { return 0 }
-        var next = heard.startIndex, matched = 0
-        for word in wanted {
-            if let found = heard[next...].firstIndex(of: word) {
-                matched += 1
-                next = heard.index(after: found)
+        return readings(said).map { heard in
+            var next = heard.startIndex, matched = 0
+            for word in wanted {
+                if let found = heard[next...].firstIndex(of: word) {
+                    matched += 1
+                    next = heard.index(after: found)
+                }
             }
-        }
-        return Double(matched) / Double(wanted.count)
+            return Double(matched) / Double(wanted.count)
+        }.max() ?? 0
     }
 }

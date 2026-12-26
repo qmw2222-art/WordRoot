@@ -57,8 +57,7 @@
      "I thought that you had already left.",
      "I thought you had left already.",
      "I thought you had already gone.",
-     "I thought you had left.",
-     "I thought you'd already left."
+     "I thought you had left."
     ]
    },
    {
@@ -68,8 +67,7 @@
      "Before that, I had never been on a plane.",
      "I had never flown before that.",
      "I had never taken a plane before that.",
-     "I had never been on a plane before.",
-     "I'd never been on a plane before that."
+     "I had never been on a plane before."
     ]
    },
    {
@@ -78,8 +76,7 @@
     "accept": [
      "I wasn't hungry because I had already eaten lunch.",
      "I wasn't hungry because I had already eaten.",
-     "I wasn't hungry because I had had lunch.",
-     "I wasn't hungry because I'd already had lunch."
+     "I wasn't hungry because I had had lunch."
     ]
    },
    {
@@ -98,8 +95,7 @@
     "accept": [
      "I had just sat down when somebody knocked on the door.",
      "I had just sat down when someone knocked at the door.",
-     "I had just sat down when someone knocked.",
-     "I'd just sat down when someone knocked on the door."
+     "I had just sat down when someone knocked."
     ]
    },
    {
@@ -144,8 +140,7 @@
      "When they got married, they had known each other for ten years.",
      "They had already known each other for ten years when they got married.",
      "When they got married, they had already known each other for ten years.",
-     "They had known each other for ten years before they got married.",
-     "They'd known each other for ten years when they got married."
+     "They had known each other for ten years before they got married."
     ]
    }
   ]
@@ -203,9 +198,7 @@
     "prompt": "她已经打了一上午电话了。",
     "answer": "She has been talking on the phone all morning.",
     "accept": [
-     "She's been talking on the phone all morning.",
      "She has been making phone calls all morning.",
-     "She's been making phone calls all morning.",
      "She has been talking on the phone the whole morning."
     ]
    },
@@ -241,11 +234,8 @@
     "prompt": "他从早上起就一直在修那台电脑。",
     "answer": "He has been fixing that computer since this morning.",
     "accept": [
-     "He's been fixing that computer since this morning.",
      "He has been repairing that computer since this morning.",
-     "He's been repairing that computer since this morning.",
      "He has been trying to fix that computer since this morning.",
-     "He's been trying to fix that computer since this morning.",
      "He has been fixing the computer since this morning."
     ]
    },
@@ -475,8 +465,7 @@
     "accept": [
      "I would have helped you if you had told me earlier.",
      "If you had told me sooner, I would have helped you.",
-     "I would have helped you if you had told me sooner.",
-     "If you'd told me earlier, I would have helped you."
+     "I would have helped you if you had told me sooner."
     ]
    },
    {
@@ -505,8 +494,7 @@
     "accept": [
      "If I had invited you, would you have come?",
      "Would you have come if I had asked you?",
-     "If I had asked you, would you have come?",
-     "Would you have come if I'd invited you?"
+     "If I had asked you, would you have come?"
     ]
    },
    {
@@ -524,8 +512,7 @@
     "accept": [
      "If I had listened to you, I would not have bought this phone.",
      "I wouldn't have bought this phone if I had listened to you.",
-     "I would not have bought this phone if I had listened to you.",
-     "If I'd listened to you, I wouldn't have bought this phone."
+     "I would not have bought this phone if I had listened to you."
     ]
    },
    {
@@ -566,8 +553,7 @@
      "If I had known that the tickets were so expensive, I would not have come.",
      "I wouldn't have come if I had known the tickets were so expensive.",
      "I would not have come if I had known the tickets were so expensive.",
-     "If I had known the tickets were this expensive, I wouldn't have come.",
-     "If I'd known the tickets were so expensive, I wouldn't have come."
+     "If I had known the tickets were this expensive, I wouldn't have come."
     ]
    }
   ]
@@ -664,8 +650,7 @@
      "If only I had brought my camera.",
      "I wish I had brought a camera.",
      "If only I had brought a camera.",
-     "I wish I had taken my camera.",
-     "I wish I'd brought my camera."
+     "I wish I had taken my camera."
     ]
    },
    {
@@ -1222,8 +1207,7 @@
     "accept": [
      "Tom, whose wife is a chef, can't cook at all.",
      "Tom, whose wife is a cook, can't cook.",
-     "Tom, whose wife is a chef, doesn't know how to cook.",
-     "Tom, whose wife is a chef, can't cook himself."
+     "Tom, whose wife is a chef, doesn't know how to cook."
     ]
    },
    {
@@ -1352,8 +1336,7 @@
     "accept": [
      "She asked if I had been here before.",
      "She asked me whether I had been here before.",
-     "She asked me if I had ever been here before.",
-     "She asked me if I'd been here before."
+     "She asked me if I had ever been here before."
     ]
    },
    {
@@ -1383,8 +1366,7 @@
     "accept": [
      "She wanted to know how I learned English.",
      "She asked me how I had learned English.",
-     "She asked me how I learned English.",
-     "She wanted to know how I'd learned English."
+     "She asked me how I learned English."
     ]
    }
   ]
