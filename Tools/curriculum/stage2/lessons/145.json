@@ -1,0 +1,37 @@
+{
+ "lesson": 145,
+ "title": "参与和关注",
+ "words": [
+  {"word": "contribution", "pos": "名词", "meaning": "贡献；捐款", "ipa": "ˌkɑntrəˈbjuʃən", "example": "She made a big contribution to the success of the team.", "translation": "她为团队的成功做出了很大贡献。", "cue": "contribute 去 e 加 ion，重音移到 bu。「做贡献」说 make a contribution。", "answers": ["捐助", "捐献", "捐赠"]},
+  {"word": "engage", "pos": "动词", "meaning": "参与；从事", "ipa": "ɪnˈɡeɪdʒ", "example": "Many students engage in sports after school.", "translation": "很多学生放学后参加体育活动。", "cue": "engage in 是「参与、从事」某项活动。学过的 engaged「订婚的」也从它来，都有「投入」之意。", "answers": ["参加", "投入", "使参与"]},
+  {"word": "participant", "pos": "名词", "meaning": "参与者；参加者", "ipa": "pɑrˈtɪsəpənt", "example": "Each participant will receive a small gift.", "translation": "每位参加者都会收到一份小礼物。", "cue": "学过的 participate 是动词，把 ate 换成 ant 就是「参加的人」。重音同样在 tic。", "answers": ["参赛者", "与会者", "参加的人"]},
+  {"word": "associate", "pos": "动词", "meaning": "联想；把…联系起来", "ipa": "əˈsoʊsiˌeɪt", "example": "I always associate the smell of bread with my grandmother.", "translation": "一闻到面包的香味，我总会想起奶奶。", "cue": "associate A with B 是「由 A 想到 B」。作动词时结尾读成 eight 的音。", "answers": ["联系", "关联", "联想到", "使联系起来"]},
+  {"word": "associated", "pos": "形容词", "meaning": "有关联的；相关的", "ipa": "əˈsoʊsiˌeɪtɪd", "example": "There are health risks associated with a lack of sleep.", "translation": "有一些健康风险与睡眠不足有关。", "cue": "associate 加 d。几乎总是说 associated with「和…有关」，常放在名词后面。", "answers": ["有关的", "相关联的", "关联的"]},
+  {"word": "accompany", "pos": "动词", "meaning": "陪同；伴随", "ipa": "əˈkʌmpəni", "example": "Children must be accompanied by an adult.", "translation": "儿童必须有成年人陪同。", "cue": "里面藏着 company，它除了「公司」还有「陪伴」的意思。后面直接跟人，不加 with。", "answers": ["陪伴", "陪", "陪着"]},
+  {"word": "encounter", "pos": "动词", "meaning": "遇到；遭遇", "ipa": "ɪnˈkaʊntɚ", "example": "We encountered a few problems on the trip.", "translation": "我们在旅途中遇到了几个问题。", "cue": "意外碰上，多指困难、问题，比 meet 正式。也作名词「相遇」。重音在中间的 coun。", "answers": ["碰到", "遇见", "碰上", "邂逅"]},
+  {"word": "approach", "pos": "动词", "meaning": "接近；靠近", "ipa": "əˈproʊtʃ", "example": "The train slowed down as it approached the station.", "translation": "火车快到站时慢了下来。", "cue": "后面直接跟地方或人，不加 to。也作名词「方法」：a new approach 是「一种新方法」。", "answers": ["走近", "临近", "逼近", "靠拢"]},
+  {"word": "appeal", "pos": "动词", "meaning": "有吸引力；呼吁", "ipa": "əˈpil", "example": "The idea of living by the sea appeals to me.", "translation": "住在海边这个想法很吸引我。", "cue": "appeal to 某人是「对某人有吸引力」，主语是事物，不是人。也指「呼吁、恳求」。重音在后。", "answers": ["吸引", "有魅力", "恳求"]},
+  {"word": "concern", "pos": "名词", "meaning": "担心；关切", "ipa": "kənˈsɝn", "example": "There is growing concern about the safety of the bridge.", "translation": "人们越来越担心这座桥的安全。", "cue": "比 worry 正式的「担心」。也作动词「涉及」：This doesn't concern you 是「这事与你无关」。", "answers": ["忧虑", "担忧", "关心", "挂念"]},
+  {"word": "concerned", "pos": "形容词", "meaning": "担心的；关切的", "ipa": "kənˈsɝnd", "example": "She is concerned about her father's health.", "translation": "她很担心父亲的健康。", "cue": "concern 加 ed，说人「放心不下」，意思同 worried，更正式。后面跟 about。", "answers": ["担忧的", "忧虑的", "关心的", "挂念的"]}
+ ],
+ "dialogue": {
+  "title": "一起去城市跑",
+  "scene": "你报名参加了城市跑步活动，想约朋友一起去。",
+  "lines": [
+   {"speaker": "A", "text": "I signed up for the city run. They still need more participants.", "translation": "我报名参加了城市跑。他们还需要更多人参加。"},
+   {"speaker": "B", "text": "Then I'll join. I want to engage in more community events.", "translation": "那我也参加。我想多参与一些社区活动。"},
+   {"speaker": "A", "text": "Great. But I'm a little concerned about the weather.", "translation": "太好了。不过我有点担心天气。"},
+   {"speaker": "B", "text": "That's a real concern. It often rains in April.", "translation": "这确实让人担心。四月经常下雨。"},
+   {"speaker": "A", "text": "Will anyone accompany you?", "translation": "有人陪你去吗？"},
+   {"speaker": "B", "text": "My husband. Running alone doesn't appeal to me.", "translation": "我丈夫。一个人跑步对我没什么吸引力。"},
+   {"speaker": "A", "text": "Good idea. I always associate this run with music and fun.", "translation": "好主意。一想到这个活动，我就会想到音乐和欢乐。"},
+   {"speaker": "B", "text": "Me too. And every contribution goes to the children's hospital.", "translation": "我也是。而且每一笔捐款都会交给儿童医院。"},
+   {"speaker": "A", "text": "As the day approaches, I'll send you the details.", "translation": "等日子快到了，我把具体安排发给你。"}
+  ],
+  "questions": [
+   {"question": "你担心什么？", "options": ["天气", "路线太长", "报名费太贵"], "answer": 0},
+   {"question": "谁会陪朋友一起去？", "options": ["她的同事", "她的丈夫", "没有人陪她"], "answer": 1},
+   {"question": "活动收到的捐款会交给谁？", "options": ["城市公园", "社区中心", "儿童医院"], "answer": 2}
+  ]
+ }
+}

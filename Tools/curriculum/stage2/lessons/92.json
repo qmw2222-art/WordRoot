@@ -1,0 +1,38 @@
+{
+ "lesson": 92,
+ "title": "钱和投资",
+ "words": [
+  {"word": "afford", "pos": "动词", "meaning": "买得起；负担得起", "ipa": "əˈfɔrd", "example": "We can't afford a new car right now.", "translation": "我们现在买不起新车。", "cue": "几乎总跟在 can、can't 后面：can't afford it 是「买不起、花不起」。重音在 ford。", "answers": ["付得起", "承担得起", "花得起"]},
+  {"word": "coin", "pos": "名词", "meaning": "硬币", "ipa": "kɔɪn", "example": "I keep some coins in my car for parking.", "translation": "我在车里放了些硬币，停车时用。", "cue": "金属做的钱。纸币美国人叫 bill，和「账单」是同一个词。oi 的读法和 boy 里的 oy 一样。", "answers": ["钱币"]},
+  {"word": "currency", "pos": "名词", "meaning": "货币", "ipa": "ˈkɝənsi", "example": "You can change currency at the airport.", "translation": "你可以在机场兑换货币。", "cue": "一个国家通用的钱：美元、人民币各是一种 currency。和 current 同源，钱是流通的。", "answers": ["通货", "币种", "流通货币"]},
+  {"word": "discount", "pos": "名词", "meaning": "折扣", "ipa": "ˈdɪskaʊnt", "example": "Students get a ten percent discount here.", "translation": "学生在这里可以打九折。", "cue": "dis（去掉）加 count（算）：少算你一点钱。ten percent discount 是打九折，别算反。", "answers": ["打折", "优惠", "减价"]},
+  {"word": "invest", "pos": "动词", "meaning": "投资", "ipa": "ɪnˈvɛst", "example": "He invested all his money in a small restaurant.", "translation": "他把所有的钱都投进了一家小餐馆。", "cue": "投到哪里用 in：invest in a company。时间、精力也能 invest。重音在 vest。", "answers": ["投入", "投钱"]},
+  {"word": "financial", "pos": "形容词", "meaning": "财务的；金融的", "ipa": "fəˈnænʃəl", "example": "The company is having financial problems.", "translation": "这家公司出现了财务问题。", "cue": "和钱有关的：financial problems 是「钱上的问题」。重音在 nan，结尾和 special 的一样。", "answers": ["财政的", "经济上的", "金钱上的"]},
+  {"word": "economy", "pos": "名词", "meaning": "经济", "ipa": "ɪˈkɑnəmi", "example": "The country's economy is growing fast.", "translation": "这个国家的经济增长很快。", "cue": "一个国家或地区的经济状况。重音在 con。飞机的「经济舱」叫 economy class。", "answers": ["经济状况", "经济体", "经济体系"]},
+  {"word": "economic", "pos": "形容词", "meaning": "经济的；经济上的", "ipa": "ˌɛkəˈnɑmɪk", "example": "The government has a new economic plan.", "translation": "政府有一项新的经济计划。", "cue": "economy 的形容词，重音移到 nom。别和 economical（省钱的、实惠的）弄混。", "answers": ["经济方面的", "经济学的"]},
+  {"word": "rent", "pos": "名词", "meaning": "租金；房租", "ipa": "rɛnt", "example": "The rent for this apartment is too high.", "translation": "这套公寓的租金太高了。", "cue": "交房租说 pay the rent。也作动词「租」：rent a car 是租车。和 went 押韵。", "answers": ["租", "租用", "房钱"]},
+  {"word": "spending", "pos": "名词", "meaning": "开支；花销", "ipa": "ˈspɛndɪŋ", "example": "We need to cut our spending this month.", "translation": "这个月我们得削减开支。", "cue": "spend 加 ing 变名词：花出去的钱。不可数，cut spending 是「削减开支」。", "answers": ["支出", "花费", "开销", "消费"]},
+  {"word": "valuable", "pos": "形容词", "meaning": "贵重的；宝贵的", "ipa": "ˈvæljəbəl", "example": "Be careful with that ring. It is very valuable.", "translation": "小心那枚戒指，它很贵重。", "cue": "value（价值）去 e 加 able：有价值的。东西值钱、经验和建议有用都能说。重音在开头 val。", "answers": ["值钱的", "有价值的", "珍贵的", "很有用的"]},
+  {"word": "worth", "pos": "形容词", "meaning": "值…钱；值得", "ipa": "wɝθ", "example": "This old painting is worth a lot of money.", "translation": "这幅旧画值很多钱。", "cue": "be worth 后面直接跟钱数或 ing 形式：worth reading 是「值得一读」。th 要咬舌。", "answers": ["值", "价值", "有价值"]}
+ ],
+ "dialogue": {
+  "title": "房租又涨了",
+  "scene": "下个月房租要涨，你和家人商量怎么省钱。",
+  "lines": [
+   {"speaker": "A", "text": "Our rent goes up next month. Can we still afford this apartment?", "translation": "下个月房租要涨了。这套公寓我们还租得起吗？"},
+   {"speaker": "B", "text": "Yes, but we have to cut our spending.", "translation": "租得起，不过我们得削减开支了。"},
+   {"speaker": "A", "text": "Where do we start?", "translation": "从哪儿开始呢？"},
+   {"speaker": "B", "text": "We can eat out less. And I'll look for discounts when I shop.", "translation": "我们可以少在外面吃饭。我买东西的时候也会留意折扣。"},
+   {"speaker": "A", "text": "Good idea. What about the money from your father?", "translation": "好主意。你爸爸给的那笔钱呢？"},
+   {"speaker": "B", "text": "I want to invest it, but the economy is not strong right now.", "translation": "我想拿去投资，可是现在经济不太景气。"},
+   {"speaker": "A", "text": "Then let's wait. By the way, I found some old coins in a box yesterday.", "translation": "那就先等等吧。对了，我昨天在一个盒子里发现了一些旧硬币。"},
+   {"speaker": "B", "text": "Old coins? Are they valuable?", "translation": "旧硬币？值钱吗？"},
+   {"speaker": "A", "text": "I don't think so. They're probably not worth much.", "translation": "我觉得不值钱。可能值不了多少。"}
+  ],
+  "questions": [
+   {"question": "你们为什么要削减开支？", "options": ["你们想买一辆新车", "下个月房租要涨", "家里有人没了工作"], "answer": 1},
+   {"question": "家人为什么不马上把那笔钱拿去投资？", "options": ["现在经济不太景气", "那笔钱已经花完了", "父亲不同意"], "answer": 0},
+   {"question": "你觉得那些旧硬币怎么样？", "options": ["非常贵重", "应该马上卖掉", "可能不值多少钱"], "answer": 2}
+  ]
+ }
+}

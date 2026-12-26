@@ -1,0 +1,38 @@
+{
+ "lesson": 99,
+ "title": "通知和劝说",
+ "words": [
+  {"word": "communication", "pos": "名词", "meaning": "交流；沟通；通信", "ipa": "kəˌmjunəˈkeɪʃən", "example": "Good communication is important in every team.", "translation": "良好的沟通对每个团队都很重要。", "cue": "communicate「交流」去 e 加 ion。com 是「共同」，让大家都知道。重音在 ca 上。", "answers": ["交际", "联络", "传达"]},
+  {"word": "announce", "pos": "动词", "meaning": "宣布；通知", "ipa": "əˈnaʊns", "example": "The company announced a new product yesterday.", "translation": "这家公司昨天宣布推出一款新产品。", "cue": "把消息正式告诉大家。a 后面连写两个 n，重音在后面的 nounce。常说 announce that…。", "answers": ["公布", "宣告", "发布"]},
+  {"word": "announcement", "pos": "名词", "meaning": "通知；公告", "ipa": "əˈnaʊnsmənt", "example": "The teacher made an announcement about the school trip.", "translation": "老师发了一个关于学校旅行的通知。", "cue": "announce 加 ment。「发通知」说 make an announcement，机场广播也是它。", "answers": ["宣布", "通告", "声明", "布告"]},
+  {"word": "complaint", "pos": "名词", "meaning": "投诉；抱怨", "ipa": "kəmˈpleɪnt", "example": "We made a complaint about the noise next door.", "translation": "我们就隔壁的噪音提出了投诉。", "cue": "动词 complain 加 t 就成了名词。「投诉」说 make a complaint about…。", "answers": ["怨言", "申诉", "牢骚"]},
+  {"word": "confirm", "pos": "动词", "meaning": "确认；证实", "ipa": "kənˈfɝm", "example": "Please confirm your reservation by email.", "translation": "请通过电子邮件确认您的预订。", "cue": "con 加 firm「牢固的」，把事情定牢。订了酒店、机票后常要 confirm 一下。", "answers": ["核实", "确定", "肯定"]},
+  {"word": "convince", "pos": "动词", "meaning": "使相信；说服", "ipa": "kənˈvɪns", "example": "She convinced everyone that she was right.", "translation": "她让所有人都相信她是对的。", "cue": "让人「相信」一件事是真的：convince 人 that…。重音在后面的 vince。", "answers": ["使信服", "让…相信", "使确信", "劝服"]},
+  {"word": "persuade", "pos": "动词", "meaning": "说服；劝说", "ipa": "pɚˈsweɪd", "example": "I persuaded my father to see a doctor.", "translation": "我说服父亲去看了医生。", "cue": "劝人「去做」某事：persuade 人 to do。convince 重在让人相信。su 读 sw。", "answers": ["劝服", "劝", "劝动"]},
+  {"word": "remind", "pos": "动词", "meaning": "提醒；使想起", "ipa": "rɪˈmaɪnd", "example": "Please remind me to call the bank tomorrow.", "translation": "请提醒我明天给银行打电话。", "cue": "re「再」加 mind「头脑」，让事情再回到脑子里。remind 人 to do 是「提醒某人做」。", "answers": ["提示", "使记起", "让…想起"]},
+  {"word": "warn", "pos": "动词", "meaning": "警告；提醒", "ipa": "wɔrn", "example": "The police warned drivers about the ice on the roads.", "translation": "警察警告司机们路上有冰。", "cue": "读音和 born 押韵，别读成 arm 的音。warn 人 about… 是「提醒某人注意…」。", "answers": ["告诫", "警示", "预先通知"]},
+  {"word": "warning", "pos": "名词", "meaning": "警告；警示", "ipa": "ˈwɔrnɪŋ", "example": "The teacher gave him a warning for being late.", "translation": "他迟到了，老师给了他一次警告。", "cue": "warn 加 ing 变名词。give a warning「给警告」，without warning「毫无预兆」。", "answers": ["告诫", "预警", "提醒"]},
+  {"word": "advise", "pos": "动词", "meaning": "建议；劝告", "ipa": "ədˈvaɪz", "example": "The doctor advised him to get more rest.", "translation": "医生建议他多休息。", "cue": "名词是 advice，结尾读 s；动词是 advise，结尾读 z。常说 advise 人 to do。", "answers": ["劝", "忠告", "提议", "给…建议"]},
+  {"word": "recommendation", "pos": "名词", "meaning": "推荐；建议", "ipa": "ˌrɛkəmənˈdeɪʃən", "example": "Do you have any recommendations for a good hotel?", "translation": "你有什么好酒店可以推荐吗？", "cue": "recommend「推荐」加 ation。一个 c、两个 m，重音在 da 上。", "answers": ["提议", "推荐意见"]}
+ ],
+ "dialogue": {
+  "title": "办公室要搬家",
+  "scene": "你在公司听同事说起一个新消息。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear? The boss announced that the office is moving next month.", "translation": "你听说了吗？老板宣布办公室下个月要搬家。"},
+   {"speaker": "B", "text": "Really? I didn't see any announcement.", "translation": "真的吗？我没看到任何通知。"},
+   {"speaker": "A", "text": "It was in an email. Communication here is not great.", "translation": "是在一封邮件里说的。咱们这儿的沟通不太好。"},
+   {"speaker": "B", "text": "Can you confirm the date? I need to tell my clients.", "translation": "你能确认一下日期吗？我得告诉我的客户。"},
+   {"speaker": "A", "text": "The fifth, I think. I'll tell you when I know for sure.", "translation": "我想是五号。等我确定了再告诉你。"},
+   {"speaker": "B", "text": "Thanks. There will be a lot of complaints. The new place is far away.", "translation": "谢谢。肯定会有很多人抱怨，新地方太远了。"},
+   {"speaker": "A", "text": "I know. I tried to persuade the boss to wait, but I couldn't convince her.", "translation": "我知道。我试过劝老板再等等，但没能说服她。"},
+   {"speaker": "B", "text": "Well, my recommendation is simple: buy a car.", "translation": "嗯，我的建议很简单：买辆车。"},
+   {"speaker": "A", "text": "Then I'd advise you to check the price of parking first.", "translation": "那我建议你先查查停车费。"}
+  ],
+  "questions": [
+   {"question": "老板宣布了什么？", "options": ["公司要招新员工", "办公室下个月要搬家", "下个月开始放假"], "answer": 1},
+   {"question": "为什么需要确认搬家的日期？", "options": ["有人想请假", "要去看新办公室", "要告诉客户"], "answer": 2},
+   {"question": "同事劝老板等一等，结果怎么样？", "options": ["没能说服老板", "老板同意了", "老板还在考虑"], "answer": 0}
+  ]
+ }
+}

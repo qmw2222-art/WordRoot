@@ -1,0 +1,38 @@
+{
+ "lesson": 146,
+ "title": "反对和斗争",
+ "words": [
+  {"word": "oppose", "pos": "动词", "meaning": "反对", "ipa": "əˈpoʊz", "example": "Most neighbors oppose the plan to cut down the old trees.", "translation": "大多数邻居反对砍掉那些老树的计划。", "cue": "op 是「对着」，pose 是「放」，对着摆就是反对。学过的 opposite 也是这一家的。", "answers": ["不赞成", "对抗"]},
+  {"word": "opposed", "pos": "形容词", "meaning": "反对的", "ipa": "əˈpoʊzd", "example": "I am opposed to the idea of closing the library.", "translation": "我反对关闭图书馆这个想法。", "cue": "be opposed to 后面跟名词或 ing，意思和 oppose 一样。as opposed to 是「而不是」。", "answers": ["持反对意见的", "不赞成的", "对立的"]},
+  {"word": "opponent", "pos": "名词", "meaning": "对手；反对者", "ipa": "əˈpoʊnənt", "example": "He beat his opponent in the final round.", "translation": "他在最后一轮击败了对手。", "cue": "把 oppose 的词尾换成 nent，就是跟你对着来的人。比赛的对手、辩论的对方都用它。", "answers": ["敌手", "对方", "竞争对手"]},
+  {"word": "resist", "pos": "动词", "meaning": "抗拒；抵抗；忍住", "ipa": "rɪˈzɪst", "example": "Many people resist change, even when it helps them.", "translation": "很多人抗拒改变，哪怕改变对他们有好处。", "cue": "re 是「反着」，sist 是「站」，站住了顶回去。can't resist 是「忍不住」。第一个 s 读 z。", "answers": ["抵制", "反抗", "抵挡"]},
+  {"word": "struggle", "pos": "动词", "meaning": "艰难地做；挣扎；奋斗", "ipa": "ˈstrʌɡəl", "example": "Many young families struggle to pay the rent.", "translation": "很多年轻家庭付房租都很吃力。", "cue": "struggle to do 是「费很大劲才做得到」。也作名词：a long struggle 是「长期的斗争」。", "answers": ["斗争", "拼搏", "费力"]},
+  {"word": "strike", "pos": "名词", "meaning": "罢工", "ipa": "straɪk", "example": "The bus drivers are on strike this week.", "translation": "公交车司机这周在罢工。", "cue": "on strike 是「在罢工」，go on strike 是「开始罢工」。作动词还有「击、打」的意思。", "answers": ["停工", "罢工行动"]},
+  {"word": "dominate", "pos": "动词", "meaning": "支配；占主导地位", "ipa": "ˈdɑməˌneɪt", "example": "A few big companies dominate the market.", "translation": "少数几家大公司主导着市场。", "cue": "在一群里说了算、占上风。比赛里一边压着另一边打也用它。重音在最前面的 dom。", "answers": ["主导", "控制", "统治", "占优势"]},
+  {"word": "impose", "pos": "动词", "meaning": "强制实行；把…强加于", "ipa": "ɪmˈpoʊz", "example": "The city imposed a new tax on plastic bags.", "translation": "市里对塑料袋开征了一项新税。", "cue": "im 是「往上」，pose 是「放」，硬压到别人头上。句型是 impose A on B。", "answers": ["强加", "施加", "强制推行"]},
+  {"word": "expose", "pos": "动词", "meaning": "使暴露；揭露", "ipa": "ɪkˈspoʊz", "example": "Don't expose your skin to the strong sun for too long.", "translation": "别让皮肤在烈日下暴露太久。", "cue": "ex 是「向外」，pose 是「放」，放到外面就露出来了。句型是 expose A to B。", "answers": ["暴露", "揭发", "曝光", "使接触"]},
+  {"word": "abandon", "pos": "动词", "meaning": "抛弃；放弃", "ipa": "əˈbændən", "example": "We had to abandon the car in the deep snow.", "translation": "我们只好把车丢在厚厚的积雪里。", "cue": "不得已丢下不管，比 leave 重得多。放弃计划也用它：abandon the plan。重音在 ban。", "answers": ["遗弃", "丢弃", "舍弃", "丢下"]},
+  {"word": "settle", "pos": "动词", "meaning": "解决；定居", "ipa": "ˈsɛtəl", "example": "They settled the argument with a friendly talk.", "translation": "他们友好地谈了一次，把争执解决了。", "cue": "把悬着的事定下来。settle in 加地方是「定居」，settle down 是「安定下来」。", "answers": ["了结", "平息", "安家", "安顿"]}
+ ],
+ "dialogue": {
+  "title": "小公园要变停车场",
+  "scene": "市里打算把街角的小公园改成停车场，你和邻居聊起这件事。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear? The city wants to turn our little park into a parking lot.", "translation": "你听说了吗？市里想把我们的小公园改成停车场。"},
+   {"speaker": "B", "text": "Yes. Most of the neighbors are opposed to it.", "translation": "听说了。大多数邻居都反对。"},
+   {"speaker": "A", "text": "Do you oppose it too?", "translation": "你也反对吗？"},
+   {"speaker": "B", "text": "I do. Cars already dominate this street.", "translation": "反对。这条街早就是车的天下了。"},
+   {"speaker": "A", "text": "But people struggle to find parking here every night.", "translation": "可是大家每天晚上在这儿都很难找到车位。"},
+   {"speaker": "B", "text": "True. Still, the city shouldn't impose a plan like this on us.", "translation": "那倒是。不过市里也不该把这样的计划强加给我们。"},
+   {"speaker": "A", "text": "Will they abandon it if enough people say no?", "translation": "如果反对的人够多，他们会放弃吗？"},
+   {"speaker": "B", "text": "Maybe. There's a meeting on Friday to settle the matter.", "translation": "也许吧。星期五有个会，要把这件事定下来。"},
+   {"speaker": "A", "text": "Then I'll come. I want to hear both sides first.", "translation": "那我去。我想先听听两边的意见。"},
+   {"speaker": "B", "text": "Good idea. See you there.", "translation": "好主意。到时候见。"}
+  ],
+  "questions": [
+   {"question": "市里打算怎么处理那个小公园？", "options": ["把它扩建成大公园", "把它改成停车场", "在里面建一座图书馆"], "answer": 1},
+   {"question": "A 提到这条街晚上有什么问题？", "options": ["路灯太暗", "车开得太快", "很难找到停车位"], "answer": 2},
+   {"question": "星期五的会是为了什么？", "options": ["把这件事定下来", "庆祝新公园开放", "商量修路的费用"], "answer": 0}
+  ]
+ }
+}

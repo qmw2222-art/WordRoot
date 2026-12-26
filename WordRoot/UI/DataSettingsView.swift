@@ -22,7 +22,6 @@ private struct SnapshotDocument: FileDocument {
 
 struct DataSettingsView: View {
     @Environment(\.modelContext) private var context
-    @Environment(SubscriptionService.self) private var subscription
     @Environment(SpeechPlayer.self) private var speaker
     let studyDefaults: UserDefaults
     let onLearningDataChanged: () -> Void
@@ -106,10 +105,6 @@ struct DataSettingsView: View {
                 Button("从备份恢复") { importing = true }
                 if let message { Text(message).foregroundStyle(.secondary) }
             }
-            Section(subscription.isPersonalTest ? "课程权限" : "课程与购买") {
-                NavigationLink(subscription.isPersonalTest ? "个人测试 · 已永久解锁" : "开通完整课程与恢复购买") { SubscriptionView() }
-                    .accessibilityIdentifier("settings.membership")
-            }
             Section { Button("删除本机学习记录", role: .destructive) { confirmingDelete = true } }
         }
         .scrollContentBackground(.hidden)
@@ -175,7 +170,6 @@ struct DataSettingsView: View {
             try BackupService.restore(pendingRestore, into: context, defaults: studyDefaults)
             clearPreviousNavigation()
             message = "已恢复学习记录。"
-            Task { await subscription.refresh() }
         } catch {
             message = "恢复未完成。请检查备份版本与内容。"
         }
@@ -197,7 +191,6 @@ struct DataSettingsView: View {
             StudyReminder.cancel()
             clearPreviousNavigation()
             message = "学习进度已重置，可以从第 1 天开始。"
-            Task { await subscription.refresh() }
         } catch {
             context.rollback()
             message = "未能删除学习记录。"

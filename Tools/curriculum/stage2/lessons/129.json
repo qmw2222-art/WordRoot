@@ -1,0 +1,38 @@
+{
+ "lesson": 129,
+ "title": "法律和道德",
+ "words": [
+  {"word": "justice", "pos": "名词", "meaning": "公正；正义；司法", "ipa": "ˈdʒʌstɪs", "example": "People want justice when someone treats them unfairly.", "translation": "受到不公平的对待时，人们希望得到公正。", "cue": "学过的 just 还有「公正的」意思，加 ice 变名词。the justice system 是「司法制度」。", "answers": ["公平", "公道"]},
+  {"word": "judgment", "pos": "名词", "meaning": "判断；判断力；判决", "ipa": "ˈdʒʌdʒmənt", "example": "I trust her judgment because she is usually right.", "translation": "我相信她的判断，因为她通常是对的。", "cue": "judge 加 ment，美式拼写去掉 judge 结尾的 e。good judgment 是「判断力好」。", "answers": ["看法", "评判", "裁决"]},
+  {"word": "trial", "pos": "名词", "meaning": "审判；试验；试用", "ipa": "ˈtraɪəl", "example": "The trial in the city court lasted three weeks.", "translation": "这场审判在市法院进行了三个星期。", "cue": "try 变 y 为 i 加 al。法庭上是「审判」；a free trial 是「免费试用」。", "answers": ["审理", "庭审", "测试"]},
+  {"word": "witness", "pos": "名词", "meaning": "目击者；证人", "ipa": "ˈwɪtnəs", "example": "A witness saw the car drive away after the accident.", "translation": "一名目击者看到那辆车在事故后开走了。", "cue": "亲眼看到事情发生的人。也作动词：witness an accident「目击一起事故」。", "answers": ["见证人", "目击证人"]},
+  {"word": "license", "pos": "名词", "meaning": "执照；许可证", "ipa": "ˈlaɪsəns", "example": "You need a license to drive a car.", "translation": "开车需要有驾照。", "cue": "driver's license 是「驾照」。美式拼写名词、动词都是 license，先 c 后 s。", "answers": ["驾照", "牌照", "证照"]},
+  {"word": "regulation", "pos": "名词", "meaning": "规章；规定", "ipa": "ˌrɛɡjəˈleɪʃən", "example": "Safety regulations do not allow smoking in the building.", "translation": "安全规定不允许在楼里吸烟。", "cue": "官方定的正式规则，比 rule 正式，常用复数：safety regulations「安全规定」。", "answers": ["法规", "规则", "条例", "规章制度"]},
+  {"word": "obligation", "pos": "名词", "meaning": "义务；责任", "ipa": "ˌɑbləˈɡeɪʃən", "example": "Parents have an obligation to take care of their children.", "translation": "父母有义务照顾自己的孩子。", "cue": "法律上或道义上必须做的事，和 duty 相近。have an obligation to do「有义务做」。", "answers": ["职责", "本分"]},
+  {"word": "obey", "pos": "动词", "meaning": "遵守；服从", "ipa": "oʊˈbeɪ", "example": "Drivers must obey the traffic rules at all times.", "translation": "司机任何时候都必须遵守交通规则。", "cue": "obey the law「守法」，obey your parents「听父母的话」。后面直接跟宾语，重音在 bey。", "answers": ["听从", "顺从", "遵从"]},
+  {"word": "ethical", "pos": "形容词", "meaning": "道德的；合乎道德的", "ipa": "ˈɛθɪkəl", "example": "It is not ethical to lie to your customers.", "translation": "对顾客说谎是不道德的。", "cue": "多指职业和做事上的是非：ethical standards 是「道德标准」。th 要咬舌。", "answers": ["伦理的", "有道德的"]},
+  {"word": "moral", "pos": "形容词", "meaning": "道德的；道义上的", "ipa": "ˈmɔrəl", "example": "He felt a moral duty to help the old man.", "translation": "他觉得自己在道义上有责任帮助那位老人。", "cue": "关于是非对错：moral duty「道义上的责任」。作名词是「寓意」：the moral of the story。", "answers": ["道德上的", "有道德的"]},
+  {"word": "principle", "pos": "名词", "meaning": "原则；原理", "ipa": "ˈprɪnsəpəl", "example": "Telling the truth is an important principle for her.", "translation": "说实话对她来说是一条重要的原则。", "cue": "in principle 是「原则上」。别和同音的 principal「校长」弄混，这个词以 le 结尾。", "answers": ["准则", "信条", "道理"]},
+  {"word": "privacy", "pos": "名词", "meaning": "隐私；私密", "ipa": "ˈpraɪvəsi", "example": "Please knock first and respect my privacy.", "translation": "请先敲门，尊重我的隐私。", "cue": "学过的 private 的名词，te 换成 cy。第一个音节和 private 的开头读得一样。", "answers": ["私隐", "个人隐私", "隐私权"]}
+ ],
+ "dialogue": {
+  "title": "要不要报警",
+  "scene": "你昨晚在街上看到了一件事，正和朋友商量该怎么办。",
+  "lines": [
+   {"speaker": "A", "text": "I saw a car hit a parked car and drive away last night.", "translation": "昨晚我看到一辆车撞了一辆停着的车，然后开走了。"},
+   {"speaker": "B", "text": "Then you're a witness. Did you call the police?", "translation": "那你就是目击者了。你报警了吗？"},
+   {"speaker": "A", "text": "Not yet. I don't have a legal obligation, do I?", "translation": "还没有。我没有法律上的义务吧？"},
+   {"speaker": "B", "text": "Maybe not, but I think you have a moral one.", "translation": "也许没有，但我觉得你有道义上的义务。"},
+   {"speaker": "A", "text": "You're right. It's a matter of principle.", "translation": "你说得对。这是原则问题。"},
+   {"speaker": "B", "text": "Did you see the driver or the license plate?", "translation": "你看到司机或者车牌了吗？"},
+   {"speaker": "A", "text": "Not the driver, but I took a photo of the plate.", "translation": "司机没看到，不过我拍下了车牌。"},
+   {"speaker": "B", "text": "Good. Give it to the police and trust their judgment.", "translation": "很好。把照片交给警察，相信他们的判断。"},
+   {"speaker": "A", "text": "OK. I'll call them right now.", "translation": "好的。我现在就给他们打电话。"}
+  ],
+  "questions": [
+   {"question": "A 昨晚看到了什么？", "options": ["两辆车在路口相撞", "警察拦下了一辆车", "一辆车撞了停着的车后开走了"], "answer": 2},
+   {"question": "B 认为 A 有什么样的义务？", "options": ["道义上的义务", "法律上的义务", "没有任何义务"], "answer": 0},
+   {"question": "A 拍下了什么？", "options": ["司机的脸", "那辆车的车牌", "被撞坏的车门"], "answer": 1}
+  ]
+ }
+}

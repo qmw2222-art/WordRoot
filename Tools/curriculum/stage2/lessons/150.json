@@ -1,0 +1,39 @@
+{
+ "lesson": 150,
+ "title": "形状和位置",
+ "words": [
+  {"word": "curved", "pos": "形容词", "meaning": "弯曲的；弧形的", "ipa": "kɝvd", "example": "The table has a smooth, curved edge.", "translation": "这张桌子的边是光滑的弧形。", "cue": "学过的 curve「弯道」加 d。指圆滑的弯，不是折出来的角。结尾的 ed 只读 d。", "answers": ["弯的", "曲线形的", "有弧度的"]},
+  {"word": "pointed", "pos": "形容词", "meaning": "尖的", "ipa": "ˈpɔɪntɪd", "example": "The dog has pointed ears and a short tail.", "translation": "这只狗耳朵尖尖的，尾巴很短。", "cue": "point 还有「尖端」的意思，加 ed 就是「有尖头的」。ed 要读出来，多出一个音节。", "answers": ["尖尖的", "尖头的", "尖锐的"]},
+  {"word": "folding", "pos": "形容词", "meaning": "可折叠的", "ipa": "ˈfoʊldɪŋ", "example": "We took two folding chairs to the beach.", "translation": "我们带了两把折叠椅去海滩。", "cue": "fold 是「折」，加 ing 放在名词前，表示能折起来收好：folding chair、folding bike。", "answers": ["折叠的", "折叠式的", "可折的"]},
+  {"word": "steep", "pos": "形容词", "meaning": "陡的；陡峭的", "ipa": "stip", "example": "The path up the hill is too steep for a bike.", "translation": "上山的那条小路太陡，骑不了自行车。", "cue": "坡、楼梯、山路很陡都用它。价格涨得猛也说 a steep rise。和 deep 押韵。", "answers": ["很陡的", "险峻的", "陡直的"]},
+  {"word": "shallow", "pos": "形容词", "meaning": "浅的", "ipa": "ˈʃæloʊ", "example": "The water is shallow here, so the kids can play.", "translation": "这里水浅，孩子们可以玩。", "cue": "deep 的反义词。说一个人 shallow 是「肤浅」。结尾和 yellow 的结尾读法一样。", "answers": ["不深的", "浅浅的", "水浅的"]},
+  {"word": "depth", "pos": "名词", "meaning": "深度", "ipa": "dɛpθ", "example": "The lake reaches a depth of fifty meters.", "translation": "这个湖的深度达到五十米。", "cue": "deep 的名词，元音变短，和 step 里的 e 一样，结尾 pth 连着读。in depth 是「深入地」。", "answers": ["深浅", "深"]},
+  {"word": "inner", "pos": "形容词", "meaning": "内部的；内心的", "ipa": "ˈɪnɚ", "example": "My coat has an inner pocket for my phone.", "translation": "我的外套有一个放手机的内袋。", "cue": "in 双写 n 加 er，「靠里面的」，只放在名词前。inner peace 是「内心的平静」。", "answers": ["里面的", "内侧的", "里层的", "内在的"]},
+  {"word": "outer", "pos": "形容词", "meaning": "外面的；外层的", "ipa": "ˈaʊtɚ", "example": "The outer walls of the house are painted white.", "translation": "这栋房子的外墙刷成了白色。", "cue": "out 加 er，和 inner 相反，也只放在名词前。outer space 是「外太空」。", "answers": ["外部的", "外侧的", "外围的"]},
+  {"word": "upper", "pos": "形容词", "meaning": "上面的；上部的", "ipa": "ˈʌpɚ", "example": "The bedrooms are on the upper floor.", "translation": "卧室在楼上那一层。", "cue": "up 双写 p 加 er，两个里靠上的那个：upper lip 是上嘴唇，upper body 是上半身。", "answers": ["上层的", "上边的", "上方的", "较高的"]},
+  {"word": "lower", "pos": "形容词", "meaning": "下面的；较低的", "ipa": "ˈloʊɚ", "example": "I hurt my lower back when I lifted the box.", "translation": "我搬箱子的时候把后腰弄伤了。", "cue": "low 的比较级，也当「靠下的」讲，和 upper 相对。作动词是「降低」：lower the price。", "answers": ["下部的", "下方的", "下层的", "更低的"]},
+  {"word": "surrounding", "pos": "形容词", "meaning": "周围的；附近的", "ipa": "səˈraʊndɪŋ", "example": "The town and the surrounding villages lost power last night.", "translation": "昨晚镇上和周围的村子都停电了。", "cue": "sur 加学过的 round，围成一圈的，只放在名词前。复数 surroundings 是名词「环境」。", "answers": ["四周的", "周边的", "环绕的"]},
+  {"word": "surround", "pos": "动词", "meaning": "围绕；包围", "ipa": "səˈraʊnd", "example": "A high wall surrounds the garden.", "translation": "一堵高墙围着花园。", "cue": "surrounding 去掉 ing 就是动词。两个 r。常用被动：be surrounded by 是「被…围着」。", "answers": ["环绕", "围住", "圈住"]}
+ ],
+ "dialogue": {
+  "title": "山里的湖",
+  "scene": "周末你和朋友带着孩子来到山里的一个湖边，商量在哪儿坐、往哪儿走。",
+  "lines": [
+   {"speaker": "A", "text": "What a view! Hills surround the whole lake.", "translation": "景色真美！整个湖都被小山围着。"},
+   {"speaker": "B", "text": "Yes. Let's sit near the water. Did you bring the folding chairs?", "translation": "是啊。我们坐到水边去吧。折叠椅你带了吗？"},
+   {"speaker": "A", "text": "They're in the car. Is it safe for the kids to swim here?", "translation": "在车里。孩子们在这儿游泳安全吗？"},
+   {"speaker": "B", "text": "Near the beach, yes. The water is shallow there.", "translation": "靠近沙滩的地方可以，那儿水浅。"},
+   {"speaker": "A", "text": "And in the middle?", "translation": "那湖中间呢？"},
+   {"speaker": "B", "text": "The depth is about twenty meters, so they must stay close.", "translation": "深度大约有二十米，所以他们不能游远。"},
+   {"speaker": "A", "text": "OK. After lunch, can we walk up that hill?", "translation": "好。午饭后我们能爬那座小山吗？"},
+   {"speaker": "B", "text": "Sure, but let's take the lower path. The upper one is very steep.", "translation": "当然，不过我们走下面那条路吧。上面那条很陡。"},
+   {"speaker": "A", "text": "Good idea. I want to see the surrounding villages from the top.", "translation": "好主意。我想从山顶看看周围的村庄。"},
+   {"speaker": "B", "text": "Then don't forget your camera.", "translation": "那别忘了带相机。"}
+  ],
+  "questions": [
+   {"question": "孩子们可以在哪里游泳？", "options": ["湖的正中间", "哪里都不可以", "靠近沙滩的浅水处"], "answer": 2},
+   {"question": "他们为什么不走上面那条路？", "options": ["那条路太远", "那条路很陡", "那条路不通山顶"], "answer": 1},
+   {"question": "A 想从山顶上看什么？", "options": ["周围的村庄", "湖里的鱼", "日落"], "answer": 0}
+  ]
+ }
+}

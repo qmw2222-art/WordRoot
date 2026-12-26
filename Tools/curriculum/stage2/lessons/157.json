@@ -1,0 +1,39 @@
+{
+ "lesson": 157,
+ "title": "长久的、暂时的",
+ "words": [
+  {"word": "annual", "pos": "形容词", "meaning": "每年的；年度的", "ipa": "ˈænjuəl", "example": "The company holds its annual party in December.", "translation": "公司在十二月举办一年一度的聚会。", "cue": "ann 是「年」，下一个词 anniversary 里也有它。annual report 是「年度报告」。", "answers": ["一年一度的", "每年一次的", "年度"]},
+  {"word": "anniversary", "pos": "名词", "meaning": "周年纪念日", "ipa": "ˌænəˈvɝsɚi", "example": "My parents celebrate their wedding anniversary in June.", "translation": "我父母在六月庆祝结婚纪念日。", "cue": "ann「年」加 vers「转」：转了一年又回到这一天。wedding anniversary 是结婚纪念日。", "answers": ["周年", "纪念日", "周年纪念"]},
+  {"word": "brief", "pos": "形容词", "meaning": "简短的；短暂的", "ipa": "brif", "example": "She gave a brief answer and left the room.", "translation": "她简短地回答了一句，就离开了房间。", "cue": "比 short 正式，指时间短或话少。ie 读长音 i，和 leaf 押韵。in brief 是「简单说」。", "answers": ["简洁的", "简要的", "短暂"]},
+  {"word": "constant", "pos": "形容词", "meaning": "持续不断的；不变的", "ipa": "ˈkɑnstənt", "example": "The constant noise from the street kept me awake.", "translation": "街上不停的噪音吵得我睡不着。", "cue": "学过的 constantly 去掉 ly。可以是一直不停，也可以是一直不变：a constant speed。", "answers": ["不断的", "持续的", "恒定的", "经常的"]},
+  {"word": "permanent", "pos": "形容词", "meaning": "永久的；长期的", "ipa": "ˈpɝmənənt", "example": "After six months, the company offered him a permanent job.", "translation": "六个月后，公司给了他一份长期的正式工作。", "cue": "和下一个词 temporary 相反。a permanent job 是长期工作。重音在最前面的 per。", "answers": ["永久性的", "固定的", "长久的"]},
+  {"word": "temporary", "pos": "形容词", "meaning": "临时的；暂时的", "ipa": "ˈtɛmpɚˌɛri", "example": "This is only a temporary solution to the problem.", "translation": "这只是解决这个问题的临时办法。", "cue": "tempor 表示「时间」，只管一段时间。和 permanent 相反：a temporary job 是临时工作。", "answers": ["短期的", "暂时", "临时"]},
+  {"word": "initial", "pos": "形容词", "meaning": "最初的；开始的", "ipa": "ɪˈnɪʃəl", "example": "My initial plan was to stay for a week.", "translation": "我最初的计划是待一个星期。", "cue": "学过的 initially 去掉 ly。ti 读 sh 的音，重音在 ni。作名词指姓名的首字母。", "answers": ["起初的", "初始的", "开头的"]},
+  {"word": "former", "pos": "形容词", "meaning": "前任的；以前的", "ipa": "ˈfɔrmɚ", "example": "The former manager still visits the office sometimes.", "translation": "前任经理有时还会来办公室看看。", "cue": "只放名词前：my former boss 是「我以前的老板」。the former 指刚提到的两个里的前一个。", "answers": ["从前的", "原来的", "前任"]},
+  {"word": "contemporary", "pos": "形容词", "meaning": "当代的；同时代的", "ipa": "kənˈtɛmpɚˌɛri", "example": "The museum has a large collection of contemporary art.", "translation": "这家博物馆收藏了大量当代艺术品。", "cue": "con「共同」加 tempor「时间」：同一个时代的。contemporary art 是「当代艺术」。", "answers": ["现代的", "当代", "同时期的"]},
+  {"word": "rapid", "pos": "形容词", "meaning": "迅速的；快速的", "ipa": "ˈræpəd", "example": "The city has seen rapid growth in recent years.", "translation": "近几年这座城市发展迅速。", "cue": "学过的 rapidly 去掉 ly。比 fast 正式，多说变化快：rapid growth、rapid change。", "answers": ["快的", "飞快的", "急速的"]},
+  {"word": "steady", "pos": "形容词", "meaning": "平稳的；稳定的", "ipa": "ˈstɛdi", "example": "We walked at a steady pace for two hours.", "translation": "我们以平稳的速度走了两个小时。", "cue": "ea 读短音，和 ready 押韵。不快不慢、不摇不晃：a steady job 是稳定的工作。", "answers": ["稳固的", "稳步的", "均匀的", "持续的"]},
+  {"word": "stable", "pos": "形容词", "meaning": "稳定的；牢固的", "ipa": "ˈsteɪbəl", "example": "Prices have been stable for the last two years.", "translation": "过去两年物价一直很稳定。", "cue": "和 table 押韵。steady 偏「平稳地进行」，stable 偏「状态稳固、不容易变」。", "answers": ["稳固的", "安定的", "牢靠的"]}
+ ],
+ "dialogue": {
+  "title": "找到长期工作了",
+  "scene": "朋友换了工作，你问起她的近况。",
+  "lines": [
+   {"speaker": "A", "text": "I saw your former boss yesterday. He said you left the company.", "translation": "我昨天碰到你以前的老板了。他说你离开公司了。"},
+   {"speaker": "B", "text": "Yes, my job there was only temporary. The contract ended in March.", "translation": "是的，我在那儿只是临时工作。合同三月就到期了。"},
+   {"speaker": "A", "text": "So what are you doing now?", "translation": "那你现在在做什么？"},
+   {"speaker": "B", "text": "I had a brief interview at a design firm last week. They offered me a permanent position!", "translation": "上周我在一家设计公司参加了一个简短的面试。他们给了我一个长期职位！"},
+   {"speaker": "A", "text": "That's great news! Is the pay good?", "translation": "真是好消息！工资高吗？"},
+   {"speaker": "B", "text": "It's not high, but it's a steady income. That's what I need right now.", "translation": "不算高，但收入稳定。这正是我现在需要的。"},
+   {"speaker": "A", "text": "I agree. A stable job matters more than a big salary.", "translation": "我同意。稳定的工作比高工资更重要。"},
+   {"speaker": "B", "text": "And the timing is perfect. Next Friday is our fifth wedding anniversary.", "translation": "而且时间刚刚好。下周五是我们结婚五周年纪念日。"},
+   {"speaker": "A", "text": "Then you have two things to celebrate. Let me buy you both dinner.", "translation": "那你们有两件事要庆祝了。我请你们俩吃晚饭吧。"},
+   {"speaker": "B", "text": "That's very kind of you. We'd love that.", "translation": "你太好了。我们很乐意。"}
+  ],
+  "questions": [
+   {"question": "她以前那份工作为什么结束了？", "options": ["她和经理合不来", "公司搬到别的城市了", "那只是临时工作，合同到期了"], "answer": 2},
+   {"question": "她觉得新工作的收入怎么样？", "options": ["不高，但是稳定", "比以前高很多", "很不稳定"], "answer": 0},
+   {"question": "下周五是什么日子？", "options": ["她到新公司上班的第一天", "她结婚五周年的纪念日", "她的生日"], "answer": 1}
+  ]
+ }
+}

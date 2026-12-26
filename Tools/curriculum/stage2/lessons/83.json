@@ -1,0 +1,39 @@
+{
+ "lesson": 83,
+ "title": "非常、稍微、几乎不",
+ "words": [
+  {"word": "absolutely", "pos": "副词", "meaning": "绝对地；完全地", "ipa": "ˌæbsəˈlutli", "example": "You are absolutely right about that.", "translation": "这件事你说得完全正确。", "cue": "强调「百分之百」。单独回答 Absolutely! 就是「当然！」，重音在 lu。", "answers": ["绝对", "完全", "当然"]},
+  {"word": "approximately", "pos": "副词", "meaning": "大约；大概", "ipa": "əˈprɑksəmətli", "example": "The trip takes approximately two hours by train.", "translation": "坐火车大约要两个小时。", "cue": "意思和 about 一样，更正式，多和数字连用。重音在 prox，后面读得又轻又快。", "answers": ["大致", "约", "差不多"]},
+  {"word": "fairly", "pos": "副词", "meaning": "相当；还算", "ipa": "ˈfɛrli", "example": "The test was fairly easy, so everyone passed.", "translation": "考试相当简单，所以大家都通过了。", "cue": "fair 加 ly。程度比 very 低：fairly good 是「还不错」，不是「非常好」。", "answers": ["比较", "挺", "颇"]},
+  {"word": "hardly", "pos": "副词", "meaning": "几乎不", "ipa": "ˈhɑrdli", "example": "It was so dark that I could hardly see the road.", "translation": "天太黑了，我几乎看不见路。", "cue": "不是「努力地」，努力工作是 work hard。hardly 本身就是否定，后面不再加 not。", "answers": ["几乎没有", "几乎没", "简直不"]},
+  {"word": "highly", "pos": "副词", "meaning": "非常；高度地", "ipa": "ˈhaɪli", "example": "She is a highly experienced teacher.", "translation": "她是一位经验非常丰富的老师。", "cue": "位置高用 high，程度高用 highly：fly high，但是 highly experienced。", "answers": ["十分", "很", "极其"]},
+  {"word": "incredibly", "pos": "副词", "meaning": "极其；难以置信地", "ipa": "ɪnˈkrɛdəbli", "example": "The view from the top was incredibly beautiful.", "translation": "从山顶看到的景色美极了。", "cue": "in 是「不」，cred 是「相信」：好得让人不敢相信。口语里当「非常非常」用。", "answers": ["非常", "极为", "令人难以置信地"]},
+  {"word": "slightly", "pos": "副词", "meaning": "稍微；略微", "ipa": "ˈslaɪtli", "example": "This shirt is slightly too big for me.", "translation": "这件衬衫我穿稍微大了一点。", "cue": "意思和 a little 一样，稍正式一点。gh 不发音，slight 和 light 押韵。", "answers": ["有点", "稍稍", "一点点"]},
+  {"word": "totally", "pos": "副词", "meaning": "完全地；彻底地", "ipa": "ˈtoʊtəli", "example": "I totally forgot about the meeting this morning.", "translation": "我把今天上午的会议忘得一干二净。", "cue": "total「全部的」加 ly。口语里很常用：I totally agree 是「我完全同意」。", "answers": ["完全", "彻底", "全然"]},
+  {"word": "perfectly", "pos": "副词", "meaning": "完美地；完全地", "ipa": "ˈpɝfɪktli", "example": "The new shoes fit me perfectly.", "translation": "这双新鞋我穿正合适。", "cue": "perfect 加 ly。也用来加强语气：perfectly clear 是「非常清楚」。", "answers": ["完美", "正好", "完全"]},
+  {"word": "equally", "pos": "副词", "meaning": "同样地；平等地", "ipa": "ˈikwəli", "example": "The two sisters are equally good at math.", "translation": "这两姐妹数学一样好。", "cue": "equal「相等的」加 ly。两边一样好、分得一样多都用它，开头的 e 读长音。", "answers": ["一样", "同等地", "平均地"]},
+  {"word": "heavily", "pos": "副词", "meaning": "大量地；猛烈地", "ipa": "ˈhɛvəli", "example": "It was raining heavily when we left the house.", "translation": "我们出门的时候雨下得很大。", "cue": "heavy 把 y 变成 i 再加 ly。雨下得大说 rain heavily，不说 rain big。", "answers": ["很大", "厉害地", "沉重地"]},
+  {"word": "strongly", "pos": "副词", "meaning": "强烈地；坚决地", "ipa": "ˈstrɔŋli", "example": "I strongly agree with you on this.", "translation": "在这一点上我非常同意你的看法。", "cue": "strong 加 ly。看法很坚定时用：strongly agree、strongly believe。", "answers": ["坚定地", "非常", "强有力地"]}
+ ],
+ "dialogue": {
+  "title": "新公寓怎么样",
+  "scene": "朋友刚搬了家，你问他新公寓住得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How's the new apartment? Is it far from work?", "translation": "新公寓怎么样？离上班的地方远吗？"},
+   {"speaker": "B", "text": "Not really. It's only twenty minutes by subway.", "translation": "不算远。坐地铁只要二十分钟。"},
+   {"speaker": "A", "text": "That's fairly close. Is it quiet at night?", "translation": "那还挺近的。晚上安静吗？"},
+   {"speaker": "B", "text": "Absolutely. I can hardly hear the street.", "translation": "当然。我几乎听不到街上的声音。"},
+   {"speaker": "A", "text": "Lucky you. Is it expensive?", "translation": "你运气真好。贵吗？"},
+   {"speaker": "B", "text": "It costs slightly more than my old place, but I totally love it.", "translation": "比我以前住的地方稍微贵一点，不过我特别喜欢。"},
+   {"speaker": "A", "text": "Good for you. A quiet home is incredibly important.", "translation": "真替你高兴。家里安静太重要了。"},
+   {"speaker": "B", "text": "I strongly agree. And everything in the kitchen works perfectly.", "translation": "我非常同意。而且厨房里的东西样样都好用。"},
+   {"speaker": "A", "text": "I'd love to see it. How about Saturday?", "translation": "我很想去看看。星期六怎么样？"},
+   {"speaker": "B", "text": "Perfect. I'll cook dinner for us.", "translation": "太好了。我来给我们做晚饭。"}
+  ],
+  "questions": [
+   {"question": "新公寓晚上怎么样？", "options": ["邻居很吵", "街上的声音很大", "很安静，几乎听不到街上的声音"], "answer": 2},
+   {"question": "新公寓和他以前住的地方比，价钱怎么样？", "options": ["稍微贵一点", "便宜很多", "完全一样"], "answer": 0},
+   {"question": "他们星期六打算做什么？", "options": ["一起去看别的公寓", "你去他的新家，他做晚饭", "一起去饭店吃晚饭"], "answer": 1}
+  ]
+ }
+}

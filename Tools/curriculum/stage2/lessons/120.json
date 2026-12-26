@@ -1,0 +1,39 @@
+{
+ "lesson": 120,
+ "title": "意识到、相关的",
+ "words": [
+  {"word": "aware", "pos": "形容词", "meaning": "意识到的；知道的", "ipa": "əˈwɛr", "example": "I was not aware of the problem until yesterday.", "translation": "我直到昨天才知道有这个问题。", "cue": "通常放在 be 后面，不放在名词前。be aware of 加名词，be aware that 加句子。", "answers": ["察觉到的", "明白的", "了解的", "知晓的"]},
+  {"word": "due", "pos": "形容词", "meaning": "到期的；预定的", "ipa": "du", "example": "The report is due on Friday.", "translation": "报告星期五要交。", "cue": "到了该交、该还、该到的时候。due to 是「由于」，意思和 because of 一样。", "answers": ["应交的", "到时间的", "预计的"]},
+  {"word": "rare", "pos": "形容词", "meaning": "稀有的；罕见的", "ipa": "rɛr", "example": "Snow is rare in this part of the country.", "translation": "在这个国家的这一带，下雪很少见。", "cue": "学过的 rarely「很少」就是它加 ly。不常见所以珍贵：a rare bird「珍稀的鸟」。", "answers": ["少见的", "稀少的", "珍稀的", "难得的"]},
+  {"word": "immediate", "pos": "形容词", "meaning": "立即的；即刻的", "ipa": "ɪˈmidiət", "example": "The medicine had an immediate effect on the pain.", "translation": "这种药对疼痛立刻见效。", "cue": "学过的 immediately 去掉 ly 就是它。两个 m，重音在 me，结尾 ate 读轻音。", "answers": ["立刻的", "马上的", "即时的"]},
+  {"word": "continuous", "pos": "形容词", "meaning": "连续的；持续的", "ipa": "kənˈtɪnjuəs", "example": "We had three days of continuous rain.", "translation": "雨连着下了三天。", "cue": "continue 去掉 e 加 ous 变形容词：中间一刻不停的。重音和 continue 一样在 tin。", "answers": ["不断的", "不间断的", "延续的"]},
+  {"word": "repeated", "pos": "形容词", "meaning": "反复的；多次的", "ipa": "rɪˈpitɪd", "example": "After repeated calls, someone finally answered the phone.", "translation": "打了好多次电话后，终于有人接了。", "cue": "repeat 加 ed，只放在名词前：repeated calls「一次又一次的电话」。", "answers": ["重复的", "再三的", "一再的"]},
+  {"word": "expected", "pos": "形容词", "meaning": "预期的；预料的", "ipa": "ɪkˈspɛktɪd", "example": "The expected number of guests is about fifty.", "translation": "预计来宾人数在五十左右。", "cue": "expect 加 ed：大家料想会这样的。前面加 un 就是 unexpected「没想到的」。", "answers": ["预计的", "期待的", "意料之中的"]},
+  {"word": "related", "pos": "形容词", "meaning": "有关的；相关的", "ipa": "rɪˈleɪtɪd", "example": "The two problems are closely related.", "translation": "这两个问题密切相关。", "cue": "relate 加 d。和什么有关用 to：related to health。也指是亲戚：We are related。", "answers": ["有联系的", "有关系的", "关联的", "有亲属关系的"]},
+  {"word": "covered", "pos": "形容词", "meaning": "覆盖着的；有顶的", "ipa": "ˈkʌvɚd", "example": "His shoes were covered in mud.", "translation": "他的鞋上全是泥。", "cue": "cover 加 ed：上面盖满了东西。后面用 in 或 with：covered with snow「盖满了雪」。", "answers": ["盖满的", "被覆盖的", "布满的", "带顶的"]},
+  {"word": "colored", "pos": "形容词", "meaning": "彩色的；有颜色的", "ipa": "ˈkʌlɚd", "example": "I bought a box of colored pencils for my daughter.", "translation": "我给女儿买了一盒彩色铅笔。", "cue": "color 加 ed：带颜色的，如 colored pencils「彩色铅笔」。不要用来说人的肤色，会冒犯人。", "answers": ["有色的", "带颜色的", "着色的"]},
+  {"word": "leading", "pos": "形容词", "meaning": "领先的；最重要的", "ipa": "ˈlidɪŋ", "example": "It is one of the leading car companies in the world.", "translation": "它是世界领先的汽车公司之一。", "cue": "lead「带领」加 ing：走在最前面的。只放在名词前；leading role 是电影里的「主角」。", "answers": ["主要的", "一流的", "顶尖的", "首要的"]},
+  {"word": "advanced", "pos": "形容词", "meaning": "高级的；先进的", "ipa": "ədˈvænst", "example": "This class is for advanced students only.", "translation": "这个班只招高级水平的学生。", "cue": "advance 是「前进」，走在前面的就是先进的、高级的。和 basic 相反，结尾 ed 读 t。", "answers": ["高等的", "进阶的", "发达的"]}
+ ],
+ "dialogue": {
+  "title": "报告明天要交",
+  "scene": "同事好像记错了报告的截止时间，你去提醒他。",
+  "lines": [
+   {"speaker": "A", "text": "Are you aware that the report is due tomorrow?", "translation": "你知道报告明天就要交吗？"},
+   {"speaker": "B", "text": "Tomorrow? I thought it was due next week!", "translation": "明天？我以为是下周交！"},
+   {"speaker": "A", "text": "No. The boss sent repeated emails about it.", "translation": "不是。老板为这事发了好几次邮件。"},
+   {"speaker": "B", "text": "I missed them. I've been in meetings all week.", "translation": "我都没看到。我这一周一直在开会。"},
+   {"speaker": "A", "text": "Well, he wants an immediate answer. Can you finish it tonight?", "translation": "嗯，他要你马上答复。你今晚能写完吗？"},
+   {"speaker": "B", "text": "Maybe. The last part is related to sales, and I still need the numbers.", "translation": "也许吧。最后一部分和销售有关，我还缺数字。"},
+   {"speaker": "A", "text": "I have them. They're better than expected.", "translation": "数字我有。比预期的要好。"},
+   {"speaker": "B", "text": "Great. It's rare to get good news these days.", "translation": "太好了。这年头能听到好消息可真少见。"},
+   {"speaker": "A", "text": "True. And use the colored charts. He likes those.", "translation": "确实。还有，用彩色图表吧，他喜欢那种。"},
+   {"speaker": "B", "text": "Got it. Thanks for the warning.", "translation": "明白了。谢谢你提醒我。"}
+  ],
+  "questions": [
+   {"question": "报告什么时候要交？", "options": ["明天", "下周", "星期五"], "answer": 0},
+   {"question": "同事为什么没看到老板的邮件？", "options": ["他的电脑坏了", "老板发错了人", "他这一周一直在开会"], "answer": 2},
+   {"question": "你手里的销售数字怎么样？", "options": ["比预期的差", "比预期的好", "还没有出来"], "answer": 1}
+  ]
+ }
+}

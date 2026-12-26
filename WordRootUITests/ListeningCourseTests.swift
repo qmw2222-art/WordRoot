@@ -247,7 +247,6 @@ final class ListeningCourseTests: XCTestCase {
     }
 
     func testLateLessonShowsEveryUseWithoutScrolling() async throws {
-        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.other")
         openListedDay(90)
         XCTAssertTrue(app.buttons["course.next"].waitForExistence(timeout: 5))
@@ -271,7 +270,6 @@ final class ListeningCourseTests: XCTestCase {
     }
 
     func testConductShowsBothMeaningsInTheNewSequence() async throws {
-        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.daily")
         openListedDay(31)
         let verb = app.buttons["course.branch.duc.conduct"]

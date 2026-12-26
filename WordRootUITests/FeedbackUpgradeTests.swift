@@ -14,7 +14,6 @@ final class FeedbackUpgradeTests: XCTestCase {
     }
 
     func testDay79KeepsRootOnNewAndPlaysInPlace() async throws {
-        try await usePurchasedCourse()
         tap("course.phase.other")
         tap("course.day.79")
         tap("course.branch.duc.introduce")

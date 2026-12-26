@@ -1,0 +1,37 @@
+{
+ "lesson": 78,
+ "title": "常用小词",
+ "words": [
+  {"word": "ought", "pos": "情态动词", "meaning": "应该", "ipa": "ɔt", "example": "You ought to see a doctor about that cough.", "translation": "你咳成这样，应该去看看医生。", "cue": "后面一定带 to：ought to do，意思和 should 差不多。gh 不发音，和 bought 押韵。", "answers": ["应当", "该", "理应"]},
+  {"word": "used", "pos": "形容词", "meaning": "习惯的", "ipa": "just", "example": "I am still not used to the cold winters here.", "translation": "我还是不习惯这里寒冷的冬天。", "cue": "be used to 加名词或 doing 是「习惯了」，s 不读 z。别和 used to do「过去常常」弄混。", "answers": ["习惯于", "适应的", "习惯了的"]},
+  {"word": "ours", "pos": "代词", "meaning": "我们的（东西）", "ipa": "ˈaʊɚz", "example": "Their house is bigger, but ours is closer to the school.", "translation": "他们的房子更大，但我们的离学校更近。", "cue": "our 后面要跟名词，ours 自己就能用：This car is ours。和 mine、yours 是一组。", "answers": ["我们的"]},
+  {"word": "theirs", "pos": "代词", "meaning": "他们的（东西）", "ipa": "ðɛrz", "example": "That dog isn't ours. I think it's theirs.", "translation": "那只狗不是我们的，我想是他们的。", "cue": "their 加 s，后面不再跟名词：a friend of theirs 是「他们的一个朋友」。不加撇号。", "answers": ["他们的", "她们的", "它们的"]},
+  {"word": "plenty", "pos": "代词", "meaning": "大量；充足", "ipa": "ˈplɛnti", "example": "Relax. We still have plenty of time.", "translation": "别紧张，我们的时间还很充足。", "cue": "plenty of 加名词，是「足够多、用不完」，可数不可数都行。单说 Plenty 也可以回答问题。", "answers": ["很多", "许多", "足够", "充裕"]},
+  {"word": "plus", "pos": "介词", "meaning": "加；加上", "ipa": "plʌs", "example": "The ticket costs twenty dollars plus tax.", "translation": "票价是二十美元，另外加税。", "cue": "加号就读 plus：one plus one。口语里放在句子中间，是「另外还有」的意思。", "answers": ["外加", "另加"]},
+  {"word": "spot", "pos": "名词", "meaning": "地点；斑点", "ipa": "spɑt", "example": "This is a nice quiet spot to sit and read.", "translation": "这是个安静的好地方，适合坐下来看书。", "cue": "指一个具体的小地方：a parking spot 是「车位」。也指衣服或皮肤上的小点。", "answers": ["场所", "位置", "污点", "点"]},
+  {"word": "bubble", "pos": "名词", "meaning": "气泡；泡泡", "ipa": "ˈbʌbəl", "example": "The children are blowing bubbles in the park.", "translation": "孩子们正在公园里吹泡泡。", "cue": "读起来就像气泡一个个冒出来的声音。中间两个 b。blow bubbles 是「吹泡泡」。", "answers": ["泡沫", "泡", "水泡"]},
+  {"word": "properly", "pos": "副词", "meaning": "正确地；适当地", "ipa": "ˈprɑpɚli", "example": "The window doesn't close properly, so the room is cold.", "translation": "窗户关不严，所以屋里很冷。", "cue": "proper 是「合适的、像样的」，加 ly 变副词，常放在句末：do it properly 是「好好做」。", "answers": ["恰当地", "好好地", "妥善地", "正常地"]},
+  {"word": "effectively", "pos": "副词", "meaning": "有效地", "ipa": "ɪˈfɛktɪvli", "example": "You need to sleep well to study effectively.", "translation": "要睡得好，学习才有效率。", "cue": "学过的 effect 是「效果」，加 ive 再加 ly，就是「做得有效果」。重音在 fec。", "answers": ["高效地", "有效果地"]},
+  {"word": "relaxing", "pos": "形容词", "meaning": "令人放松的", "ipa": "rɪˈlæksɪŋ", "example": "We had a relaxing weekend at the beach.", "translation": "我们在海边过了一个轻松的周末。", "cue": "relax 加 ing 说的是让人放松的事：a relaxing bath。人自己觉得放松用 relaxed。", "answers": ["让人放松的", "使人放松的", "轻松的"]}
+ ],
+ "dialogue": {
+  "title": "湖边的午饭",
+  "scene": "周末你们一家和汤姆、安娜一家到湖边吃午饭。",
+  "lines": [
+   {"speaker": "A", "text": "This is a great spot for lunch. Are these Tom and Anna's bags?", "translation": "这地方吃午饭真不错。这些是汤姆和安娜的包吗？"},
+   {"speaker": "B", "text": "No, those are ours. Theirs are still in the car.", "translation": "不是，那些是我们的。他们的还在车里。"},
+   {"speaker": "A", "text": "Did we bring enough food?", "translation": "我们带的吃的够吗？"},
+   {"speaker": "B", "text": "Plenty. We have sandwiches and fruit, plus a big cake.", "translation": "足够了。有三明治和水果，另外还有一个大蛋糕。"},
+   {"speaker": "A", "text": "Great. Where are the kids?", "translation": "太好了。孩子们呢？"},
+   {"speaker": "B", "text": "Blowing bubbles by the lake. They ought to wash their hands before lunch.", "translation": "在湖边吹泡泡呢。他们吃午饭前应该先洗手。"},
+   {"speaker": "A", "text": "I'll tell them. It's so quiet here. I'm not used to it.", "translation": "我去跟他们说。这里真安静，我都不习惯了。"},
+   {"speaker": "B", "text": "Me neither. It's really relaxing after a busy week.", "translation": "我也是。忙了一周，来这儿真让人放松。"},
+   {"speaker": "A", "text": "We ought to do this every month.", "translation": "我们应该每个月都来一次。"}
+  ],
+  "questions": [
+   {"question": "汤姆和安娜的包在哪里？", "options": ["还在车里", "在草地上", "在湖边"], "answer": 0},
+   {"question": "孩子们正在做什么？", "options": ["在洗手", "在吃蛋糕", "在湖边吹泡泡"], "answer": 2},
+   {"question": "说话的两个人觉得这里怎么样？", "options": ["太吵，待不下去", "很安静，让人放松", "太远，不想再来"], "answer": 1}
+  ]
+ }
+}

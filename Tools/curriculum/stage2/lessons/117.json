@@ -1,0 +1,39 @@
+{
+ "lesson": 117,
+ "title": "态度和后果",
+ "words": [
+  {"word": "attitude", "pos": "名词", "meaning": "态度；看法", "ipa": "ˈætəˌtud", "example": "She has a positive attitude toward her new job.", "translation": "她对新工作的态度很积极。", "cue": "对人对事的态度，后面常跟 toward 或 to。重音在最前面的 at，结尾 tude 读 tud。", "answers": ["心态"]},
+  {"word": "atmosphere", "pos": "名词", "meaning": "气氛；大气", "ipa": "ˈætməsˌfɪr", "example": "The restaurant has a warm and friendly atmosphere.", "translation": "这家餐厅的气氛温馨又友好。", "cue": "本来指包着地球的大气，日常多指一个地方的气氛。ph 读 f，重音在最前面。", "answers": ["氛围", "大气层", "空气"]},
+  {"word": "consequence", "pos": "名词", "meaning": "后果；结果", "ipa": "ˈkɑnsəkwəns", "example": "Think about the consequences before you make a decision.", "translation": "做决定之前先想想后果。", "cue": "多指不好的结果，比 result 重。常用复数：face the consequences「承担后果」。"},
+  {"word": "difficulty", "pos": "名词", "meaning": "困难；难处", "ipa": "ˈdɪfəkəlti", "example": "She had difficulty finding a place to park.", "translation": "她费了好大劲才找到停车的地方。", "cue": "difficult 加 y 变名词。have difficulty 后面直接跟 doing，不加 to。", "answers": ["难题", "难度", "麻烦"]},
+  {"word": "importance", "pos": "名词", "meaning": "重要性", "ipa": "ɪmˈpɔrtəns", "example": "Parents know the importance of a good education.", "translation": "父母都知道良好教育的重要性。", "cue": "important 的名词，ant 变 ance。常说 the importance of…「…的重要性」。", "answers": ["重要", "意义"]},
+  {"word": "improvement", "pos": "名词", "meaning": "改进；进步", "ipa": "ɪmˈpruvmənt", "example": "There is a big improvement in your writing this year.", "translation": "你今年的写作有了很大进步。", "cue": "improve 加 ment 变名词。用 in 说哪方面进步：an improvement in health。", "answers": ["改善", "提高", "改良"]},
+  {"word": "achievement", "pos": "名词", "meaning": "成就；成绩", "ipa": "əˈtʃivmənt", "example": "Winning the prize was a great achievement for her.", "translation": "获得这个奖对她来说是一项了不起的成就。", "cue": "achieve「实现」加 ment 变名词。拼写是 ie 不是 ei，重音在 chieve。", "answers": ["成果", "功绩"]},
+  {"word": "reality", "pos": "名词", "meaning": "现实；实际情况", "ipa": "riˈæləti", "example": "The plan sounded great, but the reality was very different.", "translation": "计划听起来很棒，可现实完全是另一回事。", "cue": "real 加 ity 变名词，重音移到 al 上。in reality 是「实际上」，常和想象的情况对比。", "answers": ["真实", "事实"]},
+  {"word": "truth", "pos": "名词", "meaning": "真相；实话", "ipa": "truθ", "example": "Please tell me the truth about what happened.", "translation": "请把事情的真相告诉我。", "cue": "true 去掉 e 加 th 变名词。tell the truth「说实话」，和 tell a lie 相反。", "answers": ["事实", "真话", "真理"]},
+  {"word": "similarity", "pos": "名词", "meaning": "相似之处；相似", "ipa": "ˌsɪməˈlɛrəti", "example": "There are many similarities between the two languages.", "translation": "这两种语言有很多相似之处。", "cue": "similar 加 ity 变名词，重音移到 lar 上。说两者的相似处用 between A and B。", "answers": ["相似点", "相似性", "共同点", "相同点"]},
+  {"word": "intelligence", "pos": "名词", "meaning": "智力；智慧", "ipa": "ɪnˈtɛlədʒəns", "example": "Dogs show their intelligence in many ways.", "translation": "狗在很多方面都表现出它们的聪明。", "cue": "intelligent 的名词，ent 变 ence。AI 里的 I 就是它，AI 即「人工智能」。", "answers": ["智能", "聪明", "才智"]},
+  {"word": "emotion", "pos": "名词", "meaning": "情感；情绪", "ipa": "ɪˈmoʊʃən", "example": "He finds it hard to show his emotions.", "translation": "他不太会表露自己的情感。", "cue": "e 加 motion「动」：让内心动起来的强烈感受，如爱、怕、怒，比 feeling 更强。", "answers": ["感情"]}
+ ],
+ "dialogue": {
+  "title": "儿子的进步",
+  "scene": "你和朋友聊起她儿子这学期在学校的变化。",
+  "lines": [
+   {"speaker": "A", "text": "How is your son doing at school this year?", "translation": "你儿子今年在学校怎么样？"},
+   {"speaker": "B", "text": "Much better. His teacher says there's a big improvement in his math.", "translation": "好多了。老师说他的数学进步很大。"},
+   {"speaker": "A", "text": "That's great. Did he have difficulty with it before?", "translation": "太好了。他以前学数学有困难吗？"},
+   {"speaker": "B", "text": "Yes, but his attitude was the real problem. He didn't see the importance of homework.", "translation": "有，不过真正的问题是他的态度。他那时不明白作业的重要性。"},
+   {"speaker": "A", "text": "So what changed?", "translation": "那后来是什么变了？"},
+   {"speaker": "B", "text": "He failed a big test. That was the consequence of not studying.", "translation": "他一次大考没及格。那就是不学习的后果。"},
+   {"speaker": "A", "text": "Sometimes reality is the best teacher.", "translation": "有时候现实是最好的老师。"},
+   {"speaker": "B", "text": "True. Now he studies every night, and the atmosphere at home is much better.", "translation": "没错。现在他每天晚上都学习，家里的气氛也好多了。"},
+   {"speaker": "A", "text": "That's a real achievement. You must be proud.", "translation": "这真是个了不起的成就。你一定很骄傲。"},
+   {"speaker": "B", "text": "I am. To tell the truth, I'm a little surprised too.", "translation": "是啊。说实话，我也有点意外。"}
+  ],
+  "questions": [
+   {"question": "朋友的儿子哪方面进步很大？", "options": ["写作", "数学", "体育"], "answer": 1},
+   {"question": "他以前真正的问题是什么？", "options": ["老师对他太严格", "晚上睡得太晚", "学习态度不好，不重视作业"], "answer": 2},
+   {"question": "是什么让他开始改变的？", "options": ["一次大考没及格", "妈妈每天陪他学习", "换了一所新学校"], "answer": 0}
+  ]
+ }
+}

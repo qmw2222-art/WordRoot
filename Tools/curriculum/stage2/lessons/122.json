@@ -1,0 +1,39 @@
+{
+ "lesson": 122,
+ "title": "批评和指责",
+ "words": [
+  {"word": "accuse", "pos": "动词", "meaning": "指责；控告", "ipa": "əˈkjuz", "example": "My sister accused me of eating her cake.", "translation": "我姐姐指责我吃了她的蛋糕。", "cue": "固定搭配 accuse 人 of 事，介词用 of，不用 for。和 excuse 押韵，重音在后。", "answers": ["指控", "控诉"]},
+  {"word": "blame", "pos": "动词", "meaning": "责怪；归咎于", "ipa": "bleɪm", "example": "He always blames other people for his own mistakes.", "translation": "他总是把自己的错误怪到别人头上。", "cue": "blame 人 for 事：为某事责怪某人。I don't blame you 是「我不怪你」。和 name 押韵。", "answers": ["责备", "怪罪", "怪", "埋怨"]},
+  {"word": "criticize", "pos": "动词", "meaning": "批评", "ipa": "ˈkrɪtɪˌsaɪz", "example": "My boss never criticizes us in front of customers.", "translation": "我的老板从不当着顾客的面批评我们。", "cue": "criticize 人 for 事：因某事批评某人。结尾 ize 是动词词尾，重音在最前面的 crit。", "answers": ["批判", "挑毛病"]},
+  {"word": "criticism", "pos": "名词", "meaning": "批评；批评意见", "ipa": "ˈkrɪtɪˌsɪzəm", "example": "She listens to criticism and tries to do better.", "translation": "她听得进批评，并且努力做得更好。", "cue": "criticize 的名词，结尾 ism 里的 s 读 z 的音。take criticism 是「接受批评」。", "answers": ["批判", "评论", "批评的话"]},
+  {"word": "critic", "pos": "名词", "meaning": "评论家；批评者", "ipa": "ˈkrɪtɪk", "example": "The critics loved the movie, but I found it boring.", "translation": "评论家都很喜欢这部电影，我却觉得很无聊。", "cue": "指人，不是「批评」这件事。film critic 影评人，food critic 美食评论家。", "answers": ["评论员", "批评家", "评论者"]},
+  {"word": "critical", "pos": "形容词", "meaning": "挑剔的；批评的；关键的", "ipa": "ˈkrɪtɪkəl", "example": "He is very critical of his own work.", "translation": "他对自己的工作非常挑剔。", "cue": "critic 加 al。be critical of… 是「对…爱挑毛病」；另一个意思是「关键的」。", "answers": ["批判的", "苛刻的", "爱挑剔的", "至关重要的"]},
+  {"word": "offend", "pos": "动词", "meaning": "冒犯；得罪", "ipa": "əˈfɛnd", "example": "I'm sorry. I didn't mean to offend you.", "translation": "对不起，我不是有意冒犯你。", "cue": "说话做事伤了别人的感情或面子。重音在后面的 fend。觉得被冒犯是 be offended。", "answers": ["惹恼", "触怒", "使生气"]},
+  {"word": "offense", "pos": "名词", "meaning": "冒犯；违法行为", "ipa": "əˈfɛns", "example": "No offense, but this soup needs more salt.", "translation": "无意冒犯，不过这汤得再加点盐。", "cue": "offend 的名词，英式拼作 offence。No offense 是说难听话前的「别见怪」。", "answers": ["得罪", "罪行", "犯法行为"]},
+  {"word": "offensive", "pos": "形容词", "meaning": "冒犯的；无礼的", "ipa": "əˈfɛnsɪv", "example": "Some people found his joke offensive.", "translation": "有些人觉得他的笑话很冒犯人。", "cue": "offense 去 e 加 ive 变形容词。玩笑、话语让人听了不舒服，就是 offensive。", "answers": ["冒犯人的", "得罪人的", "令人反感的"]},
+  {"word": "deny", "pos": "动词", "meaning": "否认", "ipa": "dɪˈnaɪ", "example": "He denied breaking the window, but nobody believed him.", "translation": "他否认打破了窗户，但没有人相信他。", "cue": "后面接动词要用 ing：deny doing。过去式变 y 为 i：denied。重音在后，结尾和 my 押韵。", "answers": ["不承认", "否定", "抵赖"]},
+  {"word": "fault", "pos": "名词", "meaning": "过错；责任；缺点", "ipa": "fɔlt", "example": "It's not your fault that the train was late.", "translation": "火车晚点不是你的错。", "cue": "It's my fault 是「是我的错」，强调「该怪谁」。读音和 salt 押韵。", "answers": ["过失", "错", "毛病", "错误"]},
+  {"word": "insist", "pos": "动词", "meaning": "坚持；坚持认为", "ipa": "ɪnˈsɪst", "example": "She insisted on paying for dinner.", "translation": "她坚持要付晚饭的钱。", "cue": "insist on doing「非要做」，insist that…「一口咬定」。重音在后面的 sist。", "answers": ["坚决要求", "坚称", "执意"]}
+ ],
+ "dialogue": {
+  "title": "到底是谁的错",
+  "scene": "同事因为报告里的数字被老板批评了，你问他是怎么回事。",
+  "lines": [
+   {"speaker": "A", "text": "You look upset. Did the boss criticize your report?", "translation": "你看起来不太高兴。老板批评你的报告了？"},
+   {"speaker": "B", "text": "Yes. He blamed me for the wrong numbers.", "translation": "是啊。他怪我把数字弄错了。"},
+   {"speaker": "A", "text": "But those numbers came from Tom, didn't they?", "translation": "可那些数字是汤姆给的，不是吗？"},
+   {"speaker": "B", "text": "Right. It's not my fault, but Tom denies it.", "translation": "对。这不是我的错，可是汤姆不承认。"},
+   {"speaker": "A", "text": "Really? Did you accuse him in front of everyone?", "translation": "真的吗？那你当着大家的面指责他了吗？"},
+   {"speaker": "B", "text": "No. I didn't want to offend him.", "translation": "没有。我不想得罪他。"},
+   {"speaker": "A", "text": "You should show the boss Tom's email. I insist.", "translation": "你应该把汤姆的邮件给老板看。这一点我坚持。"},
+   {"speaker": "B", "text": "Good idea. I can take criticism, but only when it's fair.", "translation": "好主意。我能接受批评，但批评得公平才行。"},
+   {"speaker": "A", "text": "No offense, but next time check the numbers yourself too.", "translation": "别见怪，不过下次你自己也要核对一下数字。"},
+   {"speaker": "B", "text": "You're right. I will.", "translation": "你说得对。我会的。"}
+  ],
+  "questions": [
+   {"question": "老板为什么批评你的同事？", "options": ["报告交晚了", "报告里的数字错了", "他开会迟到了"], "answer": 1},
+   {"question": "同事为什么没有当众指责汤姆？", "options": ["不想得罪汤姆", "手里没有证据", "老板不让他说"], "answer": 0},
+   {"question": "你建议同事怎么做？", "options": ["重新写一份报告", "向汤姆道歉", "把汤姆的邮件给老板看"], "answer": 2}
+  ]
+ }
+}

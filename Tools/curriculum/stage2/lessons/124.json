@@ -1,0 +1,38 @@
+{
+ "lesson": 124,
+ "title": "喜怒哀乐",
+ "words": [
+  {"word": "anger", "pos": "名词", "meaning": "愤怒；怒气", "ipa": "ˈæŋɡɚ", "example": "He could not hide his anger when he heard the news.", "translation": "听到这个消息，他掩饰不住自己的怒气。", "cue": "angry 的名词；angry 就是 anger 去掉 e 加 y。ng 后面的 g 要读出来，和 finger 一样。", "answers": ["怒火", "气愤", "生气", "愤慨"]},
+  {"word": "anxious", "pos": "形容词", "meaning": "焦虑的；担心的", "ipa": "ˈæŋkʃəs", "example": "She felt anxious before her job interview.", "translation": "工作面试之前，她感到很焦虑。", "cue": "x 在这里读成 k 加 sh 的音，重音在最前面。比 worried 更坐立不安，后面常跟 about。", "answers": ["不安的", "忧虑的", "着急的", "焦急的"]},
+  {"word": "ashamed", "pos": "形容词", "meaning": "羞愧的；惭愧的", "ipa": "əˈʃeɪmd", "example": "I'm ashamed of what I said to her yesterday.", "translation": "我为昨天对她说的那些话感到羞愧。", "cue": "a 加 shame「羞愧」再加 d。be ashamed of… 是觉得自己做错了；embarrassed 只是尴尬。", "answers": ["感到羞耻的", "害臊的", "难为情的"]},
+  {"word": "delight", "pos": "名词", "meaning": "高兴；愉快", "ipa": "dɪˈlaɪt", "example": "The children shouted with delight when it snowed.", "translation": "下雪了，孩子们高兴得大喊大叫。", "cue": "de 加 light，重音在后。with delight「高兴地」，to my delight「让我高兴的是」。", "answers": ["快乐", "喜悦", "欣喜", "乐事"]},
+  {"word": "delighted", "pos": "形容词", "meaning": "高兴的；欣喜的", "ipa": "dɪˈlaɪtɪd", "example": "We are delighted that you can come to the party.", "translation": "你能来参加聚会，我们非常高兴。", "cue": "delight 加 ed，结尾的 ed 要读出来。比 happy 更强。常说 I'd be delighted to。", "answers": ["愉快的", "开心的", "很高兴的", "喜悦的"]},
+  {"word": "depressed", "pos": "形容词", "meaning": "沮丧的；抑郁的", "ipa": "dɪˈprɛst", "example": "He felt depressed after he lost his job.", "translation": "丢了工作以后，他很沮丧。", "cue": "de「向下」加 press「压」：心情被压下去了。说人的感觉用 ed，结尾读 t。", "answers": ["消沉的", "忧郁的", "情绪低落的", "郁闷的"]},
+  {"word": "depressing", "pos": "形容词", "meaning": "令人沮丧的", "ipa": "dɪˈprɛsɪŋ", "example": "This gray, wet weather is so depressing.", "translation": "这种灰蒙蒙、湿漉漉的天气真让人郁闷。", "cue": "和 depressed 是一对：天气、消息 depressing，人 depressed。", "answers": ["令人抑郁的", "让人郁闷的", "压抑的", "令人消沉的"]},
+  {"word": "desperate", "pos": "形容词", "meaning": "绝望的；极度渴望的", "ipa": "ˈdɛsprət", "example": "We were lost in the mountains and getting desperate.", "translation": "我们在山里迷了路，越来越绝望。", "cue": "结尾 ate 读得很轻，不读成 eight 的音；中间的 e 不出声。desperate for 是「极想要…」。", "answers": ["拼命的", "走投无路的", "不顾一切的", "非常需要的"]},
+  {"word": "impatient", "pos": "形容词", "meaning": "不耐烦的；没耐心的", "ipa": "ɪmˈpeɪʃənt", "example": "Don't be so impatient. The food is coming.", "translation": "别这么不耐烦，菜马上就来。", "cue": "im「不」加 patient。patient 学过是「病人」，作形容词是「有耐心的」，读音一样。", "answers": ["急躁的", "着急的", "性急的", "焦急的"]},
+  {"word": "joy", "pos": "名词", "meaning": "喜悦；快乐", "ipa": "dʒɔɪ", "example": "She jumped for joy when she passed the exam.", "translation": "考试通过了，她高兴得跳了起来。", "cue": "学过的 enjoy 就是 en 加 joy。jump for joy 是「高兴得跳起来」。和 boy 押韵。", "answers": ["欢乐", "欢喜", "高兴", "乐趣"]},
+  {"word": "shocked", "pos": "形容词", "meaning": "震惊的", "ipa": "ʃɑkt", "example": "I was shocked when I saw the price.", "translation": "看到价格的时候，我大吃一惊。", "cue": "shock 加 ed，结尾读 t。比 surprised 强得多：完全没想到，一下子愣住了。", "answers": ["吃惊的", "惊愕的", "大吃一惊的", "震惊"]},
+  {"word": "satisfied", "pos": "形容词", "meaning": "满意的", "ipa": "ˈsætəsˌfaɪd", "example": "The customer was not satisfied with the service.", "translation": "那位顾客对服务不满意。", "cue": "来自动词 satisfy「使满意」，变 y 为 i 加 ed。be satisfied with… 对…满意。", "answers": ["满足的", "感到满意的", "心满意足的"]}
+ ],
+ "dialogue": {
+  "title": "终于等到好消息",
+  "scene": "朋友今天特别高兴，你问她有什么好事。",
+  "lines": [
+   {"speaker": "A", "text": "You look delighted today. What happened?", "translation": "你今天看起来特别高兴。有什么好事？"},
+   {"speaker": "B", "text": "I got the job! I was shocked when they called.", "translation": "我拿到那份工作了！他们打电话来的时候，我都惊呆了。"},
+   {"speaker": "A", "text": "That's great news! You were so anxious last week.", "translation": "真是好消息！你上周还那么焦虑呢。"},
+   {"speaker": "B", "text": "I know. Waiting was depressing, and I got really impatient.", "translation": "是啊。等消息真让人郁闷，我都等得很不耐烦了。"},
+   {"speaker": "A", "text": "Were you satisfied with your interview?", "translation": "你对自己的面试满意吗？"},
+   {"speaker": "B", "text": "Not really. I was ashamed of some of my answers.", "translation": "不太满意。有几个问题答得让我很惭愧。"},
+   {"speaker": "A", "text": "Well, they obviously liked you.", "translation": "不过，他们显然很喜欢你。"},
+   {"speaker": "B", "text": "My mom cried with joy when I told her.", "translation": "我告诉我妈的时候，她高兴得哭了。"},
+   {"speaker": "A", "text": "You deserve it. Let's go out and celebrate tonight.", "translation": "这是你应得的。今晚我们出去庆祝一下吧。"}
+  ],
+  "questions": [
+   {"question": "朋友今天为什么这么高兴？", "options": ["她通过了考试", "她妈妈来看她了", "她得到了那份工作"], "answer": 2},
+   {"question": "等消息的那段时间，她感觉怎么样？", "options": ["又郁闷又不耐烦", "很有信心", "忙得顾不上多想"], "answer": 0},
+   {"question": "她妈妈听到消息后怎么样？", "options": ["一点也不相信", "高兴得哭了", "马上请大家吃饭"], "answer": 1}
+  ]
+ }
+}

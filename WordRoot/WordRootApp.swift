@@ -3,7 +3,6 @@ import SwiftUI
 
 @main
 struct WordRootApp: App {
-    @State private var subscription: SubscriptionService
     fileprivate static let learningModels: [any PersistentModel.Type] = [
         LearningAttemptRecord.self, ReviewCardRecord.self, CourseDayRecord.self, FamilyPracticeRecord.self
     ]
@@ -11,15 +10,9 @@ struct WordRootApp: App {
     private let testRun: TestRun?
     #endif
 
-    init() {
-        #if DEBUG
-        let run = TestRun()
-        testRun = run
-        _subscription = State(initialValue: SubscriptionService(defaults: run?.defaults ?? .standard))
-        #else
-        _subscription = State(initialValue: SubscriptionService())
-        #endif
-    }
+    #if DEBUG
+    init() { testRun = TestRun() }
+    #endif
 
     var body: some Scene {
         WindowGroup {
@@ -41,8 +34,6 @@ struct WordRootApp: App {
 
     private func root(using defaults: UserDefaults) -> some View {
         RootView(studyDefaults: defaults)
-            .environment(subscription)
-            .task { await subscription.monitor() }
     }
 }
 

@@ -73,6 +73,13 @@ def collect_texts(content, words_only):
             for lesson in json.loads(stage2.read_text()):
                 for line in lesson["dialogue"]["lines"]:
                     add_example(line["text"])
+        # A reading passage is heard sentence by sentence, and so is the sample answer to its topic.
+        reading = content / "reading.json"
+        if reading.is_file():
+            for passage in json.loads(reading.read_text()):
+                for paragraph in passage["paragraphs"] + [passage["topic"]["sample"]]:
+                    for sentence in paragraph:
+                        add_example(sentence["text"])
         for path in sorted(content.glob("course-*.json")):
             for day in json.loads(path.read_text()):
                 phrases.add((day["bridge"]["text"], ""))
@@ -99,18 +106,25 @@ def collect_texts(content, words_only):
                 for example in day.get("examples", []) + day.get("pacedExamples", []):
                     sentence = " ".join(piece["text"] for piece in example["pieces"])
                     add_example(sentence, example.get("reading"))
-        patterns = content / "patterns.json"
-        if patterns.is_file():
-            for lesson in json.loads(patterns.read_text()):
-                for example in lesson["examples"]:
-                    add_example(example["text"])
-                for drill in lesson["drills"]:
-                    add_example(drill["answer"])
+        # The grammar lessons have the shape of the daily patterns.
+        for patterns in (content / "patterns.json", content / "grammar-b1.json", content / "grammar-b2.json"):
+            if patterns.is_file():
+                for lesson in json.loads(patterns.read_text()):
+                    for example in lesson["examples"]:
+                        add_example(example["text"])
+                    for drill in lesson["drills"]:
+                        add_example(drill["answer"])
         listening = content / "listening.json"
         if listening.is_file():
             for dialogue in json.loads(listening.read_text()):
                 for line in dialogue["lines"]:
                     add_example(line["text"])
+        # A talk is heard whole, one sentence after another.
+        talks = content / "talks.json"
+        if talks.is_file():
+            for talk in json.loads(talks.read_text()):
+                for sentence in talk["sentences"]:
+                    add_example(sentence["text"])
     return sorted(phrases), readings
 
 
@@ -146,9 +160,9 @@ def coach_texts(content):
     for word in stage2_words(content):
         phrases.add(spoken_meaning(word))
         phrases.add(word["memoryCue"])
-    patterns = content / "patterns.json"
-    if patterns.exists():
-        phrases.update(lesson["explain"] for lesson in json.loads(patterns.read_text()))
+    for patterns in (content / "patterns.json", content / "grammar-b1.json", content / "grammar-b2.json"):
+        if patterns.exists():
+            phrases.update(lesson["explain"] for lesson in json.loads(patterns.read_text()))
     return sorted(phrases)
 
 

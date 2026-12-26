@@ -1,8 +1,11 @@
 import SwiftUI
 
 /// Today's sentence pattern: hear eight sentences, then say four of your own.
+/// A grammar lesson of the B1 part is studied here too, under its own title.
 struct PatternLessonView: View {
     let pattern: SentencePattern
+    /// Set for a grammar lesson, which is not a day of the 100-day course.
+    var grammarTitle: String?
 
     @Environment(SpeechPlayer.self) private var speaker
     @Environment(\.dismiss) private var dismiss
@@ -24,7 +27,7 @@ struct PatternLessonView: View {
             .frame(maxWidth: 640).frame(maxWidth: .infinity, alignment: .leading)
         }
         .background(MapStyle.page.ignoresSafeArea())
-        .navigationTitle("第 \(pattern.day) 天 · 句型").navigationBarTitleDisplayMode(.inline)
+        .navigationTitle(grammarTitle ?? "第 \(pattern.day) 天 · 句型").navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar).toolbar(.hidden, for: .tabBar)
         .onDisappear { if let id = speaker.activeID, id.hasPrefix("pattern.") { speaker.stop(id: id) } }
     }
@@ -77,8 +80,9 @@ struct PatternLessonView: View {
                     .accessibilityIdentifier("pattern.drill.prompt")
             }
             if let attempt {
+                // In a grammar lesson the one word that differs is the lesson, so every word has to be there.
                 let matched = drill.accepts(attempt)
-                    || SpokenText.coverage(of: drill.answer, in: attempt) >= SpeechChecker.passingCoverage
+                    || SpokenText.coverage(of: drill.answer, in: attempt) >= (grammarTitle == nil ? SpeechChecker.passingCoverage : 1)
                 VStack(alignment: .leading, spacing: 10) {
                     Label(matched ? "说对了" : "对照一下", systemImage: matched ? "checkmark.circle.fill" : "arrow.triangle.2.circlepath")
                         .font(.headline).foregroundStyle(matched ? MapStyle.accent : MapStyle.ink)
@@ -105,11 +109,12 @@ struct PatternLessonView: View {
 
     private var summary: some View {
         Group {
-            Label("今天的句型练完了", systemImage: "checkmark.seal.fill").font(.title2.weight(.bold)).foregroundStyle(MapStyle.ink)
-            Text("\(pattern.drills.count) 句里说对了 \(correct) 句。想再练，回首页点这一课的句型。")
+            Label(grammarTitle == nil ? "今天的句型练完了" : "这一课练完了", systemImage: "checkmark.seal.fill").font(.title2.weight(.bold)).foregroundStyle(MapStyle.ink)
+            Text("\(pattern.drills.count) 句里说对了 \(correct) 句。"
+                 + (grammarTitle == nil ? "想再练，回首页点这一课的句型。" : "想再练，回语法课表再点这一课。"))
                 .font(.body).foregroundStyle(MapStyle.secondary)
                 .accessibilityIdentifier("pattern.summary")
-            Button { dismiss() } label: { Text("回到今天的任务").font(.headline).frame(maxWidth: .infinity, minHeight: 52) }
+            Button { dismiss() } label: { Text(grammarTitle == nil ? "回到今天的任务" : "回到语法课表").font(.headline).frame(maxWidth: .infinity, minHeight: 52) }
                 .buttonStyle(.borderedProminent).tint(MapStyle.accent)
                 .accessibilityIdentifier("pattern.done")
         }

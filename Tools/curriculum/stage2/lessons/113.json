@@ -1,0 +1,39 @@
+{
+ "lesson": 113,
+ "title": "选举和政策",
+ "words": [
+  {"word": "election", "pos": "名词", "meaning": "选举", "ipa": "ɪˈlɛkʃən", "example": "Who do you think will win the election?", "translation": "你觉得谁会赢得这次选举？", "cue": "重音在中间的 lec，tion 的读音和 station 的结尾一样。win an election 是赢得选举。", "answers": ["大选"]},
+  {"word": "vote", "pos": "动词", "meaning": "投票", "ipa": "voʊt", "example": "You must be eighteen to vote in the election.", "translation": "你必须年满十八岁才能在选举中投票。", "cue": "和 note 押韵。vote for 是投票支持，vote against 是投反对票。也作名词，指选票。", "answers": ["表决", "投票表决"]},
+  {"word": "policy", "pos": "名词", "meaning": "政策；规定", "ipa": "ˈpɑləsi", "example": "The new government policy helps small businesses.", "translation": "政府的新政策对小企业有帮助。", "cue": "别和 police 弄混：policy 重音在最前面，police 重音在后面。复数是 policies。", "answers": ["方针", "制度"]},
+  {"word": "politics", "pos": "名词", "meaning": "政治", "ipa": "ˈpɑləˌtɪks", "example": "My father loves to talk about politics at dinner.", "translation": "我父亲喜欢在晚饭时谈论政治。", "cue": "学过的 political 是形容词，politics 是名词。以 s 结尾但不是复数，重音在最前面。", "answers": ["政治活动", "政事"]},
+  {"word": "politician", "pos": "名词", "meaning": "政治家；政客", "ipa": "ˌpɑləˈtɪʃən", "example": "The politician promised to build more schools.", "translation": "这位政治家承诺要建更多的学校。", "cue": "politics 换上 ian 表示人，和 musician 一样。重音移到 ti 上。", "answers": ["从政者", "政治人物"]},
+  {"word": "official", "pos": "形容词", "meaning": "官方的；正式的", "ipa": "əˈfɪʃəl", "example": "The official results will come out tomorrow morning.", "translation": "官方结果明天早上公布。", "cue": "office 加 ial：从办公室正式发出来的，就是官方的。也作名词，指「官员」。", "answers": ["正规的", "公务的"]},
+  {"word": "union", "pos": "名词", "meaning": "工会；联盟", "ipa": "ˈjunjən", "example": "Most workers at the factory belong to a union.", "translation": "这家工厂的大多数工人都加入了工会。", "cue": "uni 是「一」，大家合成一个整体。开头读 you 的音，所以说 a union，不说 an。", "answers": ["联合会", "协会", "联合"]},
+  {"word": "border", "pos": "名词", "meaning": "边境；边界", "ipa": "ˈbɔrdɚ", "example": "We showed our passports at the border.", "translation": "我们在边境出示了护照。", "cue": "两个国家或地区之间的分界线，和 order 押韵。cross the border 是「过境」。", "answers": ["国界", "边界线", "边疆"]},
+  {"word": "immigrant", "pos": "名词", "meaning": "移民", "ipa": "ˈɪməɡrənt", "example": "Many immigrants open small businesses in their new country.", "translation": "很多移民在新的国家做起了小生意。", "cue": "im 是「进入」，指搬进另一个国家长期生活的人。重音在最前面，拼写有两个 m。", "answers": ["外来移民", "侨民"]},
+  {"word": "native", "pos": "形容词", "meaning": "出生地的；本国的", "ipa": "ˈneɪtɪv", "example": "He returned to his native country after ten years abroad.", "translation": "在国外待了十年后，他回到了自己的祖国。", "cue": "native country 是祖国，native language 是母语。也作名词，指「本地人」。", "answers": ["本地的", "土生土长的", "母语的"]},
+  {"word": "ban", "pos": "动词", "meaning": "禁止", "ipa": "bæn", "example": "The city banned smoking in all restaurants.", "translation": "这座城市禁止在所有餐厅吸烟。", "cue": "用法律或规定明令禁止。过去式双写 n：banned。也作名词，a ban on smoking 是禁烟令。", "answers": ["取缔", "明令禁止"]},
+  {"word": "claim", "pos": "动词", "meaning": "声称；索取", "ipa": "kleɪm", "example": "She claims she never received the letter.", "translation": "她声称自己从没收到过那封信。", "cue": "说某事是真的，但还没有证据，听的人不一定相信。和 name 押韵。", "answers": ["宣称", "主张", "自称"]}
+ ],
+ "dialogue": {
+  "title": "明天去投票吗",
+  "scene": "市里明天举行选举，你问同事打不打算去投票。",
+  "lines": [
+   {"speaker": "A", "text": "Are you going to vote in the city election tomorrow?", "translation": "明天市里的选举，你去投票吗？"},
+   {"speaker": "B", "text": "Yes, but I haven't decided yet. I don't follow politics much.", "translation": "去，不过我还没决定投给谁。我不太关注政治。"},
+   {"speaker": "A", "text": "Me neither. One politician claims she will make the buses free.", "translation": "我也是。有一位政治人物声称她会让公交车免费。"},
+   {"speaker": "B", "text": "Sounds nice, but who will pay for it? I want to see a real policy.", "translation": "听起来不错，可是钱谁来出？我想看到真正的政策。"},
+   {"speaker": "A", "text": "The other one wants to ban cars in the city center on weekends.", "translation": "另一位想在周末禁止汽车进入市中心。"},
+   {"speaker": "B", "text": "That's an interesting idea. Is it official?", "translation": "这个想法挺有意思。是正式的吗？"},
+   {"speaker": "A", "text": "Yes, it's on his official website.", "translation": "是的，就写在他的官方网站上。"},
+   {"speaker": "B", "text": "Okay. I'll read both plans tonight and then decide.", "translation": "好。我今晚把两个人的计划都看一看，然后再决定。"},
+   {"speaker": "A", "text": "Good idea. Voting starts at seven in the morning.", "translation": "好主意。投票早上七点开始。"},
+   {"speaker": "B", "text": "Thanks. I'll go before work.", "translation": "谢谢。我上班前去。"}
+  ],
+  "questions": [
+   {"question": "听到「公交车免费」的说法，同事是什么反应？", "options": ["他马上决定投给她", "他觉得投票没有用", "他想看到真正的政策"], "answer": 2},
+   {"question": "另一位政治人物想做什么？", "options": ["周末禁止汽车进入市中心", "让公交车免费", "周末关闭市中心的商店"], "answer": 0},
+   {"question": "同事打算什么时候去投票？", "options": ["今晚看完计划后", "明天上班前", "明天下班后"], "answer": 1}
+  ]
+ }
+}

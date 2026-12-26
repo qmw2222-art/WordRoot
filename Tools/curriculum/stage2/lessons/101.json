@@ -1,0 +1,38 @@
+{
+ "lesson": 101,
+ "title": "新闻和节目",
+ "words": [
+  {"word": "headline", "pos": "名词", "meaning": "（新闻）标题；头条", "ipa": "ˈhɛdˌlaɪn", "example": "I only read the headlines this morning.", "translation": "今天早上我只看了新闻标题。", "cue": "head 加 line，文章最上面那一行大字。the headlines 也指「新闻提要」。", "answers": ["大标题", "头条新闻", "新闻标题", "标题"]},
+  {"word": "editor", "pos": "名词", "meaning": "编辑；主编", "ipa": "ˈɛdətɚ", "example": "The editor changed the headline at the last minute.", "translation": "编辑在最后一刻改了标题。", "cue": "edit 是「编辑、修改」，加 or 就是做这件事的人。or 结尾常指人，像 actor、doctor。", "answers": ["编者", "总编"]},
+  {"word": "episode", "pos": "名词", "meaning": "（节目的）一集", "ipa": "ˈɛpəˌsoʊd", "example": "I watched three episodes of the show last night.", "translation": "这个节目我昨晚看了三集。", "cue": "连续剧或节目的「一集」。一季 season 里有很多 episodes。重音在最前面。", "answers": ["一集", "集", "剧集"]},
+  {"word": "documentary", "pos": "名词", "meaning": "纪录片", "ipa": "ˌdɑkjəˈmɛntɚi", "example": "We watched a documentary about life in the ocean.", "translation": "我们看了一部讲海洋生物的纪录片。", "cue": "学过的 document「文件」加 ary：用真实资料拍成的片子。重音移到 men。", "answers": ["记录片", "纪实片"]},
+  {"word": "channel", "pos": "名词", "meaning": "频道；渠道", "ipa": "ˈtʃænəl", "example": "Which channel is the game on tonight?", "translation": "今晚的比赛在哪个频道播？", "cue": "换台是 change the channel。两个 n，后半读得很轻。视频网站上的「频道」也是它。", "answers": ["电视频道", "台", "电视台"]},
+  {"word": "viewer", "pos": "名词", "meaning": "（电视）观众；观看者", "ipa": "ˈvjuɚ", "example": "The show has millions of viewers every week.", "translation": "这个节目每周有几百万观众。", "cue": "view 作动词是「观看」，加 er 就是看的人。专指看电视、看视频的；现场观众是 audience。", "answers": ["观众", "电视观众", "收看者"]},
+  {"word": "host", "pos": "名词", "meaning": "主持人；主人", "ipa": "hoʊst", "example": "The host of the show asked some funny questions.", "translation": "节目主持人问了几个有趣的问题。", "cue": "请客的「主人」和节目的「主持人」都是 host，也作动词「主持、主办」。和 most 押韵。", "answers": ["节目主持人", "东道主", "主办方"]},
+  {"word": "producer", "pos": "名词", "meaning": "制片人；制作人", "ipa": "prəˈdusɚ", "example": "She works as a producer for a news channel.", "translation": "她在一家新闻频道当制作人。", "cue": "学过的 produce「制造」加 r。负责把节目、电影做出来的人，也指「生产商」。", "answers": ["监制", "生产者", "生产商"]},
+  {"word": "studio", "pos": "名词", "meaning": "演播室；工作室", "ipa": "ˈstudiˌoʊ", "example": "They record the show in a small studio in the city.", "translation": "他们在城里的一间小演播室录这个节目。", "cue": "录节目、录音、画画、拍照的地方都叫 studio。电影公司也叫 studio。", "answers": ["录音室", "摄影棚", "画室", "演播厅"]},
+  {"word": "release", "pos": "动词", "meaning": "发行；发布；释放", "ipa": "rɪˈlis", "example": "The band will release a new song next month.", "translation": "这支乐队下个月要发一首新歌。", "cue": "把东西「放出来」：发新歌、上映电影、公布消息、放人都用它。也作名词。重音在后。", "answers": ["推出", "上映", "公布", "发表"]},
+  {"word": "latest", "pos": "形容词", "meaning": "最新的", "ipa": "ˈleɪtəst", "example": "Have you seen the latest episode yet?", "translation": "最新的一集你看了吗？", "cue": "late 的最高级，「最晚出来的」就是最新的。别和 last「最后的」弄混。", "answers": ["最近的", "最新"]},
+  {"word": "update", "pos": "动词", "meaning": "更新", "ipa": "ʌpˈdeɪt", "example": "The website updates the news every hour.", "translation": "这个网站每小时更新一次新闻。", "cue": "up 加 date，把内容提到最新的日期。动词重音在后面的 date，作名词时重音在前。", "answers": ["升级", "更新信息", "使更新"]}
+ ],
+ "dialogue": {
+  "title": "最新一集",
+  "scene": "你和朋友聊起一个做饭比赛的节目。",
+  "lines": [
+   {"speaker": "A", "text": "Did you watch the latest episode of that cooking show?", "translation": "你看了那个做饭节目最新的一集吗？"},
+   {"speaker": "B", "text": "Not yet. Which channel is it on?", "translation": "还没有。在哪个频道播？"},
+   {"speaker": "A", "text": "Channel five. The new host is really funny.", "translation": "五频道。新来的主持人特别逗。"},
+   {"speaker": "B", "text": "What happened to the old host?", "translation": "原来的主持人怎么了？"},
+   {"speaker": "A", "text": "She is a producer now. She makes documentaries about food.", "translation": "她现在是制片人了，拍美食纪录片。"},
+   {"speaker": "B", "text": "Interesting. When do they release the next episode?", "translation": "有意思。下一集什么时候出？"},
+   {"speaker": "A", "text": "Next Friday. They update the website every week.", "translation": "下周五。他们每周都会更新网站。"},
+   {"speaker": "B", "text": "Good. I'll watch the latest one tonight.", "translation": "好。我今晚就看最新的那一集。"},
+   {"speaker": "A", "text": "Then don't read the headlines today. They say who won!", "translation": "那你今天别看新闻标题，上面写了谁赢了！"}
+  ],
+  "questions": [
+   {"question": "A 觉得新主持人怎么样？", "options": ["太严肃", "不如原来的好", "很有趣"], "answer": 2},
+   {"question": "原来的主持人现在在做什么？", "options": ["当制片人，拍美食纪录片", "去别的频道当主持人", "开了一家餐厅"], "answer": 0},
+   {"question": "A 为什么叫 B 今天别看新闻标题？", "options": ["看标题太花时间", "标题会说出谁赢了", "标题写得不准确"], "answer": 1}
+  ]
+ }
+}

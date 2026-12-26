@@ -1,0 +1,38 @@
+{
+ "lesson": 140,
+ "title": "逐渐地、完全地",
+ "words": [
+  {"word": "apparently", "pos": "副词", "meaning": "看来；据说", "ipa": "əˈpɛrəntli", "example": "The lights are off. Apparently, nobody is home.", "translation": "灯都关着，看来没人在家。", "cue": "表示「听说、看样子」，自己并没有十足把握。常放句首加逗号，重音在第二音节 par。", "answers": ["似乎", "看样子", "听说", "显然"]},
+  {"word": "basically", "pos": "副词", "meaning": "基本上；总的来说", "ipa": "ˈbeɪsɪkli", "example": "The two phones are basically the same.", "translation": "这两部手机基本上一样。", "cue": "学过的 basic 加 ally，但结尾读 kli，al 不出声。口语里放句首，表示「说白了」。", "answers": ["大体上", "从根本上说", "说白了"]},
+  {"word": "closely", "pos": "副词", "meaning": "仔细地；密切地", "ipa": "ˈkloʊsli", "example": "Look closely at this photo. Can you see me?", "translation": "仔细看这张照片。你能看到我吗？", "cue": "close 作形容词「近的」时结尾读 s，不读 z，加 ly 成副词。work closely 是「密切合作」。", "answers": ["紧密地", "认真地", "严密地"]},
+  {"word": "commonly", "pos": "副词", "meaning": "通常；常见地", "ipa": "ˈkɑmənli", "example": "This flower is commonly found in gardens here.", "translation": "这种花在这一带的花园里很常见。", "cue": "common「常见的」加 ly。常接过去分词：commonly used 是「常用的」。", "answers": ["普遍地", "一般", "通常地"]},
+  {"word": "constantly", "pos": "副词", "meaning": "不断地；总是", "ipa": "ˈkɑnstəntli", "example": "He constantly checks his phone during dinner.", "translation": "吃晚饭的时候，他老是看手机。", "cue": "比 often 强得多，是「一刻不停、老是」，常带点抱怨的语气。重音在开头 con。", "answers": ["不停地", "经常", "持续地", "老是"]},
+  {"word": "deeply", "pos": "副词", "meaning": "深深地；非常", "ipa": "ˈdipli", "example": "She cares deeply about her students.", "translation": "她深深关心着自己的学生。", "cue": "deep 加 ly，多说感情和程度：deeply sorry 是「万分抱歉」。说挖得深还是用 deep。", "answers": ["深切地", "十分", "深刻地"]},
+  {"word": "deliberately", "pos": "副词", "meaning": "故意地", "ipa": "dɪˈlɪbɚətli", "example": "I think she deliberately ignored my message.", "translation": "我觉得她是故意不理我的消息。", "cue": "意思同 on purpose「故意」，更正式。重音在第二音节 lib，后面的 ate 读得很轻，像 it。", "answers": ["故意", "有意地", "存心", "蓄意地"]},
+  {"word": "entirely", "pos": "副词", "meaning": "完全地；全部地", "ipa": "ɪnˈtaɪɚli", "example": "The mistake was entirely my fault.", "translation": "这个错误完全是我的责任。", "cue": "和 completely 意思一样。not entirely 是「不完全是」，想把话说得留点余地时很好用。", "answers": ["完全", "彻底地", "全然"]},
+  {"word": "fully", "pos": "副词", "meaning": "完全地；充分地", "ipa": "ˈfʊli", "example": "The hotel is fully booked this weekend.", "translation": "这家酒店这个周末全订满了。", "cue": "full「满的」加 ly，一共只写两个 l。fully booked 是「订满了」。", "answers": ["完全", "充分", "彻底地"]},
+  {"word": "gradually", "pos": "副词", "meaning": "逐渐地；渐渐地", "ipa": "ˈɡrædʒuəli", "example": "The weather is gradually getting warmer.", "translation": "天气正在渐渐变暖。", "cue": "一点一点慢慢地变，和 suddenly「突然」相反。中间的 d 读成 j 的音。", "answers": ["逐渐", "渐渐", "逐步地", "慢慢地"]},
+  {"word": "increasingly", "pos": "副词", "meaning": "越来越；日益", "ipa": "ɪnˈkrisɪŋli", "example": "It is increasingly difficult to find a cheap apartment.", "translation": "便宜的公寓越来越难找了。", "cue": "increase 加 ing 再加 ly，就是 more and more，后面常跟形容词。", "answers": ["越来越多地", "愈来愈", "愈发"]},
+  {"word": "initially", "pos": "副词", "meaning": "起初；最初", "ipa": "ɪˈnɪʃəli", "example": "Initially, I didn't like the job at all.", "translation": "一开始，我一点都不喜欢这份工作。", "cue": "意思同 at first，更正式。ti 读 sh 的音，重音在第二音节 ni。后面常跟 but，说后来变了。", "answers": ["开始时", "一开始", "当初", "起先"]}
+ ],
+ "dialogue": {
+  "title": "新工作怎么样",
+  "scene": "朋友换了新工作，你问她适应得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How is the new job going?", "translation": "新工作怎么样？"},
+   {"speaker": "B", "text": "Initially, it was hard. I didn't fully understand the system.", "translation": "一开始挺难的。我没完全弄懂那套系统。"},
+   {"speaker": "A", "text": "Is it getting easier now?", "translation": "现在好一些了吗？"},
+   {"speaker": "B", "text": "Yes, gradually. Basically, I answer emails all day.", "translation": "嗯，慢慢好起来了。基本上，我一整天都在回邮件。"},
+   {"speaker": "A", "text": "Apparently, your boss is hard to work for.", "translation": "听说在你们老板手下做事不容易。"},
+   {"speaker": "B", "text": "Not entirely. She constantly checks our work, but she is fair.", "translation": "也不全是。她老是检查我们的工作，不过她很公平。"},
+   {"speaker": "A", "text": "That sounds okay. Do you like the team?", "translation": "听起来还行。你喜欢这个团队吗？"},
+   {"speaker": "B", "text": "Yes. We work closely together, and I'm increasingly happy there.", "translation": "喜欢。我们合作得很紧密，我在那儿越来越开心了。"},
+   {"speaker": "A", "text": "I'm glad it's working out.", "translation": "真高兴一切都顺利。"}
+  ],
+  "questions": [
+   {"question": "朋友刚开始上班时感觉怎么样？", "options": ["很轻松，一学就会", "每天都要加班", "挺难的，没完全弄懂系统"], "answer": 2},
+   {"question": "朋友的老板是什么样的人？", "options": ["老是检查工作，但很公平", "很少过问他们的工作", "对大家不公平"], "answer": 0},
+   {"question": "朋友现在在那儿感觉如何？", "options": ["打算换一份工作", "越来越开心", "还是不喜欢那个团队"], "answer": 1}
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "lesson": 139,
+ "title": "然而、否则、因而",
+ "words": [
+  {"word": "furthermore", "pos": "副词", "meaning": "此外；而且", "ipa": "ˈfɝðɚˌmɔr", "example": "The apartment is too expensive. Furthermore, it is far from my office.", "translation": "这套公寓太贵了。此外，它离我的办公室也很远。", "cue": "further 加 more：再进一步说。书面语，放在句首加逗号；口语里用 also 就够了。", "answers": ["再者", "另外", "不仅如此"]},
+  {"word": "nevertheless", "pos": "副词", "meaning": "尽管如此；然而", "ipa": "ˌnɛvɚðəˈlɛs", "example": "It was raining. Nevertheless, we enjoyed the walk.", "translation": "当时在下雨。尽管如此，我们还是走得很开心。", "cue": "never、the、less 三个词连写。意思接近 however，更正式，重音在最后的 less。", "answers": ["不过", "仍然", "但是", "可是"]},
+  {"word": "otherwise", "pos": "副词", "meaning": "否则；不然", "ipa": "ˈʌðɚˌwaɪz", "example": "Hurry up, otherwise we will miss the train.", "translation": "快点，否则我们就赶不上火车了。", "cue": "other 加 wise（方式）：换一种情况的话。口语里相当于 or：Hurry up, otherwise…。", "answers": ["要不然", "要不", "不然的话"]},
+  {"word": "thus", "pos": "副词", "meaning": "因此；这样", "ipa": "ðʌs", "example": "Fewer people drive now, and thus the air is cleaner.", "translation": "现在开车的人少了，因此空气更干净了。", "cue": "意思同 so、therefore，但很正式，多见于文章。th 读浊音，和 this 的开头一样，整个词和 bus 押韵。", "answers": ["所以", "因而", "从而", "如此"]},
+  {"word": "whereas", "pos": "连词", "meaning": "而；然而", "ipa": "wɛˈræz", "example": "I like tea, whereas my brother prefers coffee.", "translation": "我喜欢喝茶，而我哥哥更喜欢咖啡。", "cue": "where 加 as，用来对比两件事：A…, whereas B…。重音在后面的 as，s 读 z。", "answers": ["却", "但是", "反之"]},
+  {"word": "wherever", "pos": "连词", "meaning": "无论哪里", "ipa": "wɛˈrɛvɚ", "example": "My dog follows me wherever I go.", "translation": "无论我去哪里，我的狗都跟着我。", "cue": "where 加 ever。和学过的 whatever、whenever 一样，ever 表示「无论」。重音在 ev。", "answers": ["无论在哪里", "不管在哪里", "不管哪里", "无论何处"]},
+  {"word": "whom", "pos": "代词", "meaning": "谁（宾格）", "ipa": "hum", "example": "To whom should I send this letter?", "translation": "这封信我该寄给谁？", "cue": "who 的宾格，很正式，多跟在介词后：with whom、to whom。口语里一般直接说 who。", "answers": ["谁", "什么人"]},
+  {"word": "via", "pos": "介词", "meaning": "经由；通过", "ipa": "ˈvaɪə", "example": "You can reach the garden via the kitchen.", "translation": "你可以经由厨房走到花园。", "cue": "经过某地：via the kitchen。也指通过某种方式：via email。i 读成字母 I 或字母 E 的音都对。", "answers": ["经过", "取道", "借助"]},
+  {"word": "beyond", "pos": "介词", "meaning": "在…那边；超出", "ipa": "bɪˈɑnd", "example": "The village lies just beyond those hills.", "translation": "村子就在那些小山的那一边。", "cue": "在某处的更远一边：beyond the hills。也指超出范围：beyond my ability 是超出我的能力。", "answers": ["在…另一边", "在…以外", "超过", "在更远处"]},
+  {"word": "elsewhere", "pos": "副词", "meaning": "在别处", "ipa": "ˈɛlsˌwɛr", "example": "The store was closed, so we went elsewhere.", "translation": "那家店关门了，所以我们去了别处。", "cue": "else 加 where，等于 somewhere else，更书面。前面不加 to：go elsewhere。", "answers": ["别处", "到别处", "其他地方", "在其他地方"]},
+  {"word": "afterward", "pos": "副词", "meaning": "之后；后来", "ipa": "ˈæftɚwɚd", "example": "We had dinner and went for a walk afterward.", "translation": "我们吃了晚饭，之后去散了步。", "cue": "after 加 ward。单独用，后面不跟名词：two days afterward。英式常写 afterwards。", "answers": ["以后", "然后", "事后", "随后"]},
+  {"word": "somewhat", "pos": "副词", "meaning": "有点；稍微", "ipa": "ˈsʌmˌwʌt", "example": "The test was somewhat harder than I expected.", "translation": "这次考试比我预想的要难一些。", "cue": "some 加 what：有几分。比 a little 正式，常放在形容词或比较级前：somewhat better。", "answers": ["有些", "有几分", "略微", "多少"]}
+ ],
+ "dialogue": {
+  "title": "走哪条路，去哪儿吃",
+  "scene": "周末你和朋友开车出去吃饭，商量走哪条路、去哪家餐厅。",
+  "lines": [
+   {"speaker": "A", "text": "Should we go via the city center or take the old road?", "translation": "我们是经市中心走，还是走那条老路？"},
+   {"speaker": "B", "text": "The old road. It's somewhat slower, but the view is nice.", "translation": "走老路吧。稍微慢一点，但风景好。"},
+   {"speaker": "A", "text": "Okay. Where should we eat? The place by the river?", "translation": "好。去哪儿吃？河边那家？"},
+   {"speaker": "B", "text": "It was full last time. Let's try elsewhere.", "translation": "上次那家客满了。我们去别处试试吧。"},
+   {"speaker": "A", "text": "There's a new restaurant just beyond the bridge.", "translation": "过了桥那边有一家新餐厅。"},
+   {"speaker": "B", "text": "Good idea. We should book a table, otherwise we'll have to wait.", "translation": "好主意。我们得订个位，否则就要等了。"},
+   {"speaker": "A", "text": "I'll call now. And afterward, a movie?", "translation": "我现在就打电话。吃完之后看场电影？"},
+   {"speaker": "B", "text": "Sure. You pick the theater. I'll go wherever you want.", "translation": "行啊。电影院你来挑。你想去哪儿我就去哪儿。"}
+  ],
+  "questions": [
+   {"question": "他们为什么选择走老路？", "options": ["风景好", "路更近", "不用交过路费"], "answer": 0},
+   {"question": "河边那家餐厅上次怎么了？", "options": ["关门了", "客满了", "菜不好吃"], "answer": 1},
+   {"question": "他们为什么要先订位？", "options": ["那家餐厅只接受预订", "还有别的朋友要来", "否则就得等位"], "answer": 2}
+  ]
+ }
+}

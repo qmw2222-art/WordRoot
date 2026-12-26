@@ -1,0 +1,38 @@
+{
+ "lesson": 156,
+ "title": "合理的、准确的",
+ "words": [
+  {"word": "acceptable", "pos": "形容词", "meaning": "可接受的；还可以的", "ipa": "əkˈsɛptəbəl", "example": "Is it acceptable to wear jeans to the office?", "translation": "穿牛仔裤去办公室可以吗？", "cue": "学过的 accept 加 able，「能接受的」。指过得去、合乎要求，不一定很好。", "answers": ["可以接受的", "过得去的", "合格的", "令人满意的"]},
+  {"word": "appropriate", "pos": "形容词", "meaning": "合适的；恰当的", "ipa": "əˈproʊpriət", "example": "That joke was not appropriate for small children.", "translation": "那个笑话不适合讲给小孩子听。", "cue": "指合乎场合和身份，比学过的 suitable 正式。结尾 ate 读得很轻，重音在 pro。", "answers": ["适当的", "得体的", "适合的", "妥当的"]},
+  {"word": "reasonable", "pos": "形容词", "meaning": "合理的；公道的；讲道理的", "ipa": "ˈrizənəbəl", "example": "The hotel was clean and the price was reasonable.", "translation": "酒店很干净，价格也合理。", "cue": "reason 加 able，「讲得出道理的」。价格公道、要求不过分、人讲道理，都用它。", "answers": ["有道理的", "明智的", "通情达理的", "不贵的"]},
+  {"word": "relevant", "pos": "形容词", "meaning": "相关的；切题的", "ipa": "ˈrɛləvənt", "example": "Please include only the relevant information in your report.", "translation": "报告里请只写相关的信息。", "cue": "指和正在谈的事直接有关，后面用 to。重音在最前。拼写注意先 l 后 v：rel-e-vant。", "answers": ["有关的", "有关联的", "相干的"]},
+  {"word": "realistic", "pos": "形容词", "meaning": "现实的；实际的；逼真的", "ipa": "ˌriəˈlɪstɪk", "example": "Be realistic. We can't finish all this in one day.", "translation": "现实一点吧，这些我们一天做不完。", "cue": "real 加 istic。指看清实际、不空想：a realistic goal 是切合实际的目标。重音在 lis。", "answers": ["务实的", "切合实际的", "实事求是的", "真实的"]},
+  {"word": "logical", "pos": "形容词", "meaning": "合乎逻辑的；合理的", "ipa": "ˈlɑdʒɪkəl", "example": "It seems logical to start with the easiest job.", "translation": "先从最容易的活儿做起，看来是合理的。", "cue": "logic 是「逻辑」，加 al 变形容词。g 读 j 的音，像学过的 magic。指推理站得住脚。", "answers": ["有逻辑的", "符合逻辑的", "合乎情理的", "顺理成章的"]},
+  {"word": "efficient", "pos": "形容词", "meaning": "效率高的；高效的", "ipa": "ɪˈfɪʃənt", "example": "The new heating system is cheaper and more efficient.", "translation": "新的供暖系统更便宜，效率也更高。", "cue": "花最少的时间和力气把事办好。结尾 cient 的读法和学过的 ancient 结尾一样。重音在 fi。", "answers": ["有效率的", "高效率的", "效率高"]},
+  {"word": "flexible", "pos": "形容词", "meaning": "灵活的；可变通的；柔韧的", "ipa": "ˈflɛksəbəl", "example": "My working hours are flexible, so I can pick up the kids.", "translation": "我的上班时间很灵活，所以能去接孩子。", "cue": "flex 是「弯」，能弯的就灵活。时间、计划可以变通，身体柔软，都用 flexible。", "answers": ["有弹性的", "弹性的", "柔软的", "可调整的"]},
+  {"word": "consistent", "pos": "形容词", "meaning": "一贯的；始终如一的；一致的", "ipa": "kənˈsɪstənt", "example": "She is a consistent player and rarely has a bad game.", "translation": "她是个发挥稳定的球员，很少打得差。", "cue": "指前后一个样，不忽好忽坏。be consistent with 是「和…一致」。重音在 sis。", "answers": ["稳定的", "前后一致的", "连贯的", "持续的"]},
+  {"word": "accurate", "pos": "形容词", "meaning": "准确的；精确的", "ipa": "ˈækjɚət", "example": "My watch is not very accurate. It is five minutes fast.", "translation": "我的手表不太准，快了五分钟。", "cue": "两个 c、一个 r，重音在最前。结尾 ate 读得很轻，像 private 的结尾。指数字、信息没有差错。", "answers": ["精准的", "正确的", "准的", "确切的"]},
+  {"word": "detailed", "pos": "形容词", "meaning": "详细的", "ipa": "dɪˈteɪld", "example": "He gave us a detailed map of the old town.", "translation": "他给了我们一张老城的详细地图。", "cue": "学过的 detail 加 ed，「带着很多细节的」。a detailed plan 是详细的计划。", "answers": ["详尽的", "细致的", "仔细的"]},
+  {"word": "complicated", "pos": "形容词", "meaning": "复杂的；难懂的", "ipa": "ˈkɑmpləˌkeɪtɪd", "example": "The rules of the game are too complicated for small kids.", "translation": "这个游戏的规则对小孩子来说太复杂了。", "cue": "和学过的 complex 意思接近，口语里更常用，带点「麻烦、难搞」的意思。重音在最前。", "answers": ["难办的", "麻烦的", "繁杂的", "难以理解的"]}
+ ],
+ "dialogue": {
+  "title": "看看旅行计划",
+  "scene": "朋友做了一份旅行计划，你看完后和他讨论。",
+  "lines": [
+   {"speaker": "A", "text": "I read your plan for the trip. It's very detailed.", "translation": "我看了你的旅行计划，写得很详细。"},
+   {"speaker": "B", "text": "Thanks. Is the budget realistic?", "translation": "谢谢。预算现实吗？"},
+   {"speaker": "A", "text": "Mostly. The hotel prices look reasonable.", "translation": "大体上是。酒店价格看起来挺合理。"},
+   {"speaker": "B", "text": "And the train times? I hope they're accurate.", "translation": "火车时间呢？希望是准的。"},
+   {"speaker": "A", "text": "They are, but the first day is too complicated. Three cities!", "translation": "是准的，不过第一天太复杂了。三个城市！"},
+   {"speaker": "B", "text": "You're right. It's more logical to stay in one place.", "translation": "你说得对。待在一个地方更合理。"},
+   {"speaker": "A", "text": "Yes, and let's keep the afternoons flexible.", "translation": "对，而且下午的时间我们留灵活一点。"},
+   {"speaker": "B", "text": "Good idea. Then we can rest or look around if we want.", "translation": "好主意。这样我们想休息或者到处看看都行。"},
+   {"speaker": "A", "text": "Great. Send me the new plan when it's ready.", "translation": "太好了。新计划做好了就发给我。"}
+  ],
+  "questions": [
+   {"question": "你觉得这份旅行计划有什么问题？", "options": ["酒店太贵了", "火车时间不准", "第一天安排得太复杂"], "answer": 2},
+   {"question": "你们决定怎么改第一天的安排？", "options": ["只待在一个地方", "再多去一个城市", "改坐飞机"], "answer": 0},
+   {"question": "下午的时间打算怎么安排？", "options": ["全部用来购物", "留得灵活一些，不排满", "每天下午都去赶火车"], "answer": 1}
+  ]
+ }
+}

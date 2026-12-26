@@ -1,0 +1,39 @@
+{
+ "lesson": 148,
+ "title": "演出和出版",
+ "words": [
+  {"word": "cast", "pos": "名词", "meaning": "全体演员；演员阵容", "ipa": "kæst", "example": "The whole cast came on stage at the end of the show.", "translation": "演出结束时，全体演员都上了台。", "cue": "一部戏或一部电影里所有的演员合起来叫 the cast。作动词是「选演员」，过去式不变。", "answers": ["演员们", "演员表"]},
+  {"word": "crew", "pos": "名词", "meaning": "全体工作人员；机组人员；船员", "ipa": "kru", "example": "The film crew arrived early to set up the lights.", "translation": "摄制组一早就到了，把灯光架好。", "cue": "一起干活的一组人：film crew 是摄制组，不包括演员。飞机、轮船上的全体工作人员也叫 crew。", "answers": ["摄制组", "工作人员", "全体船员", "乘务组"]},
+  {"word": "genre", "pos": "名词", "meaning": "类型；体裁", "ipa": "ˈʒɑnrə", "example": "What genre of music do you like best?", "translation": "你最喜欢哪种类型的音乐？", "cue": "来自法语，开头的 g 读成 usually 中间 s 的那个音。指电影、音乐、小说的类别。", "answers": ["流派", "风格", "类别", "种类"]},
+  {"word": "classic", "pos": "名词", "meaning": "经典作品；名著", "ipa": "ˈklæsɪk", "example": "That old movie is a real classic.", "translation": "那部老电影是真正的经典。", "cue": "也作形容词「经典的」。别和学过的 classical 混：classical music 是古典音乐。", "answers": ["经典", "名作", "经典之作"]},
+  {"word": "edition", "pos": "名词", "meaning": "版本；版次", "ipa": "ɪˈdɪʃən", "example": "I bought the latest edition of the dictionary.", "translation": "我买了这本词典的最新版。", "cue": "一本书、一份报纸印出来的某一版：first edition 是第一版。别和 addition「增加」混。", "answers": ["版", "一版"]},
+  {"word": "edit", "pos": "动词", "meaning": "编辑；剪辑", "ipa": "ˈɛdət", "example": "Can you edit my article before I send it?", "translation": "发出去之前，你能帮我编辑一下这篇文章吗？", "cue": "学过的 editor「编辑」就是做 edit 的人。改文章、剪视频、修照片都用它。", "answers": ["修改", "校订", "剪接"]},
+  {"word": "publication", "pos": "名词", "meaning": "出版；出版物", "ipa": "ˌpʌblɪˈkeɪʃən", "example": "The publication of her first novel made her famous.", "translation": "第一部小说的出版让她出了名。", "cue": "学过的 publish 是动词，publication 是名词，重音移到 ca。也指一本书、一份杂志。", "answers": ["发表", "发行", "刊物"]},
+  {"word": "broadcast", "pos": "动词", "meaning": "播出；广播", "ipa": "ˈbrɔdˌkæst", "example": "The game will be broadcast live tonight.", "translation": "这场比赛今晚将现场直播。", "cue": "broad「宽」加 cast「撒」，向四面八方撒出去。过去式、过去分词都不变，不加 ed。", "answers": ["播放", "转播", "播送"]},
+  {"word": "tune", "pos": "名词", "meaning": "曲调；旋律", "ipa": "tun", "example": "I know the tune, but I forgot the words.", "translation": "调子我记得，可是歌词忘了。", "cue": "一首歌里能哼出来的那段旋律。in tune 是「音准」，out of tune 是「跑调」。", "answers": ["调子", "曲子", "歌曲"]},
+  {"word": "tone", "pos": "名词", "meaning": "语气；音调；色调", "ipa": "toʊn", "example": "I could tell from her tone that she was angry.", "translation": "我从她的语气听得出她生气了。", "cue": "说话的口气：tone of voice。汉语的四个声调也叫 tones。和 phone 押韵。", "answers": ["口气", "口吻", "腔调", "声调"]},
+  {"word": "venue", "pos": "名词", "meaning": "举办地点；场地", "ipa": "ˈvɛnju", "example": "The concert moved to a bigger venue.", "translation": "音乐会换到了一个更大的场地。", "cue": "办演出、比赛、会议、婚礼的地方。读 VEN-you，两个音节，重音在前。", "answers": ["会场", "场馆", "场所", "地点"]},
+  {"word": "tale", "pos": "名词", "meaning": "故事；传说", "ipa": "teɪl", "example": "My grandmother knows many old tales about this village.", "translation": "我奶奶知道很多关于这个村子的老故事。", "cue": "比 story 更有「讲古」的味道，多是想象出来或流传下来的故事。和 tail「尾巴」同音。", "answers": ["传奇", "民间故事"]}
+ ],
+ "dialogue": {
+  "title": "这部剧值得看吗",
+  "scene": "朋友昨晚去看了一场演出，你想知道值不值得买票。",
+  "lines": [
+   {"speaker": "A", "text": "How was the show last night?", "translation": "昨晚的演出怎么样？"},
+   {"speaker": "B", "text": "Wonderful. The cast was great, and so was the music.", "translation": "精彩极了。演员阵容很棒，音乐也很棒。"},
+   {"speaker": "A", "text": "What genre is it? A love story?", "translation": "是什么类型的？爱情故事吗？"},
+   {"speaker": "B", "text": "It's a classic tale about two families. I still have one tune in my head.", "translation": "是一个讲两个家庭的经典故事。有一段旋律现在还在我脑子里转。"},
+   {"speaker": "A", "text": "Sounds nice. Was the venue big?", "translation": "听起来不错。场地大吗？"},
+   {"speaker": "B", "text": "No, quite small, so you could see every actor's face.", "translation": "不大，挺小的，所以每个演员的脸都看得清。"},
+   {"speaker": "A", "text": "I'd like to go. Are there still tickets?", "translation": "我也想去。还有票吗？"},
+   {"speaker": "B", "text": "Only a few. But it will be broadcast on TV next month.", "translation": "只剩几张了。不过下个月电视上会播。"},
+   {"speaker": "A", "text": "I'd rather see it live. I'll buy a ticket tonight.", "translation": "我还是更想看现场。我今晚就买票。"},
+   {"speaker": "B", "text": "Good choice. You won't be sorry.", "translation": "明智的选择。你不会后悔的。"}
+  ],
+  "questions": [
+   {"question": "B 觉得昨晚的演出怎么样？", "options": ["非常精彩", "又长又无聊", "演员不错，但音乐很差"], "answer": 0},
+   {"question": "演出的场地是什么样的？", "options": ["很大，坐得离舞台很远", "在露天的公园里", "比较小，能看清演员的脸"], "answer": 2},
+   {"question": "A 最后决定怎么做？", "options": ["等下个月在电视上看", "今晚就买票去看现场", "先把这个故事读一遍"], "answer": 1}
+  ]
+ }
+}

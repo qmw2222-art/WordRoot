@@ -96,12 +96,11 @@ final class LessonSweepTests: XCTestCase {
         return true
     }
 
-    /// Opens a day in a fresh store of its own, with the whole course unlocked and the guide silent.
+    /// Opens a day in a fresh store of its own, with the guide silent.
     private func open(_ day: Int) -> Bool {
         app.terminate()
         app = XCUIApplication()
         app.launchEnvironment["WORDROOT_UI_TEST_RUN"] = UUID().uuidString
-        app.launchEnvironment["WORDROOT_GRANT_PERSONAL_LIFETIME"] = "1"
         app.launchArguments = ["-wordroot.course.autoGuide", "NO"]
         app.launch()
         guard app.staticTexts["course.title"].waitForExistence(timeout: 20) else { return false }

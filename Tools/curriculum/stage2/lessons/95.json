@@ -1,0 +1,39 @@
+{
+ "lesson": 95,
+ "title": "校园",
+ "words": [
+  {"word": "academic", "pos": "形容词", "meaning": "学业的；学术的", "ipa": "ˌækəˈdɛmɪk", "example": "The new academic year starts in September.", "translation": "新学年九月开始。", "cue": "和学校、学习有关的。academic year 是「学年」。重音在第三个音节 dem 上。", "answers": ["学校的", "教学的"]},
+  {"word": "campus", "pos": "名词", "meaning": "校园", "ipa": "ˈkæmpəs", "example": "Most students live on campus in their first year.", "translation": "大多数学生第一年住在校园里。", "cue": "camp「营地」加 us。「在校园里」说 on campus，不用 in，也不加 the。", "answers": ["校区", "大学校园"]},
+  {"word": "grade", "pos": "名词", "meaning": "成绩；年级", "ipa": "ɡreɪd", "example": "She got a good grade on her math test.", "translation": "她数学考试得了个好成绩。", "cue": "考试得的等级，A 最好。美国学校也用它说年级：the fifth grade「五年级」。", "answers": ["分数", "等级", "评分"]},
+  {"word": "graduate", "pos": "动词", "meaning": "毕业", "ipa": "ˈɡrædʒəˌweɪt", "example": "He graduated from college two years ago.", "translation": "他两年前大学毕业。", "cue": "和 grade 同源，一级一级读完就毕业了。「从…毕业」说 graduate from。", "answers": ["大学毕业", "毕业于"]},
+  {"word": "primary", "pos": "形容词", "meaning": "主要的；小学的", "ipa": "ˈpraɪˌmɛri", "example": "Our primary goal is to keep everyone safe.", "translation": "我们的首要目标是保证每个人的安全。", "cue": "prim 是「第一」，排第一的就是最主要的。primary school 是「小学」。", "answers": ["首要的", "最重要的", "初级的", "基本的"]},
+  {"word": "secondary", "pos": "形容词", "meaning": "中学的；次要的", "ipa": "ˈsɛkənˌdɛri", "example": "He teaches science at a secondary school.", "translation": "他在一所中学教科学。", "cue": "second 加 ary，排在 primary 后面：小学之后是中学，不那么要紧的事是次要的。", "answers": ["中等教育的", "第二位的", "中等的"]},
+  {"word": "literature", "pos": "名词", "meaning": "文学；文学作品", "ipa": "ˈlɪtɚətʃɚ", "example": "We read a lot of great literature in this class.", "translation": "这门课上我们读了很多优秀的文学作品。", "cue": "和 letter「字母、信」同源，写成文字的作品。不可数，不加 s。重音在最前面。", "answers": ["文学著作", "文艺"]},
+  {"word": "chapter", "pos": "名词", "meaning": "章；章节", "ipa": "ˈtʃæptɚ", "example": "Please read chapter three before the next class.", "translation": "下次上课前请读第三章。", "cue": "书里的一章。说第几章时数字放在后面：chapter three「第三章」。", "answers": ["一章", "篇章"]},
+  {"word": "journal", "pos": "名词", "meaning": "期刊；日记", "ipa": "ˈdʒɝnəl", "example": "Her article appeared in a medical journal last month.", "translation": "她的文章上个月发表在一本医学期刊上。", "cue": "jour 是法语的「一天」，原指每天的记录。学术期刊和个人日记都叫 journal。", "answers": ["杂志", "日志", "学报"]},
+  {"word": "laboratory", "pos": "名词", "meaning": "实验室", "ipa": "ˈlæbrəˌtɔri", "example": "The students do experiments in the laboratory.", "translation": "学生们在实验室里做实验。", "cue": "labor「劳动」加 atory「场所」，动手做实验的地方。口语里常缩成 lab。", "answers": ["化验室", "研究室"]},
+  {"word": "engineering", "pos": "名词", "meaning": "工程；工程学", "ipa": "ˌɛndʒəˈnɪrɪŋ", "example": "She wants to study engineering after high school.", "translation": "她高中毕业后想学工程。", "cue": "engineer「工程师」加 ing，工程师学的和做的那一行。重音在 neer 上。", "answers": ["工科", "工程技术"]},
+  {"word": "assignment", "pos": "名词", "meaning": "作业；任务", "ipa": "əˈsaɪnmənt", "example": "I have to finish my history assignment by Friday.", "translation": "我得在星期五之前完成历史作业。", "cue": "老师布置的一项作业。它可数：two assignments；homework 不可数。g 不发音。", "answers": ["功课", "课题", "工作任务"]}
+ ],
+ "dialogue": {
+  "title": "校园里的新生",
+  "scene": "你是大一新生，在校园里和一位高年级同学聊了起来。",
+  "lines": [
+   {"speaker": "A", "text": "Hi! Are you new on campus?", "translation": "嗨！你是刚来学校的吗？"},
+   {"speaker": "B", "text": "Yes, I'm in my first year. I'm studying engineering.", "translation": "是的，我读一年级，学的是工程。"},
+   {"speaker": "A", "text": "Nice. I study literature. I graduate next summer.", "translation": "不错。我学文学，明年夏天毕业。"},
+   {"speaker": "B", "text": "Lucky you. I already have a big assignment for my laboratory class.", "translation": "真羡慕你。我的实验课已经有一个大作业了。"},
+   {"speaker": "A", "text": "When do you have to finish it?", "translation": "什么时候得做完？"},
+   {"speaker": "B", "text": "By Friday. I still have to read two chapters and a journal article.", "translation": "星期五之前。我还得读两章书和一篇期刊文章。"},
+   {"speaker": "A", "text": "Don't worry. You'll get a good grade if you start early.", "translation": "别担心。早点开始做，你会拿到好成绩的。"},
+   {"speaker": "B", "text": "I hope you're right. My academic life has just started!", "translation": "但愿你说得对。我的大学学习生活才刚开始呢！"},
+   {"speaker": "A", "text": "Come with me. I'll show you the library. It's a good place to work.", "translation": "跟我来，我带你去图书馆。那是个学习的好地方。"},
+   {"speaker": "B", "text": "Thanks! That's very kind of you.", "translation": "谢谢！你真好。"}
+  ],
+  "questions": [
+   {"question": "新生学的是什么专业？", "options": ["文学", "医学", "工程"], "answer": 2},
+   {"question": "高年级同学什么时候毕业？", "options": ["明年夏天", "这个星期五", "两年以后"], "answer": 0},
+   {"question": "新生在星期五之前要完成什么？", "options": ["一场数学考试", "实验课的作业", "搬进新宿舍"], "answer": 1}
+  ]
+ }
+}

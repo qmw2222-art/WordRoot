@@ -86,7 +86,6 @@ final class WordFlowTests: XCTestCase {
     }
 
     func testTransportPronunciationFollowsTheMeaningOnDay42() async throws {
-        try await usePurchasedCourse()
         launch()
         tap("course.phase.travel")
         tap("course.day.42")
@@ -111,7 +110,6 @@ final class WordFlowTests: XCTestCase {
     }
 
     func testIntroductionDistinguishesTheWholeWordFromItsStemOnDay79() async throws {
-        try await usePurchasedCourse()
         launch()
         tap("course.phase.other")
         tap("course.day.79")

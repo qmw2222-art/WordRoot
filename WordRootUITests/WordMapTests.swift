@@ -75,7 +75,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testSearchAndAnotherFamilyUseTheSameDetails() async throws {
-        try await usePurchasedCourse(relaunch: app)
         selectFamily("form")
         tap("branch.form.transform")
         assertWord("transform")
@@ -107,7 +106,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testFullCatalogIsBrowsableWithFullAccess() async throws {
-        try await usePurchasedCourse(relaunch: app)
         app.tabBars.buttons["地图"].tap()
         let search = app.textFields["map.search"]
         XCTAssertTrue(search.waitForExistence(timeout: 8))
@@ -248,7 +246,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testCourseStagesAndLinkToWordMap() async throws {
-        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.travel")
         tap("course.day.42")
         XCTAssertEqual(app.staticTexts["course.root"].label, "port")
@@ -267,7 +264,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testLastDayReturnsToPlan() async throws {
-        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.other")
         let lastDay = app.buttons["course.day.100"]
         for _ in 0..<16 where !lastDay.isHittable { app.swipeUp() }

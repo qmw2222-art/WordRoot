@@ -1,0 +1,38 @@
+{
+ "lesson": 135,
+ "title": "议程和提案",
+ "words": [
+  {"word": "agenda", "pos": "名词", "meaning": "议程", "ipa": "əˈdʒɛndə", "example": "What is the first item on the agenda today?", "translation": "今天议程上的第一项是什么？", "cue": "开会要讨论的事项清单。on the agenda 是「在议程上」。重音在中间的 gen，g 读 j 的音。", "answers": ["议事日程", "日程"]},
+  {"word": "procedure", "pos": "名词", "meaning": "程序；步骤", "ipa": "prəˈsidʒɚ", "example": "Please follow the safety procedure before you start the machine.", "translation": "启动机器之前，请按安全程序操作。", "cue": "和学过的 process 同根。process 是事情的过程，procedure 是规定好的一套做法、手续。", "answers": ["手续", "流程"]},
+  {"word": "proposal", "pos": "名词", "meaning": "提议；提案", "ipa": "prəˈpoʊzəl", "example": "The manager liked our proposal for a new website.", "translation": "经理很喜欢我们做新网站的提议。", "cue": "下一个词 propose 去 e 加 al 变名词。正式提出的方案：a proposal for…。也指「求婚」。", "answers": ["建议", "方案", "建议书"]},
+  {"word": "propose", "pos": "动词", "meaning": "提议；求婚", "ipa": "prəˈpoʊz", "example": "I propose that we meet again next week.", "translation": "我提议我们下周再碰一次面。", "cue": "pro 是「向前」，pose 是「放」：把想法摆到大家面前。propose to her 是「向她求婚」。", "answers": ["建议", "提出"]},
+  {"word": "draft", "pos": "名词", "meaning": "草稿；草案", "ipa": "dræft", "example": "This is only the first draft of my report.", "translation": "这只是我报告的初稿。", "cue": "还要再改的那一版：first draft 是初稿。也作动词：draft a letter 是起草一封信。", "answers": ["初稿", "草图"]},
+  {"word": "outline", "pos": "名词", "meaning": "提纲；概要", "ipa": "ˈaʊtˌlaɪn", "example": "Write a short outline before you start the essay.", "translation": "动笔写文章之前，先列一个简短的提纲。", "cue": "out 加 line：只画外面的线，就是轮廓；写文章先列的「提纲」也是它。也作动词「概述」。", "answers": ["大纲", "轮廓", "概述"]},
+  {"word": "register", "pos": "动词", "meaning": "登记；注册", "ipa": "ˈrɛdʒɪstɚ", "example": "You need to register online before the class starts.", "translation": "开课之前你需要在网上登记。", "cue": "把名字记进名单里。register for a class 是报名上课。重音在最前面，g 读 j 的音。", "answers": ["报名"]},
+  {"word": "session", "pos": "名词", "meaning": "一场；一节；一段时间", "ipa": "ˈsɛʃən", "example": "The morning session starts at nine o'clock.", "translation": "上午那一场九点开始。", "cue": "专门做一件事的一段时间：a training session 一次训练，a morning session 上午场。", "answers": ["一次", "一期", "场次", "会议"]},
+  {"word": "phase", "pos": "名词", "meaning": "阶段", "ipa": "feɪz", "example": "The first phase of the project took six months.", "translation": "项目的第一阶段花了六个月。", "cue": "ph 读 f，像 face 把结尾换成 z 音。事情发展中的一个阶段：the first phase 第一阶段。", "answers": ["时期", "期"]},
+  {"word": "priority", "pos": "名词", "meaning": "优先事项；优先", "ipa": "praɪˈɔrəti", "example": "The safety of our students is our top priority.", "translation": "学生的安全是我们的头等大事。", "cue": "最该先做的事。top priority 是头等大事。重音在 or：pri-OR-i-ty。", "answers": ["重点", "优先权", "首要事情"]},
+  {"word": "initiative", "pos": "名词", "meaning": "倡议；主动性", "ipa": "ɪˈnɪʃətɪv", "example": "The city started a new initiative to plant more trees.", "translation": "市里发起了一项多种树的新倡议。", "cue": "为解决问题带头发起的新计划。take the initiative 是「采取主动」。ti 读 sh 的音，重音在 ni。", "answers": ["新举措", "新方案", "积极性", "主动权"]},
+  {"word": "feedback", "pos": "名词", "meaning": "反馈；意见", "ipa": "ˈfidˌbæk", "example": "Thank you for your feedback on my draft.", "translation": "谢谢你对我的草稿提的意见。", "cue": "feed 加 back：把看法「喂回去」。不可数，不加 s：give me some feedback。", "answers": ["反馈意见", "回馈"]}
+ ],
+ "dialogue": {
+  "title": "会前聊提案",
+  "scene": "开会前，你和同事聊起你今天要在会上提出的方案。",
+  "lines": [
+   {"speaker": "A", "text": "Did you see the agenda for today's meeting?", "translation": "你看到今天会议的议程了吗？"},
+   {"speaker": "B", "text": "Yes. Your proposal is the first item, right?", "translation": "看到了。你的提案是第一项，对吧？"},
+   {"speaker": "A", "text": "Right, but it's only a draft. I'd love your feedback.", "translation": "对，不过还只是个草稿。很想听听你的意见。"},
+   {"speaker": "B", "text": "Sure. I read the outline last night. It looks clear.", "translation": "没问题。我昨晚看了提纲，写得挺清楚的。"},
+   {"speaker": "A", "text": "Thanks. I propose we start the first phase in March.", "translation": "谢谢。我提议第一阶段三月开始。"},
+   {"speaker": "B", "text": "That's soon. What's the top priority?", "translation": "那很快了。最优先的事是什么？"},
+   {"speaker": "A", "text": "Training. Everyone has to register for a session online.", "translation": "培训。每个人都得在网上报名参加一场培训。"},
+   {"speaker": "B", "text": "Okay. Is there a procedure for that?", "translation": "好的。报名有规定的步骤吗？"},
+   {"speaker": "A", "text": "Yes, I'll send it out after the meeting.", "translation": "有，会后我发给大家。"}
+  ],
+  "questions": [
+   {"question": "这份提案现在是什么状态？", "options": ["已经通过了", "还只是草稿", "被取消了"], "answer": 1},
+   {"question": "提案的第一阶段打算什么时候开始？", "options": ["下周", "明年", "三月"], "answer": 2},
+   {"question": "最优先要做的事是什么？", "options": ["培训", "招新人", "买设备"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "lesson": 165,
+ "title": "推测和回想",
+ "words": [
+  {"word": "assume", "pos": "动词", "meaning": "假定；以为", "ipa": "əˈsum", "example": "I assumed you were busy, so I didn't call.", "translation": "我以为你在忙，所以没打电话。", "cue": "没有证据就先当它是真的。I assume that… 是「我想…吧」。重音在后面的 sume。", "answers": ["假设", "认为", "猜想", "想当然"]},
+  {"word": "recall", "pos": "动词", "meaning": "回想起；记起", "ipa": "rɪˈkɔl", "example": "I can't recall where I parked the car.", "translation": "我想不起来把车停在哪儿了。", "cue": "re 是「回」，call 是「叫」，把记忆叫回来。比 remember 正式，常说 I don't recall。", "answers": ["回忆", "想起", "回忆起", "记得"]},
+  {"word": "reveal", "pos": "动词", "meaning": "透露；揭示", "ipa": "rɪˈvil", "example": "She refused to reveal her age.", "translation": "她不肯透露自己的年龄。", "cue": "把原来藏着的事说出来或露出来。reveal a secret「泄露秘密」。重音在后面的 veal。", "answers": ["揭露", "泄露", "显示", "公开"]},
+  {"word": "satisfy", "pos": "动词", "meaning": "使满意；满足", "ipa": "ˈsætəsˌfaɪ", "example": "It's hard to satisfy every customer.", "translation": "很难让每一位顾客都满意。", "cue": "学过的 satisfied 就是从它变来的。satisfy a customer「让顾客满意」，fy 和 my 押韵。", "answers": ["使满足", "让…满意", "令…满意"]},
+  {"word": "impressed", "pos": "形容词", "meaning": "印象深刻的；钦佩的", "ipa": "ɪmˈprɛst", "example": "I was really impressed by her speech.", "translation": "她的演讲给我留下了很深的印象。", "cue": "学过的 impress 加 ed，说人的感受：be impressed by…。事物本身用 impressive。", "answers": ["佩服的", "感到钦佩的", "受触动的"]},
+  {"word": "multiply", "pos": "动词", "meaning": "乘；成倍增加", "ipa": "ˈmʌltəˌplaɪ", "example": "If you multiply four by five, you get twenty.", "translation": "四乘以五得二十。", "cue": "学过的 multiple 把 e 换成 y。multiply A by B「A 乘以 B」。结尾 y 读成字母 I。", "answers": ["乘以", "相乘", "倍增"]},
+  {"word": "sum", "pos": "名词", "meaning": "金额；总和", "ipa": "sʌm", "example": "He paid a large sum of money for the painting.", "translation": "他花了一大笔钱买下这幅画。", "cue": "和 some 同音。a large sum of money「一大笔钱」；数学里指几个数加起来的「和」。", "answers": ["总数", "款项", "一笔钱", "和"]},
+  {"word": "regard", "pos": "动词", "meaning": "把…看作；认为", "ipa": "rɪˈɡɑrd", "example": "Many people regard her as the best teacher in the school.", "translation": "很多人把她看作学校里最好的老师。", "cue": "regard A as B「把 A 看作 B」，as 不能丢。信末的 Best regards 是「此致问候」。", "answers": ["看待", "视为", "当作", "看作"]},
+  {"word": "observe", "pos": "动词", "meaning": "观察；注意到", "ipa": "əbˈzɝv", "example": "The students observed the birds for an hour.", "translation": "学生们观察了一个小时的鸟。", "cue": "仔细地看并留意变化，比 watch 正式。s 读 z，重音在后面的 serve。", "answers": ["观测", "察觉", "留意"]},
+  {"word": "imply", "pos": "动词", "meaning": "暗示；意味着", "ipa": "ɪmˈplaɪ", "example": "Are you implying that I made a mistake?", "translation": "你是在暗示我犯了错吗？", "cue": "不明说，话里带出这个意思。重音在后面，和 reply、apply 押韵。", "answers": ["暗指", "意指", "言下之意是"]},
+  {"word": "resolve", "pos": "动词", "meaning": "解决；决心", "ipa": "rɪˈzɑlv", "example": "We need to resolve this problem before Friday.", "translation": "我们得在星期五之前解决这个问题。", "cue": "学过的 solve 前面加 re，更正式，多指解决争端和难题。这里 s 读 z。", "answers": ["化解", "决定", "下决心"]}
+ ],
+ "dialogue": {
+  "title": "账单上的数字",
+  "scene": "聚餐结束后，你和同事在餐厅里核对账单。",
+  "lines": [
+   {"speaker": "A", "text": "The total on this bill looks too high. Can you recall what we ordered?", "translation": "这张账单上的金额好像太高了。你还记得我们点了什么吗？"},
+   {"speaker": "B", "text": "Twelve dinners, I assume. Multiply that by thirty dollars.", "translation": "我想是十二份晚餐吧。再乘以三十美元。"},
+   {"speaker": "A", "text": "That's three hundred sixty. But the bill says four hundred.", "translation": "那是三百六十。可账单上写的是四百。"},
+   {"speaker": "B", "text": "Are you implying that the restaurant made a mistake?", "translation": "你是在暗示餐厅算错了吗？"},
+   {"speaker": "A", "text": "Not exactly. I just observed that the numbers don't match.", "translation": "也不是。我只是注意到数字对不上。"},
+   {"speaker": "B", "text": "Wait. The small print reveals a service fee of forty dollars.", "translation": "等等。小字里写着还有四十美元的服务费。"},
+   {"speaker": "A", "text": "That explains it. I'm impressed. You resolved that fast.", "translation": "原来是这样。真佩服你，这么快就解决了。"},
+   {"speaker": "B", "text": "Thanks. Do you regard the fee as fair?", "translation": "谢谢。你觉得这笔费用合理吗？"},
+   {"speaker": "A", "text": "Yes, the service was great. Let's pay.", "translation": "合理，服务很好。我们付钱吧。"}
+  ],
+  "questions": [
+   {"question": "你一开始觉得账单哪里不对？", "options": ["少算了一份晚餐", "菜上错了", "总金额太高了"], "answer": 2},
+   {"question": "多出来的四十美元是什么？", "options": ["服务费", "停车费", "多点的两份晚餐"], "answer": 0},
+   {"question": "你最后认为这笔费用怎么样？", "options": ["太贵了，要去找经理", "是合理的，因为服务很好", "应该由同事来付"], "answer": 1}
+  ]
+ }
+}

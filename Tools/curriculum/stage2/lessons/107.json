@@ -1,0 +1,38 @@
+{
+ "lesson": 107,
+ "title": "王子和鬼故事",
+ "words": [
+  {"word": "prince", "pos": "名词", "meaning": "王子", "ipa": "prɪns", "example": "The young prince will be king one day.", "translation": "这位年轻的王子总有一天会成为国王。", "cue": "国王的儿子。结尾的 ce 读 s，整个词和 since 押韵。", "answers": ["亲王"]},
+  {"word": "princess", "pos": "名词", "meaning": "公主", "ipa": "ˈprɪnsɛs", "example": "The princess married a prince from another country.", "translation": "公主嫁给了另一个国家的王子。", "cue": "prince 加 ess 表示女性，是公主，也指王妃。重音在第一个音节。", "answers": ["王妃"]},
+  {"word": "ghost", "pos": "名词", "meaning": "鬼；幽灵", "ipa": "ɡoʊst", "example": "Some people say a ghost lives in that old house.", "translation": "有人说那栋老房子里住着一个鬼。", "cue": "gh 里的 h 不发音。o 读长音，和 most 押韵。a ghost story 是鬼故事。", "answers": ["鬼魂", "鬼怪"]},
+  {"word": "magic", "pos": "名词", "meaning": "魔法；魔术", "ipa": "ˈmædʒɪk", "example": "In the movie, a boy learns magic at a special school.", "translation": "在电影里，一个男孩在一所特别的学校学习魔法。", "cue": "g 读成 j 的音，重音在前。a magic trick 是一个魔术，magic 也能当形容词。", "answers": ["法术", "戏法"]},
+  {"word": "mystery", "pos": "名词", "meaning": "谜；神秘的事", "ipa": "ˈmɪstɚi", "example": "Nobody knows why he left. It is a mystery.", "translation": "没人知道他为什么离开，这是个谜。", "cue": "谁也弄不明白的事。第一个 y 读短音，结尾和 history 一样。", "answers": ["谜团", "奥秘", "神秘"]},
+  {"word": "horror", "pos": "名词", "meaning": "恐怖；恐惧", "ipa": "ˈhɔrɚ", "example": "I can't watch horror movies alone at night.", "translation": "我晚上不敢一个人看恐怖片。", "cue": "中间两个 r，重音在前。最常见的搭配是 a horror movie「恐怖片」。", "answers": ["惊恐", "惊骇"]},
+  {"word": "imaginary", "pos": "形容词", "meaning": "想象中的；虚构的", "ipa": "ɪˈmædʒəˌnɛri", "example": "Many young children have an imaginary friend.", "translation": "很多小孩子都有一个想象出来的朋友。", "cue": "imagine 去掉 e 加 ary：只在脑子里有，不是真的。反义词是 real。", "answers": ["假想的", "想象的", "幻想的", "想象出来的"]},
+  {"word": "spirit", "pos": "名词", "meaning": "精神；灵魂", "ipa": "ˈspɪrət", "example": "Good team spirit helped us win the game.", "translation": "良好的团队精神帮助我们赢得了比赛。", "cue": "看不见的那股劲儿，team spirit 是团队精神。也指灵魂、鬼魂，这时和 ghost 相近。", "answers": ["心灵", "鬼魂", "幽灵"]},
+  {"word": "bury", "pos": "动词", "meaning": "埋；埋葬", "ipa": "ˈbɛri", "example": "The dog buried a bone in the garden.", "translation": "狗把一根骨头埋在了花园里。", "cue": "拼写是 u，读音却和 very 押韵，别照着字母读。过去式把 y 变 i：buried。", "answers": ["掩埋", "安葬", "埋藏"]},
+  {"word": "diamond", "pos": "名词", "meaning": "钻石", "ipa": "ˈdaɪmənd", "example": "He gave her a diamond ring when they got engaged.", "translation": "他们订婚时，他送了她一枚钻戒。", "cue": "中间的 a 一般不读，听起来只有两个音节。a diamond ring 是钻戒。", "answers": ["金刚石", "钻"]},
+  {"word": "statue", "pos": "名词", "meaning": "雕像；塑像", "ipa": "ˈstætʃu", "example": "There is a statue of a king in the square.", "translation": "广场上有一座国王的雕像。", "cue": "立在广场、公园里的人像或动物像。别和 state 弄混，tue 读「丘」的音。", "answers": ["雕塑", "铜像", "石像"]},
+  {"word": "sculpture", "pos": "名词", "meaning": "雕塑；雕刻作品", "ipa": "ˈskʌlptʃɚ", "example": "The museum has many modern sculptures made of metal.", "translation": "这家博物馆有很多金属做的现代雕塑。", "cue": "结尾和 picture 一样。statue 是人或动物的像，sculpture 什么形状都可以。", "answers": ["雕刻", "雕塑品", "雕塑作品"]}
+ ],
+ "dialogue": {
+  "title": "城堡里的秘密",
+  "scene": "你和朋友参观一座古老的城堡，朋友给你讲起这里的故事。",
+  "lines": [
+   {"speaker": "A", "text": "This castle is beautiful. Who lived here?", "translation": "这座城堡真漂亮。以前谁住在这里？"},
+   {"speaker": "B", "text": "A prince and a princess, four hundred years ago.", "translation": "四百年前，这里住着一位王子和一位公主。"},
+   {"speaker": "A", "text": "Look at that statue in the garden. Is that the prince?", "translation": "你看花园里那座雕像。那是王子吗？"},
+   {"speaker": "B", "text": "Yes. People say his ghost still walks here at night.", "translation": "是的。人们说他的鬼魂夜里还在这儿走来走去。"},
+   {"speaker": "A", "text": "Come on. Ghosts are imaginary.", "translation": "得了吧。鬼都是想象出来的。"},
+   {"speaker": "B", "text": "Maybe. But there's a real mystery too. The princess had a famous diamond.", "translation": "也许吧。不过这里还真有一个谜。公主有一颗很有名的钻石。"},
+   {"speaker": "A", "text": "What happened to it?", "translation": "那颗钻石后来怎么样了？"},
+   {"speaker": "B", "text": "Nobody knows. Some say she buried it under this statue.", "translation": "没人知道。有人说她把它埋在了这座雕像下面。"},
+   {"speaker": "A", "text": "That sounds like a horror movie. Let's go before it gets dark!", "translation": "听起来像恐怖片。我们趁天还没黑赶紧走吧！"}
+  ],
+  "questions": [
+   {"question": "他们正在参观什么地方？", "options": ["一家现代博物馆", "一个电影院", "一座古老的城堡"], "answer": 2},
+   {"question": "公主那颗有名的钻石后来怎么样了？", "options": ["没人知道它在哪里", "被王子卖掉了", "放在博物馆里展出"], "answer": 0},
+   {"question": "听说王子的鬼魂夜里还在这里走，听的人是什么反应？", "options": ["完全相信", "说鬼是想象出来的", "想留到晚上看看"], "answer": 1}
+  ]
+ }
+}

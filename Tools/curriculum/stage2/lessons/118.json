@@ -1,0 +1,38 @@
+{
+ "lesson": 118,
+ "title": "问题和趋势",
+ "words": [
+  {"word": "issue", "pos": "名词", "meaning": "问题；议题", "ipa": "ˈɪʃu", "example": "Money is a big issue for many young families.", "translation": "对很多年轻家庭来说，钱是个大问题。", "cue": "大家在讨论、需要解决的问题，比 problem 正式一点。ss 读得像 she 的开头。", "answers": ["难题", "话题", "争议"]},
+  {"word": "lack", "pos": "名词", "meaning": "缺乏；不足", "ipa": "læk", "example": "The plants died from a lack of water.", "translation": "这些植物因为缺水死了。", "cue": "常说 a lack of…「缺少…」。也可以作动词：lack experience。别和 luck 读混。", "answers": ["缺少", "短缺"]},
+  {"word": "trend", "pos": "名词", "meaning": "趋势；潮流", "ipa": "trɛnd", "example": "Shopping online is a growing trend among older people.", "translation": "在老年人当中，网上购物成了越来越明显的趋势。", "cue": "事情发展的方向或一时流行的风气，和 friend 押韵。a growing trend 是「上升的趋势」。", "answers": ["动向", "流行", "风尚"]},
+  {"word": "resource", "pos": "名词", "meaning": "资源", "ipa": "ˈrisɔrs", "example": "Water is our most important natural resource.", "translation": "水是我们最重要的自然资源。", "cue": "re 加 source「来源」，指可以取用的东西。常用复数：natural resources「自然资源」。", "answers": ["物资", "财力"]},
+  {"word": "safety", "pos": "名词", "meaning": "安全", "ipa": "ˈseɪfti", "example": "For your safety, please stay behind the yellow line.", "translation": "为了您的安全，请站在黄线后面。", "cue": "safe 加 ty 变名词，读两个音节，中间的 e 不发音。safety first 是「安全第一」。", "answers": ["平安", "安全性"]},
+  {"word": "beauty", "pos": "名词", "meaning": "美；美丽", "ipa": "ˈbjuti", "example": "We stopped to enjoy the beauty of the mountains.", "translation": "我们停下来欣赏山间的美景。", "cue": "beautiful 去掉 ful、把 i 变回 y 就是它。eau 三个字母只读 ju。", "answers": ["美貌", "美景"]},
+  {"word": "excitement", "pos": "名词", "meaning": "兴奋；激动", "ipa": "ɪkˈsaɪtmənt", "example": "The children were jumping with excitement.", "translation": "孩子们兴奋得跳了起来。", "cue": "和 excited、exciting 是一家，结尾 ment 表示名词。with excitement 是「兴奋地」。", "answers": ["刺激", "兴奋感"]},
+  {"word": "sight", "pos": "名词", "meaning": "景象；视力", "ipa": "saɪt", "example": "The city at night is a beautiful sight.", "translation": "这座城市的夜晚是一道美丽的风景。", "cue": "和 see 有关：看到的景象、看东西的能力都叫 sight。gh 不发音，和 night 押韵。", "answers": ["景色", "风景", "视觉", "看见"]},
+  {"word": "decade", "pos": "名词", "meaning": "十年", "ipa": "ˈdɛkeɪd", "example": "She has lived in this city for two decades.", "translation": "她在这座城市住了二十年。", "cue": "dec 是「十」，December 原本是第十个月。two decades 就是二十年，重音在前。", "answers": ["10年", "十年间"]},
+  {"word": "favor", "pos": "名词", "meaning": "帮忙；恩惠", "ipa": "ˈfeɪvɚ", "example": "Could you do me a favor and open the door?", "translation": "能帮我个忙，开一下门吗？", "cue": "请人帮忙常说 do me a favor 或 ask you a favor。favorite 就是从它来的。", "answers": ["帮助", "好意", "忙"]},
+  {"word": "contact", "pos": "名词", "meaning": "联系；接触", "ipa": "ˈkɑnˌtækt", "example": "I lost contact with him after college.", "translation": "大学毕业后我就和他失去了联系。", "cue": "keep in contact with「和…保持联系」。也作动词，直接跟人：contact me，不加 with。", "answers": ["联络", "来往"]},
+  {"word": "content", "pos": "名词", "meaning": "内容", "ipa": "ˈkɑntɛnt", "example": "I like the design of the website, but not the content.", "translation": "我喜欢这个网站的设计，但不喜欢它的内容。", "cue": "书、课程、网站里装的东西。作名词重音在前；重音在后是形容词「满足的」。"}
+ ],
+ "dialogue": {
+  "title": "公司的新网站",
+  "scene": "你请同事帮忙看看公司的新网站，想知道问题出在哪里。",
+  "lines": [
+   {"speaker": "A", "text": "Can I ask you a favor? Could you look at our new website?", "translation": "能请你帮个忙吗？你能看看我们的新网站吗？"},
+   {"speaker": "B", "text": "Sure. Is there an issue with it?", "translation": "当然可以。它有什么问题吗？"},
+   {"speaker": "A", "text": "Yes. People visit it, but they leave quickly. I think it's the content.", "translation": "有。大家会来看，但很快就走了。我觉得是内容的问题。"},
+   {"speaker": "B", "text": "You may be right. There's a lack of pictures and videos.", "translation": "你可能说得对。图片和视频太少了。"},
+   {"speaker": "A", "text": "Videos are the trend now, but we don't have the resources to make them.", "translation": "视频是现在的潮流，可我们没有资源去做。"},
+   {"speaker": "B", "text": "Then start small. One short video a week is enough.", "translation": "那就从小做起。一周一个短视频就够了。"},
+   {"speaker": "A", "text": "Good idea. And nobody can find our contact page.", "translation": "好主意。还有，谁也找不到我们的联系页面。"},
+   {"speaker": "B", "text": "Put it at the top of the page. And this design is a decade old!", "translation": "把它放在页面最上面。还有，这个设计是十年前的了！"},
+   {"speaker": "A", "text": "Very funny. But thanks for your help.", "translation": "真会开玩笑。不过谢谢你帮忙。"}
+  ],
+  "questions": [
+   {"question": "你请同事帮什么忙？", "options": ["看一看公司的新网站", "帮你拍一段视频", "教你设计网页"], "answer": 0},
+   {"question": "同事觉得网站的内容有什么问题？", "options": ["文字写得太长", "图片和视频太少", "联系方式写错了"], "answer": 1},
+   {"question": "关于做视频，同事有什么建议？", "options": ["请别的公司来做", "等有了资源再做", "从小做起，每周一个短视频"], "answer": 2}
+  ]
+ }
+}

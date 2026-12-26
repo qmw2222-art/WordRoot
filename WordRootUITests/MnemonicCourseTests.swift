@@ -94,7 +94,6 @@ final class MnemonicCourseTests: XCTestCase {
     }
 
     func testEntireFourteenEntryFamilyCanBeLearnedInSequence() async throws {
-        try await usePurchasedCourse()
         tap("course.phase.daily")
         tap("course.day.19")
         tap("course.family.all")

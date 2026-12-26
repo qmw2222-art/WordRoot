@@ -1,0 +1,38 @@
+{
+ "lesson": 131,
+ "title": "自由和革命",
+ "words": [
+  {"word": "threaten", "pos": "动词", "meaning": "威胁；恐吓", "ipa": "ˈθrɛtən", "example": "He threatened to call the police about the noise.", "translation": "他威胁说要为噪音的事报警。", "cue": "上一课的 threat 加 en 变动词。threaten to do 是「威胁说要做某事」。", "answers": ["吓唬", "要挟", "扬言要"]},
+  {"word": "command", "pos": "名词", "meaning": "命令；指令", "ipa": "kəˈmænd", "example": "The dog learned to obey simple commands.", "translation": "这条狗学会了听从简单的指令。", "cue": "比 order 更正式，常用在军队里和训练动物时。也作动词「命令、指挥」。重音在后。", "answers": ["口令", "号令", "指示"]},
+  {"word": "mission", "pos": "名词", "meaning": "使命；任务", "ipa": "ˈmɪʃən", "example": "Their mission is to bring clean water to poor villages.", "translation": "他们的使命是把干净的水送到贫困的村庄。", "cue": "交给某个人或团队的重要任务，也指「使命」。ssion 的读法和学过的 permission 结尾一样。", "answers": ["重任"]},
+  {"word": "rescue", "pos": "动词", "meaning": "营救；救援", "ipa": "ˈrɛskju", "example": "They rescued a child from the burning house.", "translation": "他们从着火的房子里救出了一个孩子。", "cue": "把人从危险里救出来：rescue A from B。也作名词：a rescue team「救援队」。", "answers": ["救", "解救", "抢救", "救出"]},
+  {"word": "shelter", "pos": "名词", "meaning": "遮蔽；庇护所；收容所", "ipa": "ˈʃɛltɚ", "example": "We took shelter in a small store during the storm.", "translation": "暴风雨时我们躲进了一家小店里。", "cue": "躲风雨、躲危险的地方。take shelter 是「躲避」；animal shelter 是「动物收容所」。", "answers": ["避难所", "庇护", "躲避处", "栖身处"]},
+  {"word": "tank", "pos": "名词", "meaning": "箱；罐；坦克", "ipa": "tæŋk", "example": "The water tank on the roof is full.", "translation": "屋顶上的水箱是满的。", "cue": "装水、装油的大容器：fish tank「鱼缸」，gas tank「油箱」。军队的「坦克」也是它。", "answers": ["水箱", "油箱", "储罐"]},
+  {"word": "victory", "pos": "名词", "meaning": "胜利", "ipa": "ˈvɪktɚi", "example": "The whole town celebrated the team's victory.", "translation": "全城的人都在庆祝球队的胜利。", "cue": "win 是动词，victory 是名词，反义词是上一课的 defeat。a victory over 是「战胜…」。", "answers": ["获胜", "胜仗", "赢"]},
+  {"word": "revolution", "pos": "名词", "meaning": "革命；变革", "ipa": "ˌrɛvəˈluʃən", "example": "The internet started a revolution in how we shop.", "translation": "互联网引发了一场购物方式的革命。", "cue": "把旧的一套整个翻过来。a revolution in 是「…方面的大变革」。重音在 lu。", "answers": ["大变革", "革新"]},
+  {"word": "slave", "pos": "名词", "meaning": "奴隶", "ipa": "sleɪv", "example": "Long ago, slaves were forced to work without pay.", "translation": "很久以前，奴隶被迫无偿劳动。", "cue": "和 save 只差一个 l，两个词押韵。a slave to his phone 是比喻「离不开手机的人」。", "answers": ["奴仆"]},
+  {"word": "freedom", "pos": "名词", "meaning": "自由", "ipa": "ˈfridəm", "example": "Children need the freedom to play outside.", "translation": "孩子们需要在户外玩耍的自由。", "cue": "free 加 dom 变名词，dom 读得又轻又短。freedom of speech 是「言论自由」。", "answers": ["自由权", "自主"]},
+  {"word": "gang", "pos": "名词", "meaning": "一伙；一帮；帮派", "ipa": "ɡæŋ", "example": "A gang of boys was playing soccer in the street.", "translation": "一帮男孩正在街上踢足球。", "cue": "a gang of 是「一帮、一伙」。也指犯罪团伙。口语里 the gang 是「我们那帮朋友」。", "answers": ["一群", "团伙", "一帮人"]},
+  {"word": "incident", "pos": "名词", "meaning": "事件；（不愉快的）事情", "ipa": "ˈɪnsədənt", "example": "The police are asking questions about the incident.", "translation": "警察正在就这起事件进行询问。", "cue": "多指不愉快的、意外的事，范围比 accident 大。重音在最前面的 in。", "answers": ["事情", "事端", "风波"]}
+ ],
+ "dialogue": {
+  "title": "从收容所来的狗",
+  "scene": "你去朋友家，第一次见到她新养的狗。",
+  "lines": [
+   {"speaker": "A", "text": "Is this your new dog? He's so sweet.", "translation": "这就是你新养的狗吗？它真可爱。"},
+   {"speaker": "B", "text": "Yes. We got him from the animal shelter last month.", "translation": "是的。我们上个月从动物收容所领回来的。"},
+   {"speaker": "A", "text": "Was he rescued from the street?", "translation": "它是从街上被救回来的吗？"},
+   {"speaker": "B", "text": "Yes. A gang of kids found him near the river.", "translation": "是的。一帮孩子在河边发现了它。"},
+   {"speaker": "A", "text": "Poor thing. Does he follow your commands?", "translation": "真可怜。它听你的指令吗？"},
+   {"speaker": "B", "text": "He can sit now. That was a big victory for us.", "translation": "它现在会坐下了。这对我们来说是一场大胜利。"},
+   {"speaker": "A", "text": "Does he enjoy his freedom in the yard?", "translation": "它喜欢在院子里自由活动吗？"},
+   {"speaker": "B", "text": "Too much. Yesterday there was an incident with my shoes.", "translation": "太喜欢了。昨天我的鞋子就出了点事。"},
+   {"speaker": "A", "text": "So your next mission is to save your shoes!", "translation": "那你的下一个任务就是保住你的鞋子了！"}
+  ],
+  "questions": [
+   {"question": "这条狗是从哪里领回来的？", "options": ["宠物商店", "动物收容所", "朋友家里"], "answer": 1},
+   {"question": "对朋友一家来说，什么是一场「大胜利」？", "options": ["狗不再乱叫了", "狗学会了自己回家", "狗学会了坐下"], "answer": 2},
+   {"question": "昨天出了什么事？", "options": ["朋友的鞋子遭了殃", "狗从院子里跑掉了", "狗掉进了河里"], "answer": 0}
+  ]
+ }
+}

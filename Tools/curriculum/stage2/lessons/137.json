@@ -1,0 +1,39 @@
+{
+ "lesson": 137,
+ "title": "概念和现象",
+ "words": [
+  {"word": "concept", "pos": "名词", "meaning": "概念；观念", "ipa": "ˈkɑnsɛpt", "example": "The concept of zero is hard for young children.", "translation": "「零」这个概念对小孩子来说很难。", "cue": "比 idea 更抽象、更正式。the concept of time 是「时间的概念」。重音在前面的 con。", "answers": ["理念", "想法"]},
+  {"word": "notion", "pos": "名词", "meaning": "观念；看法", "ipa": "ˈnoʊʃən", "example": "Many people share the notion that success comes from hard work.", "translation": "很多人都有这样的观念：成功来自努力。", "cue": "心里对某件事的看法，常带点「未必对」的意思。和 motion 只差开头，两个词押韵。", "answers": ["想法", "概念", "信念"]},
+  {"word": "phenomenon", "pos": "名词", "meaning": "现象", "ipa": "fəˈnɑməˌnɑn", "example": "Snow in April is a rare phenomenon here.", "translation": "四月下雪在这里是一种罕见的现象。", "cue": "ph 读 f，重音在 nom。复数不规则：phenomena。a natural phenomenon 是自然现象。"},
+  {"word": "philosophy", "pos": "名词", "meaning": "哲学；人生观", "ipa": "fəˈlɑsəfi", "example": "She studied philosophy in college for four years.", "translation": "她在大学学了四年哲学。", "cue": "philo 是「爱」，sophy 是「智慧」。两个 ph 都读 f，重音在 los。也指个人的处世态度。", "answers": ["哲理", "人生哲学", "处世态度"]},
+  {"word": "insight", "pos": "名词", "meaning": "深入了解；洞察力", "ipa": "ˈɪnˌsaɪt", "example": "The book gave me real insight into how children learn.", "translation": "这本书让我对孩子怎样学习有了深入的了解。", "cue": "in 加 sight（看见）：看到事物里面去。常说 insight into…。gh 不发音。", "answers": ["深刻见解", "见解", "洞察", "领悟"]},
+  {"word": "instance", "pos": "名词", "meaning": "例子；实例", "ipa": "ˈɪnstəns", "example": "You could exercise more. For instance, walk to work every day.", "translation": "你可以多运动。比如，每天走路上班。", "cue": "for instance 和 for example 意思一样，可以换着用。别和 instant（立刻的）弄混。", "answers": ["事例", "例证", "情况"]},
+  {"word": "characteristic", "pos": "名词", "meaning": "特征；特点", "ipa": "ˌkɛrəktɚˈɪstɪk", "example": "Long ears are a characteristic of this kind of dog.", "translation": "长耳朵是这种狗的一个特征。", "cue": "character 加 istic，重音移到 is。一类人或东西特有的地方：a characteristic of…。", "answers": ["特性", "特色"]},
+  {"word": "component", "pos": "名词", "meaning": "组成部分；部件", "ipa": "kəmˈpoʊnənt", "example": "Trust is a key component of a good marriage.", "translation": "信任是美满婚姻的一个关键组成部分。", "cue": "com 是「一起」，pon 是「放」：放在一起组成整体的每一部分。机器的零件也叫 component。", "answers": ["成分", "零件", "要素", "元件"]},
+  {"word": "combination", "pos": "名词", "meaning": "组合；结合", "ipa": "ˌkɑmbəˈneɪʃən", "example": "Blue and white is a great combination for a bedroom.", "translation": "蓝白两色的组合很适合卧室。", "cue": "动词 combine 的名词，重音移到 na。a combination of A and B 是 A 和 B 的结合。", "answers": ["搭配", "联合", "混合"]},
+  {"word": "sequence", "pos": "名词", "meaning": "顺序；一连串", "ipa": "ˈsikwəns", "example": "Put the photos in the right sequence to tell the story.", "translation": "把照片按正确的顺序排好，讲出这个故事。", "cue": "一个接一个排好的次序。in sequence 是「按顺序」。qu 读 kw，重音在 se。", "answers": ["次序", "序列", "一系列"]},
+  {"word": "frequency", "pos": "名词", "meaning": "频率", "ipa": "ˈfrikwənsi", "example": "The frequency of buses drops after ten at night.", "translation": "晚上十点以后，公交车的发车频率就降低了。", "cue": "frequent（频繁的）把 t 换成 cy 变名词：一件事隔多久发生一次。", "answers": ["频繁", "次数", "发生率"]},
+  {"word": "extent", "pos": "名词", "meaning": "程度；范围", "ipa": "ɪkˈstɛnt", "example": "To some extent, I agree with you.", "translation": "在某种程度上，我同意你的看法。", "cue": "动词 extend 的名词，d 变 t。to some extent 是「在某种程度上」，口语里很常用。", "answers": ["限度", "大小", "规模"]}
+ ],
+ "dialogue": {
+  "title": "第一堂哲学课",
+  "scene": "朋友刚上完第一堂哲学课，你问她感觉怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How was your first philosophy class?", "translation": "你的第一堂哲学课怎么样？"},
+   {"speaker": "B", "text": "Interesting, but some concepts were hard to follow.", "translation": "挺有意思的，不过有些概念很难懂。"},
+   {"speaker": "A", "text": "For instance?", "translation": "比如说？"},
+   {"speaker": "B", "text": "The notion that time doesn't really exist.", "translation": "比如「时间其实并不存在」这种观点。"},
+   {"speaker": "A", "text": "Wow. Did the teacher explain it well?", "translation": "哇。老师讲得清楚吗？"},
+   {"speaker": "B", "text": "To some extent. She gave us a few real insights.", "translation": "某种程度上算是吧。她确实给了我们一些深刻的见解。"},
+   {"speaker": "A", "text": "What's the class like? Lots of reading?", "translation": "这门课是怎么上的？要读很多东西吗？"},
+   {"speaker": "B", "text": "It's a combination of reading and discussion.", "translation": "是阅读和讨论相结合。"},
+   {"speaker": "A", "text": "Sounds like fun. Maybe I'll join you next week.", "translation": "听起来挺有意思。也许下周我跟你一起去。"},
+   {"speaker": "B", "text": "You should. Next week we'll talk about dreams, another strange phenomenon.", "translation": "你真该来。下周我们要讲梦，那是另一种奇怪的现象。"}
+  ],
+  "questions": [
+   {"question": "她觉得第一堂哲学课怎么样？", "options": ["很无聊", "有意思，但有些概念难懂", "太简单了"], "answer": 1},
+   {"question": "她觉得哪个观点很难懂？", "options": ["时间其实并不存在", "梦是一种奇怪的现象", "读书比讨论更重要"], "answer": 0},
+   {"question": "这门课是怎么上的？", "options": ["只听老师讲", "每周都要考试", "阅读和讨论相结合"], "answer": 2}
+  ]
+ }
+}

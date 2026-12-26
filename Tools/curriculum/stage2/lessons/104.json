@@ -1,0 +1,37 @@
+{
+ "lesson": 104,
+ "title": "照片和爱好",
+ "words": [
+  {"word": "album", "pos": "名词", "meaning": "相册；（音乐）专辑", "ipa": "ˈælbəm", "example": "She keeps all her old photos in an album.", "translation": "她把所有的老照片都放在一本相册里。", "cue": "放照片的相册、歌手的专辑都叫 album。重音在前面的 al，后半读得很轻。", "answers": ["相簿", "影集", "专辑", "唱片"]},
+  {"word": "collection", "pos": "名词", "meaning": "收藏品；收集", "ipa": "kəˈlɛkʃən", "example": "He has a large collection of old coins.", "translation": "他收藏了一大批旧硬币。", "cue": "学过的 collect 加 ion。a collection of … 是「一批收藏的…」，后面接复数名词。", "answers": ["收藏", "藏品", "一批收藏"]},
+  {"word": "portrait", "pos": "名词", "meaning": "肖像；人像", "ipa": "ˈpɔrtrət", "example": "A portrait of her grandmother hangs on the wall.", "translation": "墙上挂着一幅她祖母的肖像。", "cue": "画的或拍的人像。手机相机里的「人像模式」就是 portrait。结尾 ait 读得很轻，像 it。", "answers": ["画像", "肖像画", "人像照", "肖像照"]},
+  {"word": "photography", "pos": "名词", "meaning": "摄影", "ipa": "fəˈtɑɡrəfi", "example": "He takes a photography class on weekends.", "translation": "他周末上摄影课。", "cue": "photo 加 graphy，重音却跑到 to 上，o 读成 hot 里的 o，和 photo 的读法不一样。", "answers": ["摄影术", "照相", "拍照"]},
+  {"word": "photographer", "pos": "名词", "meaning": "摄影师", "ipa": "fəˈtɑɡrəfɚ", "example": "The photographer asked us to stand closer together.", "translation": "摄影师让我们站得再近一点。", "cue": "photography 把 y 换成 er 就是拍照的人，重音同样在 to 上。", "answers": ["摄影家", "照相师", "拍照的人"]},
+  {"word": "drum", "pos": "名词", "meaning": "鼓", "ipa": "drʌm", "example": "My brother plays the drums in a band.", "translation": "我弟弟在一支乐队里打鼓。", "cue": "打鼓是 play the drums，用复数，因为一套鼓有好几个。鼓手是 drummer，双写 m。", "answers": ["架子鼓", "大鼓"]},
+  {"word": "folk", "pos": "形容词", "meaning": "民间的；民俗的", "ipa": "foʊk", "example": "She sings folk songs and plays the guitar.", "translation": "她唱民歌，还弹吉他。", "cue": "l 不发音，和 joke 押韵。folk music 是民间音乐，folk song 是民歌。作名词指「人们」。", "answers": ["民谣的", "传统的", "民间", "民俗"]},
+  {"word": "entertainment", "pos": "名词", "meaning": "娱乐；娱乐活动", "ipa": "ˌɛntɚˈteɪnmənt", "example": "There is not much entertainment in this small town.", "translation": "这个小镇上没什么娱乐活动。", "cue": "由下一个词 entertain 加 ment 变成的名词，不可数。重音在 tain。", "answers": ["文娱", "消遣", "娱乐节目"]},
+  {"word": "entertain", "pos": "动词", "meaning": "使快乐；招待", "ipa": "ˌɛntɚˈteɪn", "example": "He entertained the children with funny stories.", "translation": "他讲有趣的故事逗孩子们开心。", "cue": "重音在后面的 tain。逗人开心，也指在家「招待」客人：entertain guests。", "answers": ["娱乐", "逗乐", "使开心", "款待"]},
+  {"word": "leisure", "pos": "名词", "meaning": "闲暇；休闲", "ipa": "ˈliʒɚ", "example": "What do you do in your leisure time?", "translation": "你空闲的时候都做些什么？", "cue": "美式读法前半像 lee，s 读成 measure 里 s 的音。leisure time 就是「空闲时间」。", "answers": ["空闲", "空闲时间", "业余时间", "闲暇时间"]},
+  {"word": "passion", "pos": "名词", "meaning": "热爱；激情", "ipa": "ˈpæʃən", "example": "She has a real passion for photography.", "translation": "她是真心热爱摄影。", "cue": "have a passion for … 是「非常热爱…」。ssi 读 sh 的音，和 fashion 押韵。", "answers": ["热情", "酷爱", "强烈的爱好"]}
+ ],
+ "dialogue": {
+  "title": "一本相册",
+  "scene": "你在朋友家翻看一本相册，聊起了摄影。",
+  "lines": [
+   {"speaker": "A", "text": "Wow, are these your photos? This album is beautiful.", "translation": "哇，这些都是你拍的照片吗？这本相册真漂亮。"},
+   {"speaker": "B", "text": "Thanks. Photography is my passion.", "translation": "谢谢。摄影是我最热爱的事。"},
+   {"speaker": "A", "text": "Who is the man in this portrait?", "translation": "这张肖像照里的男人是谁？"},
+   {"speaker": "B", "text": "My grandfather. He played the drums in a folk band.", "translation": "是我祖父。他以前在一支民间乐队里打鼓。"},
+   {"speaker": "A", "text": "Really? Was he a professional?", "translation": "真的吗？他是职业的吗？"},
+   {"speaker": "B", "text": "No, he just did it for fun, to entertain his friends.", "translation": "不是，他只是打着玩，让朋友们开心开心。"},
+   {"speaker": "A", "text": "You have a big collection here. Do you want to be a photographer?", "translation": "你这儿收藏的照片真不少。你想当摄影师吗？"},
+   {"speaker": "B", "text": "Maybe. For now, it's just what I do in my leisure time.", "translation": "也许吧。眼下这只是我空闲时间做的事。"},
+   {"speaker": "A", "text": "Well, you are very good at it.", "translation": "嗯，你拍得非常好。"}
+  ],
+  "questions": [
+   {"question": "肖像照里的男人是谁？", "options": ["一位有名的鼓手", "B 的祖父", "B 的父亲"], "answer": 1},
+   {"question": "祖父以前为什么打鼓？", "options": ["为了好玩，让朋友们开心", "那是他的工作", "为了参加比赛"], "answer": 0},
+   {"question": "对 B 来说，摄影现在是什么？", "options": ["学校里的一门课", "一份全职工作", "空闲时间做的事"], "answer": 2}
+  ]
+ }
+}

@@ -5,26 +5,52 @@ import SwiftData
 struct Stage2Lesson: Decodable, Identifiable {
     let lesson: Int
     let title: String
+    /// The part the lesson belongs to, such as "B1 词汇". The A1–A2 lessons the stage began with carry none.
+    let part: String?
     let wordIDs: [String]
     let dialogue: ListeningDialogue
 
     var id: Int { lesson }
     var recordID: Int { Stage2Course.recordOffset + lesson }
-    var isFree: Bool { lesson == Stage2Course.freeLesson }
 
     func words(in lexicon: Lexicon) -> [Word] { wordIDs.compactMap { lexicon.stage2Words[$0] } }
 }
 
 /// The common words the 100-day course leaves out, grouped by everyday scene.
+/// The A1–A2 words come first. The B1 and B2 words follow as further parts of the same list of lessons.
 struct Stage2Course {
     /// Learning records of the 100-day course end at 6100. Lesson N of this stage is stored as 20000 + N.
     static let recordOffset = 20000
     static let records = 20001...20999
-    static let freeLesson = 1
     /// No lesson has ever held more cards than this. A lesson that lost a word may have a stored step this high.
     static let largestLesson = 12
 
     let lessons: [Stage2Lesson]
+
+    /// Lessons that follow one another under the same part name.
+    struct Part: Identifiable {
+        let title: String
+        let lessons: [Stage2Lesson]
+
+        var id: String { title }
+        /// "B1 词汇" is listed as "B1" where room is short.
+        var shortTitle: String { title.split(separator: " ").first.map(String.init) ?? title }
+    }
+
+    static let firstPartTitle = "A1–A2 常用词"
+
+    var parts: [Part] {
+        var parts: [Part] = []
+        for lesson in lessons {
+            let title = lesson.part ?? Self.firstPartTitle
+            if let last = parts.last, last.title == title {
+                parts[parts.count - 1] = Part(title: title, lessons: last.lessons + [lesson])
+            } else {
+                parts.append(Part(title: title, lessons: [lesson]))
+            }
+        }
+        return parts
+    }
 
     subscript(number: Int) -> Stage2Lesson? {
         lessons.indices.contains(number - 1) ? lessons[number - 1] : nil
@@ -66,6 +92,9 @@ struct Stage2Course {
                       && !lesson.dialogue.questions.isEmpty
                       && lesson.dialogue.questions.allSatisfy { $0.options.indices.contains($0.answer) }
               }) else { return nil }
-        return Self(lessons: lessons)
+        let course = Self(lessons: lessons)
+        // A part name that came back after another part would be listed twice.
+        guard Set(course.parts.map(\.title)).count == course.parts.count else { return nil }
+        return course
     }
 }

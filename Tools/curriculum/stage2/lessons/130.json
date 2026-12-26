@@ -1,0 +1,38 @@
+{
+ "lesson": 130,
+ "title": "冲突和武力",
+ "words": [
+  {"word": "conflict", "pos": "名词", "meaning": "冲突；矛盾", "ipa": "ˈkɑnflɪkt", "example": "She tries to avoid conflict with her neighbors.", "translation": "她尽量避免和邻居发生冲突。", "cue": "名词重音在前，作动词重音在后。conflict between A and B 是「A 和 B 之间的冲突」。", "answers": ["争执", "争端", "抵触"]},
+  {"word": "crisis", "pos": "名词", "meaning": "危机", "ipa": "ˈkraɪsəs", "example": "Many people lost their jobs during the economic crisis.", "translation": "经济危机期间很多人丢了工作。", "cue": "第一个音节读得和 cry 一样。复数很特别：crises，结尾读得像 sees。", "answers": ["危急关头", "紧要关头"]},
+  {"word": "defeat", "pos": "动词", "meaning": "击败；战胜", "ipa": "dɪˈfit", "example": "Our team defeated the champions by two goals.", "translation": "我们队以两球的优势击败了冠军队。", "cue": "比 beat 正式。也作名词「失败」：accept defeat「认输」。重音在后面的 feat。", "answers": ["打败", "击溃", "赢过"]},
+  {"word": "defend", "pos": "动词", "meaning": "保卫；防守；辩护", "ipa": "dɪˈfɛnd", "example": "The soldiers defended the city against the enemy.", "translation": "士兵们保卫城市，抵抗敌人。", "cue": "defend A against B「保护 A 不受 B 侵害」。替别人说话、辩护也用它。重音在 fend。", "answers": ["保护", "防御", "捍卫", "防卫"]},
+  {"word": "defense", "pos": "名词", "meaning": "防守；防御；辩护", "ipa": "dɪˈfɛns", "example": "Our team has a strong defense this year.", "translation": "我们队今年的防守很强。", "cue": "defend 的名词，d 变成 se。美式拼 defense，英式拼 defence。球场上指「防守」。", "answers": ["保卫", "防卫", "防护"]},
+  {"word": "armed", "pos": "形容词", "meaning": "武装的；带武器的", "ipa": "ɑrmd", "example": "Two armed police officers stood outside the bank.", "translation": "两名带着武器的警察站在银行外面。", "cue": "arm 作动词是「给…配武器」，armed 就是带着武器的。the armed forces 指「军队」。", "answers": ["持枪的", "持有武器的", "有武器的"]},
+  {"word": "arms", "pos": "名词", "meaning": "武器；军火", "ipa": "ɑrmz", "example": "The soldiers put down their arms and went home.", "translation": "士兵们放下武器回家了。", "cue": "作「武器」讲时总是复数，比 weapons 更正式。拼写和「手臂」的复数一模一样。", "answers": ["兵器", "军备"]},
+  {"word": "bullet", "pos": "名词", "meaning": "子弹", "ipa": "ˈbʊlət", "example": "The police found a bullet in the wall.", "translation": "警察在墙里发现了一颗子弹。", "cue": "u 读得和 full、pull 里的一样，不读 but 里的音。bullet train 是「子弹头列车」，也就是高铁。", "answers": ["弹头", "枪弹"]},
+  {"word": "shooting", "pos": "名词", "meaning": "枪击事件；射击", "ipa": "ˈʃutɪŋ", "example": "Nobody was hurt in the shooting last night.", "translation": "昨晚的枪击事件中没有人受伤。", "cue": "学过的 shoot 加 ing 变名词。a shooting 指一起枪击事件；也可以指拍电影。", "answers": ["枪击", "开枪", "枪击案"]},
+  {"word": "shot", "pos": "名词", "meaning": "枪声；射击；射门", "ipa": "ʃɑt", "example": "We heard a loud shot and ran inside.", "translation": "我们听到一声很响的枪声，就跑进了屋里。", "cue": "也是 shoot 的过去式。球场上是「射门、投篮」：Good shot!「好球！」；还指打一针。", "answers": ["开枪", "一枪", "枪响"]},
+  {"word": "violence", "pos": "名词", "meaning": "暴力", "ipa": "ˈvaɪələns", "example": "There is too much violence in that movie.", "translation": "那部电影里暴力太多了。", "cue": "学过的 violent 是形容词，结尾 t 换成 ce 就是名词。读三个音节：VY-uh-lens。", "answers": ["暴力行为", "暴行"]},
+  {"word": "threat", "pos": "名词", "meaning": "威胁", "ipa": "θrɛt", "example": "Dirty water is a serious threat to our health.", "translation": "脏水对我们的健康是严重的威胁。", "cue": "ea 读短音，和 bread、head 一样。a threat to 是「对…的威胁」。下一课学动词 threaten。", "answers": ["恐吓", "威吓"]}
+ ],
+ "dialogue": {
+  "title": "又输球了",
+  "scene": "你和朋友聊起你们支持的球队昨晚又输了。",
+  "lines": [
+   {"speaker": "A", "text": "Did you watch the game last night? Another defeat.", "translation": "你看昨晚的比赛了吗？又输了。"},
+   {"speaker": "B", "text": "I know. That's five in a row. The team is in crisis.", "translation": "我知道。这已经是连续第五场了。球队陷入危机了。"},
+   {"speaker": "A", "text": "Our defense was terrible. Nobody defended in the second half.", "translation": "我们的防守太糟糕了。下半场根本没人防守。"},
+   {"speaker": "B", "text": "And we only had one shot on goal.", "translation": "而且我们只有一次射门。"},
+   {"speaker": "A", "text": "I heard there's a conflict between the coach and the players.", "translation": "我听说教练和球员之间有矛盾。"},
+   {"speaker": "B", "text": "That explains a lot. The other team was a threat the whole game.", "translation": "难怪呢。对方整场比赛都很有威胁。"},
+   {"speaker": "A", "text": "Do you think the coach should leave?", "translation": "你觉得教练应该离开吗？"},
+   {"speaker": "B", "text": "Not yet. Give him two more games.", "translation": "先不用。再给他两场比赛吧。"},
+   {"speaker": "A", "text": "OK, but I'm not buying tickets until we win.", "translation": "行，不过在我们赢球之前我不买票了。"}
+  ],
+  "questions": [
+   {"question": "球队现在的情况怎么样？", "options": ["已经连输了五场", "已经连赢了五场", "刚换了一位新教练"], "answer": 0},
+   {"question": "A 听说了什么？", "options": ["教练马上就要离开", "球票要涨价了", "教练和球员之间有矛盾"], "answer": 2},
+   {"question": "B 觉得应该怎么对待教练？", "options": ["让他马上离开", "再给他两场比赛的机会", "让他去别的球队"], "answer": 1}
+  ]
+ }
+}

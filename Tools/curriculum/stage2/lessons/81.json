@@ -1,0 +1,38 @@
+{
+ "lesson": 81,
+ "title": "下厨房",
+ "words": [
+  {"word": "bake", "pos": "动词", "meaning": "烘烤；烤", "ipa": "beɪk", "example": "My mother bakes bread every Sunday morning.", "translation": "我妈妈每个星期天早上都烤面包。", "cue": "用烤箱 oven 烤面包、蛋糕叫 bake。和 cake 押韵，一句话记住：bake a cake。", "answers": ["烘焙", "烤制", "焙"]},
+  {"word": "fry", "pos": "动词", "meaning": "油炸；煎", "ipa": "fraɪ", "example": "Fry the onions in a little oil until they are soft.", "translation": "用少许油把洋葱煎软。", "cue": "用油煎、炸、炒都是 fry。学过的 fries「薯条」就是炸出来的，fried egg 是「煎蛋」。", "answers": ["炸", "油煎", "炒"]},
+  {"word": "flour", "pos": "名词", "meaning": "面粉", "ipa": "ˈflaʊɚ", "example": "You need flour, eggs and sugar to make a cake.", "translation": "做蛋糕需要面粉、鸡蛋和糖。", "cue": "读音和 flower「花」完全一样，只是拼写不同。不可数：some flour，不说 a flour。", "answers": ["小麦粉", "面"]},
+  {"word": "ingredient", "pos": "名词", "meaning": "原料；食材", "ipa": "ɪnˈɡridiənt", "example": "Fresh tomatoes are the main ingredient in this soup.", "translation": "新鲜番茄是这道汤的主要食材。", "cue": "做一道菜要用到的每一样材料。可数，常用复数 ingredients。重音在 gre，读成 gree。", "answers": ["配料", "材料", "成分"]},
+  {"word": "mix", "pos": "动词", "meaning": "混合；搅拌", "ipa": "mɪks", "example": "Mix the butter and sugar in a large bowl.", "translation": "把黄油和糖放在一个大碗里搅拌均匀。", "cue": "把几样东西搅到一起。可以说 mix A and B，也可以说 mix A with B。x 读 ks。", "answers": ["拌", "混", "调和", "掺和"]},
+  {"word": "mixture", "pos": "名词", "meaning": "混合物", "ipa": "ˈmɪkstʃɚ", "example": "Put the mixture in the oven for twenty minutes.", "translation": "把混合好的材料放进烤箱烤二十分钟。", "cue": "mix 加 ture 变成名词，指混好的那一团东西。ture 的读法和 picture 的结尾一样。", "answers": ["混合料", "混合体", "混合"]},
+  {"word": "slice", "pos": "名词", "meaning": "薄片；一片", "ipa": "slaɪs", "example": "Would you like a slice of lemon in your tea?", "translation": "你的茶里要加一片柠檬吗？", "cue": "切下来的薄薄一片：a slice of bread 是「一片面包」。作动词是「切成片」。和 nice 押韵。", "answers": ["片", "切片", "一块"]},
+  {"word": "spicy", "pos": "形容词", "meaning": "辣的", "ipa": "ˈspaɪsi", "example": "This soup is too spicy for the children.", "translation": "这个汤对孩子们来说太辣了。", "cue": "spice 是「香料」，去掉 e 加 y 变成形容词。说菜「辣」用 spicy 或 hot 都可以。", "answers": ["辛辣的", "有辣味的", "香辣的"]},
+  {"word": "pan", "pos": "名词", "meaning": "平底锅", "ipa": "pæn", "example": "Heat some oil in a pan and add the eggs.", "translation": "在平底锅里把油烧热，再放入鸡蛋。", "cue": "带长柄的浅锅，煎东西用的叫 frying pan。又深又大、用来煮汤的锅是 pot。", "answers": ["煎锅", "炒锅", "锅"]},
+  {"word": "pour", "pos": "动词", "meaning": "倒；倾倒", "ipa": "pɔr", "example": "Could you pour me a glass of juice?", "translation": "能给我倒一杯果汁吗？", "cue": "把水、茶、酒倒出来。读音和 four 押韵。pour me a drink 是「给我倒一杯」。", "answers": ["倒出", "斟", "灌"]},
+  {"word": "alcohol", "pos": "名词", "meaning": "酒；酒精", "ipa": "ˈælkəˌhɑl", "example": "I don't drink alcohol when I have to drive.", "translation": "要开车的时候我不喝酒。", "cue": "啤酒、葡萄酒等各种酒的总称，也指酒精。不可数。h 要读出来，重音在最前面的 al。", "answers": ["酒类", "含酒精饮料"]},
+  {"word": "alcoholic", "pos": "形容词", "meaning": "含酒精的", "ipa": "ˌælkəˈhɑlɪk", "example": "Beer and wine are alcoholic drinks.", "translation": "啤酒和葡萄酒都是含酒精的饮料。", "cue": "alcohol 加 ic 变成形容词，重音移到 hol 上。non-alcoholic 是「不含酒精的」。", "answers": ["有酒精的", "带酒精的", "酒精的"]}
+ ],
+ "dialogue": {
+  "title": "一起做晚饭",
+  "scene": "你到朋友家做客，两个人一起下厨做晚饭。",
+  "lines": [
+   {"speaker": "A", "text": "What are we making tonight?", "translation": "我们今晚做什么？"},
+   {"speaker": "B", "text": "Spicy chicken with rice. I have all the ingredients here.", "translation": "辣鸡肉配米饭。食材我都准备好了。"},
+   {"speaker": "A", "text": "Great. What should I do first?", "translation": "太好了。我先做什么？"},
+   {"speaker": "B", "text": "Slice the onions, please. I'll heat the oil in the pan.", "translation": "请把洋葱切成片。我来把锅里的油烧热。"},
+   {"speaker": "A", "text": "Done. Do we fry the chicken now?", "translation": "切好了。现在煎鸡肉吗？"},
+   {"speaker": "B", "text": "Yes. Then mix the sauce and pour it over the chicken.", "translation": "对。然后把酱汁调好，倒在鸡肉上。"},
+   {"speaker": "A", "text": "It smells delicious. Is there alcohol in the sauce?", "translation": "闻起来真香。酱汁里有酒吗？"},
+   {"speaker": "B", "text": "No, just lemon juice. But there is wine on the table for us.", "translation": "没有，只有柠檬汁。不过桌上有葡萄酒，是给我们喝的。"},
+   {"speaker": "A", "text": "Perfect. Next time I'll bake a cake for you.", "translation": "太好了。下次我给你烤个蛋糕。"}
+  ],
+  "questions": [
+   {"question": "他们今晚做什么菜？", "options": ["番茄汤", "辣鸡肉配米饭", "柠檬蛋糕"], "answer": 1},
+   {"question": "你先帮忙做了什么？", "options": ["把油烧热", "调酱汁", "把洋葱切成片"], "answer": 2},
+   {"question": "酱汁里有酒吗？", "options": ["没有，只放了柠檬汁", "有，放了葡萄酒", "有，放了啤酒"], "answer": 0}
+  ]
+ }
+}

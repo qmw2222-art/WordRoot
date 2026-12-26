@@ -268,7 +268,7 @@ struct CourseLessonView: View {
 
     /// The day's first everyday word, from day 11 on, leads to saying today's words aloud.
     private func offersTalk(after word: Word) -> Bool {
-        guard day.dailyStart == true, day.id > DailyCourse.freeDays.upperBound,
+        guard day.dailyStart == true, day.id > DailyCourse.rootFirstDays.upperBound,
               let focus = day.starterExamples?.first else { return false }
         return focus.ids.first(where: { day.studyBasicIDs.contains($0) }) == word.id
     }
@@ -594,7 +594,7 @@ struct CourseLessonView: View {
             guard next < day.teachingOrder.count, let index = day.lessonIDs.firstIndex(of: day.teachingOrder[next]) else { return day.lastStep }
             return index + 1
         }
-        if day.dailyStart == true && day.id > DailyCourse.freeDays.upperBound {
+        if day.dailyStart == true && day.id > DailyCourse.rootFirstDays.upperBound {
             let covered = learned.union(word.map { [$0.id] } ?? [])
             return day.teachingOrder.first { !covered.contains($0) }
                 .flatMap { day.lessonIDs.firstIndex(of: $0) }.map { $0 + 1 } ?? day.lastStep

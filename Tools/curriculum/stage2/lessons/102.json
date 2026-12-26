@@ -1,0 +1,37 @@
+{
+ "lesson": 102,
+ "title": "软件和键盘",
+ "words": [
+  {"word": "software", "pos": "名词", "meaning": "软件", "ipa": "ˈsɔfˌtwɛr", "example": "This software is free and easy to use.", "translation": "这款软件免费，而且很好用。", "cue": "soft 加 ware。不可数，不能说 a software，要说 a piece of software。", "answers": ["应用软件", "程序"]},
+  {"word": "keyboard", "pos": "名词", "meaning": "键盘", "ipa": "ˈkiˌbɔrd", "example": "The letters on my old keyboard are hard to see.", "translation": "我那个旧键盘上的字母都看不清了。", "cue": "key「键」加 board「板」，排满键的板子。钢琴那样的「键盘乐器」也叫 keyboard。", "answers": ["电脑键盘"]},
+  {"word": "click", "pos": "动词", "meaning": "点击", "ipa": "klɪk", "example": "Click on the picture to make it bigger.", "translation": "点一下图片就能放大。", "cue": "本来是「咔嗒」一声，按鼠标就是这个声音。常说 click on …，双击是 double-click。", "answers": ["单击", "点", "点一下", "点按"]},
+  {"word": "scan", "pos": "动词", "meaning": "扫描；浏览", "ipa": "skæn", "example": "Can you scan this page and email it to me?", "translation": "你能把这一页扫描一下，用邮件发给我吗？", "cue": "扫描文件、扫码都用 scan。也指很快看一遍找重点：scan the page。a 读 cat 里的 a。", "answers": ["扫", "扫一扫", "快速浏览"]},
+  {"word": "file", "pos": "名词", "meaning": "文件；档案", "ipa": "faɪl", "example": "I saved the file on my computer.", "translation": "我把文件存在电脑上了。", "cue": "电脑里的文件、纸质的档案都叫 file。i 读字母音，和 smile 押韵。", "answers": ["文档", "资料"]},
+  {"word": "access", "pos": "名词", "meaning": "使用权；进入；通道", "ipa": "ˈækˌsɛs", "example": "We have no internet access in the mountains.", "translation": "我们在山里上不了网。", "cue": "have access to … 是「能用上、能进去」。两个 c 分开读：前一个读 k，后一个读 s。也作动词。", "answers": ["访问权", "使用机会", "入口", "接入"]},
+  {"word": "battery", "pos": "名词", "meaning": "电池", "ipa": "ˈbætɚi", "example": "My phone battery is almost dead.", "translation": "我的手机快没电了。", "cue": "手机没电了说 The battery is dead，电量低是 low。两个 t，重音在最前面。", "answers": ["电瓶", "蓄电池"]},
+  {"word": "switch", "pos": "动词", "meaning": "切换；转换", "ipa": "swɪtʃ", "example": "Click here to switch between the two files.", "translation": "点这里可以在两个文件之间切换。", "cue": "switch on 是开，switch off 是关，和 turn on、turn off 一样。作名词就是「开关」。", "answers": ["更换", "改变", "转变", "换"]},
+  {"word": "robot", "pos": "名词", "meaning": "机器人", "ipa": "ˈroʊˌbɑt", "example": "A robot cleans the floor in our office.", "translation": "我们办公室里有个机器人负责扫地。", "cue": "重音在前面的 ro，o 读字母音；后面 bot 里的 o 像 hot 的 o。别读成「罗伯特」。", "answers": ["机械人"]},
+  {"word": "technical", "pos": "形容词", "meaning": "技术的；专业的", "ipa": "ˈtɛknɪkəl", "example": "The website is down because of a technical problem.", "translation": "网站因为技术故障打不开了。", "cue": "ch 读 k。technical problem 是「技术故障」，technical support 是「技术支持」。", "answers": ["技术上的", "技术性的"]},
+  {"word": "technique", "pos": "名词", "meaning": "技巧；技术", "ipa": "tɛkˈnik", "example": "She learned a new technique for taking photos at night.", "translation": "她学会了一种夜间拍照的新技巧。", "cue": "和 technical 同根，但重音在后，que 只读 k 的音。指做一件事的具体方法、手法。", "answers": ["手法", "方法", "技法", "技能"]},
+  {"word": "tape", "pos": "名词", "meaning": "胶带；磁带", "ipa": "teɪp", "example": "I need some tape to close this box.", "translation": "我需要一点胶带把这个箱子封上。", "cue": "粘东西的胶带、以前录音的磁带都是 tape。a 读字母音，和 shape 押韵。", "answers": ["胶布", "透明胶", "录音带"]}
+ ],
+ "dialogue": {
+  "title": "文件打不开",
+  "scene": "你的电脑出了问题，请同事帮忙看看。",
+  "lines": [
+   {"speaker": "A", "text": "Can you help me? I can't open this file.", "translation": "你能帮帮我吗？这个文件我打不开。"},
+   {"speaker": "B", "text": "Sure. Did you click on it twice?", "translation": "当然。你点了两下吗？"},
+   {"speaker": "A", "text": "Yes, but nothing happens. And I can't access my email either.", "translation": "点了，可是没反应。而且我的邮箱也进不去了。"},
+   {"speaker": "B", "text": "When did you last update the software?", "translation": "你上一次更新软件是什么时候？"},
+   {"speaker": "A", "text": "I don't remember. Maybe a year ago.", "translation": "不记得了。大概一年前吧。"},
+   {"speaker": "B", "text": "That's the problem. Update everything, then switch it off and on again.", "translation": "问题就在这儿。把所有东西都更新一下，然后关机再重新开机。"},
+   {"speaker": "A", "text": "Okay. Oh no, the battery is almost dead.", "translation": "好的。糟了，电池快没电了。"},
+   {"speaker": "B", "text": "Then charge it first. Don't worry, it's not a big technical problem.", "translation": "那就先充电。别担心，这不是什么大的技术问题。"}
+  ],
+  "questions": [
+   {"question": "A 遇到了什么问题？", "options": ["有个文件打不开", "忘了邮箱密码", "键盘坏了"], "answer": 0},
+   {"question": "B 认为问题出在哪里？", "options": ["电池太旧了", "文件太大了", "软件太久没更新"], "answer": 2},
+   {"question": "更新之前，A 得先做什么？", "options": ["买一台新电脑", "给电脑充电", "把文件发给 B"], "answer": 1}
+  ]
+ }
+}

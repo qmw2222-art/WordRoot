@@ -1,0 +1,38 @@
+{
+ "lesson": 133,
+ "title": "财富和产业",
+ "words": [
+  {"word": "wealth", "pos": "名词", "meaning": "财富", "ipa": "wɛlθ", "example": "Good health is worth more than wealth.", "translation": "健康比财富更宝贵。", "cue": "和 health 只差第一个字母，两个词押韵。a wealth of 是「大量的、丰富的」。", "answers": ["财产", "钱财", "富有"]},
+  {"word": "wealthy", "pos": "形容词", "meaning": "富有的；富裕的", "ipa": "ˈwɛlθi", "example": "He came from a wealthy family in the south.", "translation": "他出身于南方一个富裕的家庭。", "cue": "wealth 加 y，比 rich 正式，指家底厚、资产多。the wealthy 指「富人」。", "answers": ["有钱的", "富足的", "阔绰的"]},
+  {"word": "fortune", "pos": "名词", "meaning": "一大笔钱；财富；运气", "ipa": "ˈfɔrtʃən", "example": "That car must have cost a fortune.", "translation": "那辆车肯定花了一大笔钱。", "cue": "cost a fortune「贵得要命」，make a fortune「发大财」。还有「运气」的意思。", "answers": ["巨款", "大笔的钱", "财产", "好运"]},
+  {"word": "purchase", "pos": "动词", "meaning": "购买", "ipa": "ˈpɝtʃəs", "example": "You can purchase tickets online or at the door.", "translation": "你可以在网上或在门口购票。", "cue": "buy 的正式说法，网店和合同里常见。也作名词。重音在前，后半读得很轻，不读成 chase。", "answers": ["买", "采购", "购置", "买入"]},
+  {"word": "stock", "pos": "名词", "meaning": "股票；存货", "ipa": "stɑk", "example": "He put half of his money in stocks.", "translation": "他把一半的钱投进了股票。", "cue": "the stock market 是「股市」。指存货时：in stock「有货」，out of stock「卖完了」。", "answers": ["股份", "库存", "股"]},
+  {"word": "estate", "pos": "名词", "meaning": "地产；庄园；遗产", "ipa": "ɪˈsteɪt", "example": "She sells houses for a real estate company.", "translation": "她在一家房地产公司卖房子。", "cue": "最常见的是 real estate「房地产」，real estate agent 是「房产中介」。重音在 state。", "answers": ["房地产", "不动产", "房产"]},
+  {"word": "corporate", "pos": "形容词", "meaning": "公司的；企业的", "ipa": "ˈkɔrpɚət", "example": "He left his corporate job to become a farmer.", "translation": "他辞掉了大公司的工作去当农民。", "cue": "多指大公司的：corporate job「大公司里的工作」。结尾 ate 读得很轻，不读成 eight 的音。", "answers": ["大公司的", "法人的"]},
+  {"word": "firm", "pos": "名词", "meaning": "公司；事务所", "ipa": "fɝm", "example": "She works for a law firm in the city.", "translation": "她在市里的一家律师事务所工作。", "cue": "多指提供专业服务的公司：law firm「律师事务所」。作形容词是「结实的、坚定的」。", "answers": ["商行", "企业", "商号"]},
+  {"word": "sector", "pos": "名词", "meaning": "部门；行业；领域", "ipa": "ˈsɛktɚ", "example": "Many young people want jobs in the public sector.", "translation": "许多年轻人想在公共部门工作。", "cue": "经济里的一大块：public sector「公共部门」，private sector「私营部门」。", "answers": ["产业", "板块"]},
+  {"word": "industrial", "pos": "形容词", "meaning": "工业的", "ipa": "ɪnˈdʌstriəl", "example": "The factory is in an industrial area outside the city.", "translation": "这家工厂在城外的一个工业区里。", "cue": "industry 变 y 为 i 加 al，重音从 in 移到 dus。industrial city 是「工业城市」。", "answers": ["产业的", "工业上的", "工业用的"]},
+  {"word": "labor", "pos": "名词", "meaning": "劳动；人工；劳动力", "ipa": "ˈleɪbɚ", "example": "The price includes parts and labor.", "translation": "这个价格包含零件费和人工费。", "cue": "美式拼 labor，英式拼 labour。labor costs「人工成本」，Labor Day 是美国的「劳动节」。", "answers": ["劳工", "劳力", "劳务"]},
+  {"word": "household", "pos": "名词", "meaning": "家庭；一家人；户", "ipa": "ˈhaʊsˌhoʊld", "example": "Most households in this town have two cars.", "translation": "这个镇上大多数家庭都有两辆车。", "cue": "house 加 hold，住在同一个屋檐下的一家人，统计时就是「户」。也作形容词「家用的」。", "answers": ["住户", "一户人家", "家"]}
+ ],
+ "dialogue": {
+  "title": "汤姆辞职了",
+  "scene": "你和朋友聊起汤姆换工作的事。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear about Tom? He left his corporate job.", "translation": "你听说汤姆的事了吗？他辞掉了大公司的工作。"},
+   {"speaker": "B", "text": "Really? I thought he loved that law firm.", "translation": "真的吗？我还以为他很喜欢那家律师事务所呢。"},
+   {"speaker": "A", "text": "He did, but he wants to work in real estate now.", "translation": "是喜欢，可他现在想做房地产。"},
+   {"speaker": "B", "text": "Is there money in that?", "translation": "干那个能赚钱吗？"},
+   {"speaker": "A", "text": "His uncle made a fortune buying old industrial buildings.", "translation": "他叔叔靠买旧的工业厂房发了大财。"},
+   {"speaker": "B", "text": "Wow. I didn't know he came from a wealthy family.", "translation": "哇。我都不知道他家里这么有钱。"},
+   {"speaker": "A", "text": "Yes, but his uncle says wealth isn't everything.", "translation": "是啊，不过他叔叔说财富不是一切。"},
+   {"speaker": "B", "text": "That's easy to say when you own half the town!", "translation": "半个镇子都是他的，说这话当然容易！"},
+   {"speaker": "A", "text": "True. Anyway, Tom starts his new job next month.", "translation": "也是。反正汤姆下个月就开始新工作了。"}
+  ],
+  "questions": [
+   {"question": "汤姆以前在哪里工作？", "options": ["一家律师事务所", "一家房地产公司", "他叔叔的工厂"], "answer": 0},
+   {"question": "汤姆的叔叔是怎么发财的？", "options": ["靠买卖股票", "靠买旧的工业厂房", "靠开律师事务所"], "answer": 1},
+   {"question": "汤姆什么时候开始新工作？", "options": ["下个星期", "明年", "下个月"], "answer": 2}
+  ]
+ }
+}

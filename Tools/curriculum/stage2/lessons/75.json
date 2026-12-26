@@ -1,0 +1,38 @@
+{
+ "lesson": 75,
+ "title": "又气又失望",
+ "words": [
+  {"word": "annoy", "pos": "动词", "meaning": "使烦恼；惹恼", "ipa": "əˈnɔɪ", "example": "Loud music at night annoys the neighbors.", "translation": "夜里的吵闹音乐让邻居很心烦。", "cue": "让人心烦，比让人 angry 轻一些。后半 noy 和 boy 押韵，重音在后。", "answers": ["打扰", "使生气", "烦扰"]},
+  {"word": "annoyed", "pos": "形容词", "meaning": "恼火的；心烦的", "ipa": "əˈnɔɪd", "example": "She was annoyed because the bus was late again.", "translation": "公交车又晚点了，她很恼火。", "cue": "annoy 加 ed 说的是人自己的感觉：我被惹烦了。后面常跟 with 或 because。", "answers": ["生气的", "烦躁的", "不高兴的"]},
+  {"word": "annoying", "pos": "形容词", "meaning": "烦人的；讨厌的", "ipa": "əˈnɔɪɪŋ", "example": "That noise is really annoying.", "translation": "那个噪音真烦人。", "cue": "annoy 加 ing 说的是让人烦的东西。人是 annoyed，事情是 annoying。", "answers": ["令人讨厌的", "恼人的"]},
+  {"word": "disappointed", "pos": "形容词", "meaning": "失望的", "ipa": "ˌdɪsəˈpɔɪntɪd", "example": "He was disappointed with his test result.", "translation": "他对自己的考试结果很失望。", "cue": "dis 表示「不」，appoint 是「约定」，没按约定来就让人失望。人感到失望用 ed。", "answers": ["沮丧的", "感到失望的"]},
+  {"word": "disappointing", "pos": "形容词", "meaning": "令人失望的", "ipa": "ˌdɪsəˈpɔɪntɪŋ", "example": "The movie was long and disappointing.", "translation": "这部电影又长又让人失望。", "cue": "和 disappointed 是一对：结果 disappointing，人 disappointed。", "answers": ["让人失望的", "扫兴的"]},
+  {"word": "embarrassed", "pos": "形容词", "meaning": "尴尬的；难堪的", "ipa": "ɪmˈbɛrəst", "example": "I felt embarrassed when I forgot her name.", "translation": "我忘了她的名字，觉得很尴尬。", "cue": "当众出丑时脸红的那种感觉。拼写里有两个 r、两个 s，重音在 bar。", "answers": ["不好意思的", "窘迫的", "害羞的"]},
+  {"word": "embarrassing", "pos": "形容词", "meaning": "令人尴尬的", "ipa": "ɪmˈbɛrəsɪŋ", "example": "It was embarrassing to fall in front of everyone.", "translation": "在所有人面前摔倒真让人尴尬。", "cue": "让人脸红的事用 ing：an embarrassing mistake 是「丢人的错误」。", "answers": ["丢人的", "让人难堪的", "令人难堪的"]},
+  {"word": "confuse", "pos": "动词", "meaning": "使困惑；混淆", "ipa": "kənˈfjuz", "example": "These two words often confuse students.", "translation": "这两个词经常把学生弄糊涂。", "cue": "con 是「一起」，fuse 是「混」，混在一起就让人糊涂。重音在后面的 fuse。", "answers": ["把…弄糊涂", "搞混", "弄混"]},
+  {"word": "confused", "pos": "形容词", "meaning": "困惑的；糊涂的", "ipa": "kənˈfjuzd", "example": "I am confused. Which way is the station?", "translation": "我糊涂了。车站在哪个方向？", "cue": "人被弄糊涂了用 ed：I am confused。让人糊涂的事是 confusing。", "answers": ["迷惑的", "搞不清的", "不明白的"]},
+  {"word": "amazed", "pos": "形容词", "meaning": "十分惊讶的", "ipa": "əˈmeɪzd", "example": "We were amazed at how fast she learned to swim.", "translation": "她学游泳这么快，我们都很惊讶。", "cue": "比 surprised 更强，是「大吃一惊、佩服」。常说 amazed at 或 amazed by。", "answers": ["惊讶的", "吃惊的", "惊奇的", "大为惊奇的"]},
+  {"word": "upset", "pos": "形容词", "meaning": "难过的；心烦的", "ipa": "ʌpˈsɛt", "example": "Don't be upset. It was only a small mistake.", "translation": "别难过，这只是个小错误。", "cue": "up 加 set，心情像被打翻了，难过又有点生气。重音在后面的 set。", "answers": ["不高兴的", "沮丧的", "生气的", "使难过"]},
+  {"word": "mood", "pos": "名词", "meaning": "心情；情绪", "ipa": "mud", "example": "He is in a good mood because it is Friday.", "translation": "今天是星期五，所以他心情很好。", "cue": "一时的心情。in a good mood 是心情好，in a bad mood 是心情差，和 food 押韵。", "answers": ["心境", "气氛"]}
+ ],
+ "dialogue": {
+  "title": "他又迟到了",
+  "scene": "朋友看起来不高兴，你问她出了什么事。",
+  "lines": [
+   {"speaker": "A", "text": "You look upset. What happened?", "translation": "你看起来不太高兴。出什么事了？"},
+   {"speaker": "B", "text": "Tom was an hour late again. I am really annoyed.", "translation": "汤姆又迟到了一个小时。我真的很恼火。"},
+   {"speaker": "A", "text": "That is annoying. Did he say sorry?", "translation": "真烦人。他道歉了吗？"},
+   {"speaker": "B", "text": "Yes, but he forgot the tickets too. It was so embarrassing.", "translation": "道歉了，可他还忘了带票。太尴尬了。"},
+   {"speaker": "A", "text": "Oh no. So you did not see the movie?", "translation": "天哪。所以你们没看成电影？"},
+   {"speaker": "B", "text": "We saw a different one. It was disappointing.", "translation": "我们看了另一部，挺让人失望的。"},
+   {"speaker": "A", "text": "I am confused. Why do you still go out with him?", "translation": "我不明白。你为什么还跟他出去？"},
+   {"speaker": "B", "text": "Because he is funny, and I am never angry for long.", "translation": "因为他很有趣，而且我生气从来不会太久。"},
+   {"speaker": "A", "text": "I am amazed. You are in a good mood again already.", "translation": "真佩服你。你这么快心情又好了。"}
+  ],
+  "questions": [
+   {"question": "她为什么恼火？", "options": ["电影票太贵了", "汤姆又迟到了一个小时", "朋友忘了来"], "answer": 1},
+   {"question": "他们最后看的那部电影怎么样？", "options": ["很精彩", "没有看成", "让人失望"], "answer": 2},
+   {"question": "你最后对什么感到吃惊？", "options": ["她这么快心情又好了", "汤姆道歉了", "电影太长了"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "lesson": 158,
+ "title": "多数和少数",
+ "words": [
+  {"word": "additional", "pos": "形容词", "meaning": "额外的；附加的", "ipa": "əˈdɪʃənəl", "example": "There is an additional charge for a second bag.", "translation": "带第二件行李要额外收费。", "cue": "addition 加 al。和 extra 意思一样，更正式：an additional charge 是「额外收费」。", "answers": ["另外的", "追加的", "外加的", "附加"]},
+  {"word": "multiple", "pos": "形容词", "meaning": "多个的；多种的", "ipa": "ˈmʌltəpəl", "example": "The question has multiple correct answers.", "translation": "这道题有多个正确答案。", "cue": "multi 表示「多」。比 many 正式，后面跟复数名词。multiple choice 是「选择题」。", "answers": ["多重的", "多样的", "许多的", "多个"]},
+  {"word": "numerous", "pos": "形容词", "meaning": "许多的；大量的", "ipa": "ˈnumɚəs", "example": "He has visited the city on numerous occasions.", "translation": "他来过这座城市很多次。", "cue": "和 number 同源，就是数目很多，比 many 正式。on numerous occasions 是「多次」。", "answers": ["很多的", "众多的", "无数的"]},
+  {"word": "maximum", "pos": "形容词", "meaning": "最大的；最高的", "ipa": "ˈmæksəməm", "example": "The maximum speed on this road is sixty miles an hour.", "translation": "这条路的最高时速是六十英里。", "cue": "max 就是「最大」，和 minimum 相反。作名词：a maximum of ten people「最多十人」。", "answers": ["最多的", "最大限度", "最大值"]},
+  {"word": "minimum", "pos": "形容词", "meaning": "最小的；最低的", "ipa": "ˈmɪnəməm", "example": "The minimum age for this job is eighteen.", "translation": "这份工作的最低年龄是十八岁。", "cue": "mini 是「小」。minimum wage 是「最低工资」。作名词：a minimum of two years。", "answers": ["最少的", "最低限度", "最小值"]},
+  {"word": "majority", "pos": "名词", "meaning": "大多数；多数", "ipa": "məˈdʒɔrəti", "example": "The majority of students live near the school.", "translation": "大多数学生住在学校附近。", "cue": "学过的 major「主要的」加 ity，重音移到 jor。the majority of 后面跟复数名词。", "answers": ["大部分", "多数人", "过半数"]},
+  {"word": "minority", "pos": "名词", "meaning": "少数；少数群体", "ipa": "maɪˈnɔrəti", "example": "Only a small minority of people disagreed with the plan.", "translation": "只有一小部分人不同意这个计划。", "cue": "和 majority 相反。a small minority of 是「一小部分」。重音在 nor。", "answers": ["少数人", "少部分", "少数派"]},
+  {"word": "minor", "pos": "形容词", "meaning": "较小的；次要的", "ipa": "ˈmaɪnɚ", "example": "It was only a minor accident, and nobody was hurt.", "translation": "那只是一起小事故，没有人受伤。", "cue": "和学过的 major 相反：major 重大，minor 不要紧。a minor problem 是「小问题」。", "answers": ["轻微的", "不重要的", "小的"]},
+  {"word": "slight", "pos": "形容词", "meaning": "轻微的；少量的", "ipa": "slaɪt", "example": "I have a slight headache, but I can still work.", "translation": "我有点头疼，不过还能工作。", "cue": "slightly 去掉 ly。gh 不发音，和 light 押韵。a slight change 是「一点小变化」。", "answers": ["微小的", "细微的", "稍微的", "些微的"]},
+  {"word": "limited", "pos": "形容词", "meaning": "有限的", "ipa": "ˈlɪmətɪd", "example": "We only have a limited amount of time.", "translation": "我们的时间有限。", "cue": "limit「限制」加 ed：被限制住了，数量不多。limited time 是「时间有限」，结尾的 ed 要读出来。", "answers": ["受限的", "受限制的", "不多的"]},
+  {"word": "entire", "pos": "形容词", "meaning": "整个的；全部的", "ipa": "ɪnˈtaɪɚ", "example": "She read the entire book in one weekend.", "translation": "她一个周末就把整本书读完了。", "cue": "学过的 entirely 去掉 ly。和 whole 一样，语气更强：the entire day 是「一整天」。", "answers": ["完整的", "整整的", "全体的", "全部"]},
+  {"word": "absolute", "pos": "形容词", "meaning": "完全的；绝对的", "ipa": "ˈæbsəˌlut", "example": "I have absolute trust in my doctor.", "translation": "我完全信任我的医生。", "cue": "absolutely 去掉 ly，重音移到最前面。加强语气：an absolute beginner 是「纯新手」。", "answers": ["十足的", "彻底的", "绝对"]}
+ ],
+ "dialogue": {
+  "title": "报名海岛一日游",
+  "scene": "你打电话给旅行社，想报名周六的海岛一日游。",
+  "lines": [
+   {"speaker": "A", "text": "Hi, I'd like to join the island tour this Saturday. Are there still seats?", "translation": "你好，我想参加这个周六的海岛游。还有位子吗？"},
+   {"speaker": "B", "text": "Yes, but seats are limited. The maximum is twenty people per boat.", "translation": "有，不过座位有限。每条船最多二十人。"},
+   {"speaker": "A", "text": "I see. How long does the tour take?", "translation": "明白了。行程要多长时间？"},
+   {"speaker": "B", "text": "The entire day. We leave at eight and return around six.", "translation": "一整天。我们八点出发，六点左右回来。"},
+   {"speaker": "A", "text": "Is lunch included in the price?", "translation": "价格里包括午饭吗？"},
+   {"speaker": "B", "text": "Yes. There's only a slight additional charge if you rent a bike on the island.", "translation": "包括。只有在岛上租自行车才需要额外付一点钱。"},
+   {"speaker": "A", "text": "Sounds good. Can I bring my six-year-old son?", "translation": "听起来不错。我可以带我六岁的儿子去吗？"},
+   {"speaker": "B", "text": "Sure, the minimum age is five. The majority of our guests bring their kids.", "translation": "当然可以，最低年龄是五岁。我们大多数客人都带孩子来。"},
+   {"speaker": "A", "text": "Great. Then two tickets, please.", "translation": "太好了。那请给我两张票。"}
+  ],
+  "questions": [
+   {"question": "每条船最多能坐多少人？", "options": ["十二人", "二十人", "六十人"], "answer": 1},
+   {"question": "什么情况下需要额外付一点钱？", "options": ["带孩子一起去", "在岛上吃午饭", "在岛上租自行车"], "answer": 2},
+   {"question": "你的儿子为什么可以参加？", "options": ["最低年龄是五岁，他已经六岁了", "这个周六孩子免费", "他以前参加过"], "answer": 0}
+  ]
+ }
+}

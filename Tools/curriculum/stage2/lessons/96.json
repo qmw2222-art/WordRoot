@@ -1,0 +1,38 @@
+{
+ "lesson": 96,
+ "title": "分析和结论",
+ "words": [
+  {"word": "analyze", "pos": "动词", "meaning": "分析", "ipa": "ˈænəˌlaɪz", "example": "We need to analyze the data before the meeting.", "translation": "开会前我们需要分析这些数据。", "cue": "把东西拆开来细看。美式拼写结尾是 yze，英式是 yse。重音在最前面。", "answers": ["剖析", "解析"]},
+  {"word": "analysis", "pos": "名词", "meaning": "分析", "ipa": "əˈnæləsəs", "example": "Her analysis of the problem was very clear.", "translation": "她对这个问题的分析非常清楚。", "cue": "analyze 的名词，重音移到第二个音节 nal 上。复数很特别：analyses。", "answers": ["分析结果", "解析", "剖析"]},
+  {"word": "define", "pos": "动词", "meaning": "给…下定义；解释", "ipa": "dɪˈfaɪn", "example": "It is hard to define what love is.", "translation": "爱是什么，很难下一个定义。", "cue": "fin 是「界限」，给一个词划清界限就是下定义。重音在后面的 fine。", "answers": ["下定义", "定义", "界定", "阐明"]},
+  {"word": "definition", "pos": "名词", "meaning": "定义；释义", "ipa": "ˌdɛfəˈnɪʃən", "example": "Look up the definition of the word in a dictionary.", "translation": "在词典里查一下这个词的释义。", "cue": "define 的名词。注意读音变了：fine 变成短音 fi，重音移到 ni 上。", "answers": ["解释", "词义"]},
+  {"word": "conclude", "pos": "动词", "meaning": "得出结论；结束", "ipa": "kənˈklud", "example": "The doctors concluded that the water was safe to drink.", "translation": "医生们得出结论：这水可以放心喝。", "cue": "con 加 clude「关上」，把事情收尾：得出结论或结束。include 里也有 clude。", "answers": ["断定", "推断", "下结论", "终止"]},
+  {"word": "conclusion", "pos": "名词", "meaning": "结论；结尾", "ipa": "kənˈkluʒən", "example": "After a long talk, we came to the same conclusion.", "translation": "谈了很久之后，我们得出了同样的结论。", "cue": "conclude 的名词，de 变成 sion。「得出结论」说 come to a conclusion。", "answers": ["结局", "结束", "推论"]},
+  {"word": "summarize", "pos": "动词", "meaning": "总结；概括", "ipa": "ˈsʌmɚˌaɪz", "example": "Please summarize the story in three sentences.", "translation": "请用三句话概括这个故事。", "cue": "sum 是「总和」，加 ize 变成动词：把长的内容缩成几句话。重音在 sum。", "answers": ["概述", "归纳", "摘要"]},
+  {"word": "summary", "pos": "名词", "meaning": "总结；摘要", "ipa": "ˈsʌmɚi", "example": "He wrote a short summary of the report.", "translation": "他给这份报告写了一个简短的摘要。", "cue": "summarize 的名词。别和 summer「夏天」弄混：summary 是三个音节，结尾是 ry。", "answers": ["概要", "概括", "小结", "概述"]},
+  {"word": "examine", "pos": "动词", "meaning": "检查；仔细查看", "ipa": "ɪɡˈzæmɪn", "example": "The doctor examined my eyes carefully.", "translation": "医生仔细检查了我的眼睛。", "cue": "exam「考试」就是从它来的。x 读 gz，重音在 zam。医生检查身体也用它。", "answers": ["审查", "查看", "检验", "考查"]},
+  {"word": "investigate", "pos": "动词", "meaning": "调查", "ipa": "ɪnˈvɛstəˌɡeɪt", "example": "The police are investigating the cause of the fire.", "translation": "警察正在调查起火的原因。", "cue": "vestig 是「足迹」，跟着足迹往里查。警察查案用它，后面直接跟要查的事。", "answers": ["侦查", "调查研究", "查"]},
+  {"word": "determine", "pos": "动词", "meaning": "查明；决定", "ipa": "dɪˈtɝmən", "example": "They are trying to determine what caused the accident.", "translation": "他们正在设法查明事故的原因。", "cue": "学过的 determined「坚定的」就是从它来的。结尾 mine 读轻音，和单词 mine 不同。", "answers": ["确定", "判定", "测定", "下决心"]},
+  {"word": "prove", "pos": "动词", "meaning": "证明", "ipa": "pruv", "example": "Can you prove that you were at home last night?", "translation": "你能证明你昨晚在家吗？", "cue": "o 读长音，和 move 押韵。prove that… 是「证明…」，名词是 proof「证据」。", "answers": ["证实", "验证", "表明"]}
+ ],
+ "dialogue": {
+  "title": "顾客调查报告",
+  "scene": "你和同事正在准备一份关于顾客调查的报告。",
+  "lines": [
+   {"speaker": "A", "text": "Did you analyze the results of our survey?", "translation": "你分析我们的调查结果了吗？"},
+   {"speaker": "B", "text": "Yes. My analysis shows that most customers want faster service.", "translation": "分析了。我的分析显示，大多数顾客想要更快的服务。"},
+   {"speaker": "A", "text": "Can we prove that? The boss will examine every number.", "translation": "我们能证明吗？老板会仔细查看每一个数字。"},
+   {"speaker": "B", "text": "I think so. But first we have to define \"fast.\"", "translation": "我想可以。不过我们得先给「快」下个定义。"},
+   {"speaker": "A", "text": "Good point. Let's say within two days.", "translation": "说得对。就定为两天之内吧。"},
+   {"speaker": "B", "text": "OK. And my conclusion is simple: too many packages arrive late.", "translation": "好。我的结论很简单：太多包裹送晚了。"},
+   {"speaker": "A", "text": "Then we need to investigate why.", "translation": "那我们得调查一下原因。"},
+   {"speaker": "B", "text": "I agree. I'll summarize everything in one page tonight.", "translation": "我同意。今晚我把所有内容总结成一页。"},
+   {"speaker": "A", "text": "Great. Send me the summary before the meeting.", "translation": "太好了。开会前把总结发给我。"}
+  ],
+  "questions": [
+   {"question": "分析显示大多数顾客想要什么？", "options": ["更快的服务", "更低的价格", "更多的商品"], "answer": 0},
+   {"question": "他们把「快」定为多长时间？", "options": ["两小时之内", "一周之内", "两天之内"], "answer": 2},
+   {"question": "同事今晚要做什么？", "options": ["给老板打电话", "把所有内容总结成一页", "重新做一次调查"], "answer": 1}
+  ]
+ }
+}

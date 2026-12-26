@@ -14,6 +14,12 @@ struct StudyJournal: Codable, Equatable {
         var listeningCorrect: Int?
         var speakingDoneAt: Date?
         var speakingSaid: Int?
+        /// A reading passage: its questions were answered, and how many were right.
+        var readingDoneAt: Date?
+        var readingCorrect: Int?
+        /// What was written after a listening talk, and how many words it had.
+        var writingDoneAt: Date?
+        var writingWords: Int?
     }
 
     struct TestResult: Codable, Equatable, Identifiable {

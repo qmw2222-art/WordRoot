@@ -1,0 +1,38 @@
+{
+ "lesson": 90,
+ "title": "在公司",
+ "words": [
+  {"word": "management", "pos": "名词", "meaning": "管理；管理层", "ipa": "ˈmænɪdʒmənt", "example": "She studied business management in college.", "translation": "她在大学学的是企业管理。", "cue": "manage（管理）加 ment 变名词。也指公司的「管理层」。重音在开头 man，不在 age。", "answers": ["经营", "管理部门", "管理人员"]},
+  {"word": "marketing", "pos": "名词", "meaning": "市场营销", "ipa": "ˈmɑrkətɪŋ", "example": "He works in marketing for a car company.", "translation": "他在一家汽车公司做市场营销。", "cue": "market（市场）加 ing：想办法让更多人来买你的东西。做这一行说 work in marketing。", "answers": ["营销", "市场推广", "推销"]},
+  {"word": "client", "pos": "名词", "meaning": "客户；委托人", "ipa": "ˈklaɪənt", "example": "I have a meeting with a client this afternoon.", "translation": "我今天下午要和一位客户开会。", "cue": "请律师、公司替自己办事的人。进店买东西的是 customer。读两个音节：cli-ent。", "answers": ["顾客", "当事人"]},
+  {"word": "brand", "pos": "名词", "meaning": "品牌", "ipa": "brænd", "example": "Which brand of coffee do you usually buy?", "translation": "你平时买哪个牌子的咖啡？", "cue": "商品的牌子。问牌子说 which brand of 加东西。brand new 是「全新的」。", "answers": ["牌子", "商标"]},
+  {"word": "commercial", "pos": "形容词", "meaning": "商业的", "ipa": "kəˈmɝʃəl", "example": "The movie was a big commercial success.", "translation": "这部电影在商业上非常成功。", "cue": "形容和做生意、赚钱有关的事。作名词指电视上的广告：a TV commercial。重音在 mer。", "answers": ["商务的", "商业性的", "贸易的"]},
+  {"word": "agent", "pos": "名词", "meaning": "代理人；经纪人", "ipa": "ˈeɪdʒənt", "example": "A travel agent helped us plan the trip.", "translation": "一位旅行社的代理人帮我们安排了这次行程。", "cue": "替别人办事的人。travel agent 帮你订行程，演员和球员的「经纪人」也是 agent。", "answers": ["代理", "中介", "经纪"]},
+  {"word": "duty", "pos": "名词", "meaning": "职责；义务", "ipa": "ˈduti", "example": "It is my duty to keep the children safe.", "translation": "保证孩子们的安全是我的职责。", "cue": "分内该做的事。on duty 是「在值班」，off duty 是「下班了」。", "answers": ["责任", "本分", "任务"]},
+  {"word": "responsibility", "pos": "名词", "meaning": "责任；职责", "ipa": "riˌspɑnsəˈbɪləti", "example": "Taking care of a pet is a big responsibility.", "translation": "照顾宠物是一份很大的责任。", "cue": "responsible 的名词，ble 变 bility，重音在 bil。常说 take responsibility。", "answers": ["负责", "义务"]},
+  {"word": "shift", "pos": "名词", "meaning": "轮班；班次", "ipa": "ʃɪft", "example": "She works the night shift at the hospital.", "translation": "她在医院上夜班。", "cue": "一段轮班的时间：day shift 是白班，night shift 是夜班。作动词是「移动、转换」。", "answers": ["班", "轮班时间"]},
+  {"word": "presentation", "pos": "名词", "meaning": "报告；演示", "ipa": "ˌprɛzənˈteɪʃən", "example": "I have to give a presentation at work tomorrow.", "translation": "我明天上班要做一个报告。", "cue": "present（展示）加 ation。做报告说 give a presentation。注意重音在 ta。", "answers": ["展示", "演讲", "陈述", "汇报"]},
+  {"word": "performance", "pos": "名词", "meaning": "表现；业绩；演出", "ipa": "pɚˈfɔrməns", "example": "The boss was happy with her performance this year.", "translation": "老板对她今年的表现很满意。", "cue": "perform 加 ance 变名词。工作上指「表现、业绩」，舞台上指「演出」。重音在 for。", "answers": ["表演", "成绩", "绩效"]}
+ ],
+ "dialogue": {
+  "title": "明天的报告",
+  "scene": "你的同事明天要给客户做报告，你去看看她准备得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "Are you ready for the presentation tomorrow?", "translation": "明天的报告你准备好了吗？"},
+   {"speaker": "B", "text": "Almost. The client wants to see our new marketing plan.", "translation": "差不多了。客户想看我们新的营销方案。"},
+   {"speaker": "A", "text": "Who is the client?", "translation": "客户是谁？"},
+   {"speaker": "B", "text": "A big coffee brand. Management says it's very important.", "translation": "一个大咖啡品牌。管理层说这件事非常重要。"},
+   {"speaker": "A", "text": "That's a lot of responsibility. Is anyone helping you?", "translation": "那责任可不小。有人帮你吗？"},
+   {"speaker": "B", "text": "No, everyone else is busy with their own work.", "translation": "没有，其他人都在忙自己的工作。"},
+   {"speaker": "A", "text": "I'm free this afternoon. I can listen to you practice.", "translation": "我今天下午有空，可以听你练一遍。"},
+   {"speaker": "B", "text": "Thanks. It's not your duty, but I really need the help.", "translation": "谢谢。这不是你分内的事，可我真的需要帮忙。"},
+   {"speaker": "A", "text": "No problem. Your performance last time was great.", "translation": "没问题。你上次表现得很棒。"},
+   {"speaker": "B", "text": "I hope this one goes well too.", "translation": "希望这次也能顺利。"}
+  ],
+  "questions": [
+   {"question": "明天的报告是做给谁看的？", "options": ["一个大咖啡品牌", "公司的管理层", "新来的同事"], "answer": 0},
+   {"question": "你打算怎么帮她？", "options": ["替她去做报告", "帮她写营销方案", "今天下午听她练习"], "answer": 2},
+   {"question": "你觉得她上次表现得怎么样？", "options": ["不太顺利", "非常好", "很一般"], "answer": 1}
+  ]
+ }
+}

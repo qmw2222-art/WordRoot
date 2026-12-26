@@ -1,0 +1,39 @@
+{
+ "lesson": 151,
+ "title": "自然和乡村",
+ "words": [
+  {"word": "landscape", "pos": "名词", "meaning": "风景；景色", "ipa": "ˈlændˌskeɪp", "example": "We stopped the car to enjoy the mountain landscape.", "translation": "我们停下车来欣赏山景。", "cue": "land 加 scape「景」，一眼望出去的一大片风景。手机横着拿的方向也叫 landscape。", "answers": ["景观", "风光", "地貌"]},
+  {"word": "wildlife", "pos": "名词", "meaning": "野生动物", "ipa": "ˈwaɪldˌlaɪf", "example": "Please don't feed the wildlife in the park.", "translation": "请不要投喂公园里的野生动物。", "cue": "学过的 wild 加 life，合起来指野外的动物。不可数，不加 s，也不说 a wildlife。", "answers": ["野生生物", "野生动植物"]},
+  {"word": "species", "pos": "名词", "meaning": "物种；种类", "ipa": "ˈspiʃiz", "example": "Over two hundred species of birds live in this forest.", "translation": "这片森林里生活着两百多种鸟。", "cue": "单数、复数都是 species，结尾的 s 一直在。中间的 c 读 sh 的音，重音在最前面。", "answers": ["种", "品种"]},
+  {"word": "creature", "pos": "名词", "meaning": "生物；动物", "ipa": "ˈkritʃɚ", "example": "Strange creatures live at the bottom of the sea.", "translation": "海底生活着一些奇怪的生物。", "cue": "和学过的 create 同源，「被创造出来的活物」。ea 读长音，结尾 ture 和 picture 的结尾一样。", "answers": ["活物", "生灵"]},
+  {"word": "crop", "pos": "名词", "meaning": "庄稼；作物", "ipa": "krɑp", "example": "Rice is the main crop in this area.", "translation": "水稻是这个地区的主要作物。", "cue": "田里种来收的东西，比如水稻、小麦、玉米。a good crop 是「好收成」。和 drop 押韵。", "answers": ["农作物", "收成", "粮食作物"]},
+  {"word": "bush", "pos": "名词", "meaning": "灌木", "ipa": "bʊʃ", "example": "The ball rolled into the bushes behind the house.", "translation": "球滚进了房子后面的灌木丛。", "cue": "比 tree 矮、从根部就分出很多枝的植物。u 读短音，和 push 押韵。", "answers": ["灌木丛", "矮树", "树丛"]},
+  {"word": "stream", "pos": "名词", "meaning": "小溪；溪流", "ipa": "strim", "example": "We crossed a small stream on our walk.", "translation": "散步的时候，我们跨过了一条小溪。", "cue": "比 river 小得多的水流。作动词是「在线播放」，流媒体就叫 streaming。", "answers": ["小河", "溪水", "溪", "水流"]},
+  {"word": "mineral", "pos": "名词", "meaning": "矿物质；矿物", "ipa": "ˈmɪnɚəl", "example": "Milk contains minerals that are good for your bones.", "translation": "牛奶含有对骨骼有益的矿物质。", "cue": "mineral water 就是「矿泉水」。重音在最前面的 min，i 读短音，和 minute 的开头一样。", "answers": ["无机盐", "矿石"]},
+  {"word": "solar", "pos": "形容词", "meaning": "太阳的；太阳能的", "ipa": "ˈsoʊlɚ", "example": "The house gets its power from solar panels on the roof.", "translation": "这栋房子靠屋顶上的太阳能板供电。", "cue": "sol 在拉丁语里是「太阳」。solar energy 是太阳能，the solar system 是太阳系。", "answers": ["太阳能", "日光的"]},
+  {"word": "tropical", "pos": "形容词", "meaning": "热带的", "ipa": "ˈtrɑpɪkəl", "example": "Bananas grow well in tropical countries.", "translation": "香蕉在热带国家长得很好。", "cue": "the tropics 是「热带地区」，加 al 变形容词。tropical fruit 是热带水果。重音在 trop。", "answers": ["热带地区的", "来自热带的"]},
+  {"word": "rural", "pos": "形容词", "meaning": "农村的；乡村的", "ipa": "ˈrʊrəl", "example": "She teaches at a small school in a rural area.", "translation": "她在农村地区的一所小学校教书。", "cue": "两个 r 夹着 u，不好读，放慢了说 ROOR-ul。常说 rural areas「农村地区」。", "answers": ["乡下的", "乡间的", "田园的"]},
+  {"word": "urban", "pos": "形容词", "meaning": "城市的；都市的", "ipa": "ˈɝbən", "example": "More and more people are moving to urban areas.", "translation": "越来越多的人搬到城市地区。", "cue": "指「城里的」，和 rural 是一对。urban areas 是城区，urban life 是都市生活。", "answers": ["城镇的", "市区的", "城里的"]}
+ ],
+ "dialogue": {
+  "title": "搬到乡下以后",
+  "scene": "朋友一家不久前从城里搬到了乡下，你问他住得惯不惯。",
+  "lines": [
+   {"speaker": "A", "text": "How do you like rural life so far?", "translation": "到现在为止，你觉得乡下的生活怎么样？"},
+   {"speaker": "B", "text": "I love it. The landscape is beautiful, and there's a stream behind our house.", "translation": "我很喜欢。风景很美，我们家屋后还有一条小溪。"},
+   {"speaker": "A", "text": "Nice. Do you see much wildlife?", "translation": "真好。能看到很多野生动物吗？"},
+   {"speaker": "B", "text": "Every day. Birds, frogs, and some small creatures I can't name.", "translation": "天天都能看到。鸟、青蛙，还有一些我叫不出名字的小动物。"},
+   {"speaker": "A", "text": "Don't you miss urban life at all?", "translation": "你一点都不想念城市生活吗？"},
+   {"speaker": "B", "text": "Sometimes. The nearest store is half an hour away.", "translation": "有时候会。最近的商店也要半个小时才到。"},
+   {"speaker": "A", "text": "That's far. Do you grow your own food?", "translation": "那挺远的。你们自己种吃的吗？"},
+   {"speaker": "B", "text": "A little. Our neighbor grows crops, and he often gives us vegetables.", "translation": "种一点。邻居种庄稼，常常送菜给我们。"},
+   {"speaker": "A", "text": "And how is the power out there?", "translation": "那边的供电怎么样？"},
+   {"speaker": "B", "text": "No problem. We put solar panels on the roof last month.", "translation": "没问题。我们上个月在屋顶上装了太阳能板。"}
+  ],
+  "questions": [
+   {"question": "朋友觉得乡下的生活怎么样？", "options": ["很喜欢", "太无聊了", "想马上搬回城里"], "answer": 0},
+   {"question": "住在乡下有什么不方便？", "options": ["经常停电", "最近的商店要半小时才到", "晚上太吵"], "answer": 1},
+   {"question": "他们上个月在屋顶上装了什么？", "options": ["电视天线", "一个小花园", "太阳能板"], "answer": 2}
+  ]
+ }
+}

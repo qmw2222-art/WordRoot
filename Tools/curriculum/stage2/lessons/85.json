@@ -1,0 +1,39 @@
+{
+ "lesson": 85,
+ "title": "东南西北",
+ "words": [
+  {"word": "eastern", "pos": "形容词", "meaning": "东部的；东方的", "ipa": "ˈistɚn", "example": "The eastern part of the country gets more rain.", "translation": "这个国家的东部雨水更多。", "cue": "east 加 ern 变成形容词。东南西北四个方向都这样变，重音都在前面。", "answers": ["东边的", "东面的"]},
+  {"word": "western", "pos": "形容词", "meaning": "西部的；西方的", "ipa": "ˈwɛstɚn", "example": "The sun was low in the western sky.", "translation": "太阳低低地挂在西边的天空。", "cue": "west 加 ern。大写的 Western 常指欧美「西方的」：Western food 是「西餐」。", "answers": ["西边的", "西面的"]},
+  {"word": "northern", "pos": "形容词", "meaning": "北部的；北方的", "ipa": "ˈnɔrðɚn", "example": "Winters are long and cold in the northern mountains.", "translation": "北部山区的冬天又长又冷。", "cue": "north 加 ern。注意 th 变成了浊音，和 the 开头的音一样。", "answers": ["北边的", "北面的"]},
+  {"word": "southern", "pos": "形容词", "meaning": "南部的；南方的", "ipa": "ˈsʌðɚn", "example": "Many birds fly to southern countries in winter.", "translation": "很多鸟冬天飞往南方的国家。", "cue": "south 加 ern，但读音变了：ou 读成 sun 里的短音 u，th 也变成浊音。", "answers": ["南边的", "南面的"]},
+  {"word": "central", "pos": "形容词", "meaning": "中心的；中部的", "ipa": "ˈsɛntrəl", "example": "Our hotel is in the central part of the city.", "translation": "我们的酒店在市中心地带。", "cue": "center 的形容词，结尾变成 tral。也指「最重要的」：the central idea。", "answers": ["中央的", "核心的", "中间的"]},
+  {"word": "remote", "pos": "形容词", "meaning": "偏远的；遥远的", "ipa": "rɪˈmoʊt", "example": "He lives in a remote village with no stores.", "translation": "他住在一个偏远的村子里，那里没有商店。", "cue": "离城市很远、人很少。电视「遥控器」是 remote control，重音在后面的 mote。", "answers": ["偏僻的", "边远的", "远程的"]},
+  {"word": "location", "pos": "名词", "meaning": "位置；地点", "ipa": "loʊˈkeɪʃən", "example": "The hotel is in a great location near the beach.", "translation": "这家酒店位置很好，离海滩很近。", "cue": "比 place 正式，指具体在哪儿。用手机发位置就是 send your location。", "answers": ["地方", "场所", "所在地"]},
+  {"word": "locate", "pos": "动词", "meaning": "找出…的位置；定位", "ipa": "ˈloʊˌkeɪt", "example": "The police are trying to locate the missing child.", "translation": "警方正在设法找到那个失踪的孩子。", "cue": "location 的动词。找出某人或某物到底在哪儿，比 find 正式，重音在 lo。", "answers": ["找到", "确定位置", "查明位置"]},
+  {"word": "located", "pos": "形容词", "meaning": "位于；坐落在", "ipa": "ˈloʊˌkeɪtɪd", "example": "The school is located in the center of town.", "translation": "学校位于镇中心。", "cue": "介绍一个地方在哪儿，常用 be located in、on 或 near，比直接说 be in 正式。", "answers": ["坐落于", "处于"]},
+  {"word": "destination", "pos": "名词", "meaning": "目的地", "ipa": "ˌdɛstəˈneɪʃən", "example": "We reached our destination just before dark.", "translation": "我们在天黑前刚好到达了目的地。", "cue": "旅行最后要到的地方。a popular tourist destination 是「热门旅游地」。", "answers": ["终点", "目标地"]},
+  {"word": "port", "pos": "名词", "meaning": "港口", "ipa": "pɔrt", "example": "The ship will stay in port for two days.", "translation": "这艘船将在港口停两天。", "cue": "船停靠的地方。airport 是飞机的「港」，passport 本来是进出港口用的证件。", "answers": ["港", "海港", "码头"]},
+  {"word": "global", "pos": "形容词", "meaning": "全球的；全世界的", "ipa": "ˈɡloʊbəl", "example": "Climate change is a global problem.", "translation": "气候变化是一个全球性的问题。", "cue": "来自 globe「地球」，去 e 加 al。和 worldwide 意思相近：a global problem。", "answers": ["世界的", "全球性的", "环球的"]}
+ ],
+ "dialogue": {
+  "title": "你的家乡在哪儿",
+  "scene": "你认识了来自英格兰的新朋友露西，问起她的家乡。",
+  "lines": [
+   {"speaker": "A", "text": "Where are you from, Lucy?", "translation": "露西，你是哪里人？"},
+   {"speaker": "B", "text": "A small town in the northern part of England.", "translation": "英格兰北部的一个小镇。"},
+   {"speaker": "A", "text": "Is it near London?", "translation": "离伦敦近吗？"},
+   {"speaker": "B", "text": "No, it's far. London is in the southern part.", "translation": "不近，很远。伦敦在南部。"},
+   {"speaker": "A", "text": "I see. Is your town a popular destination for tourists?", "translation": "原来是这样。你们镇是热门的旅游目的地吗？"},
+   {"speaker": "B", "text": "Not really. It's fairly remote, but it's close to an old port.", "translation": "不算是。那里比较偏远，不过离一个老港口很近。"},
+   {"speaker": "A", "text": "That sounds beautiful. How do you get there?", "translation": "听起来很美。怎么去那儿呢？"},
+   {"speaker": "B", "text": "Take a train to the central station, then a bus.", "translation": "先坐火车到中心车站，再坐公共汽车。"},
+   {"speaker": "A", "text": "Can you send me the location? I want to visit next summer.", "translation": "你能把位置发给我吗？我想明年夏天去看看。"},
+   {"speaker": "B", "text": "Sure. You'll love it. The eastern beaches are amazing.", "translation": "当然可以。你一定会喜欢的，东边的海滩美极了。"}
+  ],
+  "questions": [
+   {"question": "露西的家乡在英格兰的哪里？", "options": ["南部", "伦敦附近", "北部"], "answer": 2},
+   {"question": "关于她的家乡，下面哪一项是对的？", "options": ["是热门的旅游目的地", "比较偏远，离一个老港口很近", "坐飞机才能到"], "answer": 1},
+   {"question": "你请露西做什么？", "options": ["把位置发给你", "陪你一起坐火车去", "帮你订车票"], "answer": 0}
+  ]
+ }
+}

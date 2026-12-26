@@ -1,0 +1,39 @@
+{
+ "lesson": 91,
+ "title": "才能和资格",
+ "words": [
+  {"word": "talent", "pos": "名词", "meaning": "天赋；才能", "ipa": "ˈtælənt", "example": "She has a real talent for music.", "translation": "她很有音乐天赋。", "cue": "天生就有的本事。擅长什么用 for：a talent for music。重音在开头 tal。", "answers": ["天分", "才华", "才干", "天资"]},
+  {"word": "talented", "pos": "形容词", "meaning": "有天赋的；有才华的", "ipa": "ˈtæləntɪd", "example": "He is a very talented young singer.", "translation": "他是一位很有才华的年轻歌手。", "cue": "talent 加 ed：有才的。名词加 ed 也能变成形容词，这里的 ed 要单独读成一个音节。", "answers": ["有才能的", "有天分的", "有才的"]},
+  {"word": "experienced", "pos": "形容词", "meaning": "有经验的", "ipa": "ɪkˈspɪriənst", "example": "We need an experienced driver for this trip.", "translation": "这趟行程我们需要一位有经验的司机。", "cue": "experience（经验）加 d。在哪方面有经验用 in：experienced in teaching。", "answers": ["经验丰富的", "老练的", "熟练的"]},
+  {"word": "educated", "pos": "形容词", "meaning": "受过教育的；有教养的", "ipa": "ˈɛdʒəˌkeɪtɪd", "example": "He is well educated and speaks three languages.", "translation": "他受过良好的教育，会说三种语言。", "cue": "educate「教育」加 d。常说 well educated「受过良好教育的」。这里的 d 读成 j 的音。", "answers": ["有文化的", "有学问的", "有知识的"]},
+  {"word": "qualified", "pos": "形容词", "meaning": "有资格的；合格的", "ipa": "ˈkwɑləˌfaɪd", "example": "She is a qualified nurse with ten years of experience.", "translation": "她是一名有十年经验的合格护士。", "cue": "有证书或条件做某事。qualified for 加工作，qualified to 加动词。qu 读 kw 的音。", "answers": ["有资质的", "称职的", "胜任的", "够格的"]},
+  {"word": "qualify", "pos": "动词", "meaning": "有资格；取得资格", "ipa": "ˈkwɑləˌfaɪ", "example": "You need a high score to qualify for the program.", "translation": "你需要拿到高分才有资格参加这个项目。", "cue": "刚学的 qualified 就是它变 y 为 i 再加 ed。qualify for 是「有资格得到或参加」。", "answers": ["合格", "获得资格", "具备资格", "使有资格"]},
+  {"word": "qualification", "pos": "名词", "meaning": "资格；资历", "ipa": "ˌkwɑləfəˈkeɪʃən", "example": "What qualifications do you need for this job?", "translation": "做这份工作需要什么资历？", "cue": "qualify 的名词，常用复数。学历、证书、经验都算 qualifications。重音在 ca。", "answers": ["资质", "资格证书", "学历", "条件"]},
+  {"word": "reliable", "pos": "形容词", "meaning": "可靠的", "ipa": "rɪˈlaɪəbəl", "example": "My old car is slow but very reliable.", "translation": "我的旧车虽然慢，但很可靠。", "cue": "rely（依靠）变 y 为 i 加 able：靠得住的。人、车、消息都能用。重音在 li。", "answers": ["靠得住的", "可信赖的", "可信的", "靠谱的"]},
+  {"word": "competitive", "pos": "形容词", "meaning": "竞争激烈的；好胜的", "ipa": "kəmˈpɛtətɪv", "example": "Getting into this school is very competitive.", "translation": "进这所学校竞争非常激烈。", "cue": "compete（竞争）的形容词。也说价格「有竞争力」：competitive prices。重音在 pet。", "answers": ["有竞争力的", "好强的", "竞争的", "争强好胜的"]},
+  {"word": "organized", "pos": "形容词", "meaning": "有条理的", "ipa": "ˈɔrɡəˌnaɪzd", "example": "She is very organized and never loses anything.", "translation": "她做事很有条理，从来不丢东西。", "cue": "organize（组织）加 d。说人是「做事有条理」，说房间、文件是「井井有条」。", "answers": ["有条不紊的", "井井有条的", "有组织的", "有序的"]},
+  {"word": "relaxed", "pos": "形容词", "meaning": "放松的；轻松的", "ipa": "rɪˈlækst", "example": "I feel relaxed after a long walk.", "translation": "散了很久的步之后，我觉得很放松。", "cue": "relax 加 ed 说人的感觉：I feel relaxed。让人放松的事用学过的 relaxing。", "answers": ["自在的", "悠闲的", "不紧张的"]},
+  {"word": "prepared", "pos": "形容词", "meaning": "有准备的；准备好的", "ipa": "prɪˈpɛrd", "example": "I was not prepared for such a difficult question.", "translation": "这么难的问题，我没有准备。", "cue": "prepare 加 d。对什么有准备用 for。和 ready 比，更强调事先下过功夫。", "answers": ["做好准备的", "有所准备的", "准备充分的"]}
+ ],
+ "dialogue": {
+  "title": "选哪一位",
+  "scene": "同事上午面试了两位应聘者，你来问问情况，一起商量选谁。",
+  "lines": [
+   {"speaker": "A", "text": "Did you meet the two candidates this morning?", "translation": "你今天上午见过那两位应聘者了吗？"},
+   {"speaker": "B", "text": "Yes. Both are qualified, but they are very different.", "translation": "见了。两个人都合格，不过很不一样。"},
+   {"speaker": "A", "text": "Tell me about the first one.", "translation": "跟我说说第一位吧。"},
+   {"speaker": "B", "text": "She is experienced and very organized. She was well prepared, too.", "translation": "她有经验，做事很有条理，而且准备得也很充分。"},
+   {"speaker": "A", "text": "And the second one?", "translation": "那第二位呢？"},
+   {"speaker": "B", "text": "He is young and talented, but he has few qualifications.", "translation": "他年轻有才华，但没什么资历。"},
+   {"speaker": "A", "text": "Was he nervous?", "translation": "他紧张吗？"},
+   {"speaker": "B", "text": "No, he was relaxed and friendly. He seems reliable too.", "translation": "不紧张，他很放松，也很友好。看起来也挺可靠的。"},
+   {"speaker": "A", "text": "It's a competitive job. Who should we choose?", "translation": "这个职位竞争很激烈。我们该选谁呢？"},
+   {"speaker": "B", "text": "I'd choose her. He can learn, but we need experience now.", "translation": "我会选她。他可以慢慢学，但我们现在需要的是经验。"}
+  ],
+  "questions": [
+   {"question": "第一位应聘者有什么特点？", "options": ["年轻有才华", "面试时很紧张", "有经验、做事有条理"], "answer": 2},
+   {"question": "第二位应聘者的不足是什么？", "options": ["不太可靠", "没什么资历", "准备得不充分"], "answer": 1},
+   {"question": "同事最后想选谁？", "options": ["第一位", "两个都选", "第二位"], "answer": 0}
+  ]
+ }
+}

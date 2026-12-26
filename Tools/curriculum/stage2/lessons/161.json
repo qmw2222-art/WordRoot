@@ -1,0 +1,38 @@
+{
+ "lesson": 161,
+ "title": "能力和名声",
+ "words": [
+  {"word": "capacity", "pos": "名词", "meaning": "容量；能力", "ipa": "kəˈpæsəti", "example": "The stadium has a capacity of fifty thousand people.", "translation": "这座体育场能容纳五万人。", "cue": "和 capable 同源。地方或容器能装多少就是 capacity：a capacity of 500。重音在 pa。", "answers": ["容纳量", "容积", "才能"]},
+  {"word": "confidence", "pos": "名词", "meaning": "自信；信心", "ipa": "ˈkɑnfədəns", "example": "She speaks in public with great confidence.", "translation": "她在公众面前讲话非常自信。", "cue": "confident 把 t 换成 ce 变名词。lose confidence 是「失去信心」。", "answers": ["自信心", "把握", "信任"]},
+  {"word": "concentration", "pos": "名词", "meaning": "专注；注意力集中", "ipa": "ˌkɑnsənˈtreɪʃən", "example": "Driving in heavy traffic takes a lot of concentration.", "translation": "在车多的路上开车需要高度专注。", "cue": "学过的 concentrate 去 e 加 ion，重音移到 tra。lose concentration 是「走神」。", "answers": ["专心", "集中", "专注力", "集中精力"]},
+  {"word": "consideration", "pos": "名词", "meaning": "考虑；体贴", "ipa": "kənˌsɪdɚˈeɪʃən", "example": "After careful consideration, we decided to sell the house.", "translation": "经过慎重考虑，我们决定把房子卖掉。", "cue": "consider 加 ation。take … into consideration 是「把…考虑进去」。", "answers": ["思考", "斟酌", "考量", "体谅"]},
+  {"word": "expectation", "pos": "名词", "meaning": "期望；预期", "ipa": "ˌɛkspɛkˈteɪʃən", "example": "The movie did not meet my expectations.", "translation": "这部电影没有达到我的期望。", "cue": "expect 加 ation，重音移到 ta 上。常用复数：meet expectations「达到期望」。", "answers": ["期待", "预料", "指望", "期望值"]},
+  {"word": "imagination", "pos": "名词", "meaning": "想象力；想象", "ipa": "ɪˌmædʒəˈneɪʃən", "example": "You need a lot of imagination to write stories.", "translation": "写故事需要丰富的想象力。", "cue": "imagine 去 e 加 ation，重音移到 na。use your imagination 是「发挥想象力」。", "answers": ["想像力", "想像", "幻想"]},
+  {"word": "popularity", "pos": "名词", "meaning": "受欢迎；流行", "ipa": "ˌpɑpjəˈlɛrəti", "example": "The popularity of online shopping keeps growing.", "translation": "网上购物越来越受欢迎。", "cue": "popular 加 ity，重音移到 lar。grow in popularity 是「越来越受欢迎」。", "answers": ["人气", "普及", "流行度", "受欢迎程度"]},
+  {"word": "presence", "pos": "名词", "meaning": "出席；在场；存在", "ipa": "ˈprɛzəns", "example": "Your presence at the meeting is very important.", "translation": "你出席这次会议非常重要。", "cue": "从 present「在场的」来，把 t 换成 ce，s 读 z。in the presence of 是「当着…的面」。", "answers": ["到场", "出现"]},
+  {"word": "protection", "pos": "名词", "meaning": "保护；防护", "ipa": "prəˈtɛkʃən", "example": "This cream gives good protection from the sun.", "translation": "这种霜防晒效果很好。", "cue": "学过的 protect 加 ion。防什么用 from：protection from the sun 是「防晒」。", "answers": ["保卫", "保障", "防护措施"]},
+  {"word": "preparation", "pos": "名词", "meaning": "准备；准备工作", "ipa": "ˌprɛpɚˈeɪʃən", "example": "Good preparation is the key to a good interview.", "translation": "充分的准备是面试成功的关键。", "cue": "prepare 去 e 加 ation，开头的 e 改读短音。in preparation for 是「为…做准备」。", "answers": ["预备", "筹备"]},
+  {"word": "reputation", "pos": "名词", "meaning": "名声；名誉", "ipa": "ˌrɛpjəˈteɪʃən", "example": "The restaurant has a good reputation for its service.", "translation": "这家餐厅的服务口碑很好。", "cue": "别人对你的总体评价。have a good reputation for … 是「因…口碑好」。重音在 ta。", "answers": ["声誉", "名气", "口碑", "声望"]},
+  {"word": "status", "pos": "名词", "meaning": "地位；身份；状态", "ipa": "ˈstætəs", "example": "Teachers have a high social status in many countries.", "translation": "在很多国家，教师的社会地位很高。", "cue": "social status 是「社会地位」，订单的 status 是「状态」。a 读成字母 A 或 cat 里的 a。", "answers": ["身分", "状况", "社会地位"]}
+ ],
+ "dialogue": {
+  "title": "明天的演讲",
+  "scene": "朋友看起来很紧张，你给她打气。",
+  "lines": [
+   {"speaker": "A", "text": "You look nervous. Is it about tomorrow's speech?", "translation": "你看起来很紧张。是因为明天的演讲吗？"},
+   {"speaker": "B", "text": "Yes, I've lost all my confidence. The hall will be filled to capacity!", "translation": "是啊，我一点信心都没有了。会场会坐得满满的！"},
+   {"speaker": "A", "text": "Don't worry. You've done weeks of preparation.", "translation": "别担心。你已经准备了好几个星期。"},
+   {"speaker": "B", "text": "But everyone has such high expectations. I don't want to hurt the company's reputation.", "translation": "可是大家的期望那么高。我不想损害公司的名声。"},
+   {"speaker": "A", "text": "Just use your imagination. Pretend you're talking to one friend.", "translation": "发挥一下想象力。假装你只是在跟一个朋友说话。"},
+   {"speaker": "B", "text": "That might help. Will you be there?", "translation": "这也许有用。你会去吗？"},
+   {"speaker": "A", "text": "Of course. I'll sit in the front row.", "translation": "当然。我会坐在第一排。"},
+   {"speaker": "B", "text": "Thank you. Your presence means a lot to me.", "translation": "谢谢你。你能到场对我很重要。"},
+   {"speaker": "A", "text": "You'll be great. Now go home and get some sleep.", "translation": "你会讲得很好的。现在回家好好睡一觉吧。"}
+  ],
+  "questions": [
+   {"question": "朋友为什么紧张？", "options": ["她完全没有准备", "明天要在很多人面前演讲", "她要去新公司面试"], "answer": 1},
+   {"question": "你建议她怎么做？", "options": ["想象自己只是在跟一个朋友说话", "把演讲稿再背几遍", "请同事替她上台"], "answer": 0},
+   {"question": "明天你会坐在哪里？", "options": ["最后一排", "会场外面", "第一排"], "answer": 2}
+  ]
+ }
+}

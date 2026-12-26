@@ -1,0 +1,39 @@
+{
+ "lesson": 97,
+ "title": "图表和数据",
+ "words": [
+  {"word": "diagram", "pos": "名词", "meaning": "示意图；图解", "ipa": "ˈdaɪəˌɡræm", "example": "The diagram shows how the machine works.", "translation": "这张示意图说明了机器是怎么工作的。", "cue": "用线条画出结构或原理的图。表示数字的图叫 chart 或 graph。重音在最前面的 di。", "answers": ["图表", "图示", "简图"]},
+  {"word": "statistic", "pos": "名词", "meaning": "统计数字；统计数据", "ipa": "stəˈtɪstɪk", "example": "The statistics show that more people are working from home.", "translation": "统计数据显示，在家工作的人更多了。", "cue": "一个数字是 a statistic，平时多用复数 statistics。重音在 tis 上。", "answers": ["统计资料", "统计", "数据"]},
+  {"word": "percentage", "pos": "名词", "meaning": "百分比；比例", "ipa": "pɚˈsɛntɪdʒ", "example": "A large percentage of students walk to school.", "translation": "有很大一部分学生走路上学。", "cue": "percent 加 age。数字后面用 percent：ten percent；说比例大小用 percentage。", "answers": ["百分率", "百分数", "比率"]},
+  {"word": "category", "pos": "名词", "meaning": "类别；种类", "ipa": "ˈkætəˌɡɔri", "example": "We sorted the books into three categories.", "translation": "我们把这些书分成了三类。", "cue": "按特点分出来的一类。重音在最前面的 cat。复数把 y 变成 ies：categories。", "answers": ["类", "类型", "分类", "范畴"]},
+  {"word": "element", "pos": "名词", "meaning": "要素；元素", "ipa": "ˈɛləmənt", "example": "Surprise is an important element of a good story.", "translation": "出人意料是好故事的一大要素。", "cue": "组成整体的一个基本部分。化学里的「元素」也是它。重音在最前面。", "answers": ["成分", "组成部分", "因素"]},
+  {"word": "function", "pos": "名词", "meaning": "功能；作用", "ipa": "ˈfʌŋkʃən", "example": "This phone has many useful functions.", "translation": "这部手机有很多有用的功能。", "cue": "东西是「干什么用的」。读起来像 funk-shun，重音在前。也可作动词「运转」。", "answers": ["用途", "机能", "职能"]},
+  {"word": "basis", "pos": "名词", "meaning": "基础；根据", "ipa": "ˈbeɪsəs", "example": "Hard work is the basis of her success.", "translation": "努力工作是她成功的基础。", "cue": "和 base「底部」同源。on a daily basis 是「每天」。复数是 bases。", "answers": ["依据", "根基", "基准"]},
+  {"word": "standard", "pos": "名词", "meaning": "标准；水平", "ipa": "ˈstændɚd", "example": "The hotel has very high standards of service.", "translation": "这家酒店的服务水准很高。", "cue": "stand 加 ard，立在那里让大家对照的尺度。常说 high standards「高标准」。", "answers": ["水准", "规范", "规格"]},
+  {"word": "medium", "pos": "形容词", "meaning": "中等的；中号的", "ipa": "ˈmidiəm", "example": "I'd like a medium coffee, please.", "translation": "请给我一杯中杯咖啡。", "cue": "夹在 small 和 large 中间。衣服上的 M 就是它。e 读长音，像 me。", "answers": ["中间的", "适中的", "中型的"]},
+  {"word": "layer", "pos": "名词", "meaning": "层", "ipa": "ˈleɪɚ", "example": "A thin layer of snow covered the ground.", "translation": "地上盖着薄薄的一层雪。", "cue": "lay「铺」加 er，铺上去的一层，和 player 押韵。常说 a layer of snow「一层雪」。", "answers": ["一层", "层次"]},
+  {"word": "length", "pos": "名词", "meaning": "长度", "ipa": "lɛŋkθ", "example": "The length of the table is two meters.", "translation": "这张桌子长两米。", "cue": "long 的名词：o 变成 e，再加 th。strong 变 strength 也是这样。", "answers": ["长", "长短"]},
+  {"word": "surface", "pos": "名词", "meaning": "表面", "ipa": "ˈsɝfəs", "example": "The surface of the lake was as smooth as glass.", "translation": "湖面像玻璃一样平滑。", "cue": "sur「在上面」加 face「脸」，最上面的那层。后半读轻音，不读 face 的音。", "answers": ["表层", "面", "外表", "水面"]}
+ ],
+ "dialogue": {
+  "title": "新夹克的示意图",
+  "scene": "你要做一场介绍新产品的演讲，请同事看看你的示意图。",
+  "lines": [
+   {"speaker": "A", "text": "Can you look at this diagram for my presentation?", "translation": "你能帮我看看演讲用的这张示意图吗？"},
+   {"speaker": "B", "text": "Sure. What does it show?", "translation": "当然。图上画的是什么？"},
+   {"speaker": "A", "text": "Our new winter jacket. It has three layers.", "translation": "我们的新款冬季夹克。它有三层。"},
+   {"speaker": "B", "text": "I see. What is the function of the middle layer?", "translation": "明白了。中间那层有什么作用？"},
+   {"speaker": "A", "text": "It keeps you warm. And the surface keeps the rain out.", "translation": "保暖。表面那层可以挡雨。"},
+   {"speaker": "B", "text": "Nice. Do you have any statistics about sales?", "translation": "不错。你有销售方面的统计数据吗？"},
+   {"speaker": "A", "text": "Yes. A large percentage of our customers buy the medium size.", "translation": "有。我们很大一部分顾客买的是中号。"},
+   {"speaker": "B", "text": "Good. How long is your presentation?", "translation": "好。你的演讲有多长？"},
+   {"speaker": "A", "text": "Twenty minutes. Is that length all right?", "translation": "二十分钟。这个长度合适吗？"},
+   {"speaker": "B", "text": "That's the standard length. Perfect.", "translation": "这是标准长度，正合适。"}
+  ],
+  "questions": [
+   {"question": "示意图上画的是什么？", "options": ["一台新机器", "公司的新办公室", "一件新款冬季夹克"], "answer": 2},
+   {"question": "夹克表面那层有什么作用？", "options": ["保暖", "挡雨", "让夹克更轻"], "answer": 1},
+   {"question": "很大一部分顾客买哪个尺码？", "options": ["中号", "小号", "大号"], "answer": 0}
+  ]
+ }
+}

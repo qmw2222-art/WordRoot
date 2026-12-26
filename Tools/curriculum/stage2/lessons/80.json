@@ -1,0 +1,38 @@
+{
+ "lesson": 80,
+ "title": "家里的东西",
+ "words": [
+  {"word": "sink", "pos": "名词", "meaning": "水槽；洗碗池", "ipa": "sɪŋk", "example": "Put the dirty dishes in the sink, please.", "translation": "请把脏盘子放进水槽里。", "cue": "厨房和浴室里接水、洗东西的池子。作动词是「下沉」：The boat is sinking。", "answers": ["水池", "洗手池", "洗涤槽"]},
+  {"word": "tube", "pos": "名词", "meaning": "管子；软管", "ipa": "tub", "example": "This tube of hand cream is almost empty.", "translation": "这管护手霜快用完了。", "cue": "细长的管子，也指能挤的软管：a tube of cream 是「一管药膏」。美式读法 u 读长音，像 too 加 b。", "answers": ["管", "筒", "管状物"]},
+  {"word": "string", "pos": "名词", "meaning": "细绳；线", "ipa": "strɪŋ", "example": "She tied the box with a piece of string.", "translation": "她用一段细绳把盒子捆了起来。", "cue": "捆东西用的细绳，比缝衣服的 thread 粗。a piece of string 是「一段绳子」。琴弦也叫这个词。", "answers": ["绳子", "细线", "线绳"]},
+  {"word": "mess", "pos": "名词", "meaning": "脏乱；一团糟", "ipa": "mɛs", "example": "Your room is a mess. Please clean it up.", "translation": "你的房间乱糟糟的，请收拾一下。", "cue": "又脏又乱的样子，前面常加 a：What a mess 是「真乱啊」，make a mess 是「弄得一团糟」。", "answers": ["混乱", "杂乱", "凌乱", "乱七八糟"]},
+  {"word": "stuff", "pos": "名词", "meaning": "东西；物品", "ipa": "stʌf", "example": "Don't leave your stuff all over the floor.", "translation": "别把你的东西扔得满地都是。", "cue": "口语里什么东西都能叫 stuff，和 things 差不多，但不可数：不加 s，说 a lot of stuff。", "answers": ["物件", "玩意儿", "杂物"]},
+  {"word": "underwear", "pos": "名词", "meaning": "内衣", "ipa": "ˈʌndɚˌwɛr", "example": "I packed socks and underwear for the trip.", "translation": "我为这次旅行装了袜子和内衣。", "cue": "under 加 wear，穿在里面的衣服。不可数，不加 s，也不说 an underwear。", "answers": ["内衣裤", "内裤", "贴身衣物"]},
+  {"word": "costume", "pos": "名词", "meaning": "戏服；化装服", "ipa": "ˈkɑstum", "example": "The kids wore animal costumes to the party.", "translation": "孩子们穿着动物服装去参加晚会。", "cue": "演戏、过节或化装晚会穿的整套服装，不是平时穿的 clothes。重音在最前面的 cos。", "answers": ["演出服", "戏装", "服装", "装扮"]},
+  {"word": "cap", "pos": "名词", "meaning": "帽子；盖子", "ipa": "kæp", "example": "He always wears a baseball cap outdoors.", "translation": "他在户外总是戴一顶棒球帽。", "cue": "前面带帽舌的软帽，比如 baseball cap；hat 是四周有边的帽子。瓶盖、笔帽也叫 cap。", "answers": ["鸭舌帽", "便帽", "盖"]},
+  {"word": "dressed", "pos": "形容词", "meaning": "穿好衣服的", "ipa": "drɛst", "example": "Get dressed quickly. The bus comes in ten minutes.", "translation": "快穿好衣服，公交车十分钟后就到。", "cue": "dress 加 ed，「穿着衣服的」。get dressed 是「穿衣服」。结尾的 ed 读成 t 的音。", "answers": ["穿着衣服的", "穿戴好的", "穿着的"]},
+  {"word": "hang", "pos": "动词", "meaning": "悬挂；挂", "ipa": "hæŋ", "example": "You can hang your coat behind the door.", "translation": "你可以把外套挂在门后面。", "cue": "把东西挂起来。过去式不规则，是 hung。hang up your coat 是「把外套挂好」。", "answers": ["吊", "挂起", "晾"]},
+  {"word": "fasten", "pos": "动词", "meaning": "系牢；扣紧", "ipa": "ˈfæsən", "example": "Please fasten your seat belt before we leave.", "translation": "出发前请系好安全带。", "cue": "字母 t 不发音。fast 有「牢」的意思，加 en 变成动词「弄牢」，扣子、安全带都用它。", "answers": ["系好", "系紧", "扣住", "固定"]},
+  {"word": "attach", "pos": "动词", "meaning": "附上；系上", "ipa": "əˈtætʃ", "example": "I attached a photo to my email.", "translation": "我在邮件里附了一张照片。", "cue": "attach A to B 是「把 A 附在或固定在 B 上」，邮件加附件也用它。两个 t，重音在后面。", "answers": ["贴上", "连接", "固定", "附加"]}
+ ],
+ "dialogue": {
+  "title": "乱糟糟的房间",
+  "scene": "孩子今晚要参加学校的化装晚会，妈妈走进他的房间一看。",
+  "lines": [
+   {"speaker": "A", "text": "Your room is a mess! Why is all this stuff on the floor?", "translation": "你的房间真乱！这些东西怎么都在地上？"},
+   {"speaker": "B", "text": "I can't find my costume for the school party tonight.", "translation": "我找不到今晚学校晚会要穿的服装了。"},
+   {"speaker": "A", "text": "Of course you can't. You never hang your clothes up.", "translation": "当然找不到了。你从来不把衣服挂起来。"},
+   {"speaker": "B", "text": "Found it! It was under my bed. But where is the cap?", "translation": "找到了！在我床底下。可是帽子在哪儿呢？"},
+   {"speaker": "A", "text": "I saw a cap by the bathroom sink this morning.", "translation": "今天早上我在浴室水槽旁边看到一顶帽子。"},
+   {"speaker": "B", "text": "Thanks, Mom. Can you fasten the buttons on the back for me?", "translation": "谢谢妈妈。你能帮我把后面的扣子扣上吗？"},
+   {"speaker": "A", "text": "Sure. Now get dressed quickly. The party starts at six.", "translation": "没问题。现在快把衣服穿好，晚会六点开始。"},
+   {"speaker": "B", "text": "I'll be ready in five minutes.", "translation": "我五分钟就好。"},
+   {"speaker": "A", "text": "Good. And tomorrow you clean up this mess!", "translation": "好。明天你得把这一团乱收拾干净！"}
+  ],
+  "questions": [
+   {"question": "孩子在找什么？", "options": ["学校的作业", "晚会上要穿的服装", "一双袜子"], "answer": 1},
+   {"question": "帽子在哪里？", "options": ["浴室水槽旁边", "床底下", "门后面"], "answer": 0},
+   {"question": "晚会几点开始？", "options": ["四点", "五点", "六点"], "answer": 2}
+  ]
+ }
+}

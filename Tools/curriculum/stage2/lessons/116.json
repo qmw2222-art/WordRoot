@@ -1,0 +1,38 @@
+{
+ "lesson": 116,
+ "title": "向前、向后",
+ "words": [
+  {"word": "ahead", "pos": "副词", "meaning": "向前；在前面；提前", "ipa": "əˈhɛd", "example": "Go straight ahead and turn left at the bank.", "translation": "一直往前走，到银行那里左转。", "cue": "a 加 head，朝着头的方向。go straight ahead 是「一直往前走」，重音在 head。", "answers": ["往前", "前方", "朝前"]},
+  {"word": "apart", "pos": "副词", "meaning": "相距；分开", "ipa": "əˈpɑrt", "example": "The two houses are about a mile apart.", "translation": "这两座房子相距大约一英里。", "cue": "a 加 part，成了分开的部分。apart from 是「除了…以外」，重音在 part。", "answers": ["相隔", "分离", "分开地"]},
+  {"word": "backward", "pos": "副词", "meaning": "向后；倒着", "ipa": "ˈbækwɚd", "example": "She took two steps backward to get a better look.", "translation": "她往后退了两步，想看得更清楚些。", "cue": "back 加 ward「朝…方向」，和学过的 forward 相反。count backward 是「倒着数」。", "answers": ["往后", "朝后", "倒退"]},
+  {"word": "directly", "pos": "副词", "meaning": "直接地；径直", "ipa": "dɚˈɛktli", "example": "This train goes directly to the airport.", "translation": "这趟火车直达机场。", "cue": "学过的 direct 加 ly。中间不停、不绕路就是 directly，也指「直接」跟某人说。", "answers": ["直接", "直达", "一直"]},
+  {"word": "block", "pos": "名词", "meaning": "街区；大块", "ipa": "blɑk", "example": "My office is only two blocks from the station.", "translation": "我的办公室离车站只有两个街区。", "cue": "美国人用它说距离：two blocks 就是走过两个路口。作动词是「挡住、堵住」。", "answers": ["街段", "一块", "方块"]},
+  {"word": "flow", "pos": "动词", "meaning": "流；流动", "ipa": "floʊ", "example": "The river flows through the middle of the city.", "translation": "这条河从城市中间流过。", "cue": "水、车、人群顺着一个方向不停地动。和 slow 押韵。也作名词：the flow of traffic。", "answers": ["流淌", "流过", "流通"]},
+  {"word": "bend", "pos": "动词", "meaning": "弯曲；弯腰", "ipa": "bɛnd", "example": "Bend your knees when you lift something heavy.", "translation": "搬重物的时候要弯曲膝盖。", "cue": "过去式不规则，是 bent。bend down 是「弯下腰」。也作名词，指路上的「弯道」。", "answers": ["使弯曲", "弯", "屈", "转弯"]},
+  {"word": "lay", "pos": "动词", "meaning": "放置；平放；铺", "ipa": "leɪ", "example": "Lay the map on the table so we can all see it.", "translation": "把地图平放在桌上，这样我们都能看到。", "cue": "把东西轻轻平放下来，后面一定跟东西。过去式是 laid。别和 lie「躺」弄混。", "answers": ["放", "摆放", "铺设"]},
+  {"word": "shine", "pos": "动词", "meaning": "照耀；发光", "ipa": "ʃaɪn", "example": "The sun is shining, so let's eat outside.", "translation": "阳光明媚，我们到外面吃吧。", "cue": "太阳、灯、星星发出亮光。过去式不规则，是 shone。和 line、nine 押韵。", "answers": ["发亮", "照射", "闪耀", "照"]},
+  {"word": "weigh", "pos": "动词", "meaning": "重量为；称…的重量", "ipa": "weɪ", "example": "The baby weighs about eight pounds.", "translation": "这个宝宝重约八磅。", "cue": "学过的 weight 是名词，weigh 是动词。gh 不发音，读起来和 way 一样。", "answers": ["重", "称重", "称", "有…重"]},
+  {"word": "wonder", "pos": "动词", "meaning": "想知道；纳闷", "ipa": "ˈwʌndɚ", "example": "I wonder why she didn't call me back.", "translation": "我想知道她为什么没给我回电话。", "cue": "心里好奇、想知道，后面常跟 why、what、if。学过的 wonderful 就是它加 ful。", "answers": ["好奇", "疑惑", "琢磨", "想弄明白"]}
+ ],
+ "dialogue": {
+  "title": "去河边公园怎么走",
+  "scene": "你在街上向一位路人打听去河边公园怎么走。",
+  "lines": [
+   {"speaker": "A", "text": "Excuse me. How do I get to the river park?", "translation": "打扰一下。请问去河边公园怎么走？"},
+   {"speaker": "B", "text": "Go straight ahead for three blocks. Then turn left at the bridge.", "translation": "一直往前走三个街区，然后在桥那里左转。"},
+   {"speaker": "A", "text": "Does this street go directly to the bridge?", "translation": "这条街直接通到桥那里吗？"},
+   {"speaker": "B", "text": "Yes. The road bends a little, but don't turn anywhere.", "translation": "是的。路有一点弯，但你哪儿也不用拐。"},
+   {"speaker": "A", "text": "Is it far? My bag weighs a lot.", "translation": "远吗？我的包很重。"},
+   {"speaker": "B", "text": "No, only about ten minutes on foot.", "translation": "不远，走路只要十分钟左右。"},
+   {"speaker": "A", "text": "Good. I wonder if the park is busy today.", "translation": "那就好。不知道今天公园里人多不多。"},
+   {"speaker": "B", "text": "Probably. The sun is shining, so a lot of people will be there.", "translation": "应该挺多的。今天阳光这么好，很多人都会去那儿。"},
+   {"speaker": "A", "text": "Then I'll hurry. Thank you so much.", "translation": "那我得快点了。太感谢你了。"},
+   {"speaker": "B", "text": "You're welcome. Enjoy the park.", "translation": "不客气。祝你在公园玩得开心。"}
+  ],
+  "questions": [
+   {"question": "去河边公园应该怎么走？", "options": ["往回走三个街区", "一直往前走三个街区，到桥那里左转", "一直往前走，到桥那里右转"], "answer": 1},
+   {"question": "你为什么问远不远？", "options": ["因为包很重", "因为天快黑了", "因为公园快关门了"], "answer": 0},
+   {"question": "路人觉得今天公园里人多吗？", "options": ["不多，因为大家都在上班", "他说不清楚", "应该很多，因为阳光很好"], "answer": 2}
+  ]
+ }
+}

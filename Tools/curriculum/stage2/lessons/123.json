@@ -1,0 +1,39 @@
+{
+ "lesson": 123,
+ "title": "称赞和原谅",
+ "words": [
+  {"word": "praise", "pos": "动词", "meaning": "表扬；称赞", "ipa": "preɪz", "example": "The teacher praised her for her hard work.", "translation": "老师表扬了她的努力。", "cue": "praise 人 for 事：因某事表扬某人。也作名词。读音和 raise 押韵。", "answers": ["赞扬", "夸奖", "赞美", "夸"]},
+  {"word": "forgive", "pos": "动词", "meaning": "原谅", "ipa": "fɚˈɡɪv", "example": "Please forgive me for being late.", "translation": "请原谅我迟到了。", "cue": "for 加 give，变化也跟 give 一样：forgave、forgiven。forgive 人 for 事。", "answers": ["宽恕", "饶恕", "谅解"]},
+  {"word": "deserve", "pos": "动词", "meaning": "应得；值得", "ipa": "dɪˈzɝv", "example": "You worked hard all year. You deserve a long vacation.", "translation": "你辛苦工作了一整年，休个长假是应得的。", "cue": "好事坏事都能用：You deserve it 可以是「这是你应得的」，也可以是「你活该」。s 读 z。", "answers": ["应该得到", "应受", "配得上"]},
+  {"word": "honor", "pos": "名词", "meaning": "荣幸；荣誉", "ipa": "ˈɑnɚ", "example": "It's a great honor to work with you.", "translation": "能和您一起工作是我莫大的荣幸。", "cue": "h 不发音，和 honest、hour 一样，所以说 an honor。英式拼作 honour。", "answers": ["光荣", "荣耀", "名誉"]},
+  {"word": "trust", "pos": "动词", "meaning": "信任；相信", "ipa": "trʌst", "example": "I trust her completely. She has never lied to me.", "translation": "我完全信任她，她从没对我撒过谎。", "cue": "trust 是相信这个人靠得住；believe 是相信某句话是真的。Trust me「相信我」。", "answers": ["信赖", "信得过"]},
+  {"word": "rely", "pos": "动词", "meaning": "依靠；信赖", "ipa": "rɪˈlaɪ", "example": "You can always rely on him for help.", "translation": "需要帮忙的时候，你总是可以依靠他。", "cue": "后面一定跟 on：rely on。学过的 reliable「可靠的」就是从它来的。重音在后面的 ly。", "answers": ["依赖", "指望", "靠"]},
+  {"word": "guarantee", "pos": "动词", "meaning": "保证；担保", "ipa": "ˌɡɛrənˈti", "example": "I can't guarantee that we will win the game.", "translation": "我不能保证我们会赢得这场比赛。", "cue": "重音在最后的 tee。gu 里的 u 不发音，结尾两个 e。也作名词：「保证；保修」。", "answers": ["确保", "保障", "打包票"]},
+  {"word": "swear", "pos": "动词", "meaning": "发誓；说脏话", "ipa": "swɛr", "example": "I swear I didn't tell anyone your secret.", "translation": "我发誓，我没把你的秘密告诉任何人。", "cue": "和 wear 押韵，变化也一样：swore、sworn。I swear「我发誓」。另一个意思是说脏话。", "answers": ["起誓", "宣誓", "骂人", "咒骂"]},
+  {"word": "beg", "pos": "动词", "meaning": "恳求；乞讨", "ipa": "bɛɡ", "example": "He begged her to stay one more day.", "translation": "他恳求她再多留一天。", "cue": "beg 人 to do：求某人做某事。过去式双写 g：begged。I beg you 是「求你了」。", "answers": ["乞求", "请求", "哀求", "央求"]},
+  {"word": "urge", "pos": "动词", "meaning": "力劝；敦促", "ipa": "ɝdʒ", "example": "The doctor urged him to stop smoking.", "translation": "医生力劝他戒烟。", "cue": "urge 人 to do：再三劝某人去做，比 advise 更急切。只有一个音节，g 读 j 的音。", "answers": ["催促", "极力劝说", "督促", "劝告"]},
+  {"word": "owe", "pos": "动词", "meaning": "欠（钱）；欠（人情）", "ipa": "oʊ", "example": "I owe you twenty dollars for the tickets.", "translation": "买票的钱，我还欠你二十美元。", "cue": "读音和字母 O 一样，we 不出声。owe 人 钱。I owe you one 是「我欠你一个人情」。", "answers": ["欠", "欠债", "亏欠"]},
+  {"word": "hesitate", "pos": "动词", "meaning": "犹豫", "ipa": "ˈhɛzəˌteɪt", "example": "Don't hesitate to call me if you need help.", "translation": "需要帮忙的话，尽管给我打电话，别犹豫。", "cue": "s 读 z，重音在最前面。Don't hesitate to… 是客气话：「尽管…，别客气」。", "answers": ["迟疑", "踌躇", "犹豫不决"]}
+ ],
+ "dialogue": {
+  "title": "这次一定到",
+  "scene": "你错过了朋友的生日晚餐，现在向她道歉。",
+  "lines": [
+   {"speaker": "A", "text": "I'm so sorry I missed your birthday dinner. Please forgive me.", "translation": "真对不起，我错过了你的生日晚餐。请原谅我。"},
+   {"speaker": "B", "text": "You promised to come. I trusted you.", "translation": "你答应过要来的。我那么相信你。"},
+   {"speaker": "A", "text": "I know. I swear it won't happen again.", "translation": "我知道。我发誓不会再有下次了。"},
+   {"speaker": "B", "text": "You said that last time, too.", "translation": "你上次也是这么说的。"},
+   {"speaker": "A", "text": "You're right. I don't deserve a friend like you.", "translation": "你说得对。我不配有你这样的朋友。"},
+   {"speaker": "B", "text": "You don't have to beg. I forgive you.", "translation": "你不用求我。我原谅你了。"},
+   {"speaker": "A", "text": "Thank you. I owe you a big dinner this Saturday.", "translation": "谢谢你。我欠你一顿大餐，就这个星期六吧。"},
+   {"speaker": "B", "text": "Can you guarantee you'll be there on time?", "translation": "你能保证准时到吗？"},
+   {"speaker": "A", "text": "Yes! You can rely on me this time.", "translation": "能！这次你可以指望我。"},
+   {"speaker": "B", "text": "Okay. Then I won't hesitate to order the most expensive dish.", "translation": "好吧。那我可要毫不犹豫地点最贵的那道菜了。"}
+  ],
+  "questions": [
+   {"question": "你为什么向朋友道歉？", "options": ["你错过了她的生日晚餐", "你忘了还她钱", "你把她的秘密告诉了别人"], "answer": 0},
+   {"question": "你打算怎么补偿她？", "options": ["送她一份生日礼物", "陪她去看电影", "星期六请她吃一顿大餐"], "answer": 2},
+   {"question": "朋友最后说她会做什么？", "options": ["自己付晚饭的钱", "点最贵的那道菜", "再也不相信你了"], "answer": 1}
+  ]
+ }
+}

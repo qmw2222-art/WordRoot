@@ -1,0 +1,38 @@
+{
+ "lesson": 159,
+ "title": "内部的、实际的",
+ "words": [
+  {"word": "internal", "pos": "形容词", "meaning": "内部的；体内的", "ipa": "ɪnˈtɝnəl", "example": "The company sent an internal email to all its staff.", "translation": "公司给全体员工发了一封内部邮件。", "cue": "in 表示「里面」，和下一个词 external 相反。internal email 是公司内部邮件，重音在 ter。", "answers": ["内在的", "里面的", "内部"]},
+  {"word": "external", "pos": "形容词", "meaning": "外部的；外面的", "ipa": "ɪkˈstɝnəl", "example": "The external walls of the building need new paint.", "translation": "这栋楼的外墙需要重新粉刷。", "cue": "ex 表示「向外」，和 internal 是一对。药上写 for external use only 是「仅供外用」。", "answers": ["外在的", "外界的", "对外的", "外部"]},
+  {"word": "domestic", "pos": "形容词", "meaning": "国内的；家庭的", "ipa": "dəˈmɛstɪk", "example": "Domestic flights are usually cheaper than international ones.", "translation": "国内航班通常比国际航班便宜。", "cue": "dom 是「家」。domestic flight 是「国内航班」，domestic work 是「家务」。", "answers": ["本国的", "家用的", "家务的", "家里的"]},
+  {"word": "regional", "pos": "形容词", "meaning": "地区的；区域的", "ipa": "ˈridʒənəl", "example": "The regional news comes on right after the national news.", "translation": "地方新闻紧接在全国新闻之后播出。", "cue": "学过的 region 加 al，g 读 j 的音。regional office 是「地区办事处」。", "answers": ["地方的", "区域性的", "地区性的"]},
+  {"word": "actual", "pos": "形容词", "meaning": "实际的；真实的", "ipa": "ˈæktʃuəl", "example": "The actual cost was much higher than we expected.", "translation": "实际费用比我们预想的高得多。", "cue": "学过的 actually 去掉 ly。它不是「现在的」，而是「实际上的」：the actual cost 实际费用。", "answers": ["真正的", "实际上的", "确实的"]},
+  {"word": "apparent", "pos": "形容词", "meaning": "明显的；表面上的", "ipa": "əˈpɛrənt", "example": "It was apparent from her face that she was tired.", "translation": "从她脸上明显看得出她很累。", "cue": "apparently 去掉 ly：一看就知道的。for no apparent reason 是「无缘无故」。", "answers": ["显然的", "显而易见的", "看得出的", "貌似的"]},
+  {"word": "potential", "pos": "形容词", "meaning": "潜在的；可能的", "ipa": "pəˈtɛnʃəl", "example": "We need to find more potential customers.", "translation": "我们需要找到更多潜在客户。", "cue": "指将来有可能成为的：a potential customer 是「潜在客户」。作名词是「潜力」。ti 读 sh 的音。", "answers": ["有可能的", "有潜力的", "潜力"]},
+  {"word": "intended", "pos": "形容词", "meaning": "预期的；计划中的", "ipa": "ɪnˈtɛndɪd", "example": "The plan did not have the intended effect.", "translation": "这个计划没有达到预期的效果。", "cue": "学过的 intend 加 ed：原本想要的。be intended for 是「专为…准备的」。结尾的 ed 要读出来。", "answers": ["打算的", "预定的", "原定的", "有意的"]},
+  {"word": "convinced", "pos": "形容词", "meaning": "确信的；深信的", "ipa": "kənˈvɪnst", "example": "I am convinced that she is telling the truth.", "translation": "我确信她说的是实话。", "cue": "学过的 convince「说服」加 d：被说服了，所以深信不疑。常说 I'm convinced that…。", "answers": ["坚信的", "相信的", "信服的", "肯定的"]},
+  {"word": "confusing", "pos": "形容词", "meaning": "令人困惑的；难懂的", "ipa": "kənˈfjuzɪŋ", "example": "The instructions were so confusing that I gave up.", "translation": "说明写得太让人糊涂，我就放弃了。", "cue": "和学过的 confused 是一对：事情让人糊涂用 ing，人被弄糊涂用 ed。", "answers": ["让人糊涂的", "使人困惑的", "费解的", "混乱的"]},
+  {"word": "unexpected", "pos": "形容词", "meaning": "意外的；想不到的", "ipa": "ˌʌnɪkˈspɛktɪd", "example": "We had an unexpected visitor late last night.", "translation": "昨天深夜我们家来了一位不速之客。", "cue": "un「不」加学过的 expected「预料中的」：没料到的。an unexpected result 是「意外的结果」。", "answers": ["出乎意料的", "意想不到的", "没想到的", "突然的"]},
+  {"word": "unknown", "pos": "形容词", "meaning": "未知的；不出名的", "ipa": "ʌnˈnoʊn", "example": "The cause of the fire is still unknown.", "translation": "起火的原因仍然不明。", "cue": "un 加 know 的过去分词 known：没人知道的。k 不发音，两个 n 连着读，重音在后。", "answers": ["不明的", "不知道的", "陌生的", "无名的"]}
+ ],
+ "dialogue": {
+  "title": "一封让人糊涂的邮件",
+  "scene": "早上公司发了一封内部邮件，你和同事聊起这件事。",
+  "lines": [
+   {"speaker": "A", "text": "Did you see the internal email this morning?", "translation": "你看到今天早上的内部邮件了吗？"},
+   {"speaker": "B", "text": "Yes, and it was unexpected. Is our team really moving to the regional office?", "translation": "看到了，真没想到。我们团队真的要搬到地区办事处去吗？"},
+   {"speaker": "A", "text": "Apparently. But the actual date is still unknown.", "translation": "看来是的。不过具体日期还不知道。"},
+   {"speaker": "B", "text": "The email was so confusing. I had to read it three times.", "translation": "那封邮件太让人糊涂了。我不得不读了三遍。"},
+   {"speaker": "A", "text": "Me too. I'm convinced that even our manager doesn't know the details.", "translation": "我也是。我敢肯定连我们经理都不清楚细节。"},
+   {"speaker": "B", "text": "Well, the new office is closer to my home, so I don't mind.", "translation": "嗯，新办公室离我家更近，所以我不介意。"},
+   {"speaker": "A", "text": "Lucky you. For me it means an hour on the train every day.", "translation": "你真走运。对我来说，这意味着每天要坐一个小时火车。"},
+   {"speaker": "B", "text": "Then ask about working from home. That's one potential solution.", "translation": "那你问问能不能在家工作。这也许是个办法。"},
+   {"speaker": "A", "text": "Good idea. I'll bring it up at Friday's meeting.", "translation": "好主意。我在周五的会上提一下。"}
+  ],
+  "questions": [
+   {"question": "那封内部邮件说了什么事？", "options": ["你们团队要搬到地区办事处", "公司要换一位新经理", "周五的会议取消了"], "answer": 0},
+   {"question": "搬过去的具体日期定了吗？", "options": ["定在这个周五", "定在下个月", "还不知道"], "answer": 2},
+   {"question": "同事为什么不介意搬？", "options": ["以后可以在家工作", "新办公室离自己家更近", "喜欢每天坐火车"], "answer": 1}
+  ]
+ }
+}

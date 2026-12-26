@@ -4,7 +4,6 @@ import UIKit
 struct FamilyMapView: View {
     static let currentFamilyKey = "wordroot.currentFamily"
     static let lastReadWordKey = "wordroot.lastReadWord"
-    @Environment(SubscriptionService.self) private var subscription
     @AppStorage(FamilyMapView.currentFamilyKey) private var familyID = ""
     @AppStorage(FamilyMapView.lastReadWordKey) private var lastReadWord = ""
     @FocusState private var searchFocused: Bool
@@ -61,23 +60,17 @@ struct FamilyMapView: View {
             .navigationDestination(for: Route.self) { route in
                 switch route {
                 case .word(let id):
-                    MembershipGate(free: course?.isFree(wordID: id) == true, context: "学习这个词和它的用法") {
-                        if let word = lexicon.word(id: id) {
-                            wordDetail(word).onAppear {
-                                guard path.last == route else { return }
-                                lastReadWord = word.id
-                            }
+                    if let word = lexicon.word(id: id) {
+                        wordDetail(word).onAppear {
+                            guard path.last == route else { return }
+                            lastReadWord = word.id
                         }
                     }
                 case .practice(let id):
-                    MembershipGate(free: course?.isFree(wordID: id) == true, context: "练习这个词的听音卡") {
-                        if let word = lexicon.word(id: id) { MemoryCardsView(words: [word], lexicon: lexicon) }
-                    }
+                    if let word = lexicon.word(id: id) { MemoryCardsView(words: [word], lexicon: lexicon) }
                 case .familyStudy(let familyID):
                     if let selected = lexicon.family(id: familyID) {
-                        MembershipGate(free: course?.isFree(familyID: familyID) == true, context: "学习 \(selected.root) 词族") {
-                            FamilyStudyView(family: selected, lexicon: lexicon)
-                        }
+                        FamilyStudyView(family: selected, lexicon: lexicon)
                     }
                 }
             }
@@ -91,7 +84,7 @@ struct FamilyMapView: View {
         }
         .sheet(isPresented: $showingDirectory) {
             NavigationStack {
-                FamilyDirectory(families: orderedFamilies, isLocked: { !canOpen($0) }) { next in
+                FamilyDirectory(families: orderedFamilies) { next in
                     showingDirectory = false
                     selectFamily(next)
                 }
@@ -191,30 +184,18 @@ struct FamilyMapView: View {
     private var mapContent: some View {
         VStack(alignment: .leading, spacing: 20) {
             familyPicker
-            if canOpen(family) {
-                VStack(alignment: .leading, spacing: 6) {
-                    HStack(alignment: .firstTextBaseline) {
-                        Text("\(family.rootKind) \(family.root) · \(family.meaning)")
-                            .font(.subheadline).foregroundStyle(MapStyle.secondary)
-                            .accessibilityIdentifier("map.family.headline")
-                        Spacer()
-                        NavigationLink(value: Route.familyStudy(family.id)) {
-                            Text("完整学词族").font(.subheadline.weight(.semibold))
-                        }.accessibilityIdentifier("map.family.all")
-                    }
-                }
-                FamilyDiagram(family: family, openWord: { openWord($0) })
-            } else {
-                MapPanel {
-                    VStack(alignment: .leading, spacing: 12) {
-                        Text(family.root).font(.system(.title, design: .serif, weight: .bold))
-                        Text(family.meaning)
-                        Button("开通后学习这个词族", systemImage: "lock") { path.append(.familyStudy(family.id)) }
-                            .accessibilityIdentifier("map.membership")
-                            .buttonStyle(.borderedProminent)
-                    }
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(alignment: .firstTextBaseline) {
+                    Text("\(family.rootKind) \(family.root) · \(family.meaning)")
+                        .font(.subheadline).foregroundStyle(MapStyle.secondary)
+                        .accessibilityIdentifier("map.family.headline")
+                    Spacer()
+                    NavigationLink(value: Route.familyStudy(family.id)) {
+                        Text("完整学词族").font(.subheadline.weight(.semibold))
+                    }.accessibilityIdentifier("map.family.all")
                 }
             }
+            FamilyDiagram(family: family, openWord: { openWord($0) })
 
             VStack(alignment: .leading, spacing: 8) {
                 MapSectionTitle(title: family.rootKind + "讲解", symbol: "book")
@@ -224,7 +205,7 @@ struct FamilyMapView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             .padding(.top, 8)
-            if let word = lexicon.word(id: lastReadWord), canOpen(word) {
+            if let word = lexicon.word(id: lastReadWord) {
                 Button {
                     openWord(word)
                 } label: {
@@ -250,20 +231,15 @@ struct FamilyMapView: View {
                     Button {
                         selectFamily(candidate)
                     } label: {
-                        HStack(spacing: 5) {
-                            Text(candidate.root).font(.system(.callout, design: .serif, weight: .semibold))
-                            if !canOpen(candidate) {
-                                Image(systemName: "lock.fill").font(.caption2).accessibilityHidden(true)
-                            }
-                        }
-                        .foregroundStyle(isCurrent ? MapStyle.pine : MapStyle.secondary)
-                        .padding(.horizontal, 15)
-                        .frame(minHeight: 44)
-                        .overlay(alignment: .bottom) { if isCurrent { Rectangle().fill(MapStyle.accent).frame(height: 2) } }
+                        Text(candidate.root).font(.system(.callout, design: .serif, weight: .semibold))
+                            .foregroundStyle(isCurrent ? MapStyle.pine : MapStyle.secondary)
+                            .padding(.horizontal, 15)
+                            .frame(minHeight: 44)
+                            .overlay(alignment: .bottom) { if isCurrent { Rectangle().fill(MapStyle.accent).frame(height: 2) } }
                     }
                     .buttonStyle(.plain)
                     .accessibilityAddTraits(isCurrent ? .isSelected : [])
-                    .accessibilityHint(canOpen(candidate) ? "显示词族地图" : "需要订阅")
+                    .accessibilityHint("显示词族地图")
                     .accessibilityIdentifier(candidate.id)
                 }
             }
@@ -292,8 +268,7 @@ struct FamilyMapView: View {
                     Button {
                         selectFamily(candidate)
                     } label: {
-                        MapListRow(title: candidate.root, subtitle: candidate.rootKind + " · " + candidate.meaning,
-                                   symbol: canOpen(candidate) ? nil : "lock")
+                        MapListRow(title: candidate.root, subtitle: candidate.rootKind + " · " + candidate.meaning, symbol: nil)
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("search.\(candidate.id)")
@@ -311,18 +286,10 @@ struct FamilyMapView: View {
 
     private func searchRow(_ word: Word, subtitle: String) -> some View {
         Button { openWord(word) } label: {
-            MapListRow(title: word.word, subtitle: subtitle, symbol: canOpen(word) ? nil : "lock")
+            MapListRow(title: word.word, subtitle: subtitle, symbol: nil)
         }
         .buttonStyle(.plain)
         .accessibilityIdentifier("search." + word.id)
-    }
-
-    private func canOpen(_ word: Word) -> Bool {
-        subscription.hasAccess || course?.isFree(wordID: word.id) == true
-    }
-
-    private func canOpen(_ family: WordFamily) -> Bool {
-        subscription.hasAccess || course?.isFree(familyID: family.id) == true
     }
 
     private func openWord(_ word: Word) {
@@ -422,7 +389,6 @@ private struct FamilyDiagram: View {
 private struct FamilyDirectory: View {
     @State private var query = ""
     let families: [WordFamily]
-    let isLocked: (WordFamily) -> Bool
     let select: (WordFamily) -> Void
 
     private var results: [WordFamily] {
@@ -441,9 +407,6 @@ private struct FamilyDirectory: View {
                         Text(family.rootKind + " · " + family.meaning).font(.subheadline).foregroundStyle(.secondary)
                     }
                     Spacer()
-                    if isLocked(family) {
-                        Image(systemName: "lock").accessibilityLabel("需要订阅")
-                    }
                     Text("\(family.words.count) 词条").font(.footnote).foregroundStyle(.secondary)
                 }
                 .contentShape(Rectangle())

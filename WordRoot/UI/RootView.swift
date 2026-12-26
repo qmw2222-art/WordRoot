@@ -3,7 +3,6 @@ import SwiftUI
 
 struct RootView: View {
     @Environment(\.scenePhase) private var scenePhase
-    @Environment(SubscriptionService.self) private var subscription
     @State private var speaker: SpeechPlayer
     @Environment(\.modelContext) private var context
     @State private var migrationFailed = false
@@ -81,7 +80,6 @@ struct RootView: View {
                 Button("稍后再试", role: .cancel) {}
             }
             .onChange(of: scenePhase) { _, phase in
-                if phase == .active { Task { await subscription.refresh() } }
                 if phase == .background, let id = speaker.activeID { speaker.stop(id: id) }
             }
             .tint(MapStyle.pine)
@@ -184,7 +182,8 @@ private struct HistoryView: View {
             .scrollContentBackground(.hidden)
             .background(MapStyle.page)
             .overlay {
-                if records.isEmpty && lessons.isEmpty {
+                // A grammar lesson or a passage is logged in the journal only, and it is a record too.
+                if records.isEmpty && lessons.isEmpty && StudyJournal.decode(journalData).studiedOn.isEmpty {
                     ContentUnavailableView("还没有学习记录", systemImage: "chart.bar.xaxis")
                 }
             }

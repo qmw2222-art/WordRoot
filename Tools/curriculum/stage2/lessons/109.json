@@ -1,0 +1,39 @@
+{
+ "lesson": 109,
+ "title": "一代人",
+ "words": [
+  {"word": "generation", "pos": "名词", "meaning": "一代人；世代", "ipa": "ˌdʒɛnɚˈeɪʃən", "example": "Every generation has its own music.", "translation": "每一代人都有自己的音乐。", "cue": "一代人大约是二三十年。the younger generation 是年轻一代，重音在 ra。", "answers": ["一代", "代", "同代人"]},
+  {"word": "youth", "pos": "名词", "meaning": "青年时期；年轻人", "ipa": "juθ", "example": "In his youth, he wanted to travel the world.", "translation": "他年轻的时候想周游世界。", "cue": "young 的名词。in my youth 是「我年轻的时候」。ou 读长音，和 tooth 押韵。", "answers": ["青春", "年轻时", "青年", "青少年"]},
+  {"word": "childhood", "pos": "名词", "meaning": "童年", "ipa": "ˈtʃaɪldˌhʊd", "example": "I have happy memories of my childhood.", "translation": "我对童年有很多快乐的回忆。", "cue": "child 加 hood，hood 表示「…的时期」。in my childhood 是「我小时候」。", "answers": ["童年时期", "儿时", "幼年", "小时候"]},
+  {"word": "gentleman", "pos": "名词", "meaning": "绅士；先生", "ipa": "ˈdʒɛntəlmən", "example": "He opened the door for me like a real gentleman.", "translation": "他像个真正的绅士一样为我开了门。", "cue": "学过的 gentle 加 man：有礼貌、有教养的男人。复数把 man 变成 men。", "answers": ["君子", "男士", "有教养的人"]},
+  {"word": "stranger", "pos": "名词", "meaning": "陌生人", "ipa": "ˈstreɪndʒɚ", "example": "Parents tell children not to talk to strangers.", "translation": "父母告诉孩子不要和陌生人说话。", "cue": "strange 加 r。不是「奇怪的人」，是你不认识的人；外国人是 foreigner。", "answers": ["生人", "外地人", "外人"]},
+  {"word": "relative", "pos": "名词", "meaning": "亲戚；亲属", "ipa": "ˈrɛlətɪv", "example": "All our relatives came to the wedding.", "translation": "我们所有的亲戚都来参加了婚礼。", "cue": "家里的亲戚，叔叔、表姐都算。重音在最前面的 re，中间的 la 读得很轻。", "answers": ["亲人", "家属"]},
+  {"word": "neighborhood", "pos": "名词", "meaning": "街区；社区", "ipa": "ˈneɪbɚˌhʊd", "example": "We live in a quiet neighborhood near the park.", "translation": "我们住在公园附近一个安静的街区。", "cue": "neighbor 加 hood，这里的 hood 指「一片地方」：邻居们住的那一带。gh 不发音。", "answers": ["邻里", "住宅区", "附近地区", "小区"]},
+  {"word": "identity", "pos": "名词", "meaning": "身份", "ipa": "aɪˈdɛntəti", "example": "The police still do not know the identity of the man.", "translation": "警方仍然不知道那名男子的身份。", "cue": "ID 就是它的缩写，ID card 是身份证。重音在第二个音节 den。", "answers": ["身分", "身份认同"]},
+  {"word": "friendship", "pos": "名词", "meaning": "友谊；友情", "ipa": "ˈfrɛndʃɪp", "example": "Their friendship started at school and lasted fifty years.", "translation": "他们的友谊从上学时开始，持续了五十年。", "cue": "friend 加 ship 变成抽象名词。学过的 relationship 也是这样来的。", "answers": ["友好关系", "交情", "友爱"]},
+  {"word": "happiness", "pos": "名词", "meaning": "幸福；快乐", "ipa": "ˈhæpinəs", "example": "For me, happiness means time with my family.", "translation": "对我来说，幸福就是和家人在一起的时间。", "cue": "happy 把 y 变成 i 再加 ness 就成了名词。学过的 illness 也是 ill 加 ness。", "answers": ["愉快", "幸福感", "喜悦"]},
+  {"word": "poverty", "pos": "名词", "meaning": "贫穷；贫困", "ipa": "ˈpɑvɚti", "example": "Millions of people in the world still live in poverty.", "translation": "世界上仍有数百万人生活在贫困中。", "cue": "poor 的名词，拼写却变成了 pov。live in poverty 是「过着贫困的生活」。", "answers": ["贫苦", "穷困", "穷"]},
+  {"word": "aged", "pos": "形容词", "meaning": "…岁的", "ipa": "eɪdʒd", "example": "The class is for children aged five to ten.", "translation": "这个班是为五到十岁的孩子开的。", "cue": "age 加 d，放在名词后面再跟数字：a man aged 40 是「一个 40 岁的男人」。读一个音节。", "answers": ["岁的", "年龄为…的", "年纪为…的"]}
+ ],
+ "dialogue": {
+  "title": "老邻居的回忆",
+  "scene": "你和一位在这条街上住了一辈子的老邻居聊天。",
+  "lines": [
+   {"speaker": "A", "text": "Did you spend your childhood here?", "translation": "您的童年是在这里度过的吗？"},
+   {"speaker": "B", "text": "Yes. I've lived in this neighborhood all my life.", "translation": "是的。我一辈子都住在这个街区。"},
+   {"speaker": "A", "text": "Was it very different in your youth?", "translation": "您年轻的时候，这里很不一样吗？"},
+   {"speaker": "B", "text": "Oh, yes. Nobody was a stranger. We knew every family on the street.", "translation": "哦，是的。那时候没有谁是陌生人，街上的每一家我们都认识。"},
+   {"speaker": "A", "text": "My generation doesn't even know the neighbors.", "translation": "我们这一代人连邻居都不认识。"},
+   {"speaker": "B", "text": "That's sad. Half the people here were my relatives or friends.", "translation": "真可惜。那时候这里一半的人都是我的亲戚或朋友。"},
+   {"speaker": "A", "text": "Do you still see those friends?", "translation": "您现在还和那些朋友见面吗？"},
+   {"speaker": "B", "text": "A few. A friendship of sixty years is a wonderful thing.", "translation": "还见几位。六十年的友谊是很美好的东西。"},
+   {"speaker": "A", "text": "So what is the secret of happiness?", "translation": "那么幸福的秘诀是什么呢？"},
+   {"speaker": "B", "text": "Good friends and good neighbors. Not money.", "translation": "好朋友和好邻居，而不是钱。"}
+  ],
+  "questions": [
+   {"question": "老邻居在这个街区住了多久？", "options": ["刚好六十年", "刚搬来不久", "一辈子"], "answer": 2},
+   {"question": "老邻居年轻的时候，街上的人关系怎么样？", "options": ["互相都不认识", "每一家都互相认识", "经常为钱吵架"], "answer": 1},
+   {"question": "老邻居认为幸福的秘诀是什么？", "options": ["好朋友和好邻居", "有很多钱", "一辈子不搬家"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "lesson": 119,
+ "title": "必要的、合适的",
+ "words": [
+  {"word": "essential", "pos": "形容词", "meaning": "必不可少的；极其重要的", "ipa": "ɛˈsɛnʃəl", "example": "Water is essential for all living things.", "translation": "水对一切生物都是必不可少的。", "cue": "比 necessary 更强：没有它就不行。后面常跟 for 或 to，重音在中间的 sen。", "answers": ["必要的", "必需的", "不可缺少的", "至关重要的"]},
+  {"word": "effective", "pos": "形容词", "meaning": "有效的", "ipa": "ɪˈfɛktɪv", "example": "This medicine is very effective for headaches.", "translation": "这种药治头痛很有效。", "cue": "effect「效果」加 ive 变形容词：有效果的。拼写有两个 f，重音在 fec。", "answers": ["有效果的", "管用的", "起作用的"]},
+  {"word": "basic", "pos": "形容词", "meaning": "基本的；基础的", "ipa": "ˈbeɪsɪk", "example": "You need some basic computer skills for this job.", "translation": "这份工作需要一些基本的电脑技能。", "cue": "base「基础」去掉 e 加 ic 变形容词。a 和 s 的读法都和 base 里的一样，s 不读 z。", "answers": ["初级的", "根本的", "简单的"]},
+  {"word": "proper", "pos": "形容词", "meaning": "合适的；正确的", "ipa": "ˈprɑpɚ", "example": "You need proper shoes for walking in the mountains.", "translation": "在山里走路需要一双合适的鞋。", "cue": "合乎要求的、像样的。学过的 properly 就是它加 ly。中间的 p 不双写，o 读得和 stop 里的一样。", "answers": ["恰当的", "适当的", "像样的", "正当的"]},
+  {"word": "practical", "pos": "形容词", "meaning": "实用的；实际的", "ipa": "ˈpræktəkəl", "example": "She gave me some practical advice about saving money.", "translation": "她给了我一些关于省钱的实用建议。", "cue": "从 practice「实践」变来：真正用得上的。说人 practical 是指他讲实际、不空想。", "answers": ["切实可行的", "务实的", "现实的", "实践的"]},
+  {"word": "suitable", "pos": "形容词", "meaning": "合适的；适宜的", "ipa": "ˈsutəbəl", "example": "This movie is not suitable for young children.", "translation": "这部电影不适合小孩子看。", "cue": "suit「适合」加 able。后面跟 for：suitable for children。ui 读 u，像 fruit。", "answers": ["适合的", "适当的", "恰当的"]},
+  {"word": "convenient", "pos": "形容词", "meaning": "方便的", "ipa": "kənˈvinjənt", "example": "Is three o'clock a convenient time for you?", "translation": "三点钟你方便吗？", "cue": "主语是时间、地点或事情，不是人：It is convenient for me。重音在 ve。", "answers": ["便利的", "便捷的", "省事的"]},
+  {"word": "familiar", "pos": "形容词", "meaning": "熟悉的", "ipa": "fəˈmɪljɚ", "example": "Her face looks familiar, but I can't remember her name.", "translation": "她看着很面熟，可我想不起她的名字。", "cue": "和 family 同源：像家里人一样熟。be familiar with「熟悉…」，重音在 mil。", "answers": ["熟识的", "面熟的", "常见的"]},
+  {"word": "obvious", "pos": "形容词", "meaning": "明显的", "ipa": "ˈɑbviəs", "example": "It was obvious that he was not telling the truth.", "translation": "很明显，他没有说实话。", "cue": "学过的 obviously 去掉 ly 就是它。常用句型 It is obvious that…「很明显…」。", "answers": ["显然的", "显而易见的", "清楚的"]},
+  {"word": "previous", "pos": "形容词", "meaning": "以前的；上一个的", "ipa": "ˈpriviəs", "example": "I learned a lot in my previous job.", "translation": "我在上一份工作中学到了很多。", "cue": "pre 是「在前」：时间上排在前面的。the previous day 是「前一天」，pre 读 pri。", "answers": ["先前的", "之前的", "前一个的", "上次的"]},
+  {"word": "various", "pos": "形容词", "meaning": "各种各样的", "ipa": "ˈvɛriəs", "example": "The store sells various kinds of bread.", "translation": "这家店卖各种各样的面包。", "cue": "和 variety「种类」是一家。后面跟复数名词：various reasons、various kinds of…。", "answers": ["各种的", "不同的", "多种多样的", "多样的"]},
+  {"word": "definite", "pos": "形容词", "meaning": "明确的；确定的", "ipa": "ˈdɛfənət", "example": "We don't have a definite plan for the summer yet.", "translation": "我们夏天还没有明确的计划。", "cue": "学过的 definitely 去掉 ly 就是它。结尾 ite 读轻音，不读成 white 那样；拼写里没有 a。", "answers": ["肯定的", "确切的", "清楚的"]}
+ ],
+ "dialogue": {
+  "title": "看房子",
+  "scene": "朋友昨天去看了一套公寓，你问她觉得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How was the apartment you saw yesterday?", "translation": "你昨天看的那套公寓怎么样？"},
+   {"speaker": "B", "text": "Not bad. It's convenient, only five minutes from the subway.", "translation": "还不错。很方便，离地铁只有五分钟。"},
+   {"speaker": "A", "text": "That's essential for you. Is it bigger than your previous place?", "translation": "这对你来说必不可少。它比你以前住的地方大吗？"},
+   {"speaker": "B", "text": "A little. But the kitchen is very basic, and there's no proper table.", "translation": "大一点。不过厨房很简陋，也没有一张像样的桌子。"},
+   {"speaker": "A", "text": "Is it suitable for two people?", "translation": "适合两个人住吗？"},
+   {"speaker": "B", "text": "Yes, I think so. And the area is familiar. I used to work there.", "translation": "我觉得适合。而且那一带我很熟，我以前在那儿上过班。"},
+   {"speaker": "A", "text": "Then the answer seems obvious. Take it!", "translation": "那答案好像很明显了。租下来吧！"},
+   {"speaker": "B", "text": "I want to, but the owner hasn't given me a definite price yet.", "translation": "我也想，可房东还没给我一个明确的价格。"},
+   {"speaker": "A", "text": "Well, be practical. Good apartments go fast.", "translation": "嗯，实际一点吧。好公寓很快就会被租走。"}
+  ],
+  "questions": [
+   {"question": "这套公寓为什么方便？", "options": ["楼下就有商店", "离朋友的公司很近", "离地铁只有五分钟"], "answer": 2},
+   {"question": "朋友对公寓的哪一点不太满意？", "options": ["厨房很简陋，没有像样的桌子", "房间比以前的小", "那一带她不熟悉"], "answer": 0},
+   {"question": "朋友为什么还没有租下来？", "options": ["她觉得不适合两个人住", "房东还没给出明确的价格", "她想再看看别的公寓"], "answer": 1}
+  ]
+ }
+}

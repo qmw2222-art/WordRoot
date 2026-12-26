@@ -1,0 +1,39 @@
+{
+ "lesson": 162,
+ "title": "处境和结果",
+ "words": [
+  {"word": "circumstance", "pos": "名词", "meaning": "情况；境况", "ipa": "ˈsɝkəmˌstæns", "example": "Under the circumstances, we had to cancel the trip.", "translation": "在这种情况下，我们只好取消了旅行。", "cue": "circum 和 circle 同根，指围在事情四周的条件。多用复数：under the circumstances。", "answers": ["情形", "状况", "环境"]},
+  {"word": "outcome", "pos": "名词", "meaning": "结果；结局", "ipa": "ˈaʊtˌkʌm", "example": "Nobody can predict the outcome of the game.", "translation": "谁也无法预测这场比赛的结果。", "cue": "把 come out 倒过来，事情最后「出来」的样子。和 result 相近，多指事先说不准的结局。", "answers": ["最终结果", "后果"]},
+  {"word": "failure", "pos": "名词", "meaning": "失败；失败的人或事", "ipa": "ˈfeɪljɚ", "example": "Her first business was a failure, but she tried again.", "translation": "她第一次做生意失败了，但她又试了一次。", "cue": "学过的 fail 加 ure 变名词，结尾读得很轻。反义词是 success。机器出故障也叫 failure。", "answers": ["失败者", "失利"]},
+  {"word": "opening", "pos": "名词", "meaning": "职位空缺；开幕；开口", "ipa": "ˈoʊpənɪŋ", "example": "There is an opening for a nurse at our hospital.", "translation": "我们医院有一个护士的空缺。", "cue": "学过的 open 加 ing 当名词。a job opening 是「职位空缺」，商店的 opening 是「开业」。", "answers": ["空缺", "空缺职位", "开业"]},
+  {"word": "means", "pos": "名词", "meaning": "方法；手段", "ipa": "minz", "example": "The bus is the cheapest means of transportation here.", "translation": "在这里，公交车是最便宜的交通方式。", "cue": "带 s 但单复数同形：a means of…「一种…的方式」。by all means 是「当然可以」。", "answers": ["方式", "途径", "办法"]},
+  {"word": "scheme", "pos": "名词", "meaning": "计划；方案；诡计", "ipa": "skim", "example": "She has a clever scheme to raise money for the school.", "translation": "她想出了一个为学校筹款的巧妙计划。", "cue": "sch 读 sk，和 school 开头一样。美式英语里常带贬义，指算计人的「诡计」。", "answers": ["阴谋", "规划"]},
+  {"word": "resort", "pos": "名词", "meaning": "度假胜地；（不得已的）手段", "ipa": "rɪˈzɔrt", "example": "They are staying at a beach resort for a week.", "translation": "他们要在一个海滨度假村住一个星期。", "cue": "s 读 z，重音在后。ski resort 是「滑雪度假地」。as a last resort 是「万不得已时」。", "answers": ["度假村", "度假地", "旅游胜地"]},
+  {"word": "aid", "pos": "名词", "meaning": "援助；帮助", "ipa": "eɪd", "example": "Many families needed food aid after the flood.", "translation": "洪水过后，许多家庭需要食品援助。", "cue": "比 help 正式，多指给钱给物的援助。first aid 是「急救」，hearing aid 是「助听器」。", "answers": ["救助", "救援"]},
+  {"word": "bond", "pos": "名词", "meaning": "纽带；联系；债券", "ipa": "bɑnd", "example": "There is a strong bond between the two sisters.", "translation": "这两姐妹之间有着很深的感情纽带。", "cue": "把人连在一起的感情，常说 the bond between A and B。在金融里指「债券」。", "answers": ["关系", "情谊", "联结"]},
+  {"word": "barrier", "pos": "名词", "meaning": "障碍；屏障", "ipa": "ˈbæriɚ", "example": "Language can be a barrier when you travel abroad.", "translation": "出国旅行时，语言可能成为一道障碍。", "cue": "拦在路上的东西，也指无形的障碍：language barrier「语言障碍」。注意中间双写 r。", "answers": ["阻碍", "隔阂", "栅栏"]},
+  {"word": "shadow", "pos": "名词", "meaning": "影子；阴影", "ipa": "ˈʃædoʊ", "example": "The cat is playing with its own shadow on the wall.", "translation": "那只猫在跟墙上自己的影子玩。", "cue": "学过的 shade 是「阴凉处」，shadow 是人或物投下的「影子」。结尾 ow 读得像 window 的结尾。", "answers": ["影", "黑影"]},
+  {"word": "silence", "pos": "名词", "meaning": "沉默；寂静", "ipa": "ˈsaɪləns", "example": "They walked home in complete silence.", "translation": "他们一句话也没说，默默地走回了家。", "cue": "学过的 silent 是形容词，把 t 换成 ce 就是名词。in silence 是「默默地」。", "answers": ["安静", "无声", "沉寂"]}
+ ],
+ "dialogue": {
+  "title": "咖啡店关门以后",
+  "scene": "朋友的咖啡店关门了，你去看他，聊起接下来的打算。",
+  "lines": [
+   {"speaker": "A", "text": "I'm sorry about the cafe. It wasn't the outcome you wanted.", "translation": "咖啡店的事我很遗憾。这不是你想要的结果。"},
+   {"speaker": "B", "text": "No. But under the circumstances, closing was the only choice.", "translation": "是啊。但在那种情况下，关门是唯一的选择。"},
+   {"speaker": "A", "text": "Don't call it a failure. You ran it for five years.", "translation": "别说这是失败。你把它经营了五年呢。"},
+   {"speaker": "B", "text": "Thanks. Still, I need some means of paying off my loans.", "translation": "谢谢。不过，我还是得想个办法还贷款。"},
+   {"speaker": "A", "text": "Is there any aid for small business owners?", "translation": "有没有给小店主的援助？"},
+   {"speaker": "B", "text": "There is some. But the forms are a real barrier.", "translation": "有一些。可是那些表格真是一道坎。"},
+   {"speaker": "A", "text": "I can help with those. And my company has an opening in sales.", "translation": "表格我可以帮你。另外，我们公司销售部有个空缺。"},
+   {"speaker": "B", "text": "Really? I always saw an office job as a last resort.", "translation": "真的吗？我一直把坐办公室当成最后的出路。"},
+   {"speaker": "A", "text": "It may be better than you think. Just consider it.", "translation": "也许比你想的要好。考虑一下吧。"},
+   {"speaker": "B", "text": "I will. Thank you. It's good to have a friend to talk to.", "translation": "我会的。谢谢你。有个朋友能说说话真好。"}
+  ],
+  "questions": [
+   {"question": "朋友的咖啡店怎么了？", "options": ["搬到了新的地方", "关门了", "换了老板"], "answer": 1},
+   {"question": "朋友觉得申请援助难在哪里？", "options": ["要填的表格很麻烦", "根本没有这种援助", "只有大公司才能申请"], "answer": 0},
+   {"question": "你告诉朋友，你的公司有什么？", "options": ["一笔可以借给他的贷款", "一间要出租的店面", "一个销售方面的空缺职位"], "answer": 2}
+  ]
+ }
+}
