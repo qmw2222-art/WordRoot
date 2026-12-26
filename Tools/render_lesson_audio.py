@@ -125,6 +125,12 @@ def collect_texts(content, words_only):
             for talk in json.loads(talks.read_text()):
                 for sentence in talk["sentences"]:
                     add_example(sentence["text"])
+        # A level test has one talk that is heard and never shown. Its passage is only read.
+        level_tests = content / "level-tests.json"
+        if level_tests.is_file():
+            for test in json.loads(level_tests.read_text()):
+                for sentence in test["listening"]["sentences"]:
+                    add_example(sentence["text"])
     return sorted(phrases), readings
 
 
