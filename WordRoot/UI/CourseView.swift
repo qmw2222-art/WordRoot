@@ -58,12 +58,15 @@ struct CourseView: View {
         case readingPassage(Int)
         case talks
         case talk(Int)
+        case levelTests
+        case levelTest(String)
     }
 
     private let stage2 = Stage2Course.bundled
     private let grammar = GrammarCourse.bundled
     private let reading = ReadingCourse.bundled
     private let talks = TalkCourse.bundled
+    private let levelTests = LevelTestCourse.bundled
 
     private let content = DailyContent.bundled
     @AppStorage(StudyJournal.storageKey) private var journalData = Data()
@@ -169,6 +172,11 @@ struct CourseView: View {
                             extraCard("听一听，写一写", detail: "\(talks.talks.count) 段 · 先听后答题，再写几句",
                                       symbol: "headphones", route: .talks, identifier: "course.talks")
                         }
+                        // The words of a level test are drawn from the second stage.
+                        if let levelTests, stage2 != nil {
+                            extraCard("水平测", detail: "\(levelTests.tests.map(\.level).joined(separator: "、")) 各一套 · 词汇、语法、听力、阅读",
+                                      symbol: "checklist", route: .levelTests, identifier: "course.levelTests")
+                        }
                     }
                 }
                 .padding(.horizontal, 24)
@@ -257,6 +265,12 @@ struct CourseView: View {
                 case .talk(let number):
                     if let talk = talks?[number] {
                         TalkLessonView(talk: talk)
+                    }
+                case .levelTests:
+                    if let levelTests { LevelTestListView(course: levelTests) }
+                case .levelTest(let level):
+                    if let test = levelTests?[level], let stage2 {
+                        LevelTestView(test: test, lexicon: lexicon, stage2: stage2)
                     }
                 case .test(let stage):
                     AssessmentView(stage: stage, lexicon: lexicon,

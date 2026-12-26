@@ -112,11 +112,22 @@ private struct HistoryView: View {
         if !journal.tests.isEmpty {
             Section("阶段测") {
                 ForEach(journal.tests.sorted { $0.day > $1.day }) { test in
+                    let level = LevelTestCourse.level(ofJournalDay: test.day)
+                    let taken = " · \(test.takenAt.formatted(date: .abbreviated, time: .omitted))"
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(test.day == 0 ? "入学测" : (test.day >= 100 ? "结业测" : "第 \(test.day) 天")).font(.headline)
-                        Text("单词 \(test.wordsCorrect)/\(test.wordsTotal)" + (test.sentencesTotal > 0 ? " · 句子 \(test.sentencesCorrect)/\(test.sentencesTotal)" : "") + " · \(test.takenAt.formatted(date: .abbreviated, time: .omitted))")
-                            .font(.footnote).foregroundStyle(MapStyle.secondary)
-                    }.accessibilityIdentifier("history.test.\(test.day)")
+                        if let level {
+                            // A level test is kept under a day past the course, and has four parts.
+                            Text("\(level) 水平测").font(.headline)
+                            Text(LevelScore(test).parts.map { "\($0.name) \($0.correct)/\($0.total)" }.joined(separator: " · ") + taken)
+                                .font(.footnote).foregroundStyle(MapStyle.secondary)
+                        } else {
+                            Text(test.day == 0 ? "入学测" : (test.day >= 100 ? "结业测" : "第 \(test.day) 天")).font(.headline)
+                            Text("单词 \(test.wordsCorrect)/\(test.wordsTotal)" + (test.sentencesTotal > 0 ? " · 句子 \(test.sentencesCorrect)/\(test.sentencesTotal)" : "") + taken)
+                                .font(.footnote).foregroundStyle(MapStyle.secondary)
+                        }
+                    }
+                    .accessibilityElement(children: .combine)
+                    .accessibilityIdentifier("history.test.\(test.day)")
                 }
             }.listRowBackground(MapStyle.page)
         }
