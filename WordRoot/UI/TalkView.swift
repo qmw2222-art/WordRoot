@@ -90,8 +90,11 @@ struct TalkLessonView: View {
             page
                 .onChange(of: handedIn) { withAnimation { proxy.scrollTo("written", anchor: .top) } }
                 // The page does not follow a draft that grows under the keyboard: it is moved to the draft's
-                // last line when the keyboard has come up and whenever the draft changes.
-                .onChange(of: draft) { if writingFocused { proxy.scrollTo("draft", anchor: .bottom) } }
+                // last line when the keyboard has come up and whenever something is added at the end.
+                // A change further up leaves the page alone, so the line being changed stays in view.
+                .onChange(of: draft) { old, new in
+                    if writingFocused, new.hasPrefix(old) { proxy.scrollTo("draft", anchor: .bottom) }
+                }
                 .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardDidShowNotification)) { _ in
                     if writingFocused { withAnimation { proxy.scrollTo("draft", anchor: .bottom) } }
                 }

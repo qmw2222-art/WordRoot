@@ -302,7 +302,10 @@ struct LevelTestView: View {
 
     private func play(_ item: Item) {
         guard let audio = item.audio else { return }
-        audioFailed = !speaker.toggle(id: "level." + item.id.uuidString, text: audio.text, pronunciation: audio.pronunciation)
+        let id = "level." + item.id.uuidString
+        // "再听一遍" while the word is still being said starts it again; a toggle would only stop it.
+        if speaker.activeID == id { speaker.stop(id: id) }
+        audioFailed = !speaker.toggle(id: id, text: audio.text, pronunciation: audio.pronunciation)
     }
 
     private func advance(_ item: Item, correct: Bool) {

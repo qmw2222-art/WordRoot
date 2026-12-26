@@ -240,6 +240,8 @@ struct ReadingLessonView: View {
 
     private func check() {
         checked = true
+        // Answered again after the right answers were shown: the score of the first time stays.
+        guard earlierScore == nil else { return }
         let score = correctCount
         journalData = StudyJournal.decode(journalData).updating(day: ReadingCourse.journalDay(of: passage)) {
             $0.readingDoneAt = $0.readingDoneAt ?? .now
