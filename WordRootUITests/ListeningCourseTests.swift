@@ -38,8 +38,7 @@ final class ListeningCourseTests: XCTestCase {
             // The narrated parts list belongs to the taught card; derived words show the closed puzzle card instead.
             if id == "sense.import.goods" {
                 let part = app.descendants(matching: .any).matching(identifier: "family.part.0").firstMatch
-                XCTAssertEqual(XCTWaiter.wait(for: [XCTNSPredicateExpectation(
-                    predicate: NSPredicate(format: "value == %@", "正在讲这一段"), object: part)], timeout: 12), .completed)
+                XCTAssertTrue(reaches("正在讲这一段", part, timeout: 12))
                 snapshot("meaning")
             }
             tap("family.next")
@@ -314,6 +313,18 @@ final class ListeningCourseTests: XCTestCase {
         shot.name = name
         shot.lifetime = .keepAlways
         add(shot)
+    }
+
+    /// Looks several times a second. A predicate expectation looks once a second, and the part being narrated
+    /// is marked for little longer than that, so it could step over the mark.
+    private func reaches(_ value: String, _ element: XCUIElement, timeout: TimeInterval) -> Bool {
+        let deadline = Date().addingTimeInterval(timeout)
+        while Date() < deadline {
+            // One query: a snapshot of an element that is not there throws instead of failing the test.
+            if (try? element.snapshot())?.value as? String == value { return true }
+            RunLoop.current.run(until: Date().addingTimeInterval(0.1))
+        }
+        return false
     }
 
     /// Meaning recall starts with an open answer; the four choices are a hint the learner asks for.
