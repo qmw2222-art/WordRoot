@@ -1,10 +1,14 @@
 import Foundation
 import SQLite3
 
-/// All English playback resolves to the same offline Heart recording for a given text and IPA.
+/// English playback resolves to the offline recording of a text and IPA in the chosen voice.
+/// Heart reads whatever that voice has no recording of.
 final class LessonAudio {
     private let database: OpaquePointer?
-    private static let englishVoice = "af_heart"
+    /// The voices this library can offer: Heart, and each other voice that has the settings page's sample.
+    private(set) lazy var voices: [EnglishVoice] = EnglishVoice.allCases.filter {
+        $0 == .standard || clip(EnglishVoice.sample, pronunciation: nil, voice: $0.rawValue) != nil
+    }
 
     init(bundle: Bundle = .main) {
         var connection: OpaquePointer?
@@ -19,8 +23,12 @@ final class LessonAudio {
 
     deinit { sqlite3_close(database) }
 
-    func recording(_ text: String, pronunciation: String? = nil) -> (bytes: Data, source: String)? {
-        clip(text, pronunciation: pronunciation, voice: Self.englishVoice).map { ($0, Self.englishVoice) }
+    func recording(_ text: String, pronunciation: String? = nil,
+                   voice: EnglishVoice = .standard) -> (bytes: Data, source: String)? {
+        for reader in voice == .standard ? [voice] : [voice, .standard] {
+            if let bytes = clip(text, pronunciation: pronunciation, voice: reader.rawValue) { return (bytes, reader.rawValue) }
+        }
+        return nil
     }
 
     struct PartRecording {

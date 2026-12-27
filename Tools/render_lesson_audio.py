@@ -23,7 +23,9 @@ import wave
 import numpy as np
 import onnxruntime as ort
 
-VOICES = ("af_heart",)
+# Heart first: the lessons were made with it, it reads the English inside the Mandarin coaching, and the
+# citation recipes were auditioned on it. The others are the learner's choice in the settings page.
+VOICES = ("af_heart", "af_bella", "am_michael")
 MANDARIN = "zf_xiaoxiao"
 AUDITION = "Hello. It’s nice to meet you. How are you today?"
 
@@ -324,9 +326,27 @@ def citation_readings():
 
 def citation_recipe(voice, ipa):
     # Sentence prosody and a homograph's lesson-specific IPA remain authoritative.
-    if voice != VOICES[0] or not ipa:
+    if voice not in VOICES or not ipa:
         return None
-    return citation_readings().get(ipa.rstrip("!?.,;:"))
+    recipe = citation_readings().get(ipa.rstrip("!?.,;:"))
+    return recipe if voice == VOICES[0] or recipe is None else shared_recipe(recipe)
+
+
+def shared_recipe(recipe):
+    """What another English voice takes from a recipe auditioned on Heart: the carrier and the cut.
+    Heart's own masters, sample positions measured on Heart and Heart's reference styles stay Heart's."""
+    if recipe.startswith(("master:", "pcm:")):
+        return OTHER_VOICE_CARRIERS[0]
+    full, mode = recipe.startswith("full/"), recipe.removeprefix("full/")
+    if mode.startswith("style"):
+        mode = mode.split("/", 1)[1]
+    if mode.startswith("phrase:"):
+        mode = OTHER_VOICE_CARRIERS[0]
+    return ("full/" if full else "") + mode
+
+
+# A carrier that leaves Heart's word standing apart can run into another voice's. These are tried in turn.
+OTHER_VOICE_CARRIERS = ("listen", "word", "say", "isolated")
 
 
 @lru_cache(maxsize=None)
@@ -389,7 +409,8 @@ def spoken_cache_key(voice, spoken, ipa, hints):
             return clip_key("mixed-heart-citation-v1", json.dumps([recipe, modes], ensure_ascii=False), "")
         return clip_key("mixed-heart-xiaoxiao-v1", json.dumps(recipe, ensure_ascii=False), "")
     if mode := cache_recipe(citation_recipe(voice, ipa)):
-        return clip_key("heart-citation-v1-" + mode, spoken, ipa)
+        # Heart's entries keep the name they were cached under before there was a second voice.
+        return clip_key(("heart" if voice == VOICES[0] else voice) + "-citation-v1-" + mode, spoken, ipa)
     return clip_key(voice, spoken, ipa)
 
 
@@ -551,9 +572,16 @@ def recorded_span(speaker, phones, mode):
             return np.frombuffer(process.stdout, dtype="<f4"), 24_000
         if mode.startswith("master:") and speaker == VOICES[0]:
             return heart_master(mode.removeprefix("master:"))
-        if mode.startswith("full/"):
-            return render_citation(phones, speaker, mode.removeprefix("full/"), full_precision_engine())
-        return render_citation(phones, speaker, mode, engine)
+        model = full_precision_engine() if mode.startswith("full/") else engine
+        attempts = [mode.removeprefix("full/")]
+        if speaker != VOICES[0]:
+            attempts += [carrier for carrier in OTHER_VOICE_CARRIERS if carrier not in attempts]
+        for attempt in attempts:
+            try:
+                return render_citation(phones, speaker, attempt, model)
+            except ValueError as error:
+                problem = error
+        raise problem
     return engine.create(phones, speaker, speed=0.93, is_phonemes=True)
 
 

@@ -21,6 +21,25 @@ enum SpeechPace: Int, CaseIterable, Identifiable {
     }
 }
 
+/// The English voices the lesson library is recorded in. Heart is the one every lesson was first made with.
+enum EnglishVoice: String, CaseIterable, Identifiable {
+    case heart = "af_heart", bella = "af_bella", michael = "am_michael"
+
+    static let storageKey = "wordroot.lessonVoice"
+    static let standard = EnglishVoice.heart
+    /// Every voice in the library has this sentence. The settings page plays it.
+    static let sample = "Hello. It’s nice to meet you. How are you today?"
+
+    var id: String { rawValue }
+    var label: String {
+        switch self {
+        case .heart: "Heart · 美式女声"
+        case .bella: "Bella · 美式女声"
+        case .michael: "Michael · 美式男声"
+        }
+    }
+}
+
 @MainActor
 @Observable
 final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
@@ -71,6 +90,13 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         rateOverride ?? (SpeechPace(rawValue: defaults.integer(forKey: SpeechPace.storageKey)) ?? .standard).rate
     }
 
+    /// The voices the bundled library holds, Heart first.
+    var voices: [EnglishVoice] { recordings.voices }
+
+    private var englishVoice: EnglishVoice {
+        EnglishVoice(rawValue: defaults.string(forKey: EnglishVoice.storageKey) ?? "") ?? .standard
+    }
+
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
         super.init()
@@ -84,7 +110,7 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
     @discardableResult
     func toggle(id: String, text: String, pronunciation: String? = nil) -> Bool {
         if activeID == id { stop(id: id); return true }
-        guard let clip = recordings.recording(text, pronunciation: pronunciation) else { return false }
+        guard let clip = recordings.recording(text, pronunciation: pronunciation, voice: englishVoice) else { return false }
         LessonPlaybackTrace.note("route \(id) \(clip.source)")
         return startRecordings(id: id, data: [clip.bytes])
     }
@@ -136,7 +162,7 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
             case let .wordPart(wordID, position):
                 clip = recordings.wordPart(wordID: wordID, index: position)?.excerpt
             case let .english(text, ipa, _):
-                let english = recordings.recording(text, pronunciation: ipa)
+                let english = recordings.recording(text, pronunciation: ipa, voice: englishVoice)
                 clip = english?.bytes
                 if let english { LessonPlaybackTrace.note("route \(id) \(index) \(english.source)") }
             }

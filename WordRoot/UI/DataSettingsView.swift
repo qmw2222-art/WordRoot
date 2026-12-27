@@ -36,6 +36,7 @@ struct DataSettingsView: View {
     @AppStorage(StudyJournal.storageKey) private var journalData = Data()
     @State private var reminderDenied = false
     @AppStorage(SpeechPace.storageKey) private var pace = SpeechPace.standard
+    @AppStorage(EnglishVoice.storageKey) private var voice = EnglishVoice.standard
 
     private var journal: StudyJournal { StudyJournal.decode(journalData) }
 
@@ -85,19 +86,23 @@ struct DataSettingsView: View {
             Section("英语发音") {
                 Label {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("Heart · 美式女声").font(.system(.title3, design: .serif, weight: .semibold))
+                        Text(voice.label).font(.system(.title3, design: .serif, weight: .semibold))
                             .accessibilityIdentifier("settings.voice")
                         Text("用于单词、词根、例句和听音卡").font(.footnote).foregroundStyle(MapStyle.secondary)
                     }
                 } icon: {
                     Image(systemName: "waveform").foregroundStyle(MapStyle.accent)
                 }.padding(.vertical, 5)
-                NavigationLink("朗读声音") { WordAudioSources() }
+                if speaker.voices.count > 1 {
+                    Picker("选择声音", selection: $voice) {
+                        ForEach(speaker.voices) { Text($0.label).tag($0) }
+                    }.accessibilityIdentifier("settings.voice.choice")
+                }
+                NavigationLink("录音说明") { WordAudioSources() }
                 Picker("朗读语速", selection: $pace) {
                     ForEach(SpeechPace.allCases) { Text($0.label).tag($0) }
                 }.accessibilityIdentifier("settings.pace")
-                SpeechButton(id: SpeechPlayer.auditionID,
-                             text: "Hello. It’s nice to meet you. How are you today?",
+                SpeechButton(id: SpeechPlayer.auditionID, text: EnglishVoice.sample,
                              label: "试听声音", identifier: SpeechPlayer.auditionID)
             }
             Section("学习记录") {
@@ -111,6 +116,9 @@ struct DataSettingsView: View {
         .background(MapStyle.page)
         .navigationTitle("设置")
         .onChange(of: pace) { speaker.stop(id: SpeechPlayer.auditionID) }
+        .onChange(of: voice) { speaker.stop(id: SpeechPlayer.auditionID) }
+        // A choice kept from a library that had more voices falls back to the one every library has.
+        .onAppear { if !speaker.voices.contains(voice) { voice = .standard } }
         .onDisappear { speaker.stop(id: SpeechPlayer.auditionID) }
         .fileExporter(isPresented: $exporting, document: document, contentType: .json, defaultFilename: "WordRoot-Backup") { result in
             message = switch result {
