@@ -25,6 +25,7 @@ import json
 import re
 import sqlite3
 import sys
+import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
@@ -49,8 +50,13 @@ SPELLINGS = {"alright": "all right", "okay": "ok", "doctor": "dr", "mister": "mr
 HAN_RUN = re.compile(r"[\u4e00-\u9fff]+")
 
 
+def unaccented(text: str) -> str:
+    """café as cafe: the recogniser writes the accent whether or not the lesson does."""
+    return "".join(mark for mark in unicodedata.normalize("NFD", text) if not unicodedata.combining(mark))
+
+
 def plain_words(text: str) -> list[str]:
-    return re.sub(r"[^a-z0-9' ]", " ", text.lower().replace("’", "'")).split()
+    return re.sub(r"[^a-z0-9' ]", " ", unaccented(text).lower().replace("’", "'")).split()
 
 
 def money(amount: re.Match) -> str:
@@ -64,7 +70,7 @@ def money(amount: re.Match) -> str:
 
 def english_words(text: str) -> list[str]:
     """The words of a sentence with numbers as digits and the recogniser's spelling habits removed."""
-    text = text.lower().replace("’", "'").replace("−", "-")
+    text = unaccented(text).lower().replace("’", "'").replace("−", "-")
     text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)                  # 4,000 is 4000
     text = MONEY.sub(money, text)
     text = re.sub(r"(?<![\w.])-(?=\d)", " minus ", text)              # -5 is minus five

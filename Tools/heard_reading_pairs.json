@@ -1,0 +1,114 @@
+[
+ {
+  "voice": "af_heart",
+  "text": "I read on the bus.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "I read about food, and about music too.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "I read before bed.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "Nevertheless, reviews are still useful if you read them carefully.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "These days, I read for about thirty minutes every evening.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "Before I buy something online, I usually read at least ten reviews.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "Before we buy something online, most of us read the reviews first.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "Third, read the critical reviews and see whether the same complaint appears repeatedly.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "Videos are practical because you see each technique, not just read about it.",
+  "word": "read",
+  "toward": "reed",
+  "away": "red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "It is okay. I had a coffee and read my book.",
+  "word": "read",
+  "toward": "red",
+  "away": "reed"
+ },
+ {
+  "voice": "af_heart",
+  "text": "Page three. I reread the good pages.",
+  "word": "reread",
+  "toward": "re-reed",
+  "away": "re-red"
+ },
+ {
+  "voice": "af_heart",
+  "text": "Does this battery contain lead?",
+  "word": "lead",
+  "toward": "led",
+  "away": "leed"
+ },
+ {
+  "voice": "af_heart",
+  "text": "What time does the bank close?",
+  "word": "close",
+  "toward": "cloze",
+  "away": "closs"
+ },
+ {
+  "voice": "af_heart",
+  "text": "I'd rather see it live. I'll buy a ticket tonight.",
+  "word": "live",
+  "toward": "lyve",
+  "away": "liv"
+ },
+ {
+  "voice": "zf_xiaoxiao",
+  "text": "可以把 geometry 想成量土地的形状。现在指研究图形的几何学。",
+  "word": "量土地",
+  "toward": "凉土地",
+  "away": "亮土地"
+ },
+ {
+  "voice": "zf_xiaoxiao",
+  "text": "measure 加 ment。量出来的长宽高常用复数：take the measurements 是量尺寸。",
+  "word": "量尺寸",
+  "toward": "凉尺寸",
+  "away": "亮尺寸"
+ }
+]
