@@ -124,9 +124,8 @@ final class Pacing53Tests: XCTestCase {
         let feedback = app.staticTexts["cards.feedback"]
         XCTAssertTrue(feedback.waitForExistence(timeout: 5))
         XCTAssertTrue(feedback.label.hasPrefix("这次没答对"), feedback.label)
-        // Ten minutes, which reads as tomorrow just before midnight.
         let next = app.staticTexts["cards.nextDate"].label
-        XCTAssertTrue(next.contains("分钟") || next.contains("1 天后"), next)
+        XCTAssertTrue(next.contains("分钟"), next)
     }
 
     func testAnswerWithoutTheParticleIsAccepted() {
