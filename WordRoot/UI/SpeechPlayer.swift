@@ -45,6 +45,23 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         return 1
     }()
 
+    #if DEBUG
+    // A UI test cannot plug headphones in or pull them out. "unplug:5" asks for the system's notice
+    // of a lost output five seconds into a recording, "plug:5" for its notice of a new one.
+    private static let testRouteChange: (reason: AVAudioSession.RouteChangeReason, delay: Double)? = {
+        let environment = ProcessInfo.processInfo.environment
+        guard let run = environment["WORDROOT_UI_TEST_RUN"], UUID(uuidString: run) != nil,
+              let parts = environment["WORDROOT_TEST_ROUTE"]?.split(separator: ":"), parts.count == 2,
+              let delay = Double(parts[1]) else { return nil }
+        switch parts[0] {
+        case "unplug": return (.oldDeviceUnavailable, delay)
+        case "plug": return (.newDeviceAvailable, delay)
+        default: return nil
+        }
+    }()
+    @ObservationIgnored private var testRouteNotice: Task<Void, Never>?
+    #endif
+
     static let auditionID = "settings.voice.audition"
 
     /// Listening practice picks its own speed. nil follows the learner's setting.
@@ -60,6 +77,8 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         UserDefaults.standard.removeObject(forKey: "wordroot.englishVoice")
         NotificationCenter.default.addObserver(self, selector: #selector(interrupted(_:)),
                                                name: AVAudioSession.interruptionNotification, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(routeChanged(_:)),
+                                               name: AVAudioSession.routeChangeNotification, object: nil)
     }
 
     @discardableResult
@@ -153,6 +172,16 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
             lastCompletedID = nil
             activeID = id
             recordedIndex = 0
+            #if DEBUG
+            if let change = Self.testRouteChange {
+                testRouteNotice = Task {
+                    try? await Task.sleep(for: .seconds(change.delay))
+                    guard !Task.isCancelled else { return }
+                    NotificationCenter.default.post(name: AVAudioSession.routeChangeNotification, object: nil, userInfo: [
+                        AVAudioSessionRouteChangeReasonKey: change.reason.rawValue])
+                }
+            }
+            #endif
             return playNext()
         } catch {
             releaseSession()
@@ -209,6 +238,17 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
         }
     }
 
+    /// Headphones that are pulled out or switched off must not hand the lesson to the phone's loudspeaker.
+    @objc nonisolated private func routeChanged(_ notification: Notification) {
+        guard notification.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt ==
+                AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue else { return }
+        Task { @MainActor [weak self] in
+            guard let self, let activeID else { return }
+            LessonPlaybackTrace.note("route-lost \(activeID)")
+            stop(id: activeID)
+        }
+    }
+
     nonisolated func audioPlayerDidFinishPlaying(_ finished: AVAudioPlayer, successfully flag: Bool) {
         let identity = ObjectIdentifier(finished)
         Task { @MainActor [weak self] in
@@ -230,6 +270,10 @@ final class SpeechPlayer: NSObject, AVAudioPlayerDelegate {
     }
 
     private func clearPlayback() {
+        #if DEBUG
+        testRouteNotice?.cancel()
+        testRouteNotice = nil
+        #endif
         partTiming?.cancel()
         partTiming = nil
         highlightedPart = nil
