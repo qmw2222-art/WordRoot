@@ -38,6 +38,13 @@ def stage2_words(content):
 
 
 def collect_texts(content, words_only):
+    """(text, ipa) for everything the English voice records, and the marked reading of the sentences that have one."""
+    from english_readings import with_table
+    phrases, readings = content_texts(content, words_only)
+    return phrases, with_table([text for text, ipa in phrases if not ipa], readings)[0]
+
+
+def content_texts(content, words_only):
     phrases = {(AUDITION, ""), ("port", "")}
     readings = {}
 
@@ -337,7 +344,43 @@ def cache_recipe(mode):
     return mode
 
 
+def mandarin_text(text):
+    return re.sub(r"[“”‘’「」《》（）()]", " ", text).replace("……", "，").replace("/", "或")
+
+
+@lru_cache(maxsize=1)
+def mandarin_frontend():
+    from mandarin_readings import Frontend
+    return Frontend()
+
+
+@lru_cache(maxsize=1)
+def mandarin_stock():
+    from mandarin_readings import Frontend
+    return Frontend({})
+
+
+def mandarin_spans(text, hints):
+    """The parts of a coaching line that the Mandarin voice reads, as its frontend receives them."""
+    spans = ([phrase for voice, phrase, _ in coach_segments(text, hints.get(text, {})) if voice == MANDARIN]
+             if ENGLISH_RUN.search(text) else [text])
+    return [mandarin_text(span) for span in spans]
+
+
 def render_cache_key(voice, spoken, ipa, hints):
+    key = spoken_cache_key(voice, spoken, ipa, hints)
+    if voice == MANDARIN:
+        # A corrected reading is part of what is pronounced: editing the table re-renders the line.
+        # An entry that only keeps the stock reading changes nothing, and the line keeps its recording.
+        fixes = [entry for span in mandarin_spans(spoken, hints)
+                 if mandarin_frontend()(span) != mandarin_stock()(span)
+                 for entry in mandarin_frontend().applied(span)]
+        if fixes:
+            return clip_key("xiaoxiao-readings-v1", key, json.dumps(fixes, ensure_ascii=False))
+    return key
+
+
+def spoken_cache_key(voice, spoken, ipa, hints):
     if voice == MANDARIN and ENGLISH_RUN.search(spoken):
         # Old cache entries contain a single Mandarin speaker for the entire line.
         recipe = coach_segments(spoken, hints.get(spoken, {}))
@@ -514,6 +557,44 @@ def recorded_span(speaker, phones, mode):
     return engine.create(phones, speaker, speed=0.93, is_phonemes=True)
 
 
+CEILING = 0.86
+# A hard vowel onset can throw a pulse of a few samples far above the rest of a sentence. That much
+# of a span may be held at the ceiling. Turning the whole span down for it left about six hundred
+# English sentences up to 5 dB quieter than their neighbours.
+PULSE_SECONDS = 0.002
+
+
+def held_at_ceiling(signal, level, rate):
+    """Bring a span to `level` when a brief pulse would pass the ceiling: bend the pulse, keep the rest."""
+    magnitude = np.abs(signal)
+    spare = max(1, int(rate * PULSE_SECONDS))
+    # The loudest sample once the briefest `spare` samples are set aside.
+    body = float(np.partition(magnitude, -spare - 1)[-spare - 1]) if len(signal) > spare + 1 else float(magnitude.max())
+    signal = signal * min(level, CEILING / max(body, 1e-6))
+    knee = CEILING * 0.8
+    over = np.abs(signal) > knee
+    room = CEILING - knee
+    signal[over] = np.sign(signal[over]) * (knee + room * np.tanh((np.abs(signal[over]) - knee) / room))
+    return signal.astype(np.float32)
+
+
+# MP3 coding overshoots on a sharp pulse. What a phone decodes must stay under full scale.
+DECODED_PEAK_LIMIT = 0.95
+
+
+def mp3(audio, rate, bitrate):
+    return subprocess.run([
+        "ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(rate), "-ac", "1",
+        "-i", "pipe:0", "-c:a", "libmp3lame", "-b:a", bitrate, "-f", "mp3", "pipe:1",
+    ], input=audio.astype("<f4").tobytes(), capture_output=True, check=True).stdout
+
+
+def decoded_peak(encoded):
+    decoded = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "pipe:1"],
+                             input=encoded, capture_output=True, check=True).stdout
+    return float(np.max(np.abs(np.frombuffer(decoded, dtype="<f4"))))
+
+
 def render(job):
     key, voice, phonemes = job
     spans = phonemes
@@ -534,7 +615,11 @@ def render(job):
         if not np.isfinite(signal).all() or peak < 0.03 or len(signal) < rate * 0.10:
             raise ValueError(f"Empty or damaged speech in {key!r}")
         rms = np.sqrt(np.mean(np.square(signal)))
-        signal *= min(0.095 / max(rms, 0.001), 0.86 / peak)
+        level = 0.095 / max(rms, 0.001)
+        if level <= CEILING / peak:
+            signal *= level
+        else:
+            signal = held_at_ceiling(signal, level, rate)
         if len(spans) > 1:
             # Trim long model boundary silences before joining languages. Keep
             # soft consonants and a short natural breath between the speakers.
@@ -550,11 +635,16 @@ def render(job):
     if len(spans) != 1 or spans[0][2] != "close":
         audio = np.pad(audio, (int(rate * 0.04), int(rate * 0.13)))
     bitrate = "128k" if any(mode and mode.startswith(("master:", "pcm:")) for _, _, mode in spans) else "64k"
-    encoded = subprocess.run([
-        "ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(rate), "-ac", "1",
-        "-i", "pipe:0", "-c:a", "libmp3lame", "-b:a", bitrate, "-f", "mp3", "pipe:1",
-    ], input=audio.astype("<f4").tobytes(), capture_output=True, check=True)
-    return key, encoded.stdout
+    encoded = mp3(audio, rate, bitrate)
+    for _ in range(3):
+        peak = decoded_peak(encoded)
+        if peak <= DECODED_PEAK_LIMIT:
+            return key, encoded
+        audio = audio * (DECODED_PEAK_LIMIT / peak)
+        encoded = mp3(audio, rate, bitrate)
+    if decoded_peak(encoded) > DECODED_PEAK_LIMIT:
+        raise RuntimeError(f"The coded clip still peaks above {DECODED_PEAK_LIMIT}: {key!r}")
+    return key, encoded
 
 
 def phonemize(remaining, hints=None):
@@ -567,15 +657,13 @@ def phonemize(remaining, hints=None):
     os.environ["ESPEAK_DATA_PATH"] = "espeak-ng-data"
     try:
         converter = en.G2P(british=False, fallback=espeak.EspeakFallback(british=False))
-        from misaki.zh import ZHG2P
-        chinese = ZHG2P() if any(v == MANDARIN for _, v, _, _ in remaining) else None
+        chinese = mandarin_frontend() if any(v == MANDARIN for _, v, _, _ in remaining) else None
 
         @lru_cache(maxsize=None)
         def phones(is_chinese, text, ipa):
             if not is_chinese:
                 return ipa_tokens(ipa) if ipa else converter(text)[0].strip()
-            text = re.sub(r"[“”‘’「」《》（）()]", " ", text).replace("……", "，").replace("/", "或")
-            return chinese(text)[0].strip()
+            return chinese(mandarin_text(text)).strip()
 
         prepared = []
         for key, voice, text, ipa in remaining:

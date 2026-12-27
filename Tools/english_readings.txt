@@ -1,0 +1,56 @@
+# Readings for English words that the frontend gets wrong.
+#
+# The frontend chooses between two readings of a word by its part of speech, and guesses that from
+# the sentence. It read the metal in "Does this battery contain lead?" like the verb, and the present
+# tense in "I read before bed." like the past. Recordings made that way sound fluent and are wrong.
+#
+# A line with a word and its phonemes holds wherever the word stands:
+#
+#     houses hˈWzᵻz
+#
+# A line with a whole sentence holds for that sentence. The reading is marked the way the frontend
+# takes it, [word](/phonemes/), and the rest must be the sentence exactly as the lesson has it.
+#
+# Phonemes are written in the frontend's own letters (A = eɪ, I = aɪ, O = oʊ, W = aʊ, Y = ɔɪ).
+# `python Tools/english_readings.py` checks this file and lists the sentences it changes.
+
+# The plural of house has /z/ twice. The frontend added -es to the singular.
+houses hˈWzᵻz
+# After /f/ the plural is /s/.
+photographs fˈOTəɡɹˌæfs
+# The lesson teaches /kætʃ/. The frontend's /kɛtʃ/ is heard in America but is not what the word card shows.
+catch kˈæʧ
+catches kˈæʧᵻz
+# Stress and vowels as the word cards give them.
+antipathy æntˈɪpəθi
+exporter ɛkspˈɔɹTəɹ
+transcript tɹˈænskɹˌɪpt
+Maria məɹˈiə
+copied kˈɑpid
+# One /t/, not two.
+wanting wˈɑntɪŋ
+
+# lead: the metal
+Does this battery contain [lead](/lˈɛd/)?
+
+# read: present tense and commands are /ɹid/, the past is /ɹɛd/
+I [read](/ɹˈid/) on the bus.
+I [read](/ɹˈid/) about food, and about music too.
+I [read](/ɹˈid/) before bed.
+Nevertheless, reviews are still useful if you [read](/ɹˈid/) them carefully.
+These days, I [read](/ɹˈid/) for about thirty minutes every evening.
+Before I buy something online, I usually [read](/ɹˈid/) at least ten reviews.
+Before we buy something online, most of us [read](/ɹˈid/) the reviews first.
+Third, [read](/ɹˈid/) the critical reviews and see whether the same complaint appears repeatedly.
+Videos are practical because you see each technique, not just [read](/ɹˈid/) about it.
+It is okay. I had a coffee and [read](/ɹˈɛd/) my book.
+Page three. I [reread](/ɹiɹˈid/) the good pages.
+
+# close: the verb ends in /z/
+What time does the bank [close](/klˈOz/)?
+
+# live: seen as it happens
+I'd rather see it [live](/lˈIv/). I'll buy a ticket tonight.
+
+# export: the verb is stressed on the second syllable
+They [export](/ɛkspˈɔɹt/) apples.
