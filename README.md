@@ -36,6 +36,14 @@ open WordRoot.xcodeproj
 
 从 Git LFS 拉取离线音库后即可运行课程。当前课程音库包含整词、例句和老师讲解，以及从本词原声提取的 739 段构词示范。仓库保留了早期社区录音及其署名。需要重新生成课程音频时，参见[课程朗读工具](Tools/render_lesson_audio.py)。构建 58 新增的 B1、B2 词汇课、语法课、短文、听力和水平测都已配音：课程要用的 19,010 条录音全部在音库里。应用没有合成语音兜底，改了课程内容以后，在渲染工具的 Python 环境里运行 `python Tools/check_lesson_audio.py`，它应当输出 `0 missing`；缺的录音用渲染工具补录。
 
+录音没有人逐条听过，所以另有三样不出声的检查，都在渲染工具的 Python 环境里运行：
+
+- **读音修正表。** 配音会读错的多音字和同形异音词记在 `Tools/mandarin_readings.txt`（比如「教你」的教、「不可数」的数）和 `Tools/english_readings.txt`（比如 houses、金属的 lead、现在时的 read），渲染前按表改读法。`python Tools/mandarin_readings.py` 和 `python Tools/english_readings.py` 检查表里每一条都用得上，应当输出 `0 problems`；加 `--keys` 列出读法因此改变、需要重录的录音。
+- **信号体检。** `python Tools/check_lesson_audio_signal.py` 把每条录音解码出来量一遍：能解码、有声音、音量和峰值在范围内、头尾没有长空白。应当输出 `0 problems`。
+- **识别回听。** `python Tools/hear_lesson_audio.py --report heard.jsonl` 让语音识别把录音听写回来（另需 mlx-whisper，Apple 芯片），`python Tools/compare_heard_audio.py heard.jsonl` 把听到的和课文对照。识别模型会按上下文猜字，它列出的是值得人去听的地方，不是结论。
+
+构词示范是在整词录音上手工对过时间的：重录一个带构词示范的单词，要先按 `Tools/word_part_times.json` 重新对时间。
+
 ## 许可
 
 项目代码采用 MIT 许可，850 常用词数据文件采用 CC BY-SA 4.0。每条真人录音保留各自的署名和许可。[代码许可](LICENSE) · [资源署名与许可](WordRoot/Content/ThirdPartyNotices.txt) · [逐条录音出处](WordRoot/Content/word-audio-credits.json)
