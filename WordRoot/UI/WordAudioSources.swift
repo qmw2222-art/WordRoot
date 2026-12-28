@@ -10,7 +10,7 @@ struct WordAudioSources: View {
             Text("课程录音由 Kokoro 生成，保存在手机上，离线也能听。")
                 .font(.footnote)
             if voice != .standard {
-                Text("词根在词里的那一小段，和中文讲解里夹着的英文，仍由 Heart 朗读。")
+                Text("点词根时播放的整词和那一小段、中文讲解里夹着的英文，还有这个声音读不清的个别短词，仍由 Heart 朗读。")
                     .font(.footnote)
                     .accessibilityIdentifier("settings.voice.heartNote")
             }

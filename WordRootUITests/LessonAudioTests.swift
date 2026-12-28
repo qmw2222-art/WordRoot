@@ -56,6 +56,24 @@ final class LessonAudioTests: XCTestCase {
 
     func testB2WordIsTaughtFromItsRecordings() { teachFirstWord(of: 122, part: "B2") }
 
+    /// Lesson 80 opens with "sink", which Michael does not say clearly: Heart reads the word and Michael the example.
+    /// The test sees that both play to their end. Which voice it was is in the app's playback trace.
+    func testLessonPlaysToItsEndInAnotherVoice() {
+        app.launchArguments += ["-wordroot.lessonVoice", "am_michael"]
+        teachFirstWord(of: 80, part: "B1")
+        waitForEnd(of: app.buttons["stage2.demo"], idle: "value == '可播放'")
+        let example = app.buttons["stage2.audio.example"]
+        start(example)
+        XCTAssertEqual(example.label, "停止听例句")
+        waitForEnd(of: example, idle: "label == '听例句'")
+        XCTAssertFalse(app.alerts["暂时无法发音"].exists)
+    }
+
+    private func waitForEnd(of button: XCUIElement, idle: String, file: StaticString = #filePath, line: UInt = #line) {
+        let finished = XCTNSPredicateExpectation(predicate: NSPredicate(format: idle), object: button)
+        XCTAssertEqual(XCTWaiter.wait(for: [finished], timeout: 60), .completed, file: file, line: line)
+    }
+
     private func teachFirstWord(of lesson: Int, part: String, file: StaticString = #filePath, line: UInt = #line) {
         app.launch()
         open("course.stage2", showing: "stage2.lesson.1")

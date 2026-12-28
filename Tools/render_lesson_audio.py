@@ -324,11 +324,31 @@ def citation_readings():
         return json.load(f)
 
 
+@lru_cache(maxsize=1)
+def voice_readings() -> dict[str, dict[str, str]]:
+    """voice → IPA → the recipe for the sounds that voice does not say clearly with the shared ones.
+    HEART_READS stands for a sound it says clearly in no way: the library leaves it to Heart."""
+    with Path(__file__).with_name("voice_readings.json").open() as f:
+        return json.load(f)
+
+
+HEART_READS = "heart"
+
+
+def english_voices(ipa: str) -> list[str]:
+    """The voices that record a text with this IPA."""
+    sound = ipa.rstrip("!?.,;:")
+    return [voice for voice in VOICES if voice_readings().get(voice, {}).get(sound) != HEART_READS]
+
+
 def citation_recipe(voice, ipa):
     # Sentence prosody and a homograph's lesson-specific IPA remain authoritative.
     if voice not in VOICES or not ipa:
         return None
-    recipe = citation_readings().get(ipa.rstrip("!?.,;:"))
+    sound = ipa.rstrip("!?.,;:")
+    if own := voice_readings().get(voice, {}).get(sound):
+        return own
+    recipe = citation_readings().get(sound)
     return recipe if voice == VOICES[0] or recipe is None else shared_recipe(recipe)
 
 
@@ -347,6 +367,7 @@ def shared_recipe(recipe):
 
 # A carrier that leaves Heart's word standing apart can run into another voice's. These are tried in turn.
 OTHER_VOICE_CARRIERS = ("listen", "word", "say", "isolated")
+SHORTEST_CLIP_SECONDS = 0.19
 
 
 @lru_cache(maxsize=None)
@@ -514,6 +535,9 @@ def render_citation(phones, speaker, mode, model):
         if rate != 24_000 or len(samples) != int(length) or not 0 <= first < last <= len(samples):
             raise ValueError("The recorded word boundary no longer matches the reference utterance")
         return samples[first:last], rate
+    if mode == "bare":
+        # A full stop can make Michael go on sounding after a final consonant ("sheep-uh"). This has none.
+        return model.create(target, speaker, speed=0.93, is_phonemes=True)
     # Some short syllables have clearer transitions with two supported vowel tokens.
     if mode.endswith("-round"):
         target = target.replace("O", "ou")
@@ -578,9 +602,14 @@ def recorded_span(speaker, phones, mode):
             attempts += [carrier for carrier in OTHER_VOICE_CARRIERS if carrier not in attempts]
         for attempt in attempts:
             try:
-                return render_citation(phones, speaker, attempt, model)
+                segment, rate = render_citation(phones, speaker, attempt, model)
             except ValueError as error:
                 problem = error
+                continue
+            # When the carrier runs into the word, what is cut off can be no more than its last consonant.
+            if speaker == VOICES[0] or len(segment) >= rate * SHORTEST_CLIP_SECONDS:
+                return segment, rate
+            problem = ValueError(f"The word cut from its carrier is too short: {phones}")
         raise problem
     return engine.create(phones, speaker, speed=0.93, is_phonemes=True)
 
@@ -658,7 +687,7 @@ def render(job):
                 pieces.append(np.zeros(int(rate * 0.045), dtype=signal.dtype))
         pieces.append(signal)
     audio = np.concatenate(pieces)
-    if len(audio) < rate * 0.19:
+    if len(audio) < rate * SHORTEST_CLIP_SECONDS:
         raise ValueError(f"Recording is too short for {key!r}")
     if len(spans) != 1 or spans[0][2] != "close":
         audio = np.pad(audio, (int(rate * 0.04), int(rate * 0.13)))
@@ -718,7 +747,7 @@ def main():
     texts, readings = collect_texts(args.content, args.words_only)
     hints = {} if args.words_only else coach_readings(args.content)
     jobs = [(clip_key(v, text, ipa), v, readings.get(text, text) if not ipa else text, ipa)
-            for text, ipa in texts for v in VOICES]
+            for text, ipa in texts for v in english_voices(ipa)]
     if not args.words_only:
         jobs += [(clip_key(MANDARIN, t, ""), MANDARIN, t, "") for t in coach_texts(args.content)]
     with sqlite3.connect(args.cache) as cache:

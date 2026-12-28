@@ -8,7 +8,7 @@
 
 - 100 天从日常生活逐步进入旅行和其他表达。63 个词族与 850 个常用词穿插教学，按词义标识合并后一共 1,333 个学习条目。
 - 学习页顶部保留本课词根及其读音。点音标旁的喇叭就能留在当前页听发音，还可以展开中文近音和重音提示。
-- 英文单词、词根、例句和卡片统一使用 Heart 美式女声，普通话讲解使用晓晓。两种朗读都能离线播放。
+- 英文单词、例句和卡片默认由 Heart 美式女声朗读，在「设置」里可以换成 Bella（美式女声）或 Michael（美式男声）；普通话讲解使用晓晓。所有朗读都能离线播放。点词根时播放的整词和那一小段、讲解里夹着的英文，还有所选声音读不清的个别短词（Bella 8 个，Michael 42 个），由 Heart 朗读。
 - 学习记录在本机保存，支持导入和导出备份。
 - 学完 100 天可以接着往 B2 学：「第二阶段」165 课补齐牛津 3000 的 A1–A2、B1、B2 词（共 1,951 词），「语法」20 课（B1、B2 各 10 课），「读一读，说一说」20 篇短文，「听一听，写一写」20 段听力和写作，「水平测」B1、B2 各一套。学什么、怎么排、验证到了哪一步、还没做什么，见[进阶方案](docs/进阶方案.md)。
 
@@ -34,11 +34,12 @@ open WordRoot.xcodeproj
 
 在 Xcode 选择 **WordRoot** 和一个 iPhone 模拟器，按 **⌘R**。首次构建时 Swift Package Manager 会获取锁定版本的 SwiftFSRS。按 **⌘U** 可运行 UI 测试。在自己的 iPhone 上运行时，在 Signing & Capabilities 选择自己的开发团队，并调整 App 与测试目标的 Bundle Identifier。
 
-从 Git LFS 拉取离线音库后即可运行课程。当前课程音库包含整词、例句和老师讲解，以及从本词原声提取的 739 段构词示范。仓库保留了早期社区录音及其署名。需要重新生成课程音频时，参见[课程朗读工具](Tools/render_lesson_audio.py)。构建 58 新增的 B1、B2 词汇课、语法课、短文、听力和水平测都已配音：课程要用的 19,010 条录音全部在音库里。应用没有合成语音兜底，改了课程内容以后，在渲染工具的 Python 环境里运行 `python Tools/check_lesson_audio.py`，它应当输出 `0 missing`；缺的录音用渲染工具补录。
+从 Git LFS 拉取离线音库后即可运行课程。当前课程音库包含整词、例句和老师讲解，以及从本词原声提取的 739 段构词示范。仓库保留了早期社区录音及其署名。需要重新生成课程音频时，参见[课程朗读工具](Tools/render_lesson_audio.py)。百日课和之后的 B1、B2 词汇课、语法课、短文、听力、水平测都已配音，英文有三种声音：课程要用的 42,806 条录音全部在音库里（约 942 MB）。应用没有合成语音兜底，改了课程内容以后，在渲染工具的 Python 环境里运行 `python Tools/check_lesson_audio.py`，它应当输出 `0 missing`；缺的录音用渲染工具补录。
 
-录音没有人逐条听过，所以另有四样不出声的检查，都在渲染工具的 Python 环境里运行：
+录音没有人逐条听过，所以靠下面这些不出声的办法修正和检查，都在渲染工具的 Python 环境里运行：
 
 - **读音修正表。** 配音会读错的多音字和同形异音词记在 `Tools/mandarin_readings.txt`（比如「教你」的教、「不可数」的数）和 `Tools/english_readings.txt`（比如 houses、金属的 lead、现在时的 read），渲染前按表改读法。`python Tools/mandarin_readings.py` 和 `python Tools/english_readings.py` 检查表里每一条都用得上，应当输出 `0 problems`；加 `--keys` 列出读法因此改变、需要重录的录音。
+- **每种声音的短词读法。** 不到一秒的单词最容易读坏。Heart 的读法记在 `Tools/citation_readings.json`，Bella 和 Michael 另外记在 `Tools/voice_readings.json`；写着 `heart` 的读音这个声音读不清，不录，由 Heart 代读。
 - **信号体检。** `python Tools/check_lesson_audio_signal.py` 把每条录音解码出来量一遍：能解码、有声音、音量和峰值在范围内、头尾没有长空白。应当输出 `0 problems`。
 - **识别回听。** `python Tools/hear_lesson_audio.py --report heard.jsonl` 让语音识别把录音听写回来（另需 mlx-whisper，Apple 芯片），`python Tools/compare_heard_audio.py heard.jsonl` 把听到的和课文对照。识别模型会按上下文猜字，它列出的是值得人去听的地方，不是结论。
 - **读音打分。** 同形异音词改得对不对，听写看不出来：/rid/ 和 /rɛd/ 都会被写成 read。`python Tools/weigh_heard_readings.py --before 改之前的音库.sqlite` 让识别模型给两种写法各打一个分（reed 和 red），再比较改之前和改之后的录音朝哪一边移动。要查的句子记在 `Tools/heard_reading_pairs.json`，应当输出 `0 problems`。

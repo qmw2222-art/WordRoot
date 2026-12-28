@@ -30,7 +30,7 @@ def requested(content):
     texts, readings = r.collect_texts(content, False)
     hints = r.coach_readings(content)
     jobs = [(r.clip_key(voice, text, ipa), voice, readings.get(text, text) if not ipa else text, ipa)
-            for text, ipa in texts for voice in r.VOICES]
+            for text, ipa in texts for voice in r.english_voices(ipa)]
     jobs += [(r.clip_key(r.MANDARIN, text, ""), r.MANDARIN, text, "") for text in r.coach_texts(content)]
     return jobs, hints
 
