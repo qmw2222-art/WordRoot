@@ -52,6 +52,35 @@ final class Pacing53Tests: XCTestCase {
         XCTAssertTrue(app.staticTexts["course.context.piece.0"].label.contains("对"))
     }
 
+    func testPhraseMeaningsAreShownDirectlyWhenChosen() {
+        app.launch()
+        choosePhraseMeanings("直接显示")
+        app.terminate(); app.launch()
+        tap("course.start")
+        tap("course.branch.basic.yes")
+        XCTAssertTrue(app.staticTexts["course.context.piece.0"].waitForExistence(timeout: 4))
+        XCTAssertTrue(app.staticTexts["course.context.piece.0"].label.contains("对"))
+        XCTAssertFalse(app.buttons["course.context.pieces"].exists)
+        // The next word shows its phrases as well, without a tap.
+        tap("course.next")
+        XCTAssertTrue(app.staticTexts["course.context.piece.0"].waitForExistence(timeout: 4))
+        app.terminate(); app.launch()
+        choosePhraseMeanings("点击显示")
+        app.terminate(); app.launch()
+        // The lesson opens where it was left, on a word.
+        tap("course.start")
+        XCTAssertTrue(app.buttons["course.context.pieces"].waitForExistence(timeout: 4))
+        XCTAssertFalse(app.staticTexts["course.context.piece.0"].exists)
+    }
+
+    private func choosePhraseMeanings(_ choice: String) {
+        app.tabBars.buttons["设置"].tap()
+        tap("settings.phraseMeanings")
+        let option = app.buttons[choice].firstMatch
+        XCTAssertTrue(option.waitForExistence(timeout: 4), choice)
+        option.tap()
+    }
+
     func testSecondDayStartsWithYouAndTheArticles() {
         app.launch()
         tap("course.phase.daily")

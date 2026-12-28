@@ -37,6 +37,15 @@ struct DataSettingsView: View {
     @State private var reminderDenied = false
     @AppStorage(SpeechPace.storageKey) private var pace = SpeechPace.standard
     @AppStorage(EnglishVoice.storageKey) private var voice = EnglishVoice.standard
+    @AppStorage(PhraseMeanings.storageKey) private var phraseMeanings = PhraseMeanings.standard
+
+    /// "1.0（60）": the version, then the build the updater on the Mac names.
+    static let version: String = {
+        let info = Bundle.main.infoDictionary
+        let number = info?["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info?["CFBundleVersion"] as? String ?? "?"
+        return "\(number)（\(build)）"
+    }()
 
     private var journal: StudyJournal { StudyJournal.decode(journalData) }
 
@@ -105,12 +114,24 @@ struct DataSettingsView: View {
                 SpeechButton(id: SpeechPlayer.auditionID, text: EnglishVoice.sample,
                              label: "试听声音", identifier: SpeechPlayer.auditionID)
             }
+            Section {
+                Picker("逐段看意思", selection: $phraseMeanings) {
+                    ForEach(PhraseMeanings.allCases) { Text($0.label).tag($0) }
+                }.accessibilityIdentifier("settings.phraseMeanings")
+            } header: { Text("例句") } footer: {
+                Text("例句下面按短语列出的中文意思。直接显示时，打开单词就能看到。")
+            }
             Section("学习记录") {
                 Button("导出备份") { export() }
                 Button("从备份恢复") { importing = true }
                 if let message { Text(message).foregroundStyle(.secondary) }
             }
             Section { Button("删除本机学习记录", role: .destructive) { confirmingDelete = true } }
+            Section {
+                LabeledContent("版本", value: Self.version).accessibilityIdentifier("settings.version")
+            } footer: {
+                Text("括号里是构建号，和「iPhone 应用更新」里的一致。")
+            }
         }
         .scrollContentBackground(.hidden)
         .background(MapStyle.page)

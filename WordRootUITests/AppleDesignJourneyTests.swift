@@ -88,6 +88,11 @@ final class AppleDesignJourneyTests: XCTestCase {
         XCTAssertTrue(voice.waitForExistence(timeout: 6))
         XCTAssertEqual(voice.label, "Heart · 美式女声")
         attach("设置与发音")
+        let version = app.descendants(matching: .any)["settings.version"].firstMatch
+        for _ in 0..<4 where !version.exists { app.swipeUp() }
+        XCTAssertTrue(version.exists)
+        XCTAssertTrue("\(version.label) \(version.value ?? "")".contains("（"), "\(version.label) \(version.value ?? "")")
+        attach("设置里的版本号")
     }
 
     func testListeningPracticeOpensWithQuietIsolatedFixture() {

@@ -72,6 +72,22 @@ struct WordPartsView: View {
     }
 }
 
+/// How a sentence shows the meaning of each of its phrases. The learner chooses in the settings.
+enum PhraseMeanings: String, CaseIterable, Identifiable {
+    case shown, onTap
+
+    static let storageKey = "wordroot.phraseMeanings"
+    static let standard = PhraseMeanings.onTap
+
+    var id: String { rawValue }
+    var label: String {
+        switch self {
+        case .shown: "直接显示"
+        case .onTap: "点击显示"
+        }
+    }
+}
+
 struct SentenceInStudy: View {
     let text: String
     let translation: String
@@ -83,7 +99,11 @@ struct SentenceInStudy: View {
     /// A word card shows its sentence on the page itself; the lesson overview keeps the panel.
     var framed = true
     @Environment(\.dynamicTypeSize) private var typeSize
+    @AppStorage(PhraseMeanings.storageKey) private var phraseMeanings = PhraseMeanings.standard
     @State private var showingPieces = false
+
+    /// Phrases that are always shown need no switch.
+    private var hasSwitch: Bool { !pieces.isEmpty && phraseMeanings == .onTap }
 
     /// The phrase-by-phrase switch gets a line of its own in the panel and at the largest text sizes.
     private var togglesOnOwnLine: Bool { framed || typeSize.isAccessibilitySize }
@@ -116,7 +136,7 @@ struct SentenceInStudy: View {
 
     private var lines: some View {
         VStack(alignment: .leading, spacing: framed ? 6 : 2) {
-            if togglesOnOwnLine || pieces.isEmpty || others.isEmpty {
+            if togglesOnOwnLine || !hasSwitch || others.isEmpty {
                 arrangement(switchBesideLinks: false)
             } else {
                 // On a word card the phrase-by-phrase switch shares the line of links to the
@@ -139,7 +159,7 @@ struct SentenceInStudy: View {
                 SpeechButton(id: soundID, text: text, label: "听这句话", identifier: "course.context.audio")
                     .labelStyle(.iconOnly)
             }
-            if togglesOnOwnLine || pieces.isEmpty || switchBesideLinks {
+            if togglesOnOwnLine || !hasSwitch || switchBesideLinks {
                 translationText
             } else {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
@@ -161,7 +181,7 @@ struct SentenceInStudy: View {
             pieceLines.frame(idealWidth: 0, maxWidth: .infinity, alignment: .leading)
         } else {
             sentence
-            if !pieces.isEmpty, togglesOnOwnLine { piecesToggle }
+            if hasSwitch, togglesOnOwnLine { piecesToggle }
             pieceLines
             if !others.isEmpty {
                 ViewThatFits(in: .horizontal) {
@@ -173,7 +193,7 @@ struct SentenceInStudy: View {
     }
 
     @ViewBuilder private var pieceLines: some View {
-        if showingPieces {
+        if showingPieces || phraseMeanings == .shown {
             ForEach(pieces.indices, id: \.self) { index in
                 let piece = pieces[index]
                 Text(piece.text.trimmingCharacters(in: CharacterSet(charactersIn: ".,?!")) + " · " + piece.meaning)
