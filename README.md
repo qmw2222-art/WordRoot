@@ -47,6 +47,10 @@ open WordRoot.xcodeproj
 
 构词示范是在整词录音上手工对过时间的：重录一个带构词示范的单词，要按 `Tools/word_part_times.json` 重新对时间。只有新录音和原来是同一段语音、只是音量不同（长度相同、波形相关度 0.99 以上）时，才可以沿用原来的时间，把记录里的指纹换成新录音的，再重切示范。
 
+## 推送和发布之前
+
+[飞行手册](docs/飞行手册.md)写着这个应用的硬限制（流量、体积、耗电、学习记录）、检查单和出事时怎么办。推送之前运行 `python3 -I Tools/preflight.py`，发布之前加上 `--app <WordRoot.app>`，应当输出 `0 problems`。
+
 ## 许可
 
 项目代码采用 MIT 许可，850 常用词数据文件采用 CC BY-SA 4.0。每条真人录音保留各自的署名和许可。[代码许可](LICENSE) · [资源署名与许可](WordRoot/Content/ThirdPartyNotices.txt) · [逐条录音出处](WordRoot/Content/word-audio-credits.json)
