@@ -31,11 +31,14 @@ struct ListeningView: View {
                     Text(dialogue.scene).font(.body).foregroundStyle(MapStyle.secondary)
                 }
                 Button(action: playAll) {
-                    Label(playing ? "停止" : (heardOnce ? "再听一遍" : "听对话"), systemImage: playing ? "stop.fill" : "play.fill")
+                    Label { Text(playing ? "停止" : (heardOnce ? "再听一遍" : "听对话")) } icon: {
+                        SoundIcon(id: "listening.all", idle: "play.fill", active: "stop.fill")
+                    }
                         .font(.headline).frame(maxWidth: .infinity, minHeight: 52)
                 }
                 .buttonStyle(.borderedProminent).tint(MapStyle.accent)
-                .accessibilityIdentifier("listening.play")
+                .soundState(of: "listening.all").accessibilityIdentifier("listening.play")
+                .prepares(dialogue.lines.map(\.text))
                 Picker("语速", selection: $slow) {
                     Text("慢速").tag(true)
                     Text("常速").tag(false)
@@ -110,10 +113,10 @@ struct ListeningView: View {
                         speaker.rateOverride = rate
                         audioFailed = !speaker.toggle(id: "listening.line.\(index)", text: line.text)
                     } label: {
-                        Image(systemName: speaker.activeID == "listening.line.\(index)" ? "stop.circle.fill" : "speaker.wave.2.circle.fill")
+                        SoundIcon(id: "listening.line.\(index)", idle: "speaker.wave.2.circle.fill", active: "stop.circle.fill")
                             .font(.title2).foregroundStyle(MapStyle.accent).frame(width: 44, height: 44)
                     }
-                    .buttonStyle(.plain).accessibilityLabel("听这句话")
+                    .buttonStyle(.plain).accessibilityLabel("听这句话").soundState(of: "listening.line.\(index)")
                 }
                 .padding(.vertical, 9)
                 if index < dialogue.lines.count - 1 { Divider() }

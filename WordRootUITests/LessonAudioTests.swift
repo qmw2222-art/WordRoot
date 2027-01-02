@@ -1,7 +1,7 @@
 import XCTest
 
-/// The recordings of the lessons added after the hundred days. The app has no synthesised voice:
-/// a lesson that lacks a clip stays silent and says so under the button.
+/// The recordings of the lessons added after the hundred days, and the sentences the phone makes in another voice.
+/// A lesson that lacks a clip stays silent and says so under the button.
 /// Nothing is typed and a test run plays at volume 0, so these also run on a phone without a sound.
 @MainActor
 final class LessonAudioTests: XCTestCase {
@@ -69,9 +69,41 @@ final class LessonAudioTests: XCTestCase {
         XCTAssertFalse(app.alerts["暂时无法发音"].exists)
     }
 
-    private func waitForEnd(of button: XCUIElement, idle: String, file: StaticString = #filePath, line: UInt = #line) {
+    /// Michael's sentences are not recorded: the phone makes them, one after another while the talk plays.
+    func testTalkIsMadeOnThePhoneInAnotherVoice() {
+        app.launchArguments += ["-wordroot.lessonVoice", "am_michael"]
+        app.launch()
+        open("course.talks", showing: "talks.talk.1")
+        reach("talks.talk.1").tap()
+        XCTAssertTrue(app.staticTexts["talks.title"].waitForExistence(timeout: 8))
+        let play = app.buttons["talks.play"]
+        start(play)
+        XCTAssertEqual(play.label, "停止")
+        waitForEnd(of: play, idle: "label == '听一遍' OR label == '再听一遍'", timeout: 240)
+        XCTAssertFalse(app.staticTexts[failure].exists)
+    }
+
+    /// Stopping while the phone is still making a sentence leaves the button ready for the next try.
+    func testMakingASentenceCanBeStopped() {
+        app.launchArguments += ["-wordroot.lessonVoice", "am_michael"]
+        app.launch()
+        open("course.talks", showing: "talks.talk.1")
+        reach("talks.talk.2").tap()
+        let play = app.buttons["talks.play"]
+        for _ in 0..<3 {
+            start(play)
+            XCTAssertEqual(play.label, "停止")
+            play.tap()
+            XCTAssertEqual(play.label, "听一遍")
+        }
+        start(play)
+        XCTAssertEqual(play.label, "停止")
+    }
+
+    private func waitForEnd(of button: XCUIElement, idle: String, timeout: TimeInterval = 60,
+                            file: StaticString = #filePath, line: UInt = #line) {
         let finished = XCTNSPredicateExpectation(predicate: NSPredicate(format: idle), object: button)
-        XCTAssertEqual(XCTWaiter.wait(for: [finished], timeout: 60), .completed, file: file, line: line)
+        XCTAssertEqual(XCTWaiter.wait(for: [finished], timeout: timeout), .completed, file: file, line: line)
     }
 
     private func teachFirstWord(of lesson: Int, part: String, file: StaticString = #filePath, line: UInt = #line) {

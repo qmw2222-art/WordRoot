@@ -20,6 +20,7 @@ struct WordRootApp: App {
             if let testRun {
                 if let container = testRun.container, let defaults = testRun.defaults {
                     root(using: defaults).defaultAppStorage(defaults).modelContainer(container)
+                        .task { await VoiceCheck.run(with: defaults) }
                 } else {
                     ContentUnavailableView("测试数据无法载入", systemImage: "exclamationmark.circle")
                 }

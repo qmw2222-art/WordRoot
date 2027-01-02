@@ -1,34 +1,36 @@
 import Foundation
 import SQLite3
 
-/// English playback resolves to the offline recording of a text and IPA in the chosen voice.
-/// Heart reads whatever that voice has no recording of.
+/// The bundled recordings. LessonAudio.sqlite has Heart, who reads every word and sentence, and the Mandarin
+/// coaching. WordVoices.sqlite has the words of the other English voices.
 final class LessonAudio {
-    private let database: OpaquePointer?
-    /// The voices this library can offer: Heart, and each other voice that has the settings page's sample.
+    private let lessons: OpaquePointer?
+    private let words: OpaquePointer?
+    /// Heart, and each other voice that has its recording of the settings page's sample.
     private(set) lazy var voices: [EnglishVoice] = EnglishVoice.allCases.filter {
-        $0 == .standard || clip(EnglishVoice.sample, pronunciation: nil, voice: $0.rawValue) != nil
+        $0 == .standard || recording(EnglishVoice.sample, voice: $0) != nil
     }
 
     init(bundle: Bundle = .main) {
-        var connection: OpaquePointer?
-        if let file = bundle.url(forResource: "LessonAudio", withExtension: "sqlite"),
-           sqlite3_open_v2(file.path, &connection, SQLITE_OPEN_READONLY, nil) == SQLITE_OK {
-            database = connection
-        } else {
+        func open(_ name: String) -> OpaquePointer? {
+            var connection: OpaquePointer?
+            if let file = bundle.url(forResource: name, withExtension: "sqlite"),
+               sqlite3_open_v2(file.path, &connection, SQLITE_OPEN_READONLY, nil) == SQLITE_OK { return connection }
             sqlite3_close(connection)
-            database = nil
+            return nil
         }
+        lessons = open("LessonAudio")
+        words = open("WordVoices")
     }
 
-    deinit { sqlite3_close(database) }
+    deinit {
+        sqlite3_close(lessons)
+        sqlite3_close(words)
+    }
 
-    func recording(_ text: String, pronunciation: String? = nil,
-                   voice: EnglishVoice = .standard) -> (bytes: Data, source: String)? {
-        for reader in voice == .standard ? [voice] : [voice, .standard] {
-            if let bytes = clip(text, pronunciation: pronunciation, voice: reader.rawValue) { return (bytes, reader.rawValue) }
-        }
-        return nil
+    /// The recording of a text and its IPA in one voice.
+    func recording(_ text: String, pronunciation: String? = nil, voice: EnglishVoice = .standard) -> Data? {
+        clip(text, pronunciation: pronunciation, voice: voice.rawValue, in: voice == .standard ? lessons : words)
     }
 
     struct PartRecording {
@@ -44,9 +46,9 @@ final class LessonAudio {
             FROM word_parts p JOIN clips c ON c.key = p.word_key
             WHERE p.word_id = ? AND p.position = ?
             """
-        guard let database else { return nil }
+        guard let lessons else { return nil }
         var statement: OpaquePointer?
-        guard sqlite3_prepare_v2(database, sql, -1, &statement, nil) == SQLITE_OK else { return nil }
+        guard sqlite3_prepare_v2(lessons, sql, -1, &statement, nil) == SQLITE_OK else { return nil }
         defer { sqlite3_finalize(statement) }
         let copy = unsafeBitCast(-1, to: sqlite3_destructor_type.self)
         guard wordID.withCString({ sqlite3_bind_text(statement, 1, $0, -1, copy) }) == SQLITE_OK,
@@ -61,10 +63,10 @@ final class LessonAudio {
     }
 
     func mandarin(_ text: String) -> Data? {
-        clip(text, pronunciation: nil, voice: "zf_xiaoxiao")
+        clip(text, pronunciation: nil, voice: "zf_xiaoxiao", in: lessons)
     }
 
-    private func clip(_ text: String, pronunciation: String?, voice: String) -> Data? {
+    private func clip(_ text: String, pronunciation: String?, voice: String, in database: OpaquePointer?) -> Data? {
         let key = [voice, pronunciation ?? "", text].joined(separator: "\u{1F}")
             .precomposedStringWithCanonicalMapping
         var statement: OpaquePointer?

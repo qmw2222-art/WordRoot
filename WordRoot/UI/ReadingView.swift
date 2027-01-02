@@ -92,12 +92,14 @@ struct ReadingLessonView: View {
                     Button {
                         audioFailed = !speaker.toggle(id: "reading.all", dialogue: passage.sentences.map(\.text))
                     } label: {
-                        Label(speaker.activeID == "reading.all" ? "停止" : "听全文",
-                              systemImage: speaker.activeID == "reading.all" ? "stop.fill" : "play.fill")
+                        Label { Text(speaker.activeID == "reading.all" ? "停止" : "听全文") } icon: {
+                            SoundIcon(id: "reading.all", idle: "play.fill", active: "stop.fill")
+                        }
                             .font(.headline).frame(maxWidth: .infinity, minHeight: 48)
                     }
                     .buttonStyle(.bordered).tint(MapStyle.accent)
-                    .accessibilityIdentifier("reading.play")
+                    .soundState(of: "reading.all").accessibilityIdentifier("reading.play")
+                    .prepares(passage.sentences.map(\.text))
                     Button { showChinese.toggle() } label: {
                         Text(showChinese ? "收起中文" : "看中文").font(.headline).frame(maxWidth: .infinity, minHeight: 48)
                     }
@@ -224,10 +226,11 @@ struct ReadingLessonView: View {
                 Button {
                     sampleFailed = !speaker.toggle(id: "reading.sample", dialogue: passage.topic.sample.map(\.text))
                 } label: {
-                    Image(systemName: speaker.activeID == "reading.sample" ? "stop.circle.fill" : "speaker.wave.2.circle.fill")
+                    SoundIcon(id: "reading.sample", idle: "speaker.wave.2.circle.fill", active: "stop.circle.fill")
                         .font(.title2).foregroundStyle(MapStyle.accent).frame(width: 44, height: 44)
                 }
-                .buttonStyle(.plain).accessibilityLabel("听参考说法")
+                .buttonStyle(.plain).accessibilityLabel("听参考说法").soundState(of: "reading.sample")
+                .prepares(passage.topic.sample.map(\.text))
             }
             Text(passage.topic.sample.map(\.text).joined(separator: " "))
                 .font(.system(.body, design: .serif)).lineSpacing(5).foregroundStyle(MapStyle.ink)

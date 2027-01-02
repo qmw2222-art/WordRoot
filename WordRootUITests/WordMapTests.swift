@@ -327,6 +327,7 @@ final class WordMapTests: XCTestCase {
         // The row reads its title and value as one label.
         let reader = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "英文朗读、Michael")).firstMatch
         XCTAssertTrue(reader.waitForExistence(timeout: 4))
+        XCTAssertTrue(app.staticTexts["settings.voice.madeHow"].exists)
         XCTAssertTrue(app.staticTexts["settings.voice.heartNote"].exists)
     }
 

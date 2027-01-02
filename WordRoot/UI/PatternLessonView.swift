@@ -62,6 +62,7 @@ struct PatternLessonView: View {
                     if index < pattern.examples.count - 1 { Divider() }
                 }
             }
+            .prepares(pattern.examples.map(\.text))
             if audioFailed { Text("声音暂时无法播放，请再点一次。").font(.footnote).foregroundStyle(MapStyle.secondary) }
             Button { drillIndex = 0 } label: {
                 Text("我来说 \(pattern.drills.count) 句").font(.headline).frame(maxWidth: .infinity, minHeight: 52)
@@ -79,6 +80,7 @@ struct PatternLessonView: View {
                 Text(drill.prompt).font(.title2.weight(.semibold)).foregroundStyle(MapStyle.ink)
                     .accessibilityIdentifier("pattern.drill.prompt")
             }
+            .prepares([drill.answer])
             if let attempt {
                 // In a grammar lesson the one word that differs is the lesson, so every word has to be there.
                 let matched = drill.accepts(attempt)
@@ -138,11 +140,10 @@ struct PatternLessonView: View {
 
     private func playButton(id: String, label: String, action: @escaping () -> Bool) -> some View {
         Button { audioFailed = !action() } label: {
-            Image(systemName: speaker.activeID == id ? "stop.circle.fill" : "speaker.wave.2.circle.fill")
+            SoundIcon(id: id, idle: "speaker.wave.2.circle.fill", active: "stop.circle.fill")
                 .font(.title2).foregroundStyle(MapStyle.accent).frame(width: 44, height: 44)
         }
         .buttonStyle(.plain).accessibilityLabel(label)
-        // The icon alone tells a sighted learner that the voice is speaking.
-        .accessibilityValue(speaker.activeID == id ? "播放中" : "")
+        .soundState(of: id)
     }
 }

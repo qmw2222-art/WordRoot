@@ -3,8 +3,8 @@
 Build dependencies: kokoro-onnx 0.5, misaki[en,zh] 0.9.4, en_core_web_sm 3.8, ffmpeg.
 The app ships the rendered audio, including lossless short citation forms. An intermediate database permits
 interrupted renders to resume. Keep a separate cache per model, frontend and encoding
-configuration. The optional --citation-model uses the upstream full-precision Kokoro v1.0
-weights for selected English dictionary forms. The final database contains only the requested clips.
+configuration. --output is a folder: see LIBRARIES for the two files written there. The optional --citation-model uses the upstream full-precision Kokoro v1.0
+weights for selected English dictionary forms. The final databases contain only the requested clips.
 """
 import argparse
 import hashlib
@@ -24,9 +24,14 @@ import numpy as np
 import onnxruntime as ort
 
 # Heart first: the lessons were made with it, it reads the English inside the Mandarin coaching, and the
-# citation recipes were auditioned on it. The others are the learner's choice in the settings page.
-VOICES = ("af_heart", "af_bella", "am_michael")
+# citation recipes were auditioned on it. The others are the learner's choice in the settings page: their
+# words are recorded, and the phone makes their sentences itself (see pack_sentence_sounds.py).
+VOICES = ("af_heart", "af_bella", "af_sarah", "af_kore", "af_aoede", "af_nova", "af_alloy",
+          "am_michael", "am_fenrir", "am_puck")
 MANDARIN = "zf_xiaoxiao"
+# Heart and the coaching are in the first file, the words of the other English voices in the second, so that
+# a voice can be added without touching, and sending again, the lessons.
+LIBRARIES = ("LessonAudio.sqlite", "WordVoices.sqlite")
 AUDITION = "Hello. It’s nice to meet you. How are you today?"
 
 
@@ -335,8 +340,10 @@ def voice_readings() -> dict[str, dict[str, str]]:
 HEART_READS = "heart"
 
 
-def english_voices(ipa: str) -> list[str]:
-    """The voices that record a text with this IPA."""
+def english_voices(text: str, ipa: str) -> list[str]:
+    """The voices that record a text. A sentence has no IPA: only Heart's are recorded, and the audition of each voice."""
+    if not ipa and text != AUDITION:
+        return [VOICES[0]]
     sound = ipa.rstrip("!?.,;:")
     return [voice for voice in VOICES if voice_readings().get(voice, {}).get(sound) != HEART_READS]
 
@@ -747,7 +754,7 @@ def main():
     texts, readings = collect_texts(args.content, args.words_only)
     hints = {} if args.words_only else coach_readings(args.content)
     jobs = [(clip_key(v, text, ipa), v, readings.get(text, text) if not ipa else text, ipa)
-            for text, ipa in texts for v in english_voices(ipa)]
+            for text, ipa in texts for v in english_voices(text, ipa)]
     if not args.words_only:
         jobs += [(clip_key(MANDARIN, t, ""), MANDARIN, t, "") for t in coach_texts(args.content)]
     with sqlite3.connect(args.cache) as cache:
@@ -774,24 +781,38 @@ def main():
                         cache.commit()
                         print(f"{index}/{len(prepared)}", flush=True)
             cache.commit()
-        temporary = args.output.with_suffix(".partial")
+        args.output.mkdir(parents=True, exist_ok=True)
+        for name in LIBRARIES:
+            chosen = [key for key, voice, *_ in jobs if library_of(voice) == name]
+            clips = ((key, cache.execute("SELECT mp3 FROM clips WHERE key=?", (cache_keys[key],)).fetchone()[0]) for key in chosen)
+            write_library(args.output / name, clips, args.content if name == LIBRARIES[0] and not args.words_only else None)
+            print(f"{len(chosen)} recordings written to {args.output / name}", flush=True)
+
+
+def library_of(voice: str) -> str:
+    return LIBRARIES[0] if voice in (VOICES[0], MANDARIN) else LIBRARIES[1]
+
+
+def write_library(path: Path, clips, parts_from: Path | None) -> None:
+    """Write (key, audio) pairs, and the word parts cut from them when `parts_from` names the lesson content."""
+    temporary = path.with_suffix(".partial")
+    temporary.unlink(missing_ok=True)
+    try:
+        with sqlite3.connect(temporary) as result:
+            # Most clips are a few KB: 4 KB pages would leave about a twentieth of the file empty.
+            result.execute("PRAGMA page_size=1024")
+            result.execute("CREATE TABLE clips (key TEXT PRIMARY KEY, mp3 BLOB NOT NULL) WITHOUT ROWID")
+            for key, blob in clips:
+                assert len(blob) > 1000, key
+                result.execute("INSERT INTO clips VALUES (?,?)", (key, blob))
+            if parts_from:
+                from pack_word_parts import add_word_parts
+                add_word_parts(result, parts_from, Path(__file__).with_name("word_part_times.json"))
+            result.commit()
+            assert result.execute("PRAGMA integrity_check").fetchone() == ("ok",)
+        temporary.replace(path)
+    finally:
         temporary.unlink(missing_ok=True)
-        try:
-            with sqlite3.connect(temporary) as result:
-                result.execute(schema)
-                for key, *_ in jobs:
-                    blob, = cache.execute("SELECT mp3 FROM clips WHERE key=?", (cache_keys[key],)).fetchone()
-                    assert len(blob) > 1000, key
-                    result.execute("INSERT INTO clips VALUES (?,?)", (key, blob))
-                if not args.words_only:
-                    from pack_word_parts import add_word_parts
-                    add_word_parts(result, args.content, Path(__file__).with_name("word_part_times.json"))
-                result.commit()
-                assert result.execute("PRAGMA integrity_check").fetchone() == ("ok",)
-            temporary.replace(args.output)
-        finally:
-            temporary.unlink(missing_ok=True)
-    print(f"{len(jobs)} recordings written to {args.output}", flush=True)
 
 
 if __name__ == "__main__":

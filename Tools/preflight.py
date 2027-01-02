@@ -16,13 +16,17 @@ from pathlib import Path
 from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
-RECORDINGS = ROOT / "WordRoot" / "Content" / "LessonAudio.sqlite"
+CONTENT = ROOT / "WordRoot" / "Content"
+RECORDINGS = ("LessonAudio.sqlite", "WordVoices.sqlite")
+# What the phone makes sentences with: the speech model, and the sounds of the sentences with the voices' styles.
+SPEECH = ("SentenceVoice.onnx", "SentenceSounds.sqlite")
 MB = 1_000_000
 
 # The limits. A change here is a revision of the manual: record it there as well.
 METERED_UPLOAD_MB = 5
-RECORDINGS_MB = 942
-APP_WITHOUT_RECORDINGS_MB = 20
+RECORDINGS_MB = 750
+SPEECH_MB = 95
+APP_WITHOUT_BOTH_MB = 35
 
 HOTSPOT_GATEWAY = "172.20.10.1"  # The address every iPhone hotspot gives itself.
 POINTER = b"version https://git-lfs"
@@ -74,11 +78,13 @@ def check_push(since: str) -> Reading:
                    f"要传 {size:.1f} MB，现在是{words}（计费网络上最多 {METERED_UPLOAD_MB} MB）")
 
 
-def check_recordings() -> Reading:
-    size = RECORDINGS.stat().st_size
-    if size <= POINTER_LARGEST_BYTES:
-        return Reading("录音体积", False, "音库没有拉下来，量不了")
-    return Reading("录音体积", round(size / MB) <= RECORDINGS_MB, f"{size / MB:.0f} MB（最多 {RECORDINGS_MB} MB）")
+def check_bundled(name: str, files: tuple[str, ...], most: int) -> Reading:
+    sizes = [(CONTENT / file).stat().st_size if (CONTENT / file).is_file() else 0 for file in files]
+    absent = [file for file, size in zip(files, sizes) if size <= POINTER_LARGEST_BYTES]
+    if absent:
+        return Reading(name, False, "没有拉下来，量不了：" + "、".join(absent))
+    size = sum(sizes) / MB
+    return Reading(name, round(size) <= most, f"{size:.0f} MB（最多 {most} MB）")
 
 
 def check_network_code() -> Reading:
@@ -91,11 +97,11 @@ def check_network_code() -> Reading:
 def check_app(app: Path) -> list[Reading]:
     info = plistlib.loads((app / "Info.plist").read_bytes())
     files = [path for path in app.rglob("*") if path.is_file()]
-    rest = sum(path.stat().st_size for path in files if path.name != RECORDINGS.name) / MB
+    rest = sum(path.stat().st_size for path in files if path.name not in RECORDINGS + SPEECH) / MB
     debug = [path.name for path in files if path.name.endswith(".debug.dylib")]
     background = info.get("UIBackgroundModes", [])
     return [
-        Reading("录音以外的体积", rest <= APP_WITHOUT_RECORDINGS_MB, f"{rest:.1f} MB（最多 {APP_WITHOUT_RECORDINGS_MB} MB）"),
+        Reading("其余的体积", rest <= APP_WITHOUT_BOTH_MB, f"{rest:.1f} MB（最多 {APP_WITHOUT_BOTH_MB} MB）"),
         Reading("优化版", not debug, "是调试版：" + "、".join(debug) if debug else "是"),
         Reading("后台运行", not background, "、".join(background) or "没有"),
     ]
@@ -106,7 +112,8 @@ def main() -> int:
     parser.add_argument("--app", type=Path, help="the built WordRoot.app that would be released")
     parser.add_argument("--since", default="@{upstream}", help="what the other side already has (default: the pushed branch)")
     args = parser.parse_args()
-    readings = [check_push(args.since), check_recordings(), check_network_code()]
+    readings = [check_push(args.since), check_bundled("录音体积", RECORDINGS, RECORDINGS_MB),
+                check_bundled("合成用的模型和数据", SPEECH, SPEECH_MB), check_network_code()]
     if args.app:
         readings += check_app(args.app)
     for reading in readings:

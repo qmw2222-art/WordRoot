@@ -92,7 +92,7 @@ struct DataSettingsView: View {
             } header: { Text("学习计划") } footer: {
                 Text("时长决定每天开口说的词数：30 分钟 4 个，45 分钟 6 个，60 分钟 10 个。")
             }
-            Section("英语发音") {
+            Section {
                 Label {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(voice.label).font(.system(.title3, design: .serif, weight: .semibold))
@@ -113,6 +113,11 @@ struct DataSettingsView: View {
                 }.accessibilityIdentifier("settings.pace")
                 SpeechButton(id: SpeechPlayer.auditionID, text: EnglishVoice.sample,
                              label: "试听声音", identifier: SpeechPlayer.auditionID)
+            } header: { Text("英语发音") } footer: {
+                if voice != .standard {
+                    Text("这个声音的整句由手机现场合成，不联网。一句话第一次听可能要等一两秒，合成过的会存着，再听不用等。")
+                        .accessibilityIdentifier("settings.voice.madeNote")
+                }
             }
             Section {
                 Picker("逐段看意思", selection: $phraseMeanings) {

@@ -229,11 +229,14 @@ struct LevelTestView: View {
             Button {
                 audioFailed = !speaker.toggle(id: Self.talkID, dialogue: test.listening.sentences.map(\.text))
             } label: {
-                Label(speaker.activeID == Self.talkID ? "停止" : "听一遍", systemImage: speaker.activeID == Self.talkID ? "stop.fill" : "play.fill")
+                Label { Text(speaker.activeID == Self.talkID ? "停止" : "听一遍") } icon: {
+                    SoundIcon(id: Self.talkID, idle: "play.fill", active: "stop.fill")
+                }
                     .font(.headline).frame(maxWidth: .infinity, minHeight: 52)
             }
             .buttonStyle(.borderedProminent).tint(MapStyle.accent)
-            .accessibilityIdentifier("level.play")
+            .soundState(of: Self.talkID).accessibilityIdentifier("level.play")
+            .prepares(test.listening.sentences.map(\.text))
         }
     }
 

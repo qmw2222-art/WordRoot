@@ -1,10 +1,11 @@
 """Check the recorded lesson audio against what the lessons ask the voices to say.
 
-    python Tools/check_lesson_audio.py                 # is every requested clip in LessonAudio.sqlite?
+    python Tools/check_lesson_audio.py                 # is every requested clip in the two libraries?
     python Tools/check_lesson_audio.py --phonemize     # and can the voices read the missing ones?
 
-The app has no synthesised fallback: a sentence without a clip stays silent. This lists the clips the
-library lacks and exits with status 1 when there are any, so a release cannot ship a silent lesson.
+A text Heart has no clip of stays silent, and a word another voice has no clip of is read by Heart. This lists
+the clips the libraries lack and exits with status 1 when there are any, so a release cannot ship a silent lesson.
+The sentences of the other voices are made on the phone: pack_sentence_sounds.py --check looks after those.
 
 With --phonemize the missing texts also go through the render frontend, which needs misaki and
 kokoro-onnx but not the model weights. A text the voices cannot read then shows up in seconds, before
@@ -30,7 +31,7 @@ def requested(content):
     texts, readings = r.collect_texts(content, False)
     hints = r.coach_readings(content)
     jobs = [(r.clip_key(voice, text, ipa), voice, readings.get(text, text) if not ipa else text, ipa)
-            for text, ipa in texts for voice in r.english_voices(ipa)]
+            for text, ipa in texts for voice in r.english_voices(text, ipa)]
     jobs += [(r.clip_key(r.MANDARIN, text, ""), r.MANDARIN, text, "") for text in r.coach_texts(content)]
     return jobs, hints
 
@@ -62,13 +63,14 @@ def unreadable(jobs, hints):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--content", type=Path, default=HERE.parent / "WordRoot" / "Content")
-    parser.add_argument("--library", type=Path, help="default: LessonAudio.sqlite in --content")
+    parser.add_argument("--library", type=Path, action="append",
+                        help="a library to look in, repeatable (default: LessonAudio and WordVoices.sqlite in --content)")
     parser.add_argument("--phonemize", action="store_true", help="run the missing texts through the render frontend")
     parser.add_argument("--list", action="store_true", help="print every missing clip, not only the first twenty")
     args = parser.parse_args()
 
     jobs, hints = requested(args.content.resolve())
-    have = recorded(args.library or args.content / "LessonAudio.sqlite")
+    have = set().union(*map(recorded, args.library or [args.content / name for name in r.LIBRARIES]))
     missing = [job for job in jobs if job[0] not in have]
     print(f"audio: {len(jobs)} clips requested, {len(jobs) - len(missing)} recorded, {len(missing)} missing")
     for key, *_ in missing if args.list else missing[:20]:

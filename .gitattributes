@@ -1,2 +1,6 @@
 WordRoot/Content/LessonAudio.sqlite filter=lfs diff=lfs merge=lfs -text
 WordRoot/Content/WordAudio.sqlite filter=lfs diff=lfs merge=lfs -text
+WordRoot/Content/WordVoices.sqlite filter=lfs diff=lfs merge=lfs -text
+WordRoot/Content/SentenceVoice.onnx filter=lfs diff=lfs merge=lfs -text
+WordRoot/Content/SentenceSounds.sqlite filter=lfs diff=lfs merge=lfs -text
+Vendor/onnxruntime.xcframework/**/onnxruntime filter=lfs diff=lfs merge=lfs -text

@@ -113,12 +113,14 @@ struct TalkLessonView: View {
                 Button {
                     audioFailed = !speaker.toggle(id: "talks.all", dialogue: talk.sentences.map(\.text))
                 } label: {
-                    Label(speaker.activeID == "talks.all" ? "停止" : (revealed ? "再听一遍" : "听一遍"),
-                          systemImage: speaker.activeID == "talks.all" ? "stop.fill" : "play.fill")
+                    Label { Text(speaker.activeID == "talks.all" ? "停止" : (revealed ? "再听一遍" : "听一遍")) } icon: {
+                        SoundIcon(id: "talks.all", idle: "play.fill", active: "stop.fill")
+                    }
                         .font(.headline).frame(maxWidth: .infinity, minHeight: 52)
                 }
                 .buttonStyle(.borderedProminent).tint(MapStyle.accent)
-                .accessibilityIdentifier("talks.play")
+                .soundState(of: "talks.all").accessibilityIdentifier("talks.play")
+                .prepares(talk.sentences.map(\.text))
                 if audioFailed { Text("声音暂时无法播放，请再点一次。").font(.footnote).foregroundStyle(MapStyle.secondary) }
                 if !revealed {
                     Text("先听，不看原文。可以多听几遍，答完题再看原文。").font(.subheadline).foregroundStyle(MapStyle.secondary)
