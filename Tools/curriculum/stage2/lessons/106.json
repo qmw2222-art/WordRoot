@@ -1,0 +1,38 @@
+{
+ "lesson": 106,
+ "title": "婚礼和仪式",
+ "words": [
+  {"word": "bride", "pos": "名词", "meaning": "新娘", "ipa": "braɪd", "example": "The bride wore a long white dress.", "translation": "新娘穿着一条白色的长裙。", "cue": "婚礼上的新娘，新郎叫 groom。读音就是 ride 前面加一个 b。", "answers": ["新娘子"]},
+  {"word": "ceremony", "pos": "名词", "meaning": "仪式；典礼", "ipa": "ˈsɛrəˌmoʊni", "example": "The wedding ceremony lasted about an hour.", "translation": "婚礼仪式持续了大约一个小时。", "cue": "开头的 c 读 s，重音在第一个音节。a wedding ceremony 是婚礼仪式。", "answers": ["庆典"]},
+  {"word": "marriage", "pos": "名词", "meaning": "婚姻；结婚", "ipa": "ˈmɛrɪdʒ", "example": "They have had a long and happy marriage.", "translation": "他们的婚姻长久而幸福。", "cue": "marry 把 y 变成 i 再加 age 就是名词。只读两个音节，ia 读成一个短音。", "answers": ["婚事"]},
+  {"word": "engaged", "pos": "形容词", "meaning": "已订婚的", "ipa": "ɪnˈɡeɪdʒd", "example": "They are engaged and plan to get married next year.", "translation": "他们已经订婚了，打算明年结婚。", "cue": "订了婚、还没结婚。get engaged 是订婚，和谁订婚用 engaged to。", "answers": ["订婚的", "订了婚的", "订婚"]},
+  {"word": "occasion", "pos": "名词", "meaning": "场合；特别的时刻", "ipa": "əˈkeɪʒən", "example": "A wedding is a very special occasion.", "translation": "婚礼是一个非常特别的场合。", "cue": "两个 c、一个 s，重音在中间的 ca。a special occasion 指特别的日子。", "answers": ["时刻", "盛会", "特别的日子"]},
+  {"word": "custom", "pos": "名词", "meaning": "习俗；风俗", "ipa": "ˈkʌstəm", "example": "It is a custom to give gifts at New Year.", "translation": "新年送礼物是一种习俗。", "cue": "customer 去掉 er。大家都这么做的是 custom，个人的习惯是 habit。", "answers": ["风俗习惯", "习惯"]},
+  {"word": "religious", "pos": "形容词", "meaning": "宗教的；虔诚的", "ipa": "rɪˈlɪdʒəs", "example": "This is an important religious festival in our country.", "translation": "这是我们国家一个重要的宗教节日。", "cue": "学过的 religion 把 on 换成 ous 就成了形容词。重音在中间的 li。", "answers": ["信教的", "宗教上的"]},
+  {"word": "priest", "pos": "名词", "meaning": "神父；牧师", "ipa": "prist", "example": "The priest asked the couple to hold hands.", "translation": "神父让这对新人牵起手来。", "cue": "在教堂里主持仪式的人。ie 读长音，和 east 押韵。", "answers": ["祭司", "教士"]},
+  {"word": "pray", "pos": "动词", "meaning": "祈祷", "ipa": "preɪ", "example": "They pray together before every meal.", "translation": "他们每顿饭前都一起祈祷。", "cue": "和 play 只差一个字母，读音也很像，别弄混。为谁祈祷用 pray for。", "answers": ["祷告", "祈求"]},
+  {"word": "prayer", "pos": "名词", "meaning": "祷告；祈祷", "ipa": "prɛr", "example": "The children say a short prayer before bed.", "translation": "孩子们睡前做一段简短的祷告。", "cue": "pray 加 er 指祷告这件事，不是祈祷的人。只读一个音节，和 hair 押韵。", "answers": ["祷文", "祈祷文"]},
+  {"word": "royal", "pos": "形容词", "meaning": "王室的；皇家的", "ipa": "ˈrɔɪəl", "example": "Millions of people watched the royal wedding on TV.", "translation": "数百万人在电视上观看了这场王室婚礼。", "cue": "和国王、女王有关的。the royal family 是王室。前半读起来像 boy。", "answers": ["皇室的", "王室", "皇家"]}
+ ],
+ "dialogue": {
+  "title": "安娜的婚礼",
+  "scene": "你没能去朋友安娜的婚礼，向去了的朋友打听情况。",
+  "lines": [
+   {"speaker": "A", "text": "Did you go to Anna's wedding on Saturday?", "translation": "你星期六去安娜的婚礼了吗？"},
+   {"speaker": "B", "text": "Yes. The ceremony was in a small church by the sea.", "translation": "去了。仪式是在海边的一座小教堂里举行的。"},
+   {"speaker": "A", "text": "How did the bride look?", "translation": "新娘看起来怎么样？"},
+   {"speaker": "B", "text": "Beautiful. She wore her grandmother's dress. It's a family custom.", "translation": "很美。她穿的是她奶奶的裙子，这是她们家的习俗。"},
+   {"speaker": "A", "text": "That's sweet. Was it a religious ceremony?", "translation": "真温馨。是宗教仪式吗？"},
+   {"speaker": "B", "text": "Yes. A priest spoke, and everyone said a prayer for the couple.", "translation": "是的。神父讲了话，大家还为新人做了祷告。"},
+   {"speaker": "A", "text": "I didn't know they were engaged until last month.", "translation": "我上个月才知道他们订婚了。"},
+   {"speaker": "B", "text": "They kept it quiet. They got engaged in Paris last year.", "translation": "他们一直没声张。他们是去年在巴黎订的婚。"},
+   {"speaker": "A", "text": "I'm sorry I missed such a special occasion.", "translation": "真遗憾，我错过了这么特别的日子。"},
+   {"speaker": "B", "text": "Don't worry. I took lots of pictures. It felt like a royal wedding.", "translation": "别担心，我拍了很多照片。感觉就像一场王室婚礼。"}
+  ],
+  "questions": [
+   {"question": "婚礼仪式是在哪里举行的？", "options": ["海边的一座小教堂", "巴黎的一家酒店", "新娘奶奶的家里"], "answer": 0},
+   {"question": "新娘穿的裙子有什么特别？", "options": ["是在巴黎买的", "是她奶奶的裙子", "是朋友送的礼物"], "answer": 1},
+   {"question": "问话的人为什么觉得遗憾？", "options": ["忘了给新人送礼物", "婚礼上迟到了", "没能参加这场婚礼"], "answer": 2}
+  ]
+ }
+}

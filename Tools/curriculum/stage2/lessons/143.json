@@ -1,0 +1,38 @@
+{
+ "lesson": 143,
+ "title": "建立和保持",
+ "words": [
+  {"word": "establish", "pos": "动词", "meaning": "建立；设立", "ipa": "ɪˈstæblɪʃ", "example": "The school was established over a hundred years ago.", "translation": "这所学校是一百多年前建立的。", "cue": "正式地建起一个机构、制度或关系。重音在第二音节 stab，开头的 e 读得很轻。", "answers": ["创立", "成立", "创建", "确立"]},
+  {"word": "found", "pos": "动词", "meaning": "创办；创立", "ipa": "faʊnd", "example": "She founded the company with two friends.", "translation": "她和两个朋友一起创办了这家公司。", "cue": "拼写和 find 的过去式一样，却是另一个动词，过去式是 founded。founder 是「创始人」。", "answers": ["创建", "建立", "成立"]},
+  {"word": "launch", "pos": "动词", "meaning": "推出；发射", "ipa": "lɔntʃ", "example": "The company will launch a new phone next month.", "translation": "这家公司下个月将推出一款新手机。", "cue": "把新产品、新活动正式「推出去」，也指发射火箭。au 读得和 law 里的 aw 一样，整个词只有一个音节。", "answers": ["发布", "发起", "启动", "上市"]},
+  {"word": "generate", "pos": "动词", "meaning": "产生；发（电）", "ipa": "ˈdʒɛnɚˌeɪt", "example": "The wind farm generates electricity for the whole town.", "translation": "这座风电场为整个镇子发电。", "cue": "学过的 generation「一代人」和它同根，gen 有「生」的意思。常说 generate electricity。", "answers": ["生成", "引起", "发电", "创造"]},
+  {"word": "creation", "pos": "名词", "meaning": "创造；创建；作品", "ipa": "kriˈeɪʃən", "example": "The creation of new jobs is good for the city.", "translation": "创造新的就业岗位对这座城市有好处。", "cue": "学过的 create 去 e 加 ion。既指「创造」这件事，也指创造出来的东西，比如一件作品。", "answers": ["创作", "建立", "产物"]},
+  {"word": "maintain", "pos": "动词", "meaning": "保持；维护", "ipa": "meɪnˈteɪn", "example": "It is hard to maintain a healthy weight.", "translation": "保持健康的体重并不容易。", "cue": "让好的状态一直不变，也指保养机器、房屋。重音在后面的 tain，两处都拼 ai。", "answers": ["维持", "保养", "维修"]},
+  {"word": "preserve", "pos": "动词", "meaning": "保护；保存", "ipa": "prɪˈzɝv", "example": "We must preserve these old buildings for our children.", "translation": "我们必须为孩子们保护好这些老建筑。", "cue": "让好东西不被破坏、不消失，比如老建筑、传统、自然环境。s 读 z，重音在后。", "answers": ["保留", "维护", "保持", "保藏"]},
+  {"word": "retain", "pos": "动词", "meaning": "保留；保持", "ipa": "rɪˈteɪn", "example": "Please retain your ticket until the end of the trip.", "translation": "请保留好您的车票，直到旅程结束。", "cue": "意思同 keep，更正式，车票、通知上常见。和 maintain 一样以 tain 结尾，重音也在后。", "answers": ["留住", "保存", "保有", "留着"]},
+  {"word": "ensure", "pos": "动词", "meaning": "确保；保证", "ipa": "ɪnˈʃʊr", "example": "Please ensure that all the windows are closed.", "translation": "请确保所有窗户都关好了。", "cue": "en「使」加 sure「确定」，就是 make sure 的正式说法。后面常接 that 从句。", "answers": ["保障", "担保"]},
+  {"word": "enable", "pos": "动词", "meaning": "使能够；使可能", "ipa": "ɪˈneɪbəl", "example": "The new bridge enables people to cross the river quickly.", "translation": "新桥让人们能很快过河。", "cue": "en「使」加 able「能够的」。句型是 enable 某人 to do，别漏掉 to。", "answers": ["让…能够", "使…能够", "使可以"]},
+  {"word": "enhance", "pos": "动词", "meaning": "提高；增强", "ipa": "ɪnˈhæns", "example": "Reading widely can enhance your writing skills.", "translation": "广泛阅读能提高你的写作能力。", "cue": "把已经不错的东西变得更好，比 improve 正式。开头的 en 又是「使」。重音在 hance。", "answers": ["提升", "加强", "增进", "改善"]},
+  {"word": "secure", "pos": "动词", "meaning": "（设法）获得；使安全", "ipa": "sɪˈkjʊr", "example": "He secured a good job after college.", "translation": "大学毕业后，他争取到了一份好工作。", "cue": "学过的 security 和它同根。作动词是「争取到、固定好」，作形容词是「安全的、稳固的」。", "answers": ["争取到", "取得", "得到", "保护"]}
+ ],
+ "dialogue": {
+  "title": "朋友开公司了",
+  "scene": "你听说朋友自己创办了一家公司，向他打听情况。",
+  "lines": [
+   {"speaker": "A", "text": "I heard you founded your own company. That's great news!", "translation": "听说你自己创办了一家公司。真是好消息！"},
+   {"speaker": "B", "text": "Thanks. We established it in May and will launch our first app soon.", "translation": "谢谢。公司是五月成立的，我们很快就要推出第一款应用了。"},
+   {"speaker": "A", "text": "What does the app do?", "translation": "这款应用是做什么的？"},
+   {"speaker": "B", "text": "It enables small stores to sell online.", "translation": "它能让小商店在网上卖东西。"},
+   {"speaker": "A", "text": "Nice. Is it hard to maintain a strong team?", "translation": "不错。要维持一支优秀的团队难吗？"},
+   {"speaker": "B", "text": "Yes. We need to secure more funding to retain good people.", "translation": "难。我们得争取到更多资金，才能留住优秀的人。"},
+   {"speaker": "A", "text": "How will you ensure the app works well?", "translation": "你们怎么确保这款应用好用呢？"},
+   {"speaker": "B", "text": "We test it every day to enhance the quality.", "translation": "我们每天都测试，来提高质量。"},
+   {"speaker": "A", "text": "Good luck. I hope it generates a lot of interest.", "translation": "祝你们好运。希望它能引起很多人的兴趣。"}
+  ],
+  "questions": [
+   {"question": "这款应用是做什么的？", "options": ["帮人找工作", "教人做饭", "让小商店在网上卖东西"], "answer": 2},
+   {"question": "他们为什么需要更多资金？", "options": ["为了租更大的办公室", "为了留住优秀的人", "为了多做广告"], "answer": 1},
+   {"question": "他们怎样提高应用的质量？", "options": ["每天都测试", "请顾客打分", "每个月更新一次"], "answer": 0}
+  ]
+ }
+}

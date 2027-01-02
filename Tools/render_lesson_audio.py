@@ -3,8 +3,8 @@
 Build dependencies: kokoro-onnx 0.5, misaki[en,zh] 0.9.4, en_core_web_sm 3.8, ffmpeg.
 The app ships the rendered audio, including lossless short citation forms. An intermediate database permits
 interrupted renders to resume. Keep a separate cache per model, frontend and encoding
-configuration. The optional --citation-model uses the upstream full-precision Kokoro v1.0
-weights for selected English dictionary forms. The final database contains only the requested clips.
+configuration. --output is a folder: see LIBRARIES for the two files written there. The optional --citation-model uses the upstream full-precision Kokoro v1.0
+weights for selected English dictionary forms. The final databases contain only the requested clips.
 """
 import argparse
 import hashlib
@@ -23,8 +23,15 @@ import wave
 import numpy as np
 import onnxruntime as ort
 
-VOICES = ("af_heart",)
+# Heart first: the lessons were made with it, it reads the English inside the Mandarin coaching, and the
+# citation recipes were auditioned on it. The others are the learner's choice in the settings page: their
+# words are recorded, and the phone makes their sentences itself (see pack_sentence_sounds.py).
+VOICES = ("af_heart", "af_bella", "af_sarah", "af_kore", "af_aoede", "af_nova", "af_alloy",
+          "am_michael", "am_fenrir", "am_puck")
 MANDARIN = "zf_xiaoxiao"
+# Heart and the coaching are in the first file, the words of the other English voices in the second, so that
+# a voice can be added without touching, and sending again, the lessons.
+LIBRARIES = ("LessonAudio.sqlite", "WordVoices.sqlite")
 AUDITION = "Hello. It’s nice to meet you. How are you today?"
 
 
@@ -38,6 +45,13 @@ def stage2_words(content):
 
 
 def collect_texts(content, words_only):
+    """(text, ipa) for everything the English voice records, and the marked reading of the sentences that have one."""
+    from english_readings import with_table
+    phrases, readings = content_texts(content, words_only)
+    return phrases, with_table([text for text, ipa in phrases if not ipa], readings)[0]
+
+
+def content_texts(content, words_only):
     phrases = {(AUDITION, ""), ("port", "")}
     readings = {}
 
@@ -73,6 +87,13 @@ def collect_texts(content, words_only):
             for lesson in json.loads(stage2.read_text()):
                 for line in lesson["dialogue"]["lines"]:
                     add_example(line["text"])
+        # A reading passage is heard sentence by sentence, and so is the sample answer to its topic.
+        reading = content / "reading.json"
+        if reading.is_file():
+            for passage in json.loads(reading.read_text()):
+                for paragraph in passage["paragraphs"] + [passage["topic"]["sample"]]:
+                    for sentence in paragraph:
+                        add_example(sentence["text"])
         for path in sorted(content.glob("course-*.json")):
             for day in json.loads(path.read_text()):
                 phrases.add((day["bridge"]["text"], ""))
@@ -99,18 +120,31 @@ def collect_texts(content, words_only):
                 for example in day.get("examples", []) + day.get("pacedExamples", []):
                     sentence = " ".join(piece["text"] for piece in example["pieces"])
                     add_example(sentence, example.get("reading"))
-        patterns = content / "patterns.json"
-        if patterns.is_file():
-            for lesson in json.loads(patterns.read_text()):
-                for example in lesson["examples"]:
-                    add_example(example["text"])
-                for drill in lesson["drills"]:
-                    add_example(drill["answer"])
+        # The grammar lessons have the shape of the daily patterns.
+        for patterns in (content / "patterns.json", content / "grammar-b1.json", content / "grammar-b2.json"):
+            if patterns.is_file():
+                for lesson in json.loads(patterns.read_text()):
+                    for example in lesson["examples"]:
+                        add_example(example["text"])
+                    for drill in lesson["drills"]:
+                        add_example(drill["answer"])
         listening = content / "listening.json"
         if listening.is_file():
             for dialogue in json.loads(listening.read_text()):
                 for line in dialogue["lines"]:
                     add_example(line["text"])
+        # A talk is heard whole, one sentence after another.
+        talks = content / "talks.json"
+        if talks.is_file():
+            for talk in json.loads(talks.read_text()):
+                for sentence in talk["sentences"]:
+                    add_example(sentence["text"])
+        # A level test has one talk that is heard and never shown. Its passage is only read.
+        level_tests = content / "level-tests.json"
+        if level_tests.is_file():
+            for test in json.loads(level_tests.read_text()):
+                for sentence in test["listening"]["sentences"]:
+                    add_example(sentence["text"])
     return sorted(phrases), readings
 
 
@@ -146,9 +180,9 @@ def coach_texts(content):
     for word in stage2_words(content):
         phrases.add(spoken_meaning(word))
         phrases.add(word["memoryCue"])
-    patterns = content / "patterns.json"
-    if patterns.exists():
-        phrases.update(lesson["explain"] for lesson in json.loads(patterns.read_text()))
+    for patterns in (content / "patterns.json", content / "grammar-b1.json", content / "grammar-b2.json"):
+        if patterns.exists():
+            phrases.update(lesson["explain"] for lesson in json.loads(patterns.read_text()))
     return sorted(phrases)
 
 
@@ -295,11 +329,52 @@ def citation_readings():
         return json.load(f)
 
 
+@lru_cache(maxsize=1)
+def voice_readings() -> dict[str, dict[str, str]]:
+    """voice → IPA → the recipe for the sounds that voice does not say clearly with the shared ones.
+    HEART_READS stands for a sound it says clearly in no way: the library leaves it to Heart."""
+    with Path(__file__).with_name("voice_readings.json").open() as f:
+        return json.load(f)
+
+
+HEART_READS = "heart"
+
+
+def english_voices(text: str, ipa: str) -> list[str]:
+    """The voices that record a text. A sentence has no IPA: only Heart's are recorded, and the audition of each voice."""
+    if not ipa and text != AUDITION:
+        return [VOICES[0]]
+    sound = ipa.rstrip("!?.,;:")
+    return [voice for voice in VOICES if voice_readings().get(voice, {}).get(sound) != HEART_READS]
+
+
 def citation_recipe(voice, ipa):
     # Sentence prosody and a homograph's lesson-specific IPA remain authoritative.
-    if voice != VOICES[0] or not ipa:
+    if voice not in VOICES or not ipa:
         return None
-    return citation_readings().get(ipa.rstrip("!?.,;:"))
+    sound = ipa.rstrip("!?.,;:")
+    if own := voice_readings().get(voice, {}).get(sound):
+        return own
+    recipe = citation_readings().get(sound)
+    return recipe if voice == VOICES[0] or recipe is None else shared_recipe(recipe)
+
+
+def shared_recipe(recipe):
+    """What another English voice takes from a recipe auditioned on Heart: the carrier and the cut.
+    Heart's own masters, sample positions measured on Heart and Heart's reference styles stay Heart's."""
+    if recipe.startswith(("master:", "pcm:")):
+        return OTHER_VOICE_CARRIERS[0]
+    full, mode = recipe.startswith("full/"), recipe.removeprefix("full/")
+    if mode.startswith("style"):
+        mode = mode.split("/", 1)[1]
+    if mode.startswith("phrase:"):
+        mode = OTHER_VOICE_CARRIERS[0]
+    return ("full/" if full else "") + mode
+
+
+# A carrier that leaves Heart's word standing apart can run into another voice's. These are tried in turn.
+OTHER_VOICE_CARRIERS = ("listen", "word", "say", "isolated")
+SHORTEST_CLIP_SECONDS = 0.19
 
 
 @lru_cache(maxsize=None)
@@ -317,7 +392,43 @@ def cache_recipe(mode):
     return mode
 
 
+def mandarin_text(text):
+    return re.sub(r"[“”‘’「」《》（）()]", " ", text).replace("……", "，").replace("/", "或")
+
+
+@lru_cache(maxsize=1)
+def mandarin_frontend():
+    from mandarin_readings import Frontend
+    return Frontend()
+
+
+@lru_cache(maxsize=1)
+def mandarin_stock():
+    from mandarin_readings import Frontend
+    return Frontend({})
+
+
+def mandarin_spans(text, hints):
+    """The parts of a coaching line that the Mandarin voice reads, as its frontend receives them."""
+    spans = ([phrase for voice, phrase, _ in coach_segments(text, hints.get(text, {})) if voice == MANDARIN]
+             if ENGLISH_RUN.search(text) else [text])
+    return [mandarin_text(span) for span in spans]
+
+
 def render_cache_key(voice, spoken, ipa, hints):
+    key = spoken_cache_key(voice, spoken, ipa, hints)
+    if voice == MANDARIN:
+        # A corrected reading is part of what is pronounced: editing the table re-renders the line.
+        # An entry that only keeps the stock reading changes nothing, and the line keeps its recording.
+        fixes = [entry for span in mandarin_spans(spoken, hints)
+                 if mandarin_frontend()(span) != mandarin_stock()(span)
+                 for entry in mandarin_frontend().applied(span)]
+        if fixes:
+            return clip_key("xiaoxiao-readings-v1", key, json.dumps(fixes, ensure_ascii=False))
+    return key
+
+
+def spoken_cache_key(voice, spoken, ipa, hints):
     if voice == MANDARIN and ENGLISH_RUN.search(spoken):
         # Old cache entries contain a single Mandarin speaker for the entire line.
         recipe = coach_segments(spoken, hints.get(spoken, {}))
@@ -326,7 +437,8 @@ def render_cache_key(voice, spoken, ipa, hints):
             return clip_key("mixed-heart-citation-v1", json.dumps([recipe, modes], ensure_ascii=False), "")
         return clip_key("mixed-heart-xiaoxiao-v1", json.dumps(recipe, ensure_ascii=False), "")
     if mode := cache_recipe(citation_recipe(voice, ipa)):
-        return clip_key("heart-citation-v1-" + mode, spoken, ipa)
+        # Heart's entries keep the name they were cached under before there was a second voice.
+        return clip_key(("heart" if voice == VOICES[0] else voice) + "-citation-v1-" + mode, spoken, ipa)
     return clip_key(voice, spoken, ipa)
 
 
@@ -430,6 +542,9 @@ def render_citation(phones, speaker, mode, model):
         if rate != 24_000 or len(samples) != int(length) or not 0 <= first < last <= len(samples):
             raise ValueError("The recorded word boundary no longer matches the reference utterance")
         return samples[first:last], rate
+    if mode == "bare":
+        # A full stop can make Michael go on sounding after a final consonant ("sheep-uh"). This has none.
+        return model.create(target, speaker, speed=0.93, is_phonemes=True)
     # Some short syllables have clearer transitions with two supported vowel tokens.
     if mode.endswith("-round"):
         target = target.replace("O", "ou")
@@ -488,10 +603,60 @@ def recorded_span(speaker, phones, mode):
             return np.frombuffer(process.stdout, dtype="<f4"), 24_000
         if mode.startswith("master:") and speaker == VOICES[0]:
             return heart_master(mode.removeprefix("master:"))
-        if mode.startswith("full/"):
-            return render_citation(phones, speaker, mode.removeprefix("full/"), full_precision_engine())
-        return render_citation(phones, speaker, mode, engine)
+        model = full_precision_engine() if mode.startswith("full/") else engine
+        attempts = [mode.removeprefix("full/")]
+        if speaker != VOICES[0]:
+            attempts += [carrier for carrier in OTHER_VOICE_CARRIERS if carrier not in attempts]
+        for attempt in attempts:
+            try:
+                segment, rate = render_citation(phones, speaker, attempt, model)
+            except ValueError as error:
+                problem = error
+                continue
+            # When the carrier runs into the word, what is cut off can be no more than its last consonant.
+            if speaker == VOICES[0] or len(segment) >= rate * SHORTEST_CLIP_SECONDS:
+                return segment, rate
+            problem = ValueError(f"The word cut from its carrier is too short: {phones}")
+        raise problem
     return engine.create(phones, speaker, speed=0.93, is_phonemes=True)
+
+
+CEILING = 0.86
+# A hard vowel onset can throw a pulse of a few samples far above the rest of a sentence. That much
+# of a span may be held at the ceiling. Turning the whole span down for it left about six hundred
+# English sentences up to 5 dB quieter than their neighbours.
+PULSE_SECONDS = 0.002
+
+
+def held_at_ceiling(signal, level, rate):
+    """Bring a span to `level` when a brief pulse would pass the ceiling: bend the pulse, keep the rest."""
+    magnitude = np.abs(signal)
+    spare = max(1, int(rate * PULSE_SECONDS))
+    # The loudest sample once the briefest `spare` samples are set aside.
+    body = float(np.partition(magnitude, -spare - 1)[-spare - 1]) if len(signal) > spare + 1 else float(magnitude.max())
+    signal = signal * min(level, CEILING / max(body, 1e-6))
+    knee = CEILING * 0.8
+    over = np.abs(signal) > knee
+    room = CEILING - knee
+    signal[over] = np.sign(signal[over]) * (knee + room * np.tanh((np.abs(signal[over]) - knee) / room))
+    return signal.astype(np.float32)
+
+
+# MP3 coding overshoots on a sharp pulse. What a phone decodes must stay under full scale.
+DECODED_PEAK_LIMIT = 0.95
+
+
+def mp3(audio, rate, bitrate):
+    return subprocess.run([
+        "ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(rate), "-ac", "1",
+        "-i", "pipe:0", "-c:a", "libmp3lame", "-b:a", bitrate, "-f", "mp3", "pipe:1",
+    ], input=audio.astype("<f4").tobytes(), capture_output=True, check=True).stdout
+
+
+def decoded_peak(encoded):
+    decoded = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "pipe:1"],
+                             input=encoded, capture_output=True, check=True).stdout
+    return float(np.max(np.abs(np.frombuffer(decoded, dtype="<f4"))))
 
 
 def render(job):
@@ -514,7 +679,11 @@ def render(job):
         if not np.isfinite(signal).all() or peak < 0.03 or len(signal) < rate * 0.10:
             raise ValueError(f"Empty or damaged speech in {key!r}")
         rms = np.sqrt(np.mean(np.square(signal)))
-        signal *= min(0.095 / max(rms, 0.001), 0.86 / peak)
+        level = 0.095 / max(rms, 0.001)
+        if level <= CEILING / peak:
+            signal *= level
+        else:
+            signal = held_at_ceiling(signal, level, rate)
         if len(spans) > 1:
             # Trim long model boundary silences before joining languages. Keep
             # soft consonants and a short natural breath between the speakers.
@@ -525,16 +694,21 @@ def render(job):
                 pieces.append(np.zeros(int(rate * 0.045), dtype=signal.dtype))
         pieces.append(signal)
     audio = np.concatenate(pieces)
-    if len(audio) < rate * 0.19:
+    if len(audio) < rate * SHORTEST_CLIP_SECONDS:
         raise ValueError(f"Recording is too short for {key!r}")
     if len(spans) != 1 or spans[0][2] != "close":
         audio = np.pad(audio, (int(rate * 0.04), int(rate * 0.13)))
     bitrate = "128k" if any(mode and mode.startswith(("master:", "pcm:")) for _, _, mode in spans) else "64k"
-    encoded = subprocess.run([
-        "ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(rate), "-ac", "1",
-        "-i", "pipe:0", "-c:a", "libmp3lame", "-b:a", bitrate, "-f", "mp3", "pipe:1",
-    ], input=audio.astype("<f4").tobytes(), capture_output=True, check=True)
-    return key, encoded.stdout
+    encoded = mp3(audio, rate, bitrate)
+    for _ in range(3):
+        peak = decoded_peak(encoded)
+        if peak <= DECODED_PEAK_LIMIT:
+            return key, encoded
+        audio = audio * (DECODED_PEAK_LIMIT / peak)
+        encoded = mp3(audio, rate, bitrate)
+    if decoded_peak(encoded) > DECODED_PEAK_LIMIT:
+        raise RuntimeError(f"The coded clip still peaks above {DECODED_PEAK_LIMIT}: {key!r}")
+    return key, encoded
 
 
 def phonemize(remaining, hints=None):
@@ -547,15 +721,13 @@ def phonemize(remaining, hints=None):
     os.environ["ESPEAK_DATA_PATH"] = "espeak-ng-data"
     try:
         converter = en.G2P(british=False, fallback=espeak.EspeakFallback(british=False))
-        from misaki.zh import ZHG2P
-        chinese = ZHG2P() if any(v == MANDARIN for _, v, _, _ in remaining) else None
+        chinese = mandarin_frontend() if any(v == MANDARIN for _, v, _, _ in remaining) else None
 
         @lru_cache(maxsize=None)
         def phones(is_chinese, text, ipa):
             if not is_chinese:
                 return ipa_tokens(ipa) if ipa else converter(text)[0].strip()
-            text = re.sub(r"[“”‘’「」《》（）()]", " ", text).replace("……", "，").replace("/", "或")
-            return chinese(text)[0].strip()
+            return chinese(mandarin_text(text)).strip()
 
         prepared = []
         for key, voice, text, ipa in remaining:
@@ -582,7 +754,7 @@ def main():
     texts, readings = collect_texts(args.content, args.words_only)
     hints = {} if args.words_only else coach_readings(args.content)
     jobs = [(clip_key(v, text, ipa), v, readings.get(text, text) if not ipa else text, ipa)
-            for text, ipa in texts for v in VOICES]
+            for text, ipa in texts for v in english_voices(text, ipa)]
     if not args.words_only:
         jobs += [(clip_key(MANDARIN, t, ""), MANDARIN, t, "") for t in coach_texts(args.content)]
     with sqlite3.connect(args.cache) as cache:
@@ -609,24 +781,38 @@ def main():
                         cache.commit()
                         print(f"{index}/{len(prepared)}", flush=True)
             cache.commit()
-        temporary = args.output.with_suffix(".partial")
+        args.output.mkdir(parents=True, exist_ok=True)
+        for name in LIBRARIES:
+            chosen = [key for key, voice, *_ in jobs if library_of(voice) == name]
+            clips = ((key, cache.execute("SELECT mp3 FROM clips WHERE key=?", (cache_keys[key],)).fetchone()[0]) for key in chosen)
+            write_library(args.output / name, clips, args.content if name == LIBRARIES[0] and not args.words_only else None)
+            print(f"{len(chosen)} recordings written to {args.output / name}", flush=True)
+
+
+def library_of(voice: str) -> str:
+    return LIBRARIES[0] if voice in (VOICES[0], MANDARIN) else LIBRARIES[1]
+
+
+def write_library(path: Path, clips, parts_from: Path | None) -> None:
+    """Write (key, audio) pairs, and the word parts cut from them when `parts_from` names the lesson content."""
+    temporary = path.with_suffix(".partial")
+    temporary.unlink(missing_ok=True)
+    try:
+        with sqlite3.connect(temporary) as result:
+            # Most clips are a few KB: 4 KB pages would leave about a twentieth of the file empty.
+            result.execute("PRAGMA page_size=1024")
+            result.execute("CREATE TABLE clips (key TEXT PRIMARY KEY, mp3 BLOB NOT NULL) WITHOUT ROWID")
+            for key, blob in clips:
+                assert len(blob) > 1000, key
+                result.execute("INSERT INTO clips VALUES (?,?)", (key, blob))
+            if parts_from:
+                from pack_word_parts import add_word_parts
+                add_word_parts(result, parts_from, Path(__file__).with_name("word_part_times.json"))
+            result.commit()
+            assert result.execute("PRAGMA integrity_check").fetchone() == ("ok",)
+        temporary.replace(path)
+    finally:
         temporary.unlink(missing_ok=True)
-        try:
-            with sqlite3.connect(temporary) as result:
-                result.execute(schema)
-                for key, *_ in jobs:
-                    blob, = cache.execute("SELECT mp3 FROM clips WHERE key=?", (cache_keys[key],)).fetchone()
-                    assert len(blob) > 1000, key
-                    result.execute("INSERT INTO clips VALUES (?,?)", (key, blob))
-                if not args.words_only:
-                    from pack_word_parts import add_word_parts
-                    add_word_parts(result, args.content, Path(__file__).with_name("word_part_times.json"))
-                result.commit()
-                assert result.execute("PRAGMA integrity_check").fetchone() == ("ok",)
-            temporary.replace(args.output)
-        finally:
-            temporary.unlink(missing_ok=True)
-    print(f"{len(jobs)} recordings written to {args.output}", flush=True)
 
 
 if __name__ == "__main__":

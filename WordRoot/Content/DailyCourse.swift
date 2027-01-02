@@ -40,7 +40,8 @@ enum CoursePhase: String, CaseIterable, Identifiable {
 }
 
 struct DailyCourse {
-    static let freeDays = 1...10
+    /// The first ten days open with the root. From day 11 on a day opens with an everyday phrase.
+    static let rootFirstDays = 1...10
     let days: [CourseDay]
     let firstDayByFamily: [String: Int]
     let firstDayBySense: [String: Int]
@@ -182,14 +183,6 @@ struct DailyCourse {
         return Self(days: lessons)
     }
     private static let carriedCoreWordsPerDay = 3
-
-    func isFree(wordID: String) -> Bool {
-        firstDayBySense[WordSense.canonical(wordID)].map(Self.freeDays.contains) ?? false
-    }
-
-    func isFree(familyID: String) -> Bool {
-        firstDayByFamily[familyID].map(Self.freeDays.contains) ?? false
-    }
 
     func loadDescription(for day: CourseDay) -> String {
         let newCount = day.lessonIDs.filter { firstDayBySense[$0] == day.id }.count
@@ -513,7 +506,7 @@ struct CourseDay: Decodable, Identifiable {
     // The saved positions above stay stable. The teaching path starts with a useful phrase
     // and the everyday words the learner needs to understand it.
     var teachingOrder: [String] {
-        guard dailyStart == true, id > DailyCourse.freeDays.upperBound,
+        guard dailyStart == true, id > DailyCourse.rootFirstDays.upperBound,
               let focus = starterExamples?.first else { return lessonIDs }
         return WordSense.distinct(focus.ids + lessonIDs)
     }

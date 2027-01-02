@@ -1,0 +1,38 @@
+{
+ "lesson": 77,
+ "title": "他是什么性格",
+ "words": [
+  {"word": "honest", "pos": "形容词", "meaning": "诚实的；坦率的", "ipa": "ˈɑnəst", "example": "Please be honest. Do you really like my cooking?", "translation": "请说实话，你真的喜欢我做的菜吗？", "cue": "开头的 h 不发音，所以说 an honest person。to be honest 是「说实话」。", "answers": ["老实的", "正直的", "坦诚的"]},
+  {"word": "generous", "pos": "形容词", "meaning": "慷慨的；大方的", "ipa": "ˈdʒɛnɚəs", "example": "He is very generous and always pays for dinner.", "translation": "他很大方，吃饭总是他付钱。", "cue": "舍得把钱、时间和东西分给别人。开头的 g 读成 j 的音，重音在最前面。", "answers": ["豪爽的", "宽厚的"]},
+  {"word": "gentle", "pos": "形容词", "meaning": "温柔的；轻柔的", "ipa": "ˈdʒɛntəl", "example": "Be gentle with the baby. She is only two weeks old.", "translation": "对宝宝轻一点，她才两周大。", "cue": "动作轻、说话温和，不粗鲁。be gentle with 加人或东西，意思是「对…轻一点」。", "answers": ["温和的", "和善的", "轻轻的"]},
+  {"word": "keen", "pos": "形容词", "meaning": "热衷的；渴望的", "ipa": "kin", "example": "She is keen on tennis and plays every weekend.", "translation": "她很喜欢网球，每个周末都打。", "cue": "keen on 加名词是「很喜欢」，keen to do 是「很想做」。ee 读长音，和 green 押韵。", "answers": ["热心的", "热切的", "很感兴趣的", "喜爱的"]},
+  {"word": "sensible", "pos": "形容词", "meaning": "明智的；理智的", "ipa": "ˈsɛnsəbəl", "example": "It was sensible of you to bring an umbrella.", "translation": "你带了伞，真是明智。", "cue": "sense 是「道理、判断力」，sensible 是做事有道理、不乱来。意思不是「敏感的」。", "answers": ["懂事的", "合理的", "明事理的"]},
+  {"word": "silly", "pos": "形容词", "meaning": "傻的；愚蠢的", "ipa": "ˈsɪli", "example": "Don't be silly. Of course you can stay with us.", "translation": "别说傻话了，你当然可以住在我们家。", "cue": "不是真的笨，是一时犯傻、不动脑子，语气比 stupid 轻得多。两个 l。", "answers": ["傻气的", "可笑的", "糊涂的"]},
+  {"word": "smart", "pos": "形容词", "meaning": "聪明的", "ipa": "smɑrt", "example": "She is smart and learns new things very fast.", "translation": "她很聪明，学新东西特别快。", "cue": "美式英语里 smart 最常指「聪明」，和 clever 意思一样。smartphone 就是「聪明的手机」。", "answers": ["机灵的", "精明的", "聪慧的"]},
+  {"word": "confident", "pos": "形容词", "meaning": "自信的；有把握的", "ipa": "ˈkɑnfədənt", "example": "He feels confident about the test tomorrow.", "translation": "他对明天的考试很有信心。", "cue": "相信自己能做好。confident about 加事情，是「对…有把握」。重音在最前面的 con。", "answers": ["有信心的", "确信的"]},
+  {"word": "ambitious", "pos": "形容词", "meaning": "有抱负的；有雄心的", "ipa": "æmˈbɪʃəs", "example": "She is ambitious and wants to run her own company.", "translation": "她很有抱负，想开一家自己的公司。", "cue": "有大目标、想做出一番事业的人。重音在中间的 bi，结尾 tious 读得像 shus。", "answers": ["有野心的", "有志向的", "雄心勃勃的"]},
+  {"word": "ambition", "pos": "名词", "meaning": "抱负；雄心", "ipa": "æmˈbɪʃən", "example": "His ambition is to become a famous chef.", "translation": "他的志向是成为一名有名的厨师。", "cue": "ambitious 的名词，把 ious 换成 ion。My ambition is to do 是「我的志向是…」。", "answers": ["野心", "志向", "理想"]},
+  {"word": "careless", "pos": "形容词", "meaning": "粗心的；马虎的", "ipa": "ˈkɛrləs", "example": "I made a few careless mistakes on the math test.", "translation": "数学考试里我犯了几个粗心的错误。", "cue": "care 是「小心、在意」，加 less「没有」就是不小心。反义词是 careful。", "answers": ["不小心的", "大意的", "疏忽的"]},
+  {"word": "determined", "pos": "形容词", "meaning": "坚定的；下定决心的", "ipa": "dɪˈtɝmənd", "example": "She is determined to finish the race, even if she walks.", "translation": "她下定决心要完成比赛，哪怕是走着到终点。", "cue": "下了决心，遇到困难也不放弃。常说 be determined to do。重音在中间的 ter。", "answers": ["坚决的", "有决心的", "坚毅的"]}
+ ],
+ "dialogue": {
+  "title": "选谁好",
+  "scene": "你和同事刚面试完两个人，正在商量把工作给谁。",
+  "lines": [
+   {"speaker": "A", "text": "So, who do you like for the job, Lucy or Jack?", "translation": "那么，这份工作你看中谁，露西还是杰克？"},
+   {"speaker": "B", "text": "Jack is smart and very confident. He has a lot of ambition.", "translation": "杰克很聪明，也很自信。他很有抱负。"},
+   {"speaker": "A", "text": "True, but his test had some careless mistakes.", "translation": "没错，可他的测试里有几处粗心的错误。"},
+   {"speaker": "B", "text": "That's a problem. What did you think of Lucy?", "translation": "这是个问题。你觉得露西怎么样？"},
+   {"speaker": "A", "text": "She was honest. She told us what she can't do yet.", "translation": "她很诚实，把自己还不会做的事都告诉我们了。"},
+   {"speaker": "B", "text": "I liked that. She seems sensible, and she is determined to learn.", "translation": "我喜欢这一点。她看起来很明事理，而且下定决心要学。"},
+   {"speaker": "A", "text": "And she was keen to start right away.", "translation": "而且她很想马上开始工作。"},
+   {"speaker": "B", "text": "Jack is more ambitious, but I think Lucy fits the team better.", "translation": "杰克更有抱负，但我觉得露西更适合这个团队。"},
+   {"speaker": "A", "text": "I agree. Let's call Lucy this afternoon.", "translation": "我同意。今天下午就给露西打电话吧。"}
+  ],
+  "questions": [
+   {"question": "他们在商量什么？", "options": ["去哪里开会", "怎样准备考试", "把这份工作给谁"], "answer": 2},
+   {"question": "杰克的测试有什么问题？", "options": ["有几处粗心的错误", "交得太晚了", "没有做完"], "answer": 0},
+   {"question": "他们最后决定选谁？", "options": ["杰克", "露西", "两个人都要"], "answer": 1}
+  ]
+ }
+}

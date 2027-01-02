@@ -14,6 +14,16 @@ struct StudyJournal: Codable, Equatable {
         var listeningCorrect: Int?
         var speakingDoneAt: Date?
         var speakingSaid: Int?
+        /// A reading passage: its questions were answered, and how many were right.
+        var readingDoneAt: Date?
+        var readingCorrect: Int?
+        /// What was written after a listening talk, and how many words it had.
+        var writingDoneAt: Date?
+        var writingWords: Int?
+        /// The sentences themselves, so that coming back to the talk shows them again beside the sample.
+        var writingText: String?
+        /// Sentences that were begun and not handed in before the learner left the talk.
+        var writingDraft: String?
     }
 
     struct TestResult: Codable, Equatable, Identifiable {
@@ -26,6 +36,13 @@ struct StudyJournal: Codable, Equatable {
         let sentencesCorrect: Int
         let sentencesTotal: Int
         let weakWordIDs: [String]
+        /// A level test also has a talk that is heard and a passage that is read,
+        /// and names the grammar lessons of the gaps that were missed. Its gaps are counted as its sentences.
+        var listeningCorrect: Int?
+        var listeningTotal: Int?
+        var readingCorrect: Int?
+        var readingTotal: Int?
+        var weakLessons: [Int]?
     }
 
     var startedAt: Date?

@@ -1,10 +1,11 @@
 import SwiftData
 import SwiftUI
 
-/// The lessons of the second stage. The first one is free.
+/// The lessons of the second stage, one part at a time.
 struct Stage2ListView: View {
-    @Environment(SubscriptionService.self) private var subscription
     @Query private var records: [CourseDayRecord]
+    /// The part the learner chose to look at. Until they choose, the list shows the part they are studying.
+    @State private var chosenPart: Int?
     let course: Stage2Course
     let lexicon: Lexicon
 
@@ -19,16 +20,37 @@ struct Stage2ListView: View {
         Set(records.filter { $0.completedAt != nil }.compactMap { course.lesson(forRecord: $0.day)?.lesson })
     }
 
+    /// The part of the lesson studied last, or the next part once that one is finished. A new learner starts in the first.
+    private func studiedPart(_ parts: [Stage2Course.Part], done: Set<Int>) -> Int {
+        guard let latest = records.max(by: { $0.updatedAt < $1.updatedAt }).flatMap({ course.lesson(forRecord: $0.day)?.lesson }),
+              let index = parts.firstIndex(where: { part in part.lessons.contains { $0.lesson == latest } }) else { return 0 }
+        let finished = parts[index].lessons.allSatisfy { done.contains($0.lesson) }
+        return finished ? min(index + 1, parts.count - 1) : index
+    }
+
     var body: some View {
         let done = finished
+        let parts = course.parts
+        let shown = chosenPart.flatMap { parts.indices.contains($0) ? $0 : nil } ?? studiedPart(parts, done: done)
+        let lessons = parts.indices.contains(shown) ? parts[shown].lessons : course.lessons
+        let finishedHere = lessons.filter { done.contains($0.lesson) }.count
         List {
+            if parts.count > 1 {
+                Picker("部分", selection: Binding(get: { shown }, set: { chosenPart = $0 })) {
+                    ForEach(Array(parts.enumerated()), id: \.offset) { index, part in
+                        Text(part.shortTitle).tag(index)
+                    }
+                }
+                .pickerStyle(.segmented)
+                .listRowBackground(Color.clear)
+                .accessibilityIdentifier("stage2.parts")
+            }
             Section {
-                ForEach(course.lessons) { lesson in
-                    let locked = !lesson.isFree && !subscription.hasAccess
+                ForEach(lessons) { lesson in
                     NavigationLink(value: CourseView.Route.stage2Lesson(lesson.lesson)) {
                         VStack(alignment: .leading, spacing: 5) {
                             Label("第 \(lesson.lesson) 课 · \(lesson.title)",
-                                  systemImage: locked ? "lock" : done.contains(lesson.lesson) ? "checkmark.circle.fill" : "circle")
+                                  systemImage: done.contains(lesson.lesson) ? "checkmark.circle.fill" : "circle")
                                 .font(.headline).foregroundStyle(MapStyle.pine)
                             Text(lesson.words(in: lexicon).prefix(4).map(\.word).joined(separator: " · "))
                                 .font(.subheadline).foregroundStyle(MapStyle.secondary)
@@ -36,11 +58,11 @@ struct Stage2ListView: View {
                         .padding(.vertical, 7)
                     }
                     .listRowBackground(MapStyle.surface)
-                    .accessibilityValue(locked ? "开通后学习" : done.contains(lesson.lesson) ? "已完成" : "")
+                    .accessibilityValue(done.contains(lesson.lesson) ? "已完成" : "")
                     .accessibilityIdentifier("stage2.lesson.\(lesson.lesson)")
                 }
             } header: {
-                Text("已完成 \(done.count) / \(course.lessons.count) 课").accessibilityIdentifier("stage2.completedCount")
+                Text("已完成 \(finishedHere) / \(lessons.count) 课").accessibilityIdentifier("stage2.completedCount")
             }
         }
         .scrollContentBackground(.hidden)

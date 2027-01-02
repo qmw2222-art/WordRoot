@@ -1,0 +1,38 @@
+{
+ "lesson": 153,
+ "title": "拖、挖、滑",
+ "words": [
+  {"word": "dig", "pos": "动词", "meaning": "挖；掘", "ipa": "dɪɡ", "example": "The dog is digging a hole in the yard.", "translation": "狗正在院子里挖洞。", "cue": "挖洞是 dig a hole。加 ing 要双写 g：digging。过去式不规则，是 dug。", "answers": ["挖掘", "刨"]},
+  {"word": "drag", "pos": "动词", "meaning": "拖；拽", "ipa": "dræɡ", "example": "He dragged the heavy box across the floor.", "translation": "他把那个沉箱子从地板上拖了过去。", "cue": "贴着地面拖着走，比 pull 更费力。用鼠标「拖动」文件也是 drag。过去式双写 g。", "answers": ["拉", "拖动", "拖拽"]},
+  {"word": "float", "pos": "动词", "meaning": "漂浮；浮", "ipa": "floʊt", "example": "An empty bottle was floating on the river.", "translation": "一个空瓶子漂在河面上。", "cue": "和 boat 押韵，船就是浮在水上的。浮在水面用 float on，飘在空中用 float in the air。", "answers": ["漂", "飘", "浮动", "漂流"]},
+  {"word": "lean", "pos": "动词", "meaning": "靠；倚；倾斜", "ipa": "lin", "example": "Don't lean on that wall. The paint is still wet.", "translation": "别靠在那面墙上，油漆还没干。", "cue": "和 clean 押韵。靠在…上用 lean on 或 lean against，lean forward 是身体往前倾。", "answers": ["倚靠", "依靠", "倾身"]},
+  {"word": "melt", "pos": "动词", "meaning": "融化；熔化", "ipa": "mɛlt", "example": "The ice cream melted quickly in the sun.", "translation": "冰淇淋在太阳下很快就化了。", "cue": "冰、雪、黄油受热化开，都用 melt。和 belt 押韵。反过来结冰是学过的 freeze。", "answers": ["化", "溶化", "化掉"]},
+  {"word": "slide", "pos": "动词", "meaning": "滑；滑动", "ipa": "slaɪd", "example": "The kids love sliding down the hill in the snow.", "translation": "孩子们喜欢在雪地里从小山上滑下来。", "cue": "比 side 多一个 l。过去式是 slid。作名词是「滑梯」，也指演示用的「幻灯片」。", "answers": ["滑行", "滑落", "滑下"]},
+  {"word": "split", "pos": "动词", "meaning": "分摊；分开；裂开", "ipa": "splɪt", "example": "Let's split the bill between the three of us.", "translation": "这顿饭我们三个人平摊吧。", "cue": "过去式不变，还是 split。split the bill 是「平摊账单」，split up 是「分手」或「分组」。", "answers": ["平分", "分", "分裂", "劈开"]},
+  {"word": "sweep", "pos": "动词", "meaning": "扫；打扫", "ipa": "swip", "example": "I sweep the kitchen floor every morning.", "translation": "我每天早上都扫厨房的地。", "cue": "和 sleep 只差一个字母。扫地是 sweep the floor。过去式不规则，是 swept。", "answers": ["清扫", "扫地"]},
+  {"word": "wrap", "pos": "动词", "meaning": "包；裹", "ipa": "ræp", "example": "She wrapped the present in red paper.", "translation": "她用红纸把礼物包了起来。", "cue": "开头的 w 不发音，和 map 押韵。wrap up 是「包好」，也指把事情「收尾」。过去式双写 p。", "answers": ["包装", "包裹", "包起来"]},
+  {"word": "crash", "pos": "动词", "meaning": "撞；撞击；（电脑）死机", "ipa": "kræʃ", "example": "The bike crashed into the wall, but nobody was hurt.", "translation": "自行车撞到了墙上，不过没有人受伤。", "cue": "像「哗啦」一声撞上去。撞上什么用 crash into。电脑死机也说 crash。作名词是「撞车事故」。", "answers": ["碰撞", "撞上", "坠毁", "崩溃"]},
+  {"word": "flash", "pos": "动词", "meaning": "闪光；闪烁", "ipa": "flæʃ", "example": "A red light flashes when the battery is low.", "translation": "电池电量低的时候，红灯会闪。", "cue": "和 crash 押韵。相机的「闪光灯」就叫 flash。in a flash 是「一瞬间」。", "answers": ["闪", "闪亮", "闪现", "闪耀"]},
+  {"word": "rush", "pos": "动词", "meaning": "赶；冲；匆忙做", "ipa": "rʌʃ", "example": "We rushed to the station but missed the train.", "translation": "我们急忙赶到车站，可还是没赶上火车。", "cue": "和 brush 押韵。rush hour 是「上下班高峰」，in a rush 是「匆匆忙忙」。", "answers": ["赶紧", "匆忙", "急忙", "赶时间"]}
+ ],
+ "dialogue": {
+  "title": "搬家这一天",
+  "scene": "你今天搬家，朋友来帮忙，搬家的卡车就快到了。",
+  "lines": [
+   {"speaker": "A", "text": "The truck comes at ten. We need to rush.", "translation": "卡车十点就到，我们得抓紧。"},
+   {"speaker": "B", "text": "Relax. I already wrapped all the plates in paper.", "translation": "别急。我已经把盘子都用纸包好了。"},
+   {"speaker": "A", "text": "Great. Can you help me move this tall shelf?", "translation": "太好了。你能帮我搬一下这个高架子吗？"},
+   {"speaker": "B", "text": "Sure, but don't drag it. It will leave marks on the floor.", "translation": "行，不过别拖，会在地板上留下印子。"},
+   {"speaker": "A", "text": "Okay, let's lean it against the wall first.", "translation": "好，我们先把它靠在墙上。"},
+   {"speaker": "B", "text": "Careful! It almost crashed into the lamp.", "translation": "小心！差点撞到台灯。"},
+   {"speaker": "A", "text": "Sorry. I'll sweep the floor after we move it.", "translation": "抱歉。搬完我来扫地。"},
+   {"speaker": "B", "text": "Good. Then let's order lunch and split the bill.", "translation": "好。然后我们点午饭，钱平摊。"},
+   {"speaker": "A", "text": "No, I'll pay. You did most of the work.", "translation": "不，我来付。大部分活儿都是你干的。"}
+  ],
+  "questions": [
+   {"question": "你们为什么要抓紧时间？", "options": ["朋友十点要去上班", "天快要下雨了", "搬家的卡车十点就到"], "answer": 2},
+   {"question": "朋友为什么不让你拖架子？", "options": ["架子太重，拖不动", "会在地板上留下印子", "会吵到邻居"], "answer": 1},
+   {"question": "午饭的钱最后由谁出？", "options": ["你来付", "两个人平摊", "朋友来付"], "answer": 0}
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "lesson": 144,
+ "title": "得到和追求",
+ "words": [
+  {"word": "acquire", "pos": "动词", "meaning": "获得；学到", "ipa": "əˈkwaɪɚ", "example": "She acquired good language skills while living abroad.", "translation": "她在国外生活期间掌握了很好的语言能力。", "cue": "靠努力慢慢得到知识、技能，也指买下公司、房产，比 get 正式。qu 读 kw，重音在后。", "answers": ["取得", "习得", "得到", "购得"]},
+  {"word": "obtain", "pos": "动词", "meaning": "获得；得到", "ipa": "əbˈteɪn", "example": "You need to obtain a license before you can drive.", "translation": "你得先拿到驾照才能开车。", "cue": "比 get 正式，多指通过申请、办手续拿到，如 obtain permission。重音在 tain。", "answers": ["取得", "拿到", "获取"]},
+  {"word": "gain", "pos": "动词", "meaning": "获得；增加", "ipa": "ɡeɪn", "example": "He gained a lot of experience from his first job.", "translation": "他从第一份工作中获得了很多经验。", "cue": "一点点积累得来：gain experience 积累经验，gain weight 体重增加。和 rain 押韵。", "answers": ["得到", "赢得", "取得", "增长"]},
+  {"word": "possess", "pos": "动词", "meaning": "拥有；具有", "ipa": "pəˈzɛs", "example": "She possesses a rare talent for music.", "translation": "她有一种少见的音乐天赋。", "cue": "学过的 possession 是名词，这是动词，比 have 正式，不用进行时。中间的 ss 读 z。", "answers": ["具备", "持有", "占有"]},
+  {"word": "pursue", "pos": "动词", "meaning": "追求；从事", "ipa": "pɚˈsu", "example": "He moved to the city to pursue his dream.", "translation": "他搬到城里去追求自己的梦想。", "cue": "朝着目标一直追：pursue a dream、pursue a career。重音在后面的 sue，两个 u 别拼错。", "answers": ["追逐", "追寻", "追赶"]},
+  {"word": "seek", "pos": "动词", "meaning": "寻求；寻找", "ipa": "sik", "example": "You should seek advice from a doctor.", "translation": "你应该去征求医生的意见。", "cue": "比 look for 正式，多找抽象的东西，如 seek advice、seek help。过去式是 sought。", "answers": ["谋求", "征求", "寻觅", "找"]},
+  {"word": "capture", "pos": "动词", "meaning": "捕捉；拍下；抓获", "ipa": "ˈkæptʃɚ", "example": "The photo perfectly captures the beauty of the lake.", "translation": "这张照片完美地捕捉到了湖的美。", "cue": "抓住动物、犯人是 capture，用相机、文字「抓住」一个瞬间也是 capture。重音在开头。", "answers": ["抓住", "捕获", "记录下", "俘获"]},
+  {"word": "grab", "pos": "动词", "meaning": "抓住；匆忙拿", "ipa": "ɡræb", "example": "He grabbed his coat and ran out the door.", "translation": "他抓起外套就跑出了门。", "cue": "很快地一把抓过来，比 take 急。口语里 grab a coffee 是「去喝杯咖啡」。过去式双写 b。", "answers": ["抓起", "抓取", "一把抓住"]},
+  {"word": "select", "pos": "动词", "meaning": "选择；挑选", "ipa": "səˈlɛkt", "example": "Please select a seat before you pay.", "translation": "请先选好座位再付款。", "cue": "比 choose 正式，从一组里仔细挑出最合适的。网页上的「请选择」常写 select。重音在后。", "answers": ["选", "选出", "选取", "选拔"]},
+  {"word": "reserve", "pos": "动词", "meaning": "预订；保留", "ipa": "rɪˈzɝv", "example": "I'd like to reserve a table for two at seven.", "translation": "我想订一张七点的两人桌。", "cue": "学过的 reservation 是名词，这是动词。订桌、订房意思同 book。s 读 z，重音在后。", "answers": ["预定", "预约", "订", "留出"]},
+  {"word": "distribute", "pos": "动词", "meaning": "分发；分配", "ipa": "dɪˈstrɪbjut", "example": "Volunteers distributed food and water to the families.", "translation": "志愿者们把食物和水分发给了这些家庭。", "cue": "把东西一份一份发给很多人，常说 distribute A to B。重音在第二音节 trib。", "answers": ["发放", "派发", "分送", "分销"]},
+  {"word": "contribute", "pos": "动词", "meaning": "捐献；贡献", "ipa": "kənˈtrɪbjut", "example": "Many people contributed money to the new library.", "translation": "很多人为这座新图书馆捐了钱。", "cue": "con 是「一起」，大家一起出钱出力。后面跟 to。重音在 trib，和 distribute 一样。", "answers": ["捐款", "捐助", "出力", "做贡献"]}
+ ],
+ "dialogue": {
+  "title": "准备社区晚餐",
+  "scene": "你和朋友正在为星期六的社区慈善晚餐做准备。",
+  "lines": [
+   {"speaker": "A", "text": "Did you reserve the hall for Saturday?", "translation": "你订好星期六用的大厅了吗？"},
+   {"speaker": "B", "text": "Yes. I also obtained permission to use the kitchen.", "translation": "订好了。我还拿到了使用厨房的许可。"},
+   {"speaker": "A", "text": "Great. Who will distribute the food?", "translation": "太好了。谁来分发食物？"},
+   {"speaker": "B", "text": "I selected ten volunteers. They all want to contribute.", "translation": "我挑了十名志愿者。他们都想出一份力。"},
+   {"speaker": "A", "text": "Good. We still need to seek more funding, though.", "translation": "好。不过我们还得再争取一些资金。"},
+   {"speaker": "B", "text": "A local store offered to contribute two hundred dollars.", "translation": "本地一家商店愿意捐两百美元。"},
+   {"speaker": "A", "text": "Wonderful. Let's grab a coffee and plan the rest.", "translation": "太棒了。我们去喝杯咖啡，把剩下的事安排一下。"},
+   {"speaker": "B", "text": "Sure. We can gain a lot from this experience.", "translation": "好啊。这次经历能让我们收获很多。"}
+  ],
+  "questions": [
+   {"question": "除了订大厅，朋友还办好了什么？", "options": ["买好了所有的食物", "拿到了使用厨房的许可", "请到了一位厨师"], "answer": 1},
+   {"question": "谁来分发食物？", "options": ["本地商店的员工", "你和朋友两个人", "朋友挑选的十名志愿者"], "answer": 2},
+   {"question": "本地一家商店愿意做什么？", "options": ["捐两百美元", "免费提供咖啡", "借出自己的厨房"], "answer": 0}
+  ]
+ }
+}

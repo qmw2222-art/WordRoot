@@ -1,0 +1,2461 @@
+[
+ {
+  "number": 1,
+  "level": "B1",
+  "title": "A Message About Your Kitchen Sink",
+  "titleTranslation": "关于厨房水槽的一条留言",
+  "kind": "电话留言",
+  "sentences": [
+   {
+    "text": "Hi Anna, this is David, the owner of your apartment.",
+    "translation": "嗨，安娜，我是大卫，你那套公寓的房东。"
+   },
+   {
+    "text": "I'm calling about the kitchen sink you told me about last week.",
+    "translation": "我打电话是想说说你上星期跟我提到的厨房水槽。"
+   },
+   {
+    "text": "I've found someone to repair it, and I'd like to confirm the appointment with you.",
+    "translation": "我已经找到人来修了，想跟你确认一下预约的时间。"
+   },
+   {
+    "text": "He'll come this Thursday morning at nine thirty.",
+    "translation": "他这个星期四上午九点三十分过来。"
+   },
+   {
+    "text": "The work should take approximately one hour.",
+    "translation": "维修大概需要一个小时。"
+   },
+   {
+    "text": "If you're at work then, that's no problem.",
+    "translation": "要是那时候你在上班，也没关系。"
+   },
+   {
+    "text": "I have a key, so I can let him in myself, unless you'd rather be there.",
+    "translation": "我有钥匙，可以自己开门让他进去，除非你更愿意自己在场。"
+   },
+   {
+    "text": "One more thing, please take all your stuff out from under the sink before he arrives.",
+    "translation": "还有一件事，请在他到之前，把水槽下面你的东西全都拿出来。"
+   },
+   {
+    "text": "He needs space to work down there.",
+    "translation": "他在下面干活需要空间。"
+   },
+   {
+    "text": "There's no charge for you, because this repair is my responsibility.",
+    "translation": "你不用付钱，因为这次维修由我负责。"
+   },
+   {
+    "text": "So again, that's Thursday at half past nine in the morning.",
+    "translation": "我再说一遍，时间是星期四上午九点半。"
+   },
+   {
+    "text": "If that time isn't convenient, call me back by tomorrow evening, and we'll pick another day.",
+    "translation": "如果这个时间你不方便，请在明天晚上之前给我回个电话，我们再另挑一天。"
+   },
+   {
+    "text": "Thanks, Anna, and have a nice evening.",
+    "translation": "谢谢你，安娜，祝你晚上愉快。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is David calling Anna?",
+    "options": [
+     "To ask her to pay for a kitchen repair",
+     "To tell her when the sink will be repaired",
+     "To ask her to return the apartment key"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When will the repair person arrive?",
+    "options": [
+     "On Thursday at nine thirty in the morning",
+     "On Tuesday at nine thirty in the morning",
+     "On Thursday at one thirty in the afternoon"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why does David say that he has a key?",
+    "options": [
+     "To remind Anna to lock the door on Thursday",
+     "To explain how he looked at the sink last week",
+     "To show that Anna doesn't need to stay home"
+    ],
+    "answer": 2
+   }
+  ],
+  "writing": {
+   "prompt": "给房东回一条留言：约好的维修时间你不方便，想换个时间。",
+   "hints": [
+    "I'm calling about …",
+    "I'm afraid I can't …",
+    "Would it be possible to …",
+    "Any time after …",
+    "Please let me know if …"
+   ],
+   "sample": [
+    {
+     "text": "Hi David, this is Anna, and I'm calling about the repair on Thursday.",
+     "translation": "嗨，大卫，我是安娜，我打电话是想说说星期四维修的事。"
+    },
+    {
+     "text": "I'm afraid I can't be home that morning, because I have an important meeting at work.",
+     "translation": "那天上午我恐怕没法在家，因为公司有个重要的会。"
+    },
+    {
+     "text": "I'd rather be there when he comes, so would it be possible to change it to Friday?",
+     "translation": "他来的时候我还是想在场，所以能不能改到星期五？"
+    },
+    {
+     "text": "Any time after two o'clock is fine for me.",
+     "translation": "两点以后我什么时候都可以。"
+    },
+    {
+     "text": "Please let me know if that works, and thank you for your help.",
+     "translation": "这样行不行，请告诉我一声，谢谢你帮忙。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 2,
+  "level": "B1",
+  "title": "The Late Train to London",
+  "titleTranslation": "晚点的伦敦列车",
+  "kind": "车站广播",
+  "sentences": [
+   {
+    "text": "Good morning, this is an announcement for passengers taking the eight twenty train to London.",
+    "translation": "早上好，现在向乘坐八点二十分开往伦敦列车的乘客广播一条通知。"
+   },
+   {
+    "text": "We're sorry, but this train is running late because of a technical issue.",
+    "translation": "很抱歉，由于技术问题，这趟列车晚点了。"
+   },
+   {
+    "text": "It's now expected to leave at eight fifty, which is half an hour late.",
+    "translation": "列车现在预计八点五十分发车，也就是晚点半个小时。"
+   },
+   {
+    "text": "There's also a platform change, so please listen carefully.",
+    "translation": "另外，站台也有变动，请您仔细听。"
+   },
+   {
+    "text": "This train will not leave from platform two.",
+    "translation": "这趟列车不从二号站台发车了。"
+   },
+   {
+    "text": "Instead, it will leave from platform six, on the other side of the station.",
+    "translation": "它将改从车站另一侧的六号站台发车。"
+   },
+   {
+    "text": "To get there, please take the stairs next to the main entrance.",
+    "translation": "去六号站台，请走主入口旁边的楼梯。"
+   },
+   {
+    "text": "Our staff will assist anyone with heavy bags.",
+    "translation": "工作人员会协助携带重行李的乘客。"
+   },
+   {
+    "text": "There's no need to hurry, because you still have plenty of time.",
+    "translation": "您不用着急，时间还很充足。"
+   },
+   {
+    "text": "Your ticket is still good for this train, so you don't need a new one.",
+    "translation": "您的车票在这趟列车上仍然有效，不需要重新买票。"
+   },
+   {
+    "text": "Once again, the train to London now leaves at ten to nine from platform six.",
+    "translation": "再广播一遍，开往伦敦的列车现改为差十分九点从六号站台发车。"
+   },
+   {
+    "text": "We'll update you immediately if anything else changes.",
+    "translation": "如果还有其他变化，我们会立即通知您。"
+   },
+   {
+    "text": "We're very sorry for the trouble.",
+    "translation": "给您带来不便，我们深表歉意。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is this announcement mainly about?",
+    "options": [
+     "A late train that will leave from another platform",
+     "A train to London that will not run this morning",
+     "A new train service that will start next week"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What time is the train now expected to leave?",
+    "options": [
+     "At eight twenty",
+     "At nine fifty",
+     "At eight fifty"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What should a passenger with a ticket for this train do now?",
+    "options": [
+     "Buy a new ticket at the main entrance",
+     "Walk to platform six and wait there",
+     "Run to platform two as fast as possible"
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "你坐的火车晚点了。给来车站接你的朋友发条消息，说明情况。",
+   "hints": [
+    "I'm writing to let you know …",
+    "My train is late because …",
+    "I'll arrive at about …",
+    "Could you please …",
+    "I'm sorry for …"
+   ],
+   "sample": [
+    {
+     "text": "Hi Tom, I'm writing to let you know that I can't be there at seven.",
+     "translation": "嗨，汤姆，我发消息是想告诉你，我七点到不了了。"
+    },
+    {
+     "text": "My train is late because there was a problem with the engine.",
+     "translation": "我坐的火车晚点了，因为火车头出了点问题。"
+    },
+    {
+     "text": "I'll arrive at about seven thirty now.",
+     "translation": "我现在大概七点半到。"
+    },
+    {
+     "text": "Could you please wait for me at the main entrance of the station?",
+     "translation": "你能在车站的主入口等我吗？"
+    },
+    {
+     "text": "I'm sorry for making you wait, and I'll buy you dinner tonight.",
+     "translation": "不好意思让你久等，今天的晚饭我请。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 3,
+  "level": "B1",
+  "title": "A Walk Through the Old Town",
+  "titleTranslation": "漫步老城",
+  "kind": "导游讲解",
+  "sentences": [
+   {
+    "text": "Good morning, everyone, and welcome to the old town.",
+    "translation": "大家早上好，欢迎来到老城。"
+   },
+   {
+    "text": "My name is Lucy, and I'll be your guide today.",
+    "translation": "我叫露西，今天由我来给大家当导游。"
+   },
+   {
+    "text": "It's ten o'clock now, and our walk takes approximately two hours.",
+    "translation": "现在是十点，我们这趟步行游览大约要两个小时。"
+   },
+   {
+    "text": "First, we'll explore the narrow streets by the river, where the town originally began.",
+    "translation": "首先，我们去逛一逛河边的那些窄街，这座小城最初就是从那里发展起来的。"
+   },
+   {
+    "text": "After that, we'll visit the historic market square and its famous statue of a sailor.",
+    "translation": "然后，我们去参观历史悠久的集市广场，还有广场上那座著名的水手雕像。"
+   },
+   {
+    "text": "Some shops there have been in the same family for five generations.",
+    "translation": "那里有些店铺已经在同一个家族里传了五代。"
+   },
+   {
+    "text": "We'll end at the old bridge, a perfect spot for photos.",
+    "translation": "我们的终点是那座老桥，那是个拍照的绝佳地点。"
+   },
+   {
+    "text": "Before we start, let me remind you of two things.",
+    "translation": "出发之前，我要提醒大家两件事。"
+   },
+   {
+    "text": "The stone paths aren't flat, so please watch your step.",
+    "translation": "这里的石头小路不平，请大家注意脚下。"
+   },
+   {
+    "text": "Also, please stay close to the group, because these tiny streets all look the same.",
+    "translation": "另外，请大家跟紧队伍，因为这些小巷子看上去都一个样。"
+   },
+   {
+    "text": "If you can't find us, go back to the statue in the square.",
+    "translation": "要是找不到我们了，就回到广场上的那座雕像那儿。"
+   },
+   {
+    "text": "Just wait by the sailor, and I'll come and get you.",
+    "translation": "就在水手雕像旁边等着，我会去接你。"
+   },
+   {
+    "text": "All right, let's begin, so please follow me.",
+    "translation": "好了，我们出发吧，请跟我来。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is speaking, and what is she doing?",
+    "options": [
+     "A shop owner inviting visitors into her store",
+     "A teacher preparing students for a history test",
+     "A guide welcoming visitors before a walk"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Where should people wait if they lose the group?",
+    "options": [
+     "At the old bridge over the river",
+     "At the statue in the market square",
+     "At the entrance to the old town"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What time will the walk probably end?",
+    "options": [
+     "At about twelve o'clock",
+     "At about eleven o'clock",
+     "At about two o'clock"
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "朋友要来你的城市玩。写几句话，向他推荐一个值得去的地方。",
+   "hints": [
+    "You should really visit …",
+    "It's located …",
+    "The best time to go is …",
+    "Don't forget to …",
+    "I'd be happy to …"
+   ],
+   "sample": [
+    {
+     "text": "If you come to my city, you should really visit the old street near the lake.",
+     "translation": "你要是来我的城市，真的应该去湖边的那条老街看看。"
+    },
+    {
+     "text": "It's located in the center of the city, about ten minutes from the train station on foot.",
+     "translation": "它在市中心，从火车站走路大约十分钟。"
+    },
+    {
+     "text": "The best time to go is in the evening, when the lights are on.",
+     "translation": "最好是傍晚去，那时候灯都亮了。"
+    },
+    {
+     "text": "Don't forget to try the street food there, because it's cheap and delicious.",
+     "translation": "别忘了尝尝那儿的街头小吃，又便宜又好吃。"
+    },
+    {
+     "text": "I'd be happy to show you around.",
+     "translation": "我很乐意带你到处转转。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 4,
+  "level": "B1",
+  "title": "A Lost Phone and a Kind Family",
+  "titleTranslation": "丢失的手机和好心的一家人",
+  "kind": "朋友讲故事",
+  "sentences": [
+   {
+    "text": "You won't believe what happened on my walk last Sunday.",
+    "translation": "上星期天我出去散步的时候出了件事，说出来你们都不信。"
+   },
+   {
+    "text": "I was in the countryside with my sister, on a path by a river.",
+    "translation": "我和妹妹在乡下，走在河边的一条小路上。"
+   },
+   {
+    "text": "After about an hour, I wanted to take a picture, and my phone wasn't in my pocket.",
+    "translation": "走了大约一个小时，我想拍张照片，手机却不在口袋里了。"
+   },
+   {
+    "text": "I was really upset, because my train ticket home was on that phone.",
+    "translation": "我又急又难过，因为我回家的火车票就在那部手机里。"
+   },
+   {
+    "text": "So we turned around and hurried back the way we came.",
+    "translation": "于是我们掉头，沿着来时的路急忙往回走。"
+   },
+   {
+    "text": "We searched for twenty minutes and found nothing.",
+    "translation": "我们找了二十分钟，什么也没找到。"
+   },
+   {
+    "text": "Then we saw a family walking toward us, and the father was holding something up.",
+    "translation": "这时，我们看见一家人迎面走来，那位父亲手里举着一样东西。"
+   },
+   {
+    "text": "He was asking everyone he passed whether they had lost a phone.",
+    "translation": "他每遇到一个人，都问对方是不是丢了手机。"
+   },
+   {
+    "text": "His little daughter had found it in the grass next to the path.",
+    "translation": "是他的小女儿在小路旁边的草丛里发现了我的手机。"
+   },
+   {
+    "text": "I thanked the little girl again and again.",
+    "translation": "我一遍又一遍地向那个小女孩道谢。"
+   },
+   {
+    "text": "I'm still embarrassed about being so careless, but mostly I'm grateful to those kind strangers.",
+    "translation": "我到现在还为自己这么粗心觉得不好意思，不过更多的是感激那几位好心的陌生人。"
+   },
+   {
+    "text": "Anyway, from now on, my phone stays in my bag when I'm walking.",
+    "translation": "总之，从现在起，走路的时候我的手机就放在包里了。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the speaker's story about?",
+    "options": [
+     "Missing the last train home after a long walk",
+     "Losing a phone on a walk and getting it back",
+     "Getting lost on a path in the countryside"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Who found the phone in the grass?",
+    "options": [
+     "The speaker's sister",
+     "A man walking with his family",
+     "The man's young daughter"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What can we tell about the family?",
+    "options": [
+     "They tried hard to find the phone's owner.",
+     "They hoped to be paid for returning the phone.",
+     "They were lost and needed to ask the way."
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "有人捡到并归还了你丢的东西。给他写一条感谢的消息。",
+   "hints": [
+    "I'm writing to thank you for …",
+    "I was so worried because …",
+    "It was very kind of you to …",
+    "I'd like to …",
+    "Thank you again for …"
+   ],
+   "sample": [
+    {
+     "text": "Hello, I'm writing to thank you for returning my keys yesterday.",
+     "translation": "你好，我发这条消息，是想感谢你昨天把钥匙还给我。"
+    },
+    {
+     "text": "I was so worried because I couldn't get into my apartment without them.",
+     "translation": "我当时特别担心，因为没有钥匙我就进不了自己的公寓。"
+    },
+    {
+     "text": "It was very kind of you to bring them to my office yourself.",
+     "translation": "你还亲自把钥匙送到我的办公室，真是太好心了。"
+    },
+    {
+     "text": "I'd like to buy you lunch if you have time this week.",
+     "translation": "要是你这个星期有空，我想请你吃顿午饭。"
+    },
+    {
+     "text": "Thank you again for your help.",
+     "translation": "再次感谢你的帮助。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 5,
+  "level": "B1",
+  "title": "Welcome to the Team",
+  "titleTranslation": "欢迎加入团队",
+  "kind": "入职介绍",
+  "sentences": [
+   {
+    "text": "Good morning, Emma, and welcome to the marketing team.",
+    "translation": "早上好，艾玛，欢迎加入市场营销团队。"
+   },
+   {
+    "text": "I'm Ben, the team leader, and I'm really glad you're here.",
+    "translation": "我是本，这个团队的负责人，你能来我真的很高兴。"
+   },
+   {
+    "text": "Let me tell you what your first day will look like.",
+    "translation": "我来跟你说说你第一天的安排。"
+   },
+   {
+    "text": "First, I'll show you your desk and give you access to our software and files.",
+    "translation": "首先，我带你去看看你的办公桌，再给你开通我们的软件和文件的使用权限。"
+   },
+   {
+    "text": "After that, at eleven o'clock, you'll meet the rest of the staff at our team meeting.",
+    "translation": "然后，十一点钟开团队会议，你会在会上见到其他同事。"
+   },
+   {
+    "text": "Don't worry, you won't have to give a presentation.",
+    "translation": "别担心，不需要你做报告。"
+   },
+   {
+    "text": "Just tell us your name and a little about yourself.",
+    "translation": "只要告诉我们你叫什么，再简单介绍一下自己就行。"
+   },
+   {
+    "text": "Then we'll all have lunch together at twelve, and the company pays.",
+    "translation": "然后十二点我们大家一起吃午饭，公司买单。"
+   },
+   {
+    "text": "This afternoon, Lily will sit with you and explain your main duties.",
+    "translation": "今天下午，莉莉会和你坐在一起，给你讲讲你的主要职责。"
+   },
+   {
+    "text": "She's very experienced, so she's the best person to ask about our clients.",
+    "translation": "她经验非常丰富，所以客户方面的事问她最合适。"
+   },
+   {
+    "text": "Nobody expects you to know everything in your first week.",
+    "translation": "没有人指望你第一个星期就什么都懂。"
+   },
+   {
+    "text": "So please ask questions whenever something isn't clear.",
+    "translation": "所以只要有不清楚的地方，就尽管问。"
+   },
+   {
+    "text": "Now, let's go and find your desk before the eleven o'clock meeting.",
+    "translation": "好了，趁十一点的会还没开始，我们先去找你的办公桌吧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is speaking, and why?",
+    "options": [
+     "A new worker introducing herself to the whole team",
+     "A client asking about the company's new services",
+     "A team leader explaining a new worker's first day"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What will happen at eleven o'clock?",
+    "options": [
+     "Emma will meet the others at a team meeting.",
+     "The whole team will have lunch together.",
+     "Lily will explain Emma's main duties."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why does Ben say nobody expects Emma to know everything?",
+    "options": [
+     "To warn her that the job is very difficult",
+     "To help her feel free to ask questions",
+     "To show that the team has little work"
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "今天是你上班的第一天。给新同事们写几句话，介绍一下自己。",
+   "hints": [
+    "Hi everyone, my name is …",
+    "Before this, I worked …",
+    "I'm looking forward to …",
+    "In my free time, I …",
+    "Please feel free to …"
+   ],
+   "sample": [
+    {
+     "text": "Hi everyone, my name is Sam, and today is my first day on the team.",
+     "translation": "大家好，我叫山姆，今天是我加入团队的第一天。"
+    },
+    {
+     "text": "Before this, I worked at a small travel company for three years.",
+     "translation": "在这之前，我在一家小旅游公司工作了三年。"
+    },
+    {
+     "text": "I'm looking forward to learning from all of you.",
+     "translation": "我很期待向各位学习。"
+    },
+    {
+     "text": "In my free time, I like cooking and playing basketball.",
+     "translation": "业余时间，我喜欢做饭和打篮球。"
+    },
+    {
+     "text": "Please feel free to stop by my desk and say hello.",
+     "translation": "欢迎大家随时到我的座位来打个招呼。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 6,
+  "level": "B1",
+  "title": "Your First Weeks at the Gym",
+  "titleTranslation": "在健身房的头几个星期",
+  "kind": "教练建议",
+  "sentences": [
+   {
+    "text": "Hi everyone, and welcome to your first fitness class.",
+    "translation": "大家好，欢迎来上你们的第一节健身课。"
+   },
+   {
+    "text": "I'm your coach, and I'd like to give you some basic advice before we start.",
+    "translation": "我是你们的教练，开始之前，我想给大家几条基本的建议。"
+   },
+   {
+    "text": "First, there's no need to hurry.",
+    "translation": "第一，没必要着急。"
+   },
+   {
+    "text": "Your body needs time, so begin with twenty minutes, three times a week.",
+    "translation": "身体需要时间适应，所以先从每次二十分钟、每周三次开始。"
+   },
+   {
+    "text": "Three short visits are much better than one long, hard one.",
+    "translation": "来三次、每次练得短一点，比只来一次、练得又久又累要好得多。"
+   },
+   {
+    "text": "Second, don't compare yourself with the person next to you.",
+    "translation": "第二，不要拿自己和旁边的人比。"
+   },
+   {
+    "text": "Everyone here started as a beginner, and that includes me.",
+    "translation": "这里的每个人都是从新手开始的，我也一样。"
+   },
+   {
+    "text": "Third, drink plenty of water and remember to breathe properly.",
+    "translation": "第三，要多喝水，还要记得正确地呼吸。"
+   },
+   {
+    "text": "One more thing, if something feels painful, stop and tell me right away.",
+    "translation": "还有一点，如果哪里觉得疼，就停下来，马上告诉我。"
+   },
+   {
+    "text": "You won't see a big change in the first week, and that's totally normal.",
+    "translation": "第一个星期你不会看到很大的变化，这完全正常。"
+   },
+   {
+    "text": "But if you come regularly, you'll eventually feel stronger and more confident.",
+    "translation": "但只要你定期来，最终你会觉得自己更强壮，也更有信心。"
+   },
+   {
+    "text": "So remember, go slowly, and come three times a week.",
+    "translation": "所以请记住，慢慢来，每周来三次。"
+   },
+   {
+    "text": "Okay, let's warm up together.",
+    "translation": "好了，我们一起热身吧。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is speaking, and why?",
+    "options": [
+     "A coach, to help new people start exercising",
+     "A coach, to explain the rules of a competition",
+     "A teacher, to welcome students to a new school"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How often should new people exercise at first?",
+    "options": [
+     "Once a week",
+     "Five times a week",
+     "Three times a week"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why does the coach say that everyone started as a beginner?",
+    "options": [
+     "To explain why the class is only twenty minutes",
+     "So new people don't feel bad about their level",
+     "To show that the gym has been open a long time"
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "朋友刚开始学英语，写几句话给他一些建议。",
+   "hints": [
+    "My first piece of advice is …",
+    "Don't worry if …",
+    "It's a good idea to …",
+    "Try to …",
+    "You'll soon …"
+   ],
+   "sample": [
+    {
+     "text": "I'm glad to hear that you've started learning English.",
+     "translation": "听说你开始学英语了，我很高兴。"
+    },
+    {
+     "text": "My first piece of advice is to practice a little every day, even for ten minutes.",
+     "translation": "我的第一条建议是每天练一点，哪怕只练十分钟。"
+    },
+    {
+     "text": "Don't worry if you make mistakes, because everyone does at the beginning.",
+     "translation": "出了错也别担心，因为刚开始的时候谁都会出错。"
+    },
+    {
+     "text": "It's a good idea to listen to easy stories on your way to work.",
+     "translation": "上班路上听一些简单的故事，是个好办法。"
+    },
+    {
+     "text": "You'll soon find that it gets easier.",
+     "translation": "你很快就会发现，学起来越来越容易了。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 7,
+  "level": "B1",
+  "title": "Our Class Trip Next Thursday",
+  "titleTranslation": "下周四的班级出游",
+  "kind": "老师通知",
+  "sentences": [
+   {
+    "text": "Okay everyone, before you go, let me remind you about our class trip.",
+    "translation": "好了，各位，走之前我再提醒一下班级出游的事。"
+   },
+   {
+    "text": "Next Thursday we're visiting a historic village in the countryside.",
+    "translation": "下周四，我们要去乡下参观一座历史悠久的村庄。"
+   },
+   {
+    "text": "The bus leaves from the school entrance at eight o'clock.",
+    "translation": "大巴八点从学校门口出发。"
+   },
+   {
+    "text": "Please be there by seven forty-five, because the bus can't wait for anyone.",
+    "translation": "请在七点四十五分之前到，因为大巴不能等任何人。"
+   },
+   {
+    "text": "Now, what should you bring?",
+    "translation": "那么，该带些什么呢？"
+   },
+   {
+    "text": "First, wear old, comfortable shoes, because the paths may be covered in mud.",
+    "translation": "第一，穿一双舒服的旧鞋，因为小路上可能到处是泥。"
+   },
+   {
+    "text": "Second, bring your own lunch and plenty of water.",
+    "translation": "第二，自己带午饭，水也要带够。"
+   },
+   {
+    "text": "You can't buy any food in the village.",
+    "translation": "村子里买不到任何吃的。"
+   },
+   {
+    "text": "You'll also need a pen and paper for a short assignment.",
+    "translation": "你们还需要带上笔和纸，要做一份简短的作业。"
+   },
+   {
+    "text": "One more thing, please leave anything valuable at home.",
+    "translation": "还有一件事，贵重的东西请留在家里。"
+   },
+   {
+    "text": "We'll be outdoors all day, so bring a jacket too.",
+    "translation": "我们一整天都在户外，所以还要带一件外套。"
+   },
+   {
+    "text": "We expect to be back at school by four thirty.",
+    "translation": "我们预计四点半之前回到学校。"
+   },
+   {
+    "text": "So remember, be at the school entrance by a quarter to eight on Thursday.",
+    "translation": "所以请记住，星期四差一刻八点之前要到学校门口。"
+   },
+   {
+    "text": "If you have any questions, come and see me after class.",
+    "translation": "有什么问题的话，下课后来找我。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the teacher mainly doing?",
+    "options": [
+     "Giving students their grades for an assignment",
+     "Telling students about a trip next week",
+     "Asking students where they would like to go"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "By what time should students be at the school entrance?",
+    "options": [
+     "By seven forty-five",
+     "By eight o'clock",
+     "By four thirty"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Tom gets to the entrance at eight ten on Thursday. What will he probably find?",
+    "options": [
+     "The class is still waiting for him.",
+     "The trip has been moved to Friday.",
+     "The bus has already left without him."
+    ],
+    "answer": 2
+   }
+  ],
+  "writing": {
+   "prompt": "你约朋友周末出去玩，写条消息说明时间、地点和要带的东西。",
+   "hints": [
+    "We're going to …",
+    "Let's meet at …",
+    "Please bring …",
+    "Don't forget to …",
+    "Let me know if …"
+   ],
+   "sample": [
+    {
+     "text": "Hi everyone, we're going to the lake this Saturday.",
+     "translation": "大家好，这个星期六我们要去湖边。"
+    },
+    {
+     "text": "Let's meet at the subway station at nine o'clock.",
+     "translation": "我们九点在地铁站见吧。"
+    },
+    {
+     "text": "Please bring some food to share and something to sit on.",
+     "translation": "请带一些可以分着吃的东西，再带点能坐的东西。"
+    },
+    {
+     "text": "Don't forget to wear a hat, because it will be hot.",
+     "translation": "别忘了戴帽子，因为那天会很热。"
+    },
+    {
+     "text": "Let me know if you can't come.",
+     "translation": "要是来不了，就告诉我一声。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 8,
+  "level": "B1",
+  "title": "Winter Sale and Early Closing",
+  "titleTranslation": "冬季特卖和提前关门",
+  "kind": "商场广播",
+  "sentences": [
+   {
+    "text": "Good afternoon, shoppers, and thank you for visiting us today.",
+    "translation": "各位顾客下午好，感谢您今天光临本店。"
+   },
+   {
+    "text": "We have a special announcement about our winter sale.",
+    "translation": "我们有一则关于冬季特卖的特别通知。"
+   },
+   {
+    "text": "Today only, all coats, boots and sweaters are thirty percent off.",
+    "translation": "仅限今天，所有大衣、靴子和毛衣都便宜百分之三十，也就是打七折。"
+   },
+   {
+    "text": "You'll find them on the second floor, right next to the stairs.",
+    "translation": "这些商品在二楼，就在楼梯旁边。"
+   },
+   {
+    "text": "Just look for the red labels.",
+    "translation": "认准红色的标签就行。"
+   },
+   {
+    "text": "The discount will be taken off when you pay, so you don't need to do anything else.",
+    "translation": "付款时会直接减去折扣，您不需要再做别的。"
+   },
+   {
+    "text": "Also, if you spend over one hundred dollars, we'll deliver your goods free of charge.",
+    "translation": "另外，如果您消费超过一百美元，我们将免费为您送货。"
+   },
+   {
+    "text": "Please remember that the store closes early today, at six o'clock.",
+    "translation": "请记住，本店今天提前关门，六点结束营业。"
+   },
+   {
+    "text": "That's two hours earlier than usual, because of the holiday tomorrow.",
+    "translation": "因为明天是假日，这比平时早了两个小时。"
+   },
+   {
+    "text": "So you have until six this evening to finish your shopping.",
+    "translation": "所以，您需要在今天傍晚六点之前完成购物。"
+   },
+   {
+    "text": "If you need any help, our staff at the main entrance will be glad to assist you.",
+    "translation": "如果需要帮助，正门处的工作人员很乐意为您服务。"
+   },
+   {
+    "text": "Thank you, and enjoy the rest of your day.",
+    "translation": "谢谢，祝您今天余下的时间过得愉快。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is this announcement mainly about?",
+    "options": [
+     "A new store that will open tomorrow",
+     "A problem with the stairs on the second floor",
+     "A sale today and an earlier closing time"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Where can shoppers find the things on sale?",
+    "options": [
+     "On the first floor, near the main entrance",
+     "On the second floor, next to the stairs",
+     "On the third floor, next to the restaurant"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What time does the store usually close?",
+    "options": [
+     "At eight o'clock",
+     "At six o'clock",
+     "At four o'clock"
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "假设你开了一家小店，写一则周末打折和营业时间的通知。",
+   "hints": [
+    "Dear customers, …",
+    "We're having a sale …",
+    "Everything is …",
+    "Please note that …",
+    "We hope to see you …"
+   ],
+   "sample": [
+    {
+     "text": "Dear customers, we're having a special sale at our coffee shop this weekend.",
+     "translation": "各位顾客，这个周末我们的咖啡店有一场特卖。"
+    },
+    {
+     "text": "All drinks and cakes are twenty percent off on Saturday and Sunday.",
+     "translation": "星期六和星期天，所有饮料和蛋糕都便宜百分之二十，也就是打八折。"
+    },
+    {
+     "text": "Please note that we'll close at four on Sunday, not at six.",
+     "translation": "请注意，星期天我们四点关门，不是六点。"
+    },
+    {
+     "text": "We hope to see you this weekend.",
+     "translation": "希望这个周末能见到您。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 9,
+  "level": "B1",
+  "title": "This Weekend in Town",
+  "titleTranslation": "这个周末，城里有什么",
+  "kind": "电台周末播报",
+  "sentences": [
+   {
+    "text": "Good morning, you're listening to local radio, and here's your weekend update.",
+    "translation": "早上好，您正在收听本地电台，下面是周末的最新消息。"
+   },
+   {
+    "text": "Let's start with the weather.",
+    "translation": "先来说说天气。"
+   },
+   {
+    "text": "Saturday will be mild and dry, with plenty of sun, so it's a great day to be outdoors.",
+    "translation": "星期六天气温和，不下雨，阳光充足，很适合待在户外。"
+   },
+   {
+    "text": "Sunday looks different, I'm afraid.",
+    "translation": "星期天恐怕就不一样了。"
+   },
+   {
+    "text": "We're expecting heavy rain from late morning, so don't forget your umbrella.",
+    "translation": "预计从上午晚些时候开始会下大雨，所以别忘了带伞。"
+   },
+   {
+    "text": "Now, what's happening in town this weekend?",
+    "translation": "那么，这个周末城里有些什么活动呢？"
+   },
+   {
+    "text": "On Saturday afternoon there's a free folk concert in the central square, starting at three.",
+    "translation": "星期六下午，中心广场有一场免费的民间音乐会，三点开始。"
+   },
+   {
+    "text": "Bring something to sit on, because there are no chairs.",
+    "translation": "请带上能坐的东西，因为那里没有椅子。"
+   },
+   {
+    "text": "On Sunday, the town museum opens a photography exhibition about local history.",
+    "translation": "星期天，城里的博物馆将举办一个关于本地历史的摄影展。"
+   },
+   {
+    "text": "It's indoors, so the rain won't be a problem.",
+    "translation": "展览在室内，所以下雨也不成问题。"
+   },
+   {
+    "text": "Tickets cost five dollars, and children get in free.",
+    "translation": "门票五美元，儿童免费入场。"
+   },
+   {
+    "text": "So that's music in the square on Saturday at three, and photos at the museum on Sunday.",
+    "translation": "也就是说，星期六三点广场上有音乐会，星期天博物馆里有摄影展。"
+   },
+   {
+    "text": "Whatever you choose, have a pleasant weekend.",
+    "translation": "不管您选哪一个，都祝您周末愉快。"
+   },
+   {
+    "text": "I'll be back with the news after this song.",
+    "translation": "听完这首歌，我再回来为您播报新闻。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the speaker doing?",
+    "options": [
+     "Selling tickets for a concert in the square",
+     "Telling listeners about the weekend weather and events",
+     "Reporting on a storm that hit the town last night"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When does the folk concert start?",
+    "options": [
+     "On Sunday at three",
+     "On Saturday at five",
+     "On Saturday at three"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why is the exhibition a good choice for Sunday?",
+    "options": [
+     "It's inside, and Sunday will be wet.",
+     "It's free for everyone on Sunday.",
+     "It's only open for one day."
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "给朋友写几句话，说说这个周末的天气和你的打算。",
+   "hints": [
+    "This weekend, the weather will be …",
+    "On Saturday, I'm going to …",
+    "On Sunday, I'd like to …",
+    "If it rains, …",
+    "I hope …"
+   ],
+   "sample": [
+    {
+     "text": "This weekend, the weather will be warm and dry on Saturday and wet on Sunday.",
+     "translation": "这个周末，星期六暖和、不下雨，星期天有雨。"
+    },
+    {
+     "text": "On Saturday, I'm going to ride my bike along the river with my brother.",
+     "translation": "星期六，我打算和弟弟沿着河边骑车。"
+    },
+    {
+     "text": "On Sunday, I'd like to visit the new photography exhibition at the museum.",
+     "translation": "星期天，我想去博物馆看那个新的摄影展。"
+    },
+    {
+     "text": "If it rains, that won't matter, because the exhibition is indoors.",
+     "translation": "就算下雨也没关系，因为展览在室内。"
+    },
+    {
+     "text": "I hope you have a great weekend too.",
+     "translation": "希望你周末也过得愉快。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 10,
+  "level": "B1",
+  "title": "Dinner in the Yard",
+  "titleTranslation": "院子里的晚餐",
+  "kind": "邻居留言",
+  "sentences": [
+   {
+    "text": "Hi neighbors, this is Emma from apartment twelve.",
+    "translation": "各位邻居好，我是住在十二号公寓的艾玛。"
+   },
+   {
+    "text": "I'm leaving this message to invite you all to a shared dinner.",
+    "translation": "我留言是想邀请大家一起来吃顿晚饭。"
+   },
+   {
+    "text": "It's next Saturday at six in the evening, in the yard behind our building.",
+    "translation": "时间是下周六晚上六点，地点在我们楼后面的院子里。"
+   },
+   {
+    "text": "The idea is simple.",
+    "translation": "想法很简单。"
+   },
+   {
+    "text": "Everyone brings one dish, and we all eat together.",
+    "translation": "每人带一道菜，大家一起吃。"
+   },
+   {
+    "text": "It can be whatever you like, something you bake, something spicy, or just a salad.",
+    "translation": "带什么都行，可以是自己烤的东西、辣的菜，或者就是一份沙拉。"
+   },
+   {
+    "text": "I'll bring plates, cups and drinks, so don't worry about those.",
+    "translation": "盘子、杯子和饮料由我来带，这些大家不用操心。"
+   },
+   {
+    "text": "Many of us have lived here for years, but we're still strangers.",
+    "translation": "我们很多人在这儿住了好多年，却还是陌生人。"
+   },
+   {
+    "text": "I think a relaxed meal outdoors is a pleasant way to change that.",
+    "translation": "我觉得，在户外轻轻松松地吃顿饭，是改变这种情况的一个愉快的办法。"
+   },
+   {
+    "text": "If it rains, we'll move the dinner to Sunday at the same time.",
+    "translation": "如果下雨，我们就把晚餐改到星期天的同一时间。"
+   },
+   {
+    "text": "Please write your name and your dish on the list by the entrance before Thursday.",
+    "translation": "请在星期四之前，把你的名字和要带的菜写在大门旁边的名单上。"
+   },
+   {
+    "text": "So, once again, that's Saturday at six in the yard.",
+    "translation": "再说一遍：星期六晚上六点，在院子里。"
+   },
+   {
+    "text": "I really hope to see you there.",
+    "translation": "真心希望到时候能见到大家。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why did Emma leave this message?",
+    "options": [
+     "To ask her neighbors to be quieter at night",
+     "To tell her neighbors that she's moving out",
+     "To invite her neighbors to eat together"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What should each person bring to the dinner?",
+    "options": [
+     "One dish of food",
+     "Plates and cups",
+     "Drinks for everyone"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How does Emma feel about the people in her building?",
+    "options": [
+     "She thinks they are too noisy.",
+     "She'd like to know them better.",
+     "She already knows them very well."
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "回复艾玛的留言：告诉她你来不来，打算带什么菜。",
+   "hints": [
+    "Thank you for …",
+    "I'd love to …",
+    "I'm going to bring …",
+    "Is it okay if …",
+    "See you …"
+   ],
+   "sample": [
+    {
+     "text": "Hi Emma, thank you for the invitation.",
+     "translation": "艾玛你好，谢谢你的邀请。"
+    },
+    {
+     "text": "I'd love to come, and my sister will join me too.",
+     "translation": "我很乐意参加，我姐姐也会和我一起来。"
+    },
+    {
+     "text": "I'm going to bring fried rice with eggs, because it's easy to share.",
+     "translation": "我打算带蛋炒饭，因为它很方便大家分着吃。"
+    },
+    {
+     "text": "Is it okay if we arrive a little late, at about six thirty?",
+     "translation": "我们晚一点到可以吗？大概六点半。"
+    },
+    {
+     "text": "See you on Saturday in the yard.",
+     "translation": "星期六院子里见。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 11,
+  "level": "B2",
+  "title": "Is Working from Home Really Better?",
+  "titleTranslation": "在家办公真的更好吗？",
+  "kind": "播客节目",
+  "sentences": [
+   {
+    "text": "Welcome back to the show, everyone.",
+    "translation": "欢迎大家回到我们的节目。"
+   },
+   {
+    "text": "Today's question is one that many of you have asked: is working from home really better?",
+    "translation": "今天的问题是你们很多人都问过的：在家办公真的更好吗？"
+   },
+   {
+    "text": "Let me start with the good side.",
+    "translation": "我先说说好的一面。"
+   },
+   {
+    "text": "You don't waste two hours a day on a crowded train, and your schedule is far more flexible.",
+    "translation": "你不用每天在拥挤的列车上浪费两个小时，时间安排也灵活得多。"
+   },
+   {
+    "text": "For parents, and for people who live far from the office, that freedom is truly valuable.",
+    "translation": "对做父母的人和住得离公司很远的人来说，这种自由真的很宝贵。"
+   },
+   {
+    "text": "Nevertheless, there's a cost that we rarely talk about.",
+    "translation": "尽管如此，这里面有一种代价，是我们很少谈到的。"
+   },
+   {
+    "text": "At home, the line between work and rest gradually disappears, so many people end up working longer.",
+    "translation": "在家里，工作和休息之间的界线会慢慢消失，结果很多人反而工作得更久。"
+   },
+   {
+    "text": "It's also harder to build trust with colleagues you only see on a screen.",
+    "translation": "和只在屏幕上见面的同事建立信任，也更难。"
+   },
+   {
+    "text": "And new employees struggle the most, because they can't learn by watching the people around them.",
+    "translation": "而最吃力的是新员工，因为他们没法通过观察身边的人来学习。"
+   },
+   {
+    "text": "So, what's my opinion?",
+    "translation": "那么，我的看法是什么呢？"
+   },
+   {
+    "text": "I'm not convinced that staying home every day is right for most of us.",
+    "translation": "我并不相信天天待在家里对我们大多数人是合适的。"
+   },
+   {
+    "text": "I think the best approach is a combination of the two.",
+    "translation": "我认为最好的办法是把两者结合起来。"
+   },
+   {
+    "text": "For me, that means three days in the office and two days at home.",
+    "translation": "对我来说，那就是三天在办公室，两天在家。"
+   },
+   {
+    "text": "That way, you get three days with your team and two quiet days on your own.",
+    "translation": "这样一来，你有三天和团队在一起，还有安安静静的两天留给自己。"
+   },
+   {
+    "text": "Tell me what you think, and I'll read some of your messages next week.",
+    "translation": "告诉我你的想法，下周我会念一些大家的留言。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the speaker mainly doing?",
+    "options": [
+     "Reporting the results of a new study on offices",
+     "Giving a personal opinion on working from home",
+     "Teaching listeners how to set up a home office"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "How would the speaker divide the work week?",
+    "options": [
+     "Three days in the office and two at home",
+     "Two days in the office and three at home",
+     "Four days in the office and one at home"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why does the speaker mention new employees?",
+    "options": [
+     "To explain why companies are hiring fewer people",
+     "To prove that young workers dislike the office",
+     "To show that it's harder to learn a job from home"
+    ],
+    "answer": 2
+   }
+  ],
+  "writing": {
+   "prompt": "在家工作或学习，你觉得好不好？写出你的看法和理由。",
+   "hints": [
+    "Personally, I prefer …",
+    "The main reason is that …",
+    "On the other hand, …",
+    "Overall, I think …"
+   ],
+   "sample": [
+    {
+     "text": "Personally, I prefer working in the office most of the week.",
+     "translation": "就我个人来说，一周里大部分时间我更愿意在办公室工作。"
+    },
+    {
+     "text": "The main reason is that I can't concentrate at home when my kids are around.",
+     "translation": "主要原因是孩子在身边的时候，我在家没法集中精力。"
+    },
+    {
+     "text": "On the other hand, I'd love one day at home, because the trip to work takes an hour.",
+     "translation": "不过话说回来，我很希望每周能有一天在家，因为上班路上要花一个小时。"
+    },
+    {
+     "text": "Overall, I think a little of both would suit me best.",
+     "translation": "总的来说，我觉得两种方式各来一点最适合我。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 12,
+  "level": "B2",
+  "title": "Why Our Schedule Is Changing",
+  "titleTranslation": "我们的日程为什么要变",
+  "kind": "团队会议",
+  "sentences": [
+   {
+    "text": "Thanks for coming, everyone, and I'll keep this brief.",
+    "translation": "谢谢大家过来，我长话短说。"
+   },
+   {
+    "text": "Starting next month, our weekly team meeting will move from Monday morning to Wednesday afternoon.",
+    "translation": "从下个月起，我们每周的团队会议要从星期一上午改到星期三下午。"
+   },
+   {
+    "text": "Let me explain why, because I know nobody likes an unexpected change.",
+    "translation": "我来解释一下原因，因为我知道谁都不喜欢突如其来的变动。"
+   },
+   {
+    "text": "First, Monday morning is when most customer requests arrive, so half of you are constantly leaving the room.",
+    "translation": "第一，星期一上午是客户请求来得最多的时候，所以你们当中有一半人老是得离开会议室。"
+   },
+   {
+    "text": "Second, by Wednesday we know how the week is actually going, so our plans will be more accurate.",
+    "translation": "第二，到了星期三，我们已经知道这一周实际进展得怎么样，所以计划会定得更准。"
+   },
+   {
+    "text": "There's one more change, and I think you'll like it.",
+    "translation": "还有一个变动，我想你们会喜欢的。"
+   },
+   {
+    "text": "Under the new schedule, Friday afternoons will have no meetings at all.",
+    "translation": "按照新的日程，星期五下午一个会都不安排。"
+   },
+   {
+    "text": "That gives you a few quiet hours to finish your own work before the weekend.",
+    "translation": "这样在周末之前，你们就有几个小时可以安安静静地做完自己的工作。"
+   },
+   {
+    "text": "Now, I realize Wednesday doesn't suit everyone, for instance if you're only here part of the week.",
+    "translation": "当然，我也明白星期三并不适合每个人，比如有的人一周只来几天。"
+   },
+   {
+    "text": "If that's your situation, please come and see me before the end of this week.",
+    "translation": "如果你是这种情况，请在这周结束之前来找我。"
+   },
+   {
+    "text": "This is a temporary arrangement, and we'll try it for three months.",
+    "translation": "这是一个暂时的安排，我们先试三个月。"
+   },
+   {
+    "text": "After that, I'll ask for your feedback before anything becomes permanent.",
+    "translation": "之后，在把安排固定下来之前，我会先征求大家的反馈。"
+   },
+   {
+    "text": "So remember, from next month we meet on Wednesday afternoon, not Monday morning.",
+    "translation": "所以请记住，从下个月起，我们在星期三下午开会，不是星期一上午。"
+   },
+   {
+    "text": "Thanks for being flexible about this, everyone.",
+    "translation": "谢谢大家在这件事上的灵活配合。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is the manager talking to the team?",
+    "options": [
+     "To introduce a new member of the team",
+     "To report on the last three months of work",
+     "To explain a change to the weekly schedule"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "When will the team meeting take place from next month?",
+    "options": [
+     "On Monday morning",
+     "On Wednesday afternoon",
+     "On Friday afternoon"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "A team member never works on Wednesdays. What should that person do?",
+    "options": [
+     "Talk to the manager before this week is over",
+     "Wait three months and then give feedback",
+     "Ask a colleague to take notes at the meeting"
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "给同事或朋友写一条通知，说明某个安排有变和原因。",
+   "hints": [
+    "I'm writing to let you know …",
+    "Starting next week, …",
+    "The reason is that …",
+    "If this is a problem, …",
+    "Thanks for …"
+   ],
+   "sample": [
+    {
+     "text": "I'm writing to let you know that our English club has a new meeting time.",
+     "translation": "我写这条消息是想告诉大家，我们英语俱乐部的活动时间变了。"
+    },
+    {
+     "text": "Starting next week, we'll meet on Thursday evening instead of Tuesday evening.",
+     "translation": "从下周起，我们改在星期四晚上见面，不再是星期二晚上。"
+    },
+    {
+     "text": "The reason is that the library needs our room for a class on Tuesdays.",
+     "translation": "原因是图书馆每个星期二要用我们那个房间上课。"
+    },
+    {
+     "text": "If this is a problem for you, please tell me by Friday.",
+     "translation": "如果这对你来说不方便，请在星期五之前告诉我。"
+    },
+    {
+     "text": "Thanks for understanding, and see you all on Thursday.",
+     "translation": "谢谢大家的理解，星期四见。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 13,
+  "level": "B2",
+  "title": "Why We Throw Away Good Food",
+  "titleTranslation": "我们为什么把好好的食物扔掉",
+  "kind": "社区讲座",
+  "sentences": [
+   {
+    "text": "Good evening, everyone, and thank you for coming.",
+    "translation": "大家晚上好，感谢各位的到来。"
+   },
+   {
+    "text": "Let me begin with a question: what's in the back of your fridge right now?",
+    "translation": "我先问大家一个问题：此刻你家冰箱的最里面放着什么？"
+   },
+   {
+    "text": "In most households, there's food in there that nobody will ever eat.",
+    "translation": "大多数家庭的冰箱里，都放着一些谁也不会去吃的食物。"
+   },
+   {
+    "text": "Tonight I'd like to explain why that happens and what actually helps.",
+    "translation": "今晚我想讲讲为什么会这样，以及什么办法真正有用。"
+   },
+   {
+    "text": "Basically, there are three reasons.",
+    "translation": "简单来说，原因有三个。"
+   },
+   {
+    "text": "First, we shop without a plan, so we purchase more than we need.",
+    "translation": "第一，我们买东西没有计划，所以买的比需要的多。"
+   },
+   {
+    "text": "Second, we forget what we already have, because it's hidden behind newer food.",
+    "translation": "第二，我们忘了家里已经有什么，因为它被新买的食物挡在了后面。"
+   },
+   {
+    "text": "Third, we cook too much, and the extra food sits there until we get rid of it.",
+    "translation": "第三，我们做得太多，多出来的饭菜就一直放在那儿，直到被我们扔掉。"
+   },
+   {
+    "text": "So, what can you do about all that wasted food?",
+    "translation": "那么，面对这么多被浪费的食物，你能做些什么呢？"
+   },
+   {
+    "text": "Before you go shopping, look in your fridge and write a short list.",
+    "translation": "去买东西之前，先看看冰箱，写一张简短的清单。"
+   },
+   {
+    "text": "Then move the older food to the front, where you can see it.",
+    "translation": "然后把放得久的食物挪到前面看得见的地方。"
+   },
+   {
+    "text": "Finally, choose one night a week to eat whatever is left.",
+    "translation": "最后，每周选一个晚上，把剩下的东西都吃掉。"
+   },
+   {
+    "text": "None of this is complicated, and it's good for your budget as well.",
+    "translation": "这些都不复杂，而且对你的预算也有好处。"
+   },
+   {
+    "text": "In my view, wasting food is largely a habit, and habits can be changed.",
+    "translation": "在我看来，浪费食物在很大程度上是一种习惯，而习惯是可以改变的。"
+   },
+   {
+    "text": "So remember, the crucial step is the first one: check what you have before you buy.",
+    "translation": "所以请记住，最关键的是第一步：买之前先看看家里有什么。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the talk mainly about?",
+    "options": [
+     "Why food is wasted at home and how to waste less",
+     "How to cook cheap meals for a large family",
+     "Why food in stores costs more than it used to"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What does the speaker tell people to do before they shop?",
+    "options": [
+     "Compare the prices at two different stores",
+     "Throw away all the old food in the fridge",
+     "Look in the fridge and make a short list"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why does the speaker suggest moving older food to the front?",
+    "options": [
+     "Older food has to be kept colder.",
+     "People forget food they can't see.",
+     "Newer food goes bad more quickly."
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "你家会浪费食物吗？写写原因，以及你打算怎么改。",
+   "hints": [
+    "In my home, we often …",
+    "This happens because …",
+    "To waste less, I …",
+    "From now on, I'll …"
+   ],
+   "sample": [
+    {
+     "text": "In my home, we often throw away vegetables at the end of the week.",
+     "translation": "在我家，到了一周快结束的时候，我们常常要扔掉一些蔬菜。"
+    },
+    {
+     "text": "This happens because I buy too many when they're fresh and cheap.",
+     "translation": "之所以会这样，是因为看到菜又新鲜又便宜，我就会买得太多。"
+    },
+    {
+     "text": "To waste less, I now shop twice a week and buy smaller amounts.",
+     "translation": "为了少浪费，我现在一周买两次菜，每次少买一点。"
+    },
+    {
+     "text": "From now on, I'll also cook the oldest vegetables first.",
+     "translation": "从现在起，我还会先把放得最久的菜做了。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 14,
+  "level": "B2",
+  "title": "Welcome to College Writing",
+  "titleTranslation": "欢迎来到大学写作课",
+  "kind": "课程介绍",
+  "sentences": [
+   {
+    "text": "Good morning, everyone, I'm Anna, and welcome to College Writing.",
+    "translation": "大家早上好，我叫安娜，欢迎来到大学写作课。"
+   },
+   {
+    "text": "Let me give you a brief outline of what we'll cover and how you'll be graded.",
+    "translation": "我先简单说一下这门课要讲什么，以及成绩是怎么评定的。"
+   },
+   {
+    "text": "In the first half of the course, we'll work on short pieces, such as emails and reports.",
+    "translation": "在课程的前半部分，我们练习写短文，比如电子邮件和报告。"
+   },
+   {
+    "text": "In the second half, you'll write one longer essay and defend an opinion with logical reasons.",
+    "translation": "在后半部分，你们要写一篇比较长的文章，用合乎逻辑的理由为一个观点辩护。"
+   },
+   {
+    "text": "Now for the part you really want to hear about, your grade.",
+    "translation": "接下来是你们真正想听的部分：成绩。"
+   },
+   {
+    "text": "There's no final exam in this course.",
+    "translation": "这门课没有期末考试。"
+   },
+   {
+    "text": "In my view, you learn to write by writing, not by taking a test.",
+    "translation": "在我看来，写作是靠动笔写学会的，不是靠考试学会的。"
+   },
+   {
+    "text": "Four short pieces make up half of your grade, and the final essay is worth thirty percent.",
+    "translation": "四篇短文占成绩的一半，期末的那篇长文章占百分之三十。"
+   },
+   {
+    "text": "The other twenty percent is for coming to class and giving feedback on other students' drafts.",
+    "translation": "另外的百分之二十，看你有没有来上课，有没有给其他同学的草稿提反馈意见。"
+   },
+   {
+    "text": "Here's the good news: you may rewrite any short piece once after you get my feedback.",
+    "translation": "有个好消息：任何一篇短文，在拿到我的反馈之后都可以重写一次。"
+   },
+   {
+    "text": "If the second draft is better, only the higher grade counts.",
+    "translation": "如果第二稿更好，就只算较高的那个分数。"
+   },
+   {
+    "text": "So, to repeat, you won't take an exam, but everything you write will be assessed.",
+    "translation": "所以我再说一遍，你们不用参加考试，但你们写的每一篇东西都会被评分。"
+   },
+   {
+    "text": "Most students feel anxious about writing at first, and that's entirely normal.",
+    "translation": "大多数学生一开始对写作都会感到焦虑，这完全正常。"
+   },
+   {
+    "text": "For next time, please write half a page about yourself and bring it to class.",
+    "translation": "下次上课前，请写半页关于你自己的文字，带到课堂上来。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is the teacher giving this talk?",
+    "options": [
+     "To help students choose between two courses",
+     "To explain the course and how it's graded",
+     "To give feedback on the students' first drafts"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What does the teacher say about a final exam?",
+    "options": [
+     "It's worth thirty percent of the grade.",
+     "It takes place in the second half.",
+     "There isn't one in this course."
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Ben gets a low grade on his first short piece. What can he do?",
+    "options": [
+     "Rewrite it once and keep the higher grade",
+     "Take the final exam to raise his grade",
+     "Write an extra piece in the second half"
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "给朋友写几句话：你想上哪门课？为什么？",
+   "hints": [
+    "A course I'd like to take is …",
+    "It covers …",
+    "I'm interested because …",
+    "The hardest part would be …",
+    "I hope that …"
+   ],
+   "sample": [
+    {
+     "text": "A course I'd like to take is photography.",
+     "translation": "我想上的一门课是摄影。"
+    },
+    {
+     "text": "It covers how to use a camera and how to take good pictures of people.",
+     "translation": "这门课教怎么用相机，怎么把人拍好。"
+    },
+    {
+     "text": "I'm interested because I travel a lot, but my photos always look boring.",
+     "translation": "我感兴趣是因为我经常旅行，可拍出来的照片总是很平淡。"
+    },
+    {
+     "text": "The hardest part would be learning to edit the pictures on a computer.",
+     "translation": "最难的部分应该是学着在电脑上修图。"
+    },
+    {
+     "text": "I hope that I can find a class like this near my home next year.",
+     "translation": "我希望明年能在家附近找到这样一个班。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 15,
+  "level": "B2",
+  "title": "Big City or Small Town?",
+  "titleTranslation": "大城市还是小城镇？",
+  "kind": "电台评论",
+  "sentences": [
+   {
+    "text": "Good morning, and welcome to our Saturday program.",
+    "translation": "早上好，欢迎收听我们的周六节目。"
+   },
+   {
+    "text": "This week's question sounds simple: is life better in a big city or a small town?",
+    "translation": "这个星期的问题听起来很简单：生活在大城市更好，还是在小城镇更好？"
+   },
+   {
+    "text": "I've lived in both, so let me compare them.",
+    "translation": "这两种地方我都住过，所以让我来比较一下。"
+   },
+   {
+    "text": "A city has obvious advantages: more jobs, higher wages and plenty to do every evening.",
+    "translation": "城市的好处是明摆着的：工作机会更多，工资更高，每天晚上都有很多事可做。"
+   },
+   {
+    "text": "In a small town, your choices are limited, and the nearest movie theater may be an hour away.",
+    "translation": "在小城镇，你的选择有限，最近的电影院可能都在一个小时的路程之外。"
+   },
+   {
+    "text": "But urban life has a price, and many residents spend a huge part of their income on housing.",
+    "translation": "但是城市生活是有代价的，许多居民要把收入的一大部分花在住房上。"
+   },
+   {
+    "text": "City people may never learn their neighbors' names, whereas in a small town everybody knows everybody.",
+    "translation": "城里人可能永远不知道邻居叫什么，而在小城镇，人人都互相认识。"
+   },
+   {
+    "text": "Last winter in my little town, my car broke down, and three people stopped to help.",
+    "translation": "去年冬天在我住的那个小镇上，我的车抛锚了，有三个人停下来帮忙。"
+   },
+   {
+    "text": "So, which one is better, the city or the town?",
+    "translation": "那么，城市和小镇，到底哪个更好呢？"
+   },
+   {
+    "text": "Ultimately, I think it depends on your stage of life.",
+    "translation": "归根结底，我觉得这取决于你处在人生的哪个阶段。"
+   },
+   {
+    "text": "If you're young and building a career, a city offers opportunities that a town can't.",
+    "translation": "如果你还年轻，正在打拼事业，城市能给你小城镇给不了的机会。"
+   },
+   {
+    "text": "But if you want space, quiet and a slower pace, a small town is hard to beat.",
+    "translation": "但如果你想要的是空间、安静和更慢的节奏，那就很难有比小城镇更好的地方了。"
+   },
+   {
+    "text": "In other words, the right place at twenty-five may be the wrong place at fifty.",
+    "translation": "换句话说，二十五岁时合适的地方，到了五十岁可能就不合适了。"
+   },
+   {
+    "text": "Call us and tell us where you'd rather live.",
+    "translation": "给我们打电话，说说你更愿意住在哪儿。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the speaker's main point?",
+    "options": [
+     "Small towns are the better choice for most people.",
+     "Big cities have become too expensive to live in.",
+     "The better place to live depends on your stage of life."
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What do many city residents spend much of their income on?",
+    "options": [
+     "A place to live",
+     "Getting to work",
+     "Going out at night"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why does the speaker tell the story about the car?",
+    "options": [
+     "To warn listeners that winter driving is dangerous",
+     "To show that people in small towns help each other",
+     "To explain why a car is necessary outside the city"
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "你更想住在大城市还是小城镇？写出你的理由。",
+   "hints": [
+    "I'd rather live in …",
+    "One reason is that …",
+    "It's true that …",
+    "In the future, I might …"
+   ],
+   "sample": [
+    {
+     "text": "I'd rather live in a big city, at least for the next ten years.",
+     "translation": "我更愿意住在大城市，至少今后十年是这样。"
+    },
+    {
+     "text": "One reason is that there are far more jobs in my field there.",
+     "translation": "一个原因是，那里我这一行的工作机会多得多。"
+    },
+    {
+     "text": "It's true that rent is high, but I can share an apartment with a friend.",
+     "translation": "房租确实很高，不过我可以和朋友合租一套公寓。"
+    },
+    {
+     "text": "In the future, I might move to a quiet town when I have children.",
+     "translation": "将来有了孩子，我也许会搬到一个安静的小城镇去。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 16,
+  "level": "B2",
+  "title": "A Message About Your Order",
+  "titleTranslation": "关于您订单的留言",
+  "kind": "客服留言",
+  "sentences": [
+   {
+    "text": "Hello, this is Emma from customer service, calling about the desk you ordered last week.",
+    "translation": "您好，我是客服部的艾玛，打电话是想跟您说一下您上周订的那张书桌。"
+   },
+   {
+    "text": "I'm afraid I have some bad news: your delivery has been delayed.",
+    "translation": "很抱歉，我有个不太好的消息：您的货要延迟送达了。"
+   },
+   {
+    "text": "We promised it for this Friday, but it won't arrive then.",
+    "translation": "我们原本答应这个星期五送到，可是到时候送不到了。"
+   },
+   {
+    "text": "A storm closed the port for several days, so the ship carrying your desk arrived late.",
+    "translation": "一场风暴让港口关闭了好几天，所以运您那张书桌的船到晚了。"
+   },
+   {
+    "text": "That was beyond our control, but I'm still sorry for the trouble.",
+    "translation": "这不是我们能控制的，但给您添了麻烦，我还是很抱歉。"
+   },
+   {
+    "text": "Our best estimate now is next Wednesday, which is five days later than planned.",
+    "translation": "按我们现在最准的估计，要到下星期三才能送到，比原计划晚五天。"
+   },
+   {
+    "text": "Now, you have three choices.",
+    "translation": "现在，您有三种选择。"
+   },
+   {
+    "text": "First, you can simply wait, and we'll return the delivery fee to you.",
+    "translation": "第一，您可以就这么等着，我们会把运费退给您。"
+   },
+   {
+    "text": "Second, you can select a similar desk that's in stock, and you'd have it within two days.",
+    "translation": "第二，您可以挑一张有现货的类似书桌，两天之内就能送到。"
+   },
+   {
+    "text": "Third, you can cancel the order entirely and get all your money back.",
+    "translation": "第三，您可以把订单整个取消，拿回全部货款。"
+   },
+   {
+    "text": "Honestly, if you aren't in a rush, I'd wait, because the desk you chose is the better one.",
+    "translation": "说实话，如果您不着急，换作是我，我会等，因为您挑的那张书桌更好。"
+   },
+   {
+    "text": "Whatever you decide, please call us back or reply to our email by Thursday evening.",
+    "translation": "不管您怎么决定，请在星期四晚上之前给我们回电话，或者回复我们的邮件。"
+   },
+   {
+    "text": "If we don't hear from you, we'll assume you're happy to wait until Wednesday.",
+    "translation": "如果没有收到您的答复，我们就当您愿意等到星期三。"
+   },
+   {
+    "text": "Again, I'm sorry about the delay, and thank you for being so patient.",
+    "translation": "再次为这次延迟向您道歉，也谢谢您这么耐心。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is Emma calling the customer?",
+    "options": [
+     "To say that a desk will arrive on Friday as promised",
+     "To explain a late delivery and offer some choices",
+     "To ask the customer to pay a higher delivery fee"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When does Emma now expect the desk to arrive?",
+    "options": [
+     "Next Wednesday",
+     "This Friday",
+     "Thursday evening"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What does Emma seem to think about the desk the customer ordered?",
+    "options": [
+     "It's the same as the one in stock.",
+     "It's too expensive for what it is.",
+     "It's worth waiting a few more days for."
+    ],
+    "answer": 2
+   }
+  ],
+  "writing": {
+   "prompt": "回复客服的留言，说明你的决定和理由。",
+   "hints": [
+    "Thank you for letting me know …",
+    "I've decided to …",
+    "The main reason is …",
+    "Could you please …"
+   ],
+   "sample": [
+    {
+     "text": "Thank you for letting me know about the delay.",
+     "translation": "谢谢你们告诉我延迟的事。"
+    },
+    {
+     "text": "I've decided to wait for the desk I ordered.",
+     "translation": "我决定等我订的那张书桌。"
+    },
+    {
+     "text": "The main reason is that it's the right size for my room, and I'm not in a hurry.",
+     "translation": "主要是因为它的大小正适合我的房间，而且我也不着急。"
+    },
+    {
+     "text": "Could you please call me the day before it arrives, so I can be at home?",
+     "translation": "能不能请你们在送到的前一天给我打个电话，好让我在家等着？"
+    },
+    {
+     "text": "Thanks again for explaining everything so clearly.",
+     "translation": "再次感谢你们把一切解释得这么清楚。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 17,
+  "level": "B2",
+  "title": "The Secret of a Good Presentation",
+  "titleTranslation": "做好工作汇报的秘诀",
+  "kind": "职场培训",
+  "sentences": [
+   {
+    "text": "All right, everyone, let's begin today's training session on giving presentations at work.",
+    "translation": "好了，各位，我们开始今天的培训，主题是怎样在工作中做汇报。"
+   },
+   {
+    "text": "Many people assume that a good presentation needs lots of slides and lots of facts.",
+    "translation": "很多人以为，好的汇报就得有很多张幻灯片、很多事实。"
+   },
+   {
+    "text": "I disagree, and I'll tell you why.",
+    "translation": "我不这么看，下面我来说说为什么。"
+   },
+   {
+    "text": "Your audience will forget most of the details, but they'll remember one clear message.",
+    "translation": "听的人会忘掉大部分细节，但会记住一个明确的要点。"
+   },
+   {
+    "text": "So my first piece of advice is this: decide on your core message before you open your laptop.",
+    "translation": "所以我的第一条建议是：先想好你的核心要点，再打开笔记本电脑。"
+   },
+   {
+    "text": "If you can't say it in one sentence, you aren't ready to make slides.",
+    "translation": "如果你没法用一句话把它说出来，那就还没到做幻灯片的时候。"
+   },
+   {
+    "text": "Second, keep it brief, because ten focused minutes are better than thirty confusing ones.",
+    "translation": "第二，要简短，因为重点突出的十分钟，胜过让人摸不着头脑的三十分钟。"
+   },
+   {
+    "text": "Third, practice out loud at least twice, since preparation is where confidence comes from.",
+    "translation": "第三，至少出声练习两遍，因为自信来自准备。"
+   },
+   {
+    "text": "And when you're speaking, keep a steady pace and look at people, not at the screen.",
+    "translation": "讲的时候，保持平稳的语速，眼睛看着人，不要盯着屏幕。"
+   },
+   {
+    "text": "One more thing: leave time for questions, and treat them as feedback rather than as criticism.",
+    "translation": "还有一点：要留出提问的时间，把大家的问题当成反馈，而不是批评。"
+   },
+   {
+    "text": "Remember, it all starts with that one clear message, so find it first.",
+    "translation": "请记住，一切都从那个明确的要点开始，所以先把它找出来。"
+   },
+   {
+    "text": "Now, let's try it: take two minutes and write the core message of your next presentation.",
+    "translation": "现在我们来试一试：用两分钟，写下你下一次汇报的核心要点。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the trainer's main point?",
+    "options": [
+     "A good presentation is built around one clear message.",
+     "A good presentation needs as many facts as possible.",
+     "A good presentation depends mostly on the slides."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What does the trainer say about practicing?",
+    "options": [
+     "Read your notes silently the night before.",
+     "Practice once in front of your manager.",
+     "Say it out loud two times or more."
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What would the trainer probably think of a thirty-minute talk full of numbers?",
+    "options": [
+     "It shows that the speaker prepared very carefully.",
+     "It's too long, and people will forget most of it.",
+     "It's fine as long as the speaker talks fast enough."
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "同事下周要做汇报，写几句话给他一些建议。",
+   "hints": [
+    "I heard that you …",
+    "My advice is to …",
+    "It's a good idea to …",
+    "If you feel nervous, …",
+    "I'm sure you'll …"
+   ],
+   "sample": [
+    {
+     "text": "I heard that you're giving a presentation to the whole team next week.",
+     "translation": "听说你下周要给整个团队做汇报。"
+    },
+    {
+     "text": "My advice is to start with a short story, because stories make people listen.",
+     "translation": "我的建议是用一个小故事开头，因为故事能让人听进去。"
+    },
+    {
+     "text": "It's a good idea to arrive early and test the screen before everyone comes in.",
+     "translation": "最好早点到，趁大家还没进来先试一试屏幕。"
+    },
+    {
+     "text": "If you feel nervous, take a deep breath and speak to one friendly face.",
+     "translation": "要是觉得紧张，就深吸一口气，对着一张友好的面孔讲。"
+    },
+    {
+     "text": "I'm sure you'll do well, and I'll be there to support you.",
+     "translation": "我相信你会讲得很好，我也会到场支持你。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 18,
+  "level": "B2",
+  "title": "Cleaning Up Our Neighborhood",
+  "titleTranslation": "打扫我们的社区",
+  "kind": "活动前讲话",
+  "sentences": [
+   {
+    "text": "Good morning, everybody, and thank you for giving up your Saturday to clean up our neighborhood.",
+    "translation": "大家早上好，感谢各位放弃星期六的休息，来打扫我们的社区。"
+   },
+   {
+    "text": "I'm Sam, and I'm in charge today, so please give me two minutes.",
+    "translation": "我是山姆，今天由我负责，请给我两分钟时间。"
+   },
+   {
+    "text": "We'll split into three teams, for the park, the stream, and the streets around the school.",
+    "translation": "我们分成三个小组，分别负责公园、小溪和学校周围的街道。"
+   },
+   {
+    "text": "Gloves and trash bags are on the table behind me, so grab some before you go.",
+    "translation": "手套和垃圾袋就在我身后的桌子上，出发前请拿上一些。"
+   },
+   {
+    "text": "Please pile the full bags at the park gate, where a truck will collect them.",
+    "translation": "装满的袋子请堆在公园门口，会有卡车来运走。"
+   },
+   {
+    "text": "Now, safety is my priority, and it matters more than a clean street.",
+    "translation": "接下来说安全，这是我最看重的事，比街道干不干净更重要。"
+   },
+   {
+    "text": "If you find broken glass, don't pick it up, and tell your team leader instead.",
+    "translation": "如果看到碎玻璃，不要去捡，告诉你们的组长就行。"
+   },
+   {
+    "text": "The stream bank is steep and wet, so please stay out of the water.",
+    "translation": "小溪的岸又陡又湿，所以请不要下水。"
+   },
+   {
+    "text": "Some people ask why we do this every year, when the trash always comes back.",
+    "translation": "有人问，既然垃圾总会再出现，我们为什么还要年年这么做。"
+   },
+   {
+    "text": "Honestly, I think that's the wrong way to see it.",
+    "translation": "说实话，我觉得不该这么看。"
+   },
+   {
+    "text": "When residents see neighbors caring for a place, they gradually stop dropping trash there.",
+    "translation": "居民们看到邻居在爱护一个地方，慢慢地就不会再往那儿扔垃圾了。"
+   },
+   {
+    "text": "So we're changing habits, not just picking up bottles.",
+    "translation": "所以，我们是在改变习惯，而不只是在捡瓶子。"
+   },
+   {
+    "text": "We'll finish at twelve and meet back here for a free lunch.",
+    "translation": "我们十二点结束，然后回到这里集合，吃一顿免费的午饭。"
+   },
+   {
+    "text": "So remember: wear your gloves, be careful near the stream, and bring full bags to the park gate.",
+    "translation": "所以请记住：戴好手套，在小溪附近要小心，把装满的袋子送到公园门口。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is speaking, and why?",
+    "options": [
+     "A park worker complaining about trash in the stream",
+     "A teacher telling students about a school trip",
+     "A volunteer leader explaining the plan for a cleaning day"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Where should the volunteers leave the full bags?",
+    "options": [
+     "On the table behind Sam",
+     "At the park gate",
+     "Next to the stream"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Why does Sam believe the work is worth doing every year?",
+    "options": [
+     "It slowly changes how people treat the neighborhood.",
+     "The trash never comes back after a cleaning day.",
+     "The volunteers enjoy the free lunch afterward."
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "写一则简短通知，邀请邻居参加一次社区活动。",
+   "hints": [
+    "We're planning to …",
+    "Everyone is welcome to …",
+    "Please bring …",
+    "We'll meet at …",
+    "It would be great if …"
+   ],
+   "sample": [
+    {
+     "text": "We're planning to plant flowers in the garden behind our building next Sunday morning.",
+     "translation": "我们打算下周日上午在楼后面的花园里种花。"
+    },
+    {
+     "text": "Everyone is welcome to join, and you don't need any experience.",
+     "translation": "欢迎大家都来参加，不需要任何经验。"
+    },
+    {
+     "text": "Please bring a pair of gloves and a bottle of water.",
+     "translation": "请带上一副手套和一瓶水。"
+    },
+    {
+     "text": "We'll meet at the front door at nine o'clock.",
+     "translation": "我们九点在大门口集合。"
+    },
+    {
+     "text": "It would be great if you could tell me by Friday, so I can buy enough flowers.",
+     "translation": "如果你能在星期五之前告诉我就太好了，这样我可以买够花。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 19,
+  "level": "B2",
+  "title": "A Canceled Flight to Paris",
+  "titleTranslation": "飞往巴黎的航班取消了",
+  "kind": "机场广播",
+  "sentences": [
+   {
+    "text": "May I have your attention, please, for an announcement about flight three two five to Paris?",
+    "translation": "各位旅客请注意，下面播报一则关于飞往巴黎的三二五次航班的通知。"
+   },
+   {
+    "text": "We're sorry to tell you that this flight has been canceled because of a severe storm over France.",
+    "translation": "我们很抱歉地通知您，由于法国上空有强风暴，本次航班已经取消。"
+   },
+   {
+    "text": "The aircraft can't land safely there tonight, and your safety is our first priority.",
+    "translation": "今晚飞机无法在那里安全降落，而您的安全是我们的头等大事。"
+   },
+   {
+    "text": "Please don't wait at gate twelve, because the flight won't leave today.",
+    "translation": "请不要在十二号登机口等候，因为这趟航班今天不会起飞了。"
+   },
+   {
+    "text": "Instead, please go to the service desk on the upper level, right next to the security area.",
+    "translation": "请您改去楼上的服务台，就在安检区旁边。"
+   },
+   {
+    "text": "Our staff there will offer you two choices.",
+    "translation": "那里的工作人员会为您提供两种选择。"
+   },
+   {
+    "text": "You can reserve a seat on the next available flight, which leaves tomorrow morning at seven thirty.",
+    "translation": "您可以预订下一趟有座位的航班，起飞时间是明天早上七点半。"
+   },
+   {
+    "text": "Or, if you no longer wish to travel, you can get your money back in full.",
+    "translation": "或者，如果您不打算出行了，可以全额退款。"
+   },
+   {
+    "text": "If you choose tomorrow's flight, we'll give you a free hotel room and a meal tonight.",
+    "translation": "如果您选择明天的航班，今晚我们会为您免费安排酒店房间和一顿饭。"
+   },
+   {
+    "text": "Before you leave the airport, please collect your checked bags from the lower level.",
+    "translation": "离开机场之前，请到楼下领取您托运的行李。"
+   },
+   {
+    "text": "The service desk will stay open until midnight, so there's no need to rush.",
+    "translation": "服务台会一直开到午夜十二点，所以不必着急。"
+   },
+   {
+    "text": "Once again, flight three two five to Paris is canceled, so please go to the service desk upstairs.",
+    "translation": "再通知一遍：前往巴黎的三二五次航班已取消，请您前往楼上的服务台。"
+   },
+   {
+    "text": "We apologize for this unexpected change to your plans and thank you for your understanding.",
+    "translation": "这次意外的变动打乱了您的计划，我们深表歉意，也感谢您的理解。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is this announcement mainly about?",
+    "options": [
+     "A flight that will leave from a different gate",
+     "A canceled flight and what its passengers should do",
+     "A storm that has closed the whole airport tonight"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "When does the next available flight leave?",
+    "options": [
+     "Tonight just before midnight",
+     "Tomorrow at twelve o'clock",
+     "Tomorrow morning at seven thirty"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "A passenger must be in Paris tomorrow. What should that passenger do now?",
+    "options": [
+     "Go upstairs and ask for a seat on the morning flight",
+     "Stay at gate twelve and wait until the storm is over",
+     "Collect the checked bags and ask for the money back"
+    ],
+    "answer": 0
+   }
+  ],
+  "writing": {
+   "prompt": "航班取消了，你赶不上明天的会。给经理留言，说明情况和打算。",
+   "hints": [
+    "I'm afraid I won't be able to …",
+    "My flight was canceled because …",
+    "Would it be possible to …",
+    "I apologize for …"
+   ],
+   "sample": [
+    {
+     "text": "I'm afraid I won't be able to attend tomorrow's ten o'clock meeting.",
+     "translation": "恐怕我没法参加明天十点的会议了。"
+    },
+    {
+     "text": "My flight was canceled because of a storm, and the next one lands tomorrow afternoon.",
+     "translation": "我的航班因为风暴取消了，下一班要到明天下午才落地。"
+    },
+    {
+     "text": "Would it be possible to move the meeting to Thursday, or could I join by phone?",
+     "translation": "能不能把会议改到星期四？或者我打电话参加可以吗？"
+    },
+    {
+     "text": "I've already sent my notes to Anna in case you need them before then.",
+     "translation": "我已经把我的笔记发给安娜了，万一你们在那之前要用。"
+    },
+    {
+     "text": "I apologize for the trouble, and I'll be in the office on Thursday morning.",
+     "translation": "给大家添了麻烦，我很抱歉，星期四上午我会到办公室。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 20,
+  "level": "B2",
+  "title": "Why I Left the Bank",
+  "titleTranslation": "我为什么离开银行",
+  "kind": "朋友讲经历",
+  "sentences": [
+   {
+    "text": "So, you keep asking why I left the bank, and tonight I'll finally tell you.",
+    "translation": "你们老是问我为什么离开银行，今晚我终于要告诉你们了。"
+   },
+   {
+    "text": "For eight years I worked in finance, and on paper it was a great job.",
+    "translation": "我在金融行业干了八年，单看条件，那是一份很好的工作。"
+   },
+   {
+    "text": "The income was high, the firm had a good reputation, and my parents were proud.",
+    "translation": "收入高，公司名声好，我爸妈也很为我骄傲。"
+   },
+   {
+    "text": "But I was constantly tired, and I gradually realized I didn't care about the work.",
+    "translation": "可我总是很累，而且慢慢意识到，我其实并不在乎这份工作。"
+   },
+   {
+    "text": "The only thing I truly enjoyed was teaching kids math as a volunteer on Saturdays.",
+    "translation": "我唯一真正喜欢的事，是每个星期六当志愿者教孩子们数学。"
+   },
+   {
+    "text": "So two years ago I quit and trained to become a math teacher.",
+    "translation": "所以两年前我辞了职，接受培训，当了一名数学老师。"
+   },
+   {
+    "text": "Honestly, the transition was tougher than I expected.",
+    "translation": "说实话，这次转行比我预想的要难。"
+   },
+   {
+    "text": "My pay dropped by half, and at thirty-five I was a beginner again.",
+    "translation": "我的工资少了一半，三十五岁了，又成了一个新手。"
+   },
+   {
+    "text": "For the first few months I felt like a failure, and I nearly went back.",
+    "translation": "头几个月，我觉得自己很失败，差点就回去了。"
+   },
+   {
+    "text": "So what did I learn from all this?",
+    "translation": "那么，这一切让我学到了什么呢？"
+   },
+   {
+    "text": "First, a high salary can't make up for work that means nothing to you.",
+    "translation": "第一，工资再高，也弥补不了一份对你毫无意义的工作。"
+   },
+   {
+    "text": "Second, feeling like a beginner is only temporary, so don't let it stop you.",
+    "translation": "第二，当新手的那种感觉只是暂时的，所以别让它拦住你。"
+   },
+   {
+    "text": "And third, I should have asked for advice earlier instead of struggling alone.",
+    "translation": "第三，我本该早点向别人请教，而不是一个人硬撑。"
+   },
+   {
+    "text": "I earn less now, but I wake up wanting to go to work.",
+    "translation": "现在我挣得少了，可每天醒来都想去上班。"
+   },
+   {
+    "text": "So no, I don't regret it at all.",
+    "translation": "所以说，不，我一点也不后悔。"
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the speaker mainly talking about?",
+    "options": [
+     "How to find a well-paid job at a famous bank",
+     "Why teaching is easier than working in finance",
+     "Why they changed careers and what it taught them"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What happened to the speaker's pay after the change?",
+    "options": [
+     "It fell to half of what it was.",
+     "It stayed about the same as before.",
+     "It rose again after a few months."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How does the speaker feel about the decision now?",
+    "options": [
+     "Sorry about leaving such a good firm",
+     "Glad, even though it was hard at first",
+     "Not sure whether to go back to the bank"
+    ],
+    "answer": 1
+   }
+  ],
+  "writing": {
+   "prompt": "你想过换工作或学一门新技能吗？写下你的想法和理由。",
+   "hints": [
+    "I've been thinking about …",
+    "I want to do this because …",
+    "What worries me is …",
+    "Still, I plan to …",
+    "In the end, …"
+   ],
+   "sample": [
+    {
+     "text": "I've been thinking about learning to design websites.",
+     "translation": "我一直在考虑学习网站设计。"
+    },
+    {
+     "text": "I want to do this because my current job doesn't let me create anything.",
+     "translation": "我想这么做，是因为现在的工作让我没有机会创造任何东西。"
+    },
+    {
+     "text": "What worries me is that I'd have to study at night after work.",
+     "translation": "让我担心的是，我得在下班后的晚上学习。"
+    },
+    {
+     "text": "Still, I plan to take an online course this spring.",
+     "translation": "不过，我还是打算今年春天上一门网课。"
+    },
+    {
+     "text": "In the end, I'd rather try and fail than never try at all.",
+     "translation": "说到底，我宁愿试了失败，也不愿从来没试过。"
+    }
+   ]
+  }
+ }
+]

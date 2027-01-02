@@ -1,0 +1,37 @@
+{
+ "lesson": 105,
+ "title": "比赛和冠军",
+ "words": [
+  {"word": "champion", "pos": "名词", "meaning": "冠军", "ipa": "ˈtʃæmpiən", "example": "She was the world champion for five years.", "translation": "她当了五年的世界冠军。", "cue": "指得冠军的人或队，world champion 是世界冠军。口语里常缩短成 champ。", "answers": ["优胜者", "第一名", "冠军得主"]},
+  {"word": "competitor", "pos": "名词", "meaning": "参赛者；竞争对手", "ipa": "kəmˈpɛtətɚ", "example": "Over two hundred competitors took part in the race.", "translation": "两百多名选手参加了这场赛跑。", "cue": "学过的 compete 加 itor，就是参加比赛的人。生意上的「竞争对手」也是它。重音在 pet。", "answers": ["选手", "参赛选手", "竞争者", "对手"]},
+  {"word": "stadium", "pos": "名词", "meaning": "体育场", "ipa": "ˈsteɪdiəm", "example": "The stadium was full for the final game.", "translation": "决赛那天，体育场里坐满了人。", "cue": "a 读字母音，前半读成 stay。指四周有看台的大型体育场，足球、橄榄球比赛都在这里。", "answers": ["运动场", "球场", "大型体育场"]},
+  {"word": "rugby", "pos": "名词", "meaning": "橄榄球", "ipa": "ˈrʌɡbi", "example": "He plays rugby for his school team.", "translation": "他是校橄榄球队的队员。", "cue": "英式橄榄球，名字来自英国的 Rugby 学校。u 读 cup 里的 u。美国人说的 football 是另一种。", "answers": ["英式橄榄球"]},
+  {"word": "racing", "pos": "名词", "meaning": "（赛车、赛马等）速度比赛", "ipa": "ˈreɪsɪŋ", "example": "He loves car racing and watches it every weekend.", "translation": "他很喜欢赛车，每个周末都看。", "cue": "race 去 e 加 ing。前面加上比的是什么：car racing 是赛车，horse racing 是赛马。", "answers": ["赛车", "赛马", "竞速", "速度比赛"]},
+  {"word": "supporter", "pos": "名词", "meaning": "支持者；球迷", "ipa": "səˈpɔrtɚ", "example": "Thousands of supporters waited outside the stadium.", "translation": "成千上万的支持者等在体育场外面。", "cue": "学过的 support 加 er，就是支持的人。球队的 supporter 是球迷，和 fan 差不多。", "answers": ["拥护者", "粉丝", "支持的人"]},
+  {"word": "challenge", "pos": "名词", "meaning": "挑战", "ipa": "ˈtʃæləndʒ", "example": "Learning to swim at sixty was a real challenge.", "translation": "六十岁学游泳真是个挑战。", "cue": "有难度、但值得试一试的事。face a challenge 是「面对挑战」。也作动词「向…挑战」。", "answers": ["难题", "考验", "挑战性的事"]},
+  {"word": "effort", "pos": "名词", "meaning": "努力；力气", "ipa": "ˈɛfɚt", "example": "It takes a lot of effort to learn a new sport.", "translation": "学一项新运动要付出很多努力。", "cue": "「努力一下」是 make an effort，动词用 make 不用 do。重音在前，后半读得很轻。", "answers": ["尽力", "气力", "精力", "功夫"]},
+  {"word": "aim", "pos": "名词", "meaning": "目标；目的", "ipa": "eɪm", "example": "Our aim is to win every game this season.", "translation": "我们的目标是赢下这个赛季的每一场比赛。", "cue": "和 goal 意思接近。也作动词：aim to win 是「力争赢」，aim at 是「瞄准」。", "answers": ["宗旨", "意图"]},
+  {"word": "set", "pos": "动词", "meaning": "设定；定下；摆放", "ipa": "sɛt", "example": "The coach set a new goal for the team.", "translation": "教练给球队定了一个新目标。", "cue": "set a goal 是定目标，set a record 是创纪录。过去式还是 set，不变。作名词是「一套」。", "answers": ["设置", "制定", "确定", "放置"]},
+  {"word": "row", "pos": "名词", "meaning": "一排；一行", "ipa": "roʊ", "example": "Our seats are in the third row.", "translation": "我们的座位在第三排。", "cue": "和 know 押韵。the front row 是「第一排」；three days in a row 是「连续三天」。", "answers": ["排", "行", "一列"]}
+ ],
+ "dialogue": {
+  "title": "昨晚的比赛",
+  "scene": "朋友昨晚去现场看了橄榄球比赛，你问问情况。",
+  "lines": [
+   {"speaker": "A", "text": "Did you go to the stadium last night?", "translation": "你昨晚去体育场了吗？"},
+   {"speaker": "B", "text": "Yes! We sat in the front row. It was amazing.", "translation": "去了！我们坐在第一排，太精彩了。"},
+   {"speaker": "A", "text": "Who won the rugby game?", "translation": "橄榄球比赛谁赢了？"},
+   {"speaker": "B", "text": "Our team did. They are the champions now.", "translation": "我们队赢了。他们现在是冠军了。"},
+   {"speaker": "A", "text": "Wow. Were there many supporters?", "translation": "哇。到场的球迷多吗？"},
+   {"speaker": "B", "text": "Thousands. Everyone was shouting and singing.", "translation": "好几千人。大家都在又喊又唱。"},
+   {"speaker": "A", "text": "It must be a challenge to play in front of so many people.", "translation": "在这么多人面前比赛，一定很有挑战吧。"},
+   {"speaker": "B", "text": "Sure, but the team made a great effort. Their aim was to win three games in a row.", "translation": "那当然，不过全队都很努力。他们的目标就是连赢三场。"},
+   {"speaker": "A", "text": "And they did it. Let's watch the next game together.", "translation": "他们做到了。下一场比赛我们一起看吧。"}
+  ],
+  "questions": [
+   {"question": "B 昨晚坐在体育场的什么位置？", "options": ["最后一排", "第一排", "没有座位，一直站着"], "answer": 1},
+   {"question": "橄榄球比赛的结果怎么样？", "options": ["B 支持的球队输了", "两队打成了平手", "B 支持的球队赢了，成了冠军"], "answer": 2},
+   {"question": "球队原来的目标是什么？", "options": ["连赢三场", "吸引更多球迷", "换一位新教练"], "answer": 0}
+  ]
+ }
+}

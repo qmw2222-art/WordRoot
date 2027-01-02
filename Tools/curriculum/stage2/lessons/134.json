@@ -1,0 +1,39 @@
+{
+ "lesson": 134,
+ "title": "机构和领导",
+ "words": [
+  {"word": "agency", "pos": "名词", "meaning": "代理机构；政府机构", "ipa": "ˈeɪdʒənsi", "example": "We booked our flights through a travel agency.", "translation": "我们是通过一家旅行社订的机票。", "cue": "agent 是代理人，agency 是代理机构：travel agency 旅行社。政府的「局、署」也叫 agency。", "answers": ["中介", "中介机构", "代理处", "机构"]},
+  {"word": "association", "pos": "名词", "meaning": "协会；社团", "ipa": "əˌsoʊsiˈeɪʃən", "example": "She joined a local association of small business owners.", "translation": "她加入了当地的一个小企业主协会。", "cue": "有共同目标的人组成的团体：行业协会、校友会都是 association。重音在 -ation 的 a。", "answers": ["联合会", "学会"]},
+  {"word": "commission", "pos": "名词", "meaning": "委员会；佣金", "ipa": "kəˈmɪʃən", "example": "The city set up a commission to study traffic problems.", "translation": "市里成立了一个委员会来研究交通问题。", "cue": "政府为一项专门任务设的委员会，比 committee 更正式。两个 m、两个 s。也指销售员拿的「佣金」。", "answers": ["专门委员会", "手续费"]},
+  {"word": "institute", "pos": "名词", "meaning": "研究所；学院", "ipa": "ˈɪnstəˌtut", "example": "He does research at an institute for ocean science.", "translation": "他在一家海洋科学研究所做研究。", "cue": "专做研究或教学的机构，常见于校名：Institute of Technology 是理工学院。重音在最前面。", "answers": ["研究院", "研究机构"]},
+  {"word": "institution", "pos": "名词", "meaning": "机构；制度", "ipa": "ˌɪnstəˈtuʃən", "example": "Banks and universities are important institutions in any city.", "translation": "银行和大学在任何城市都是重要的机构。", "cue": "institute 去 e 加 ion，重音移到 tu。范围更大：大学、银行、医院这类大型机构都算。", "answers": ["公共机构", "社会机构", "体制"]},
+  {"word": "executive", "pos": "名词", "meaning": "主管；高管", "ipa": "ɪɡˈzɛkjətɪv", "example": "She is a top executive at a large bank.", "translation": "她是一家大银行的高层主管。", "cue": "公司里做决定的高层。CEO 的 E 就是 executive。x 读浊音，像 eggs 的结尾，重音在 xec。", "answers": ["经理", "管理人员", "行政人员", "高级管理人员"]},
+  {"word": "chairman", "pos": "名词", "meaning": "主席；董事长", "ipa": "ˈtʃɛrmən", "example": "The chairman opened the meeting with a short speech.", "translation": "主席以一段简短的讲话开始了会议。", "cue": "chair 加 man，坐主位主持会议的人。现在不分男女，也常直接说 chair 或 chairperson。", "answers": ["会长", "董事会主席"]},
+  {"word": "leadership", "pos": "名词", "meaning": "领导；领导力", "ipa": "ˈlidɚˌʃɪp", "example": "The team did well under her leadership.", "translation": "在她的领导下，团队表现得很好。", "cue": "leader 加 ship，像 friendship。under her leadership 是「在她的领导下」。", "answers": ["领导才能", "领导地位", "领导层"]},
+  {"word": "panel", "pos": "名词", "meaning": "专家小组；面板", "ipa": "ˈpænəl", "example": "A panel of three judges chose the winner.", "translation": "由三位评委组成的小组选出了获胜者。", "cue": "本义是一块板。台上坐成一排的专家或评委也叫 panel：a panel of judges 是评委会。", "answers": ["评审团", "评委会", "小组", "嵌板"]},
+  {"word": "specialist", "pos": "名词", "meaning": "专家；专科医生", "ipa": "ˈspɛʃəlɪst", "example": "She is a specialist in children's education.", "translation": "她是儿童教育方面的专家。", "cue": "special 加 ist（做某事的人）：专攻一个领域的人。看病时指专科医生，如 a heart specialist。", "answers": ["专业人员", "行家"]},
+  {"word": "sponsor", "pos": "名词", "meaning": "赞助商；赞助者", "ipa": "ˈspɑnsɚ", "example": "A local bank is the main sponsor of the race.", "translation": "当地一家银行是这场比赛的主要赞助商。", "cue": "出钱支持比赛、活动的公司或个人。也作动词：sponsor a team 是赞助一支球队。结尾是 or，不是 er。", "answers": ["赞助人", "赞助方", "赞助"]},
+  {"word": "fellow", "pos": "形容词", "meaning": "同伴的；同类的", "ipa": "ˈfɛloʊ", "example": "She gets along well with her fellow students.", "translation": "她和同学们相处得很好。", "cue": "只放在名词前，表示「和自己同一类的」：fellow students 同学，fellow workers 同事。", "answers": ["同事的", "同行的", "同学的"]}
+ ],
+ "dialogue": {
+  "title": "研究所的新工作",
+  "scene": "朋友刚在一家研究所找到新工作，你向她打听情况。",
+  "lines": [
+   {"speaker": "A", "text": "I heard you got a job at the science institute. That's great!", "translation": "听说你在科学研究所找到工作了。太好了！"},
+   {"speaker": "B", "text": "Thanks! I start next month as a specialist in water research.", "translation": "谢谢！我下个月入职，担任水资源研究专家。"},
+   {"speaker": "A", "text": "How did you find it? Through an agency?", "translation": "你是怎么找到的？通过中介机构吗？"},
+   {"speaker": "B", "text": "No, a fellow student from college told me about it.", "translation": "不是，是大学的一个同学告诉我的。"},
+   {"speaker": "A", "text": "Was the interview hard?", "translation": "面试难吗？"},
+   {"speaker": "B", "text": "A little. I had to speak in front of a panel of five people.", "translation": "有点难。我得在一个五人小组面前讲话。"},
+   {"speaker": "A", "text": "Five! Was the chairman there too?", "translation": "五个人！主席也在吗？"},
+   {"speaker": "B", "text": "Yes, and two other executives. They asked a lot about leadership.", "translation": "在，还有另外两位主管。他们问了很多关于领导力的问题。"},
+   {"speaker": "A", "text": "Sounds serious. Who pays for the research?", "translation": "听起来挺正式的。研究的钱谁出？"},
+   {"speaker": "B", "text": "A big bank is the main sponsor this year.", "translation": "今年的主要赞助商是一家大银行。"}
+  ],
+  "questions": [
+   {"question": "她是怎么知道这份工作的？", "options": ["通过中介机构", "在网上看到的", "大学同学告诉她的"], "answer": 2},
+   {"question": "面试时她要在几个人面前讲话？", "options": ["五个人", "两个人", "三个人"], "answer": 0},
+   {"question": "今年这项研究的主要赞助商是谁？", "options": ["市政府", "一家大银行", "一所大学"], "answer": 1}
+  ]
+ }
+}

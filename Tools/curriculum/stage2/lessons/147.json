@@ -1,0 +1,38 @@
+{
+ "lesson": 147,
+ "title": "操作和管理",
+ "words": [
+  {"word": "demand", "pos": "动词", "meaning": "强烈要求；需要", "ipa": "dɪˈmænd", "example": "The customers demanded their money back.", "translation": "顾客们强烈要求退钱。", "cue": "比 ask 强硬得多，是「非要不可」。也作名词「需求」：in demand 是「很抢手」。", "answers": ["要求", "坚决要求", "需求"]},
+  {"word": "requirement", "pos": "名词", "meaning": "要求；必要条件", "ipa": "rɪˈkwaɪɚmənt", "example": "A driver's license is a requirement for this job.", "translation": "有驾照是这份工作的一项要求。", "cue": "学过的 require 加 ment 变名词，指必须达到的条件。常用复数：meet the requirements。", "answers": ["条件", "规定", "必备条件"]},
+  {"word": "approve", "pos": "动词", "meaning": "批准；赞成", "ipa": "əˈpruv", "example": "My boss approved my vacation request.", "translation": "老板批准了我的休假申请。", "cue": "学过的 approval 是名词，approve 是动词。approve of 加人或事是「赞成、看得上」。", "answers": ["同意", "通过", "认可", "赞同"]},
+  {"word": "grant", "pos": "动词", "meaning": "准予；授予", "ipa": "ɡrænt", "example": "The school granted her permission to leave early.", "translation": "学校准许她提前离开。", "cue": "正式答应给：grant permission。名词是「补助金」。take it for granted 是「视为当然」。", "answers": ["给予", "批准", "同意给予"]},
+  {"word": "cancel", "pos": "动词", "meaning": "取消", "ipa": "ˈkænsəl", "example": "They canceled the flight because of the storm.", "translation": "因为暴风雨，他们取消了航班。", "cue": "计划好的事不办了。美国拼法加 ed 只写一个 l：canceled，英国写成 cancelled。", "answers": ["撤销", "作废"]},
+  {"word": "delay", "pos": "动词", "meaning": "使延误；推迟", "ipa": "dɪˈleɪ", "example": "Heavy snow delayed our train for two hours.", "translation": "大雪让我们的火车晚点了两个小时。", "cue": "也作名词：a two-hour delay 是「延误两小时」，without delay 是「马上」。重音在 lay。", "answers": ["耽搁", "延迟", "延期", "拖延"]},
+  {"word": "install", "pos": "动词", "meaning": "安装", "ipa": "ɪnˈstɔl", "example": "A worker came to install the new washing machine.", "translation": "一位工人上门来安装新洗衣机。", "cue": "装机器、装软件都用它：install an app。两个 l，重音在后面的 stall。", "answers": ["装", "装上", "安置"]},
+  {"word": "operate", "pos": "动词", "meaning": "操作；运转；做手术", "ipa": "ˈɑpɚˌeɪt", "example": "Do you know how to operate this machine?", "translation": "你知道怎么操作这台机器吗？", "cue": "学过的 operation 是名词，operate 是动词。operate on 加人是「给…做手术」。", "answers": ["操纵", "运行", "运作"]},
+  {"word": "monitor", "pos": "动词", "meaning": "监测；监控", "ipa": "ˈmɑnətɚ", "example": "This watch monitors your heart rate while you sleep.", "translation": "这块手表会在你睡觉时监测心率。", "cue": "一直盯着，看有没有变化。作名词是电脑的「显示器」。重音在最前面的 mon。", "answers": ["监视", "监督", "跟踪"]},
+  {"word": "detect", "pos": "动词", "meaning": "检测到；发现；察觉", "ipa": "dɪˈtɛkt", "example": "The alarm can detect smoke in any room.", "translation": "这个警报器能检测到任何房间里的烟。", "cue": "学过的 detective「侦探」就是从它来的：把不容易看见的东西找出来。", "answers": ["探测", "查出", "侦测", "觉察"]},
+  {"word": "handle", "pos": "动词", "meaning": "处理；应付", "ipa": "ˈhændəl", "example": "She handles customer complaints calmly and quickly.", "translation": "她处理顾客投诉又冷静又迅速。", "cue": "hand 是手，handle 是「上手去办」。作名词是「把手」：a door handle。", "answers": ["应对", "对付", "办理"]}
+ ],
+ "dialogue": {
+  "title": "新的警报系统",
+  "scene": "办公楼要装一套新的烟雾警报系统，你向负责的同事了解情况。",
+  "lines": [
+   {"speaker": "A", "text": "Did the manager approve the new alarm system?", "translation": "经理批准新的警报系统了吗？"},
+   {"speaker": "B", "text": "Yes, this morning. Workers will install it on Monday.", "translation": "批准了，今天上午批的。工人星期一来安装。"},
+   {"speaker": "A", "text": "Good. Is it hard to operate?", "translation": "好。操作起来难吗？"},
+   {"speaker": "B", "text": "No. It can detect smoke in any room, and it calls my phone.", "translation": "不难。任何房间有烟它都能检测到，还会打我的手机。"},
+   {"speaker": "A", "text": "Nice. Who will monitor it at night?", "translation": "不错。夜里谁来监控？"},
+   {"speaker": "B", "text": "The night guard. That was a requirement from the building owner.", "translation": "夜班保安。这是大楼业主提的要求。"},
+   {"speaker": "A", "text": "What if the workers can't come on Monday?", "translation": "要是工人星期一来不了呢？"},
+   {"speaker": "B", "text": "Then there will be a short delay. Don't worry, I can handle it.", "translation": "那就会稍微耽搁一下。别担心，我能处理。"},
+   {"speaker": "A", "text": "OK. Should I cancel Monday's meeting?", "translation": "好的。星期一的会要不要取消？"},
+   {"speaker": "B", "text": "No need. They'll start with the top floor.", "translation": "不用。他们会先从顶楼装起。"}
+  ],
+  "questions": [
+   {"question": "新系统什么时候安装？", "options": ["今天上午", "星期五", "星期一"], "answer": 2},
+   {"question": "夜里由谁来监控这套系统？", "options": ["夜班保安", "经理", "大楼的业主"], "answer": 0},
+   {"question": "星期一的会议要取消吗？", "options": ["要，改到下周再开", "不用，工人先从顶楼装起", "要，因为会议室里要装警报器"], "answer": 1}
+  ]
+ }
+}

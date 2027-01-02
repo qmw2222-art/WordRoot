@@ -1,0 +1,38 @@
+{
+ "lesson": 138,
+ "title": "说明和强调",
+ "words": [
+  {"word": "acknowledge", "pos": "动词", "meaning": "承认；确认收到", "ipa": "əkˈnɑlədʒ", "example": "He acknowledged that he had made a mistake.", "translation": "他承认自己犯了一个错误。", "cue": "ac 加 knowledge：让别人知道「我知道」。承认事实，也指回信确认收到。c 读 k，后面的 k 不发音。", "answers": ["认可", "确认", "告知收到"]},
+  {"word": "cite", "pos": "动词", "meaning": "引用；举出", "ipa": "saɪt", "example": "She cited two studies to support her idea.", "translation": "她引用了两项研究来支持自己的观点。", "cue": "和 site、sight 同音。写文章、讲话时引用别人的话或数据当依据。名词是 citation。", "answers": ["引述", "援引", "列举"]},
+  {"word": "declare", "pos": "动词", "meaning": "宣布；申报", "ipa": "dɪˈklɛr", "example": "The judges declared her the winner of the competition.", "translation": "评委宣布她是比赛的获胜者。", "cue": "正式、公开地说出来。过海关时「申报」物品也用它：Anything to declare?", "answers": ["宣告", "声明", "宣称"]},
+  {"word": "demonstrate", "pos": "动词", "meaning": "演示；证明", "ipa": "ˈdɛmənˌstreɪt", "example": "Let me demonstrate how the new machine works.", "translation": "我来演示一下这台新机器怎么用。", "cue": "做给别人看，或用事实证明。口语里的 demo 就是从它来的。重音在最前面的 dem。", "answers": ["示范", "展示", "表明", "说明"]},
+  {"word": "emphasize", "pos": "动词", "meaning": "强调", "ipa": "ˈɛmfəˌsaɪz", "example": "The coach emphasized the importance of sleep.", "translation": "教练强调了睡眠的重要性。", "cue": "ph 读 f，重音在最前面。直接跟要强调的事，不加 on：emphasize the point。", "answers": ["着重", "重视", "突出"]},
+  {"word": "emphasis", "pos": "名词", "meaning": "强调；重点", "ipa": "ˈɛmfəsəs", "example": "The school puts a lot of emphasis on reading.", "translation": "这所学校非常重视阅读。", "cue": "emphasize 的名词，结尾是 sis。固定搭配 put emphasis on…：把重点放在…上。", "answers": ["重视", "侧重", "重要性"]},
+  {"word": "illustrate", "pos": "动词", "meaning": "说明；画插图", "ipa": "ˈɪləˌstreɪt", "example": "He used a simple story to illustrate his point.", "translation": "他用一个简单的故事来说明他的观点。", "cue": "用例子、故事或图画把道理讲明白。两个 l，重音在最前面。给书画插图也用它。", "answers": ["阐明", "举例说明", "表明", "配插图"]},
+  {"word": "illustration", "pos": "名词", "meaning": "插图；例证", "ipa": "ˌɪləˈstreɪʃən", "example": "The book has beautiful illustrations on every page.", "translation": "这本书每一页都有漂亮的插图。", "cue": "illustrate 去 e 加 ion，重音移到 tra。书里的插图；也指用来说明道理的例子。", "answers": ["插画", "图解", "实例", "说明"]},
+  {"word": "interpret", "pos": "动词", "meaning": "理解；解释；口译", "ipa": "ɪnˈtɝprət", "example": "I interpreted her smile as a yes.", "translation": "我把她的微笑理解成了同意。", "cue": "说出一句话、一件事是什么意思。interpret A as B：把 A 理解成 B。口译员是 interpreter。", "answers": ["解读", "诠释", "领会", "翻译"]},
+  {"word": "justify", "pos": "动词", "meaning": "证明…合理；为…辩解", "ipa": "ˈdʒʌstəˌfaɪ", "example": "How can you justify spending so much on shoes?", "translation": "花这么多钱买鞋，你怎么能证明这是合理的？", "cue": "说出理由，证明这样做是对的。后面常跟 doing：justify spending money。fy 和 my 押韵。", "answers": ["证明合理", "证明有道理", "辩解", "辩护"]},
+  {"word": "remark", "pos": "名词", "meaning": "评论；言论", "ipa": "rɪˈmɑrk", "example": "His remark about my cooking made me laugh.", "translation": "他评论我厨艺的那句话把我逗笑了。", "cue": "随口说的一句评论。make a remark 是「说了句话」。也作动词：She remarked that…。", "answers": ["评述", "话", "议论", "谈论"]}
+ ],
+ "dialogue": {
+  "title": "经理的讲话",
+  "scene": "你没赶上今天上午经理的讲话，向同事打听她讲了什么。",
+  "lines": [
+   {"speaker": "A", "text": "How was the manager's talk this morning?", "translation": "今天上午经理的讲话怎么样？"},
+   {"speaker": "B", "text": "Pretty good. She emphasized safety again and again.", "translation": "挺好的。她一再强调安全。"},
+   {"speaker": "A", "text": "Did she acknowledge the problems from last year?", "translation": "她承认去年的那些问题了吗？"},
+   {"speaker": "B", "text": "Yes. She cited the numbers and didn't try to justify them.", "translation": "承认了。她引用了数据，也没有为这些问题找理由。"},
+   {"speaker": "A", "text": "That's honest. Was it easy to follow?", "translation": "挺坦诚的。讲得好懂吗？"},
+   {"speaker": "B", "text": "Yes. She used a chart to illustrate how accidents dropped this year.", "translation": "好懂。她用一张图表说明了今年事故是怎么减少的。"},
+   {"speaker": "A", "text": "Nice. Any remarks about our team?", "translation": "不错。对我们团队有什么评论吗？"},
+   {"speaker": "B", "text": "She declared us the safest team in the company!", "translation": "她宣布我们是全公司最安全的团队！"},
+   {"speaker": "A", "text": "Really? How should I interpret that? Are we getting more money?", "translation": "真的吗？这话我该怎么理解？要给我们加钱吗？"},
+   {"speaker": "B", "text": "Don't count on it.", "translation": "别指望了。"}
+  ],
+  "questions": [
+   {"question": "经理在讲话中反复强调什么？", "options": ["销售", "准时", "安全"], "answer": 2},
+   {"question": "对去年的问题，经理是怎么做的？", "options": ["完全没有提", "承认了问题，也没找理由", "说是团队的错"], "answer": 1},
+   {"question": "经理怎么评价他们的团队？", "options": ["是全公司最安全的团队", "是全公司人数最多的团队", "是全公司进步最慢的团队"], "answer": 0}
+  ]
+ }
+}

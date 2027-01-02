@@ -17,10 +17,14 @@ SwiftFSRS 6.0.0，Copyright (c) 2023 Ben Smiley，以 MIT 许可提供。随附�
 https://github.com/open-spaced-repetition/swift-fsrs/tree/74cb02977ba94dd505aa2a13149238b5f5d48a1b
 
 离线课程朗读
-录音由课程文本合成。英文使用 Kokoro v1.0 的 af_heart，中文讲解使用 zf_xiaoxiao。课程音库 LessonAudio.sqlite 存放合成的 MP3，以及保留原声的 WAV 短词和构词片段。模型与声线的上游发布使用 Apache-2.0，权重由开发者自行获取。这里仅对项目享有的录音与脚本权利授予项目许可。上游模型卡列有 Koniwa、SIWIS 等训练素材署名与许可。
+录音由课程文本合成。英文使用 Kokoro v1.0 的 af_heart，另有 af_bella、af_sarah、af_kore、af_aoede、af_nova、af_alloy、am_michael、am_fenrir、am_puck 可选，中文讲解使用 zf_xiaoxiao。课程音库 LessonAudio.sqlite 存放合成的 MP3，以及保留原声的 WAV 短词和构词片段；WordVoices.sqlite 存放其他英文声音的单词。这些声音的整句由手机现场合成：SentenceVoice.onnx 是 Kokoro v1.0 的 int8 权重，SentenceSounds.sqlite 是课程句子的音素和各声音的声线数据。模型与声线的上游发布使用 Apache-2.0，许可全文见 https://www.apache.org/licenses/LICENSE-2.0 。这里仅对项目享有的录音与脚本权利授予项目许可。上游模型卡列有 Koniwa、SIWIS 等训练素材署名与许可。
 https://huggingface.co/hexgrad/Kokoro-82M
 https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
 https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+
+语音引擎
+整句合成使用 ONNX Runtime 1.28.2，Copyright (c) Microsoft Corporation，以 MIT 许可提供。随附完整条款见 ONNXRuntime-LICENSE.txt。
+https://github.com/microsoft/onnxruntime
 
 真人整词录音
 WordAudio.sqlite 内含 502 条来自 Wikimedia Commons 的美式英语单词录音。WordRoot 裁剪了首尾静音、调整音量，并转为 MP3。录音及处理版本保留原文件各自的许可或公有领域标记。逐条作者、原文件标题、来源页面、许可名称和适用的许可链接见同目录 word-audio-credits.json，可按单词和音标查找。

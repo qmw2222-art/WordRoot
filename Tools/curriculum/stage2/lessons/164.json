@@ -1,0 +1,37 @@
+{
+ "lesson": 164,
+ "title": "居民和设施",
+ "words": [
+  {"word": "housing", "pos": "名词", "meaning": "住房", "ipa": "ˈhaʊzɪŋ", "example": "Housing is very expensive in this city.", "translation": "这座城市的住房很贵。", "cue": "house 去 e 加 ing，这里 s 读 z。统称「住房」，不可数，不说 a housing。", "answers": ["住宅", "房屋"]},
+  {"word": "resident", "pos": "名词", "meaning": "居民；住户", "ipa": "ˈrɛzədənt", "example": "Local residents complained about the noise.", "translation": "当地居民投诉了噪音问题。", "cue": "长期住在某地的人。重音在最前面，s 读 z。local residents 是「当地居民」。", "answers": ["住民", "居住者"]},
+  {"word": "facility", "pos": "名词", "meaning": "设施；场所", "ipa": "fəˈsɪləti", "example": "The hotel has great facilities for children.", "translation": "这家酒店有很好的儿童设施。", "cue": "多用复数 facilities，指为某种用途准备的场地和设备：sports facilities「体育设施」。", "answers": ["设备", "场地"]},
+  {"word": "delivery", "pos": "名词", "meaning": "递送；送货", "ipa": "dɪˈlɪvɚi", "example": "The store offers free delivery on large orders.", "translation": "这家店大额订单免费送货。", "cue": "学过的 deliver 加 y 变名词。free delivery「免费送货」，外卖也叫 delivery。", "answers": ["配送", "投递", "送达"]},
+  {"word": "decoration", "pos": "名词", "meaning": "装饰；装饰品", "ipa": "ˌdɛkɚˈeɪʃən", "example": "We put up decorations for the party.", "translation": "我们为聚会挂上了装饰品。", "cue": "学过的 decorate 去 e 加 ion，重音移到 ra。指一件件装饰品时可数，常用复数。", "answers": ["装潢", "饰品", "布置"]},
+  {"word": "exploration", "pos": "名词", "meaning": "探索；勘探", "ipa": "ˌɛksplɚˈeɪʃən", "example": "Space exploration costs a lot of money.", "translation": "太空探索要花很多钱。", "cue": "学过的 explore 去 e 加 ation，重音移到 ra。space exploration「太空探索」。", "answers": ["探险", "探究", "考察"]},
+  {"word": "origin", "pos": "名词", "meaning": "起源；出身", "ipa": "ˈɔrədʒən", "example": "Nobody knows the origin of this old custom.", "translation": "没有人知道这个古老习俗的起源。", "cue": "学过的 original 就是从它来的。注意重音在最前面的 or，和 original 不同。", "answers": ["来源", "由来", "源头"]},
+  {"word": "inquiry", "pos": "名词", "meaning": "询问；调查", "ipa": "ɪnˈkwaɪri", "example": "Thank you for your inquiry about our classes.", "translation": "感谢您咨询我们的课程。", "cue": "比 question 正式，指正式的打听或调查。make an inquiry about…「询问…」。", "answers": ["咨询", "查询", "打听", "问询"]},
+  {"word": "affair", "pos": "名词", "meaning": "事务；事情；事件", "ipa": "əˈfɛr", "example": "I try to follow world affairs in the news.", "translation": "我尽量通过新闻关注国际事务。", "cue": "复数 affairs 多指公共事务：world affairs「国际事务」。两个 f，重音在后面的 fair。", "answers": ["私事", "事宜"]},
+  {"word": "psychologist", "pos": "名词", "meaning": "心理学家；心理医生", "ipa": "saɪˈkɑlədʒɪst", "example": "The school psychologist talks with students about their problems.", "translation": "学校的心理医生会和学生聊他们遇到的问题。", "cue": "学过的 psychology 把 y 换成 ist，就是研究它的人。开头 p 不发音，ch 读 k。", "answers": ["心理咨询师", "心理学者", "心理师"]},
+  {"word": "advance", "pos": "名词", "meaning": "进步；进展", "ipa": "ədˈvæns", "example": "Recent advances in medicine have saved many lives.", "translation": "近年来医学的进步挽救了许多生命。", "cue": "学过的 advanced 就来自它。in advance 是「提前」：book in advance「提前预订」。", "answers": ["发展", "前进"]}
+ ],
+ "dialogue": {
+  "title": "新搬来的住户",
+  "scene": "你刚搬进一栋公寓楼，在楼下遇到一位老住户。",
+  "lines": [
+   {"speaker": "A", "text": "Hi, I'm a new resident here. I moved in last week.", "translation": "你好，我是新来的住户，上周刚搬进来。"},
+   {"speaker": "B", "text": "Welcome! Housing is hard to find in this city. You were lucky.", "translation": "欢迎！这座城市房子很难找，你运气不错。"},
+   {"speaker": "A", "text": "I know. What facilities does the building have?", "translation": "是啊。这栋楼有哪些设施？"},
+   {"speaker": "B", "text": "A gym, a laundry room, and a room for package deliveries.", "translation": "有健身房、洗衣房，还有一间专门收包裹的房间。"},
+   {"speaker": "A", "text": "Great. Do I need to book the gym in advance?", "translation": "太好了。健身房需要提前预约吗？"},
+   {"speaker": "B", "text": "Only on weekends. The front desk handles inquiries like that.", "translation": "只有周末需要。这类咨询都由前台处理。"},
+   {"speaker": "A", "text": "Thanks. And who put up the decorations at the entrance?", "translation": "谢谢。对了，入口处的装饰是谁布置的？"},
+   {"speaker": "B", "text": "The residents did, for the holiday. It's a big affair every year.", "translation": "是住户们为过节布置的。这每年都是件大事。"},
+   {"speaker": "A", "text": "Nice. I'd love to help next time.", "translation": "真好。下次我也很想帮忙。"}
+  ],
+  "questions": [
+   {"question": "这段对话发生在谁和谁之间？", "options": ["新住户和老住户", "房东和想租房的人", "前台和送货的人"], "answer": 0},
+   {"question": "什么时候用健身房需要提前预约？", "options": ["每天都要", "从来不用", "只有周末"], "answer": 2},
+   {"question": "入口处的装饰是谁布置的？", "options": ["前台的工作人员", "住户们", "B 一个人"], "answer": 1}
+  ]
+ }
+}

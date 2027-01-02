@@ -78,9 +78,8 @@ final class OneScreenWordTests: XCTestCase {
     private static let largestPhoneHeight: CGFloat = 932
     private static let largestPhoneNote = "只要求在 Pro Max 大小的屏幕上不用滑动"
 
-    /// Opens a later lesson from the home screen's list of days, with the whole course unlocked.
-    private func openUnlockedDay(_ number: Int, file: StaticString = #filePath, line: UInt = #line) {
-        app.launchEnvironment["WORDROOT_GRANT_PERSONAL_LIFETIME"] = "1"
+    /// Opens a later lesson from the home screen's list of days.
+    private func openLaterDay(_ number: Int, file: StaticString = #filePath, line: UInt = #line) {
         app.launch()
         XCTAssertTrue(app.staticTexts["course.title"].waitForExistence(timeout: 20), file: file, line: line)
         let phase = app.buttons[number <= 40 ? "course.phase.daily" : number <= 75 ? "course.phase.travel" : "course.phase.other"]
@@ -115,7 +114,7 @@ final class OneScreenWordTests: XCTestCase {
     /// the list with the least room to spare; a longer list would be laid out in three columns.
     /// All of them show at once when the lesson opens and again in its recap.
     func testFullestLessonListsEveryUseOnTheLargestPhones() throws {
-        openUnlockedDay(65)
+        openLaterDay(65)
         try XCTSkipUnless(app.windows.firstMatch.frame.height >= Self.largestPhoneHeight, Self.largestPhoneNote)
         XCTAssertTrue(app.buttons["course.next"].waitForExistence(timeout: 8))
         let count = assertListFits("course.branch.", endedBy: "course.next")
@@ -132,7 +131,7 @@ final class OneScreenWordTests: XCTestCase {
     /// Day 83 opens with the fullest card of the course: three word parts, the lesson's sentence
     /// with a link and its phrase-by-phrase switch, and the word's own example.
     func testFullestCardFitsOnTheLargestPhones() throws {
-        openUnlockedDay(83)
+        openLaterDay(83)
         try XCTSkipUnless(app.windows.firstMatch.frame.height >= Self.largestPhoneHeight, Self.largestPhoneNote)
         tap("course.next")
         XCTAssertEqual(app.staticTexts["course.word"].label, "subscription")

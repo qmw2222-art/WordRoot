@@ -224,7 +224,9 @@ struct SpeechButton: View {
             }
             if !wasPlaying && !unavailable { onPlay?() }
         } label: {
-            Label(playing ? "停止" : label, systemImage: playing ? "stop.circle.fill" : "speaker.wave.2.circle.fill")
+            Label { Text(playing ? "停止" : label) } icon: {
+                SoundIcon(id: id, idle: "speaker.wave.2.circle.fill", active: "stop.circle.fill")
+            }
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(ink)
                 .padding(.horizontal, 9)
@@ -234,7 +236,8 @@ struct SpeechButton: View {
         .buttonStyle(.plain)
         .accessibilityLabel(playing ? "停止\(label)" : label)
         .accessibilityIdentifier(identifier)
-        .accessibilityValue(speaker.speakingID == id ? "朗读中" : "")
+        .accessibilityValue(speaker.speakingID == id ? "朗读中" : speaker.preparingID == id ? "准备中" : "")
+        .prepares(dialogue ?? (wordPart == nil && pronunciation == nil ? [text] : []))
         .alert("暂时无法发音", isPresented: $unavailable) {
             Button("好", role: .cancel) {}
         } message: {

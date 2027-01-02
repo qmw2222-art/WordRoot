@@ -94,6 +94,7 @@ struct DailySpeakingView: View {
                     } else { speaker.stop(id: sound + ".model") }
                 }.font(.subheadline.weight(.semibold)).frame(minHeight: 44)
                     .accessibilityIdentifier("talk.reveal")
+                    .prepares([turn.reply])
                 if reveal {
                     VStack(alignment: .leading, spacing: 7) {
                         Text(turn.reply).font(.system(.title2, design: .serif, weight: .medium)).accessibilityIdentifier("talk.model")

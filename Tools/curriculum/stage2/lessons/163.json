@@ -1,0 +1,37 @@
+{
+ "lesson": 163,
+ "title": "信仰和心灵",
+ "words": [
+  {"word": "faith", "pos": "名词", "meaning": "信任；信心；信仰", "ipa": "feɪθ", "example": "I have great faith in our new doctor.", "translation": "我非常信任我们的新医生。", "cue": "have faith in…「信任、对…有信心」，比 trust 更深一层。也指宗教「信仰」。th 要咬舌。", "answers": ["信念", "信赖"]},
+  {"word": "heaven", "pos": "名词", "meaning": "天堂", "ipa": "ˈhɛvən", "example": "A quiet week at the beach sounds like heaven to me.", "translation": "在海边安安静静地待一个星期，对我来说简直就是天堂。", "cue": "ea 读短音，和 heavy 的开头一样。和 hell 相对。Good heavens 是「天哪」。", "answers": ["天国", "天界"]},
+  {"word": "hell", "pos": "名词", "meaning": "地狱；苦境", "ipa": "hɛl", "example": "The painting shows heaven above and hell below.", "translation": "这幅画上面画的是天堂，下面画的是地狱。", "cue": "和 heaven 相对，也比喻很糟的处境。口语里当语气词用比较粗，听得懂就行。", "answers": ["地府", "阴间"]},
+  {"word": "soul", "pos": "名词", "meaning": "灵魂；心灵", "ipa": "soʊl", "example": "Music like this is good for the soul.", "translation": "这样的音乐能抚慰人的灵魂。", "cue": "ou 读得和 so 里的 o 一样。指人内心最深的地方。not a soul 是「一个人也没有」。", "answers": ["魂", "魂魄", "内心"]},
+  {"word": "lord", "pos": "名词", "meaning": "领主；贵族；（大写）上帝", "ipa": "lɔrd", "example": "Long ago, a lord owned all the land in this valley.", "translation": "很久以前，这座山谷里的土地全归一位领主所有。", "cue": "古时拥有大片土地的贵族。大写的 the Lord 指上帝，Oh Lord! 是「天哪」。", "answers": ["勋爵", "主", "主人"]},
+  {"word": "being", "pos": "名词", "meaning": "生物；人；存在", "ipa": "ˈbiɪŋ", "example": "Every human being makes mistakes sometimes.", "translation": "每个人有时候都会犯错。", "cue": "be 加 ing 当名词，指有生命的东西。最常见的是 human being「人」，比 person 更书面。", "answers": ["生命", "生灵", "生命体"]},
+  {"word": "holy", "pos": "形容词", "meaning": "神圣的", "ipa": "ˈhoʊli", "example": "This mountain is a holy place for local people.", "translation": "对当地人来说，这座山是个神圣的地方。", "cue": "holiday 就来自 holy day「神圣的日子」。holy 的 o 读得和 hole 里的一样，只有一个 l。", "answers": ["圣洁的", "神圣"]},
+  {"word": "spiritual", "pos": "形容词", "meaning": "精神的；心灵的", "ipa": "ˈspɪrətʃuəl", "example": "For her, running is almost a spiritual experience.", "translation": "对她来说，跑步几乎是一种精神上的体验。", "cue": "学过的 spirit 加 ual，t 读成 ch 的音。指精神、心灵方面的，和 physical「身体的」相对。", "answers": ["精神上的", "心灵上的", "灵性的"]},
+  {"word": "evil", "pos": "形容词", "meaning": "邪恶的；恶毒的", "ipa": "ˈivəl", "example": "In the story, an evil queen rules the land.", "translation": "故事里，一位邪恶的女王统治着这片土地。", "cue": "比 bad 重得多，指存心害人的恶。开头 e 读长音 i。也当名词：good and evil「善与恶」。", "answers": ["坏的", "罪恶的", "邪恶"]},
+  {"word": "inspire", "pos": "动词", "meaning": "激励；鼓舞；启发", "ipa": "ɪnˈspaɪɚ", "example": "Her story inspired me to start my own business.", "translation": "她的故事激励我开始自己创业。", "cue": "in 是「进」，spire 和 spirit 同根：给人注入精神。常说 inspire sb to do sth。", "answers": ["激发", "鼓励", "给…灵感"]},
+  {"word": "emotional", "pos": "形容词", "meaning": "情感的；情绪激动的", "ipa": "ɪˈmoʊʃənəl", "example": "Children need emotional support as well as food and clothes.", "translation": "除了吃的和穿的，孩子还需要情感上的支持。", "cue": "学过的 emotion 加 al。get emotional 是「激动起来」，常指忍不住想哭。", "answers": ["情绪的", "感情的", "感情上的", "动情的"]}
+ ],
+ "dialogue": {
+  "title": "一幅古老的画",
+  "scene": "你和朋友在博物馆里看一幅古老的画。",
+  "lines": [
+   {"speaker": "A", "text": "Look at this painting. Heaven is at the top, and hell is at the bottom.", "translation": "看这幅画。天堂在最上面，地狱在最下面。"},
+   {"speaker": "B", "text": "The people in hell look so scared. Who is the man in the middle?", "translation": "地狱里的人看起来好害怕。中间那个男人是谁？"},
+   {"speaker": "A", "text": "A lord, I think. He has to choose between good and evil.", "translation": "我想是一位领主。他必须在善与恶之间做出选择。"},
+   {"speaker": "B", "text": "It's five hundred years old, but it still feels so emotional.", "translation": "这幅画有五百年了，可现在看还是很打动人。"},
+   {"speaker": "A", "text": "Yes. The artist wanted to inspire faith in ordinary people.", "translation": "是啊。画家想激发普通人心中的信仰。"},
+   {"speaker": "B", "text": "I'm not religious, but it does feel spiritual to me.", "translation": "我不信教，但它确实让我有种心灵上的触动。"},
+   {"speaker": "A", "text": "Same here. Every human being asks these questions.", "translation": "我也是。这些问题每个人都会问。"},
+   {"speaker": "B", "text": "True. Art like this is good for the soul.", "translation": "没错。这样的艺术能滋养心灵。"},
+   {"speaker": "A", "text": "Let's sit here for a while before we move on.", "translation": "我们在这儿坐一会儿再往前走吧。"}
+  ],
+  "questions": [
+   {"question": "画的最下面画的是什么？", "options": ["天堂", "一位领主", "地狱"], "answer": 2},
+   {"question": "画家画这幅画是想做什么？", "options": ["卖个好价钱", "激发普通人的信仰", "记录领主的生活"], "answer": 1},
+   {"question": "B 对这幅画有什么感受？", "options": ["虽然不信教，也觉得心灵受到触动", "因为信教，所以特别喜欢", "觉得它太旧了，没什么意思"], "answer": 0}
+  ]
+ }
+}

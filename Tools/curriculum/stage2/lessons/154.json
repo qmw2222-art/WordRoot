@@ -1,0 +1,39 @@
+{
+ "lesson": 154,
+ "title": "一堆、一打",
+ "words": [
+  {"word": "stare", "pos": "动词", "meaning": "盯着看；凝视", "ipa": "stɛr", "example": "It's not polite to stare at people.", "translation": "盯着别人看不礼貌。", "cue": "盯着一个地方看很久，后面用 at。比 look 久得多，常让对方不自在。和 hair 押韵。", "answers": ["盯", "注视", "瞪"]},
+  {"word": "whisper", "pos": "动词", "meaning": "低声说；耳语", "ipa": "ˈwɪspɚ", "example": "She whispered the answer in my ear.", "translation": "她在我耳边小声说了答案。", "cue": "wh 读 w，重音在前。在图书馆、电影院里压低声音说话，就是 whisper。", "answers": ["小声说", "悄悄说", "悄声说", "低语"]},
+  {"word": "tear", "pos": "动词", "meaning": "撕；撕破", "ipa": "tɛr", "example": "Please tear the paper in half along this line.", "translation": "请沿着这条线把纸撕成两半。", "cue": "作动词「撕」和 wear 押韵，过去式是 tore。作名词「眼泪」时读音不同，和 ear 押韵。", "answers": ["撕开", "撕裂", "扯破", "撕掉"]},
+  {"word": "load", "pos": "动词", "meaning": "装；装载", "ipa": "loʊd", "example": "We loaded all the boxes into the truck.", "translation": "我们把所有箱子都装上了卡车。", "cue": "和 road 押韵。学过的 download 就是把文件「装」下来。作名词是「一车货、负担」。", "answers": ["装货", "装上", "装车", "加载"]},
+  {"word": "pile", "pos": "名词", "meaning": "一堆；堆", "ipa": "paɪl", "example": "There is a pile of dirty clothes on the floor.", "translation": "地板上有一堆脏衣服。", "cue": "和 mile 押韵。a pile of books 是「一堆书」。作动词是「堆起来」：pile up。", "answers": ["一叠", "一摞", "叠"]},
+  {"word": "mount", "pos": "动词", "meaning": "安装；架设；（逐渐）增加", "ipa": "maʊnt", "example": "We mounted the TV on the living room wall.", "translation": "我们把电视装在了客厅的墙上。", "cue": "mountain 的开头就是它，本义「登上去」。把东西固定到墙上、架子上，用 mount … on。", "answers": ["固定", "装上", "安上"]},
+  {"word": "pose", "pos": "动词", "meaning": "摆姿势；造成（问题、威胁）", "ipa": "poʊz", "example": "The whole family posed for a photo in the garden.", "translation": "全家人在花园里摆好姿势拍了张照。", "cue": "和 nose 押韵。pose for a photo 是摆好姿势拍照。pose a problem 是「带来问题」。", "answers": ["摆造型", "摆好姿势", "构成"]},
+  {"word": "bet", "pos": "动词", "meaning": "敢说；打赌", "ipa": "bɛt", "example": "I bet he forgot his keys again.", "translation": "我敢说他又忘带钥匙了。", "cue": "口语里 I bet… 是「我敢说…」，并不是真的赌钱。过去式不变。You bet! 是「当然！」", "answers": ["敢肯定", "赌", "断定"]},
+  {"word": "rid", "pos": "动词", "meaning": "使摆脱；清除", "ipa": "rɪd", "example": "I want to get rid of these old magazines.", "translation": "我想把这些旧杂志处理掉。", "cue": "几乎总是用在 get rid of 里：「扔掉、摆脱」不想要的东西。过去式不变。", "answers": ["摆脱", "去掉", "除掉", "扔掉"]},
+  {"word": "bunch", "pos": "名词", "meaning": "一束；一串；一群", "ipa": "bʌntʃ", "example": "He bought a bunch of flowers for his mother.", "translation": "他给妈妈买了一束花。", "cue": "和 lunch 押韵。a bunch of flowers 是一束花，a bunch of keys 是一串钥匙。", "answers": ["束", "串", "一把", "一堆"]},
+  {"word": "dozen", "pos": "名词", "meaning": "一打；十二个", "ipa": "ˈdʌzən", "example": "We need a dozen eggs for the cake.", "translation": "做这个蛋糕我们需要一打鸡蛋。", "cue": "十二个是一打。a dozen eggs 中间不加 of。dozens of 是「很多」。o 像 love 里的 o。", "answers": ["打", "十二"]},
+  {"word": "inch", "pos": "名词", "meaning": "英寸", "ipa": "ɪntʃ", "example": "The new phone is half an inch longer than the old one.", "translation": "新手机比旧的长半英寸。", "cue": "一英寸约二点五四厘米，十二英寸是一英尺。屏幕大小常用它。复数加 es：inches。", "answers": ["寸", "吋"]}
+ ],
+ "dialogue": {
+  "title": "整理旧箱子",
+  "scene": "姐姐正对着一堆旧箱子发呆，你走过去看看。",
+  "lines": [
+   {"speaker": "A", "text": "Why are you staring at that pile of boxes?", "translation": "你怎么盯着那堆箱子看？"},
+   {"speaker": "B", "text": "I'm trying to decide what to get rid of.", "translation": "我在想该扔掉哪些。"},
+   {"speaker": "A", "text": "What's inside? A bunch of old clothes?", "translation": "里面是什么？一堆旧衣服？"},
+   {"speaker": "B", "text": "Mostly. And about a dozen albums of old photos.", "translation": "大部分是。还有十二本左右的老相册。"},
+   {"speaker": "A", "text": "Look at this one! You posed like a movie star.", "translation": "看这张！你摆的姿势像个电影明星。"},
+   {"speaker": "B", "text": "Careful, don't tear it! That photo is thirty years old.", "translation": "小心，别撕坏了！那张照片有三十年了。"},
+   {"speaker": "A", "text": "Sorry. I bet Mom wants to keep these.", "translation": "对不起。我敢说妈妈想留着这些。"},
+   {"speaker": "B", "text": "Whisper, please. She's sleeping upstairs.", "translation": "小声点。她在楼上睡觉呢。"},
+   {"speaker": "A", "text": "Okay. So we keep the photos and load the clothes into the car?", "translation": "好。那我们把照片留下，把衣服装上车？"},
+   {"speaker": "B", "text": "Yes. I'll give them away tomorrow.", "translation": "对。我明天把它们送人。"}
+  ],
+  "questions": [
+   {"question": "姐姐盯着那堆箱子，是在想什么？", "options": ["该扔掉哪些东西", "箱子该搬到哪里", "这些箱子是谁的"], "answer": 0},
+   {"question": "姐姐为什么让你小声说话？", "options": ["怕你把照片弄坏", "不想让邻居听见", "妈妈正在楼上睡觉"], "answer": 2},
+   {"question": "最后你们决定怎么处理这些东西？", "options": ["照片和衣服都扔掉", "照片留下，衣服送人", "衣服留下，照片送人"], "answer": 1}
+  ]
+ }
+}

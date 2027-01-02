@@ -1,0 +1,39 @@
+{
+ "lesson": 112,
+ "title": "战争和武器",
+ "words": [
+  {"word": "battle", "pos": "名词", "meaning": "战役；战斗", "ipa": "ˈbætəl", "example": "The battle lasted three days, and many soldiers died.", "translation": "这场战役打了三天，很多士兵战死了。", "cue": "war 是整场战争，battle 是其中的一场战役。重音在前面的 bat。", "answers": ["交战", "作战", "会战"]},
+  {"word": "bomb", "pos": "名词", "meaning": "炸弹", "ipa": "bɑm", "example": "Workers found an old bomb under the bridge.", "translation": "工人们在桥下发现了一枚旧炸弹。", "cue": "结尾的 b 不发音，和学过的 climb 一样。也可作动词，表示「轰炸」。"},
+  {"word": "weapon", "pos": "名词", "meaning": "武器", "ipa": "ˈwɛpən", "example": "A knife can be a dangerous weapon.", "translation": "刀也可能成为危险的武器。", "cue": "ea 读短音，和 head、bread 里的一样。枪、刀、炸弹都算 weapon。", "answers": ["兵器", "凶器"]},
+  {"word": "enemy", "pos": "名词", "meaning": "敌人", "ipa": "ˈɛnəmi", "example": "The two countries were enemies for many years.", "translation": "这两个国家多年来一直是敌人。", "cue": "friend 的反义词。重音在最前面，复数把 y 变成 ies：enemies。", "answers": ["敌军", "仇人", "敌方"]},
+  {"word": "guard", "pos": "名词", "meaning": "警卫；看守", "ipa": "ɡɑrd", "example": "Two guards stood in front of the gate.", "translation": "两名警卫站在大门前。", "cue": "u 不发音，和 card、hard 押韵。也作动词：guard the gate 是「把守大门」。", "answers": ["守卫", "保安", "卫兵"]},
+  {"word": "security", "pos": "名词", "meaning": "安保；安全", "ipa": "sɪˈkjʊrəti", "example": "The building has good security, with cameras on every floor.", "translation": "这栋楼的安保很好，每层都有摄像头。", "cue": "重音在第二个音节 cu。机场「过安检」说 go through security。", "answers": ["保安", "安全措施", "安检"]},
+  {"word": "explode", "pos": "动词", "meaning": "爆炸", "ipa": "ɪkˈsploʊd", "example": "The bomb exploded, but nobody was hurt.", "translation": "炸弹爆炸了，但没有人受伤。", "cue": "ex 是「向外」，一下子向外炸开。重音在后面的 plode，和 road 押韵。", "answers": ["炸开", "爆发"]},
+  {"word": "explosion", "pos": "名词", "meaning": "爆炸；爆炸声", "ipa": "ɪkˈsploʊʒən", "example": "We heard a loud explosion from the factory.", "translation": "我们听到工厂那边传来一声巨大的爆炸声。", "cue": "explode 的名词，de 变成 sion。sion 的读音和 television 的结尾一样。", "answers": ["爆破", "爆炸事件"]},
+  {"word": "killing", "pos": "名词", "meaning": "杀害；凶杀", "ipa": "ˈkɪlɪŋ", "example": "The killing of wild elephants is against the law.", "translation": "杀害野生大象是违法的。", "cue": "kill 加 ing 变成名词，指杀人或杀动物这件事，新闻里常见。", "answers": ["杀戮", "谋杀", "捕杀"]},
+  {"word": "fighting", "pos": "名词", "meaning": "战斗；打斗", "ipa": "ˈfaɪtɪŋ", "example": "The fighting ended when both sides agreed to talk.", "translation": "双方同意谈判后，战斗就结束了。", "cue": "fight 加 ing，指一段时间里的打仗或打架。不可数，不说 a fighting。", "answers": ["打架", "搏斗", "交战"]},
+  {"word": "nuclear", "pos": "形容词", "meaning": "核能的；核的", "ipa": "ˈnukliɚ", "example": "Many countries use nuclear power to make electricity.", "translation": "很多国家用核能发电。", "cue": "三个音节，重音在最前面的 nu。nuclear power 是核能，nuclear weapon 是核武器。", "answers": ["原子能的", "核子的"]},
+  {"word": "escape", "pos": "动词", "meaning": "逃跑；逃脱", "ipa": "ɪˈskeɪp", "example": "The cat escaped through an open window.", "translation": "猫从一扇开着的窗户逃了出去。", "cue": "重音在后面的 scape。escape from 是「从…逃出来」，键盘上的 Esc 键就是它。", "answers": ["逃走", "逃离", "逃出"]}
+ ],
+ "dialogue": {
+  "title": "昨晚的战争片",
+  "scene": "朋友昨晚看了一部战争片，你问他电影怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How was the war movie last night?", "translation": "昨晚的战争片怎么样？"},
+   {"speaker": "B", "text": "It was exciting. It begins with a big battle in the mountains.", "translation": "很精彩。电影一开始就是山里的一场大战。"},
+   {"speaker": "A", "text": "Is there a lot of killing? I don't like that.", "translation": "杀人的场面多吗？我不喜欢那种。"},
+   {"speaker": "B", "text": "Not much. It's more about how the soldiers feel.", "translation": "不多。它讲得更多的是士兵们的感受。"},
+   {"speaker": "A", "text": "That's better. What happens to the main character?", "translation": "那还好。主角后来怎么样了？"},
+   {"speaker": "B", "text": "The enemy catches him. But he escapes at night while the guards are asleep.", "translation": "敌人抓住了他。可他夜里趁看守睡着的时候逃走了。"},
+   {"speaker": "A", "text": "How does he get out?", "translation": "他是怎么出去的？"},
+   {"speaker": "B", "text": "He hides in the back of a truck. Then there's a huge explosion behind him.", "translation": "他藏在一辆卡车的后车厢里。接着他身后发生了大爆炸。"},
+   {"speaker": "A", "text": "Of course. Every war movie has a big explosion.", "translation": "果然。每部战争片都有一场大爆炸。"},
+   {"speaker": "B", "text": "True, but the story is good. You should see it.", "translation": "没错，不过故事很好。你应该去看看。"}
+  ],
+  "questions": [
+   {"question": "电影是怎么开头的？", "options": ["山里的一场大战", "主角被敌人抓住", "一辆卡车爆炸了"], "answer": 0},
+   {"question": "主角是怎么逃出去的？", "options": ["他跳进河里游走了", "他藏在一辆卡车的后车厢里", "朋友夜里来救了他"], "answer": 1},
+   {"question": "朋友觉得这部电影怎么样？", "options": ["杀人的场面太多", "故事很无聊", "故事很好，值得一看"], "answer": 2}
+  ]
+ }
+}

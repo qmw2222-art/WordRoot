@@ -1,0 +1,37 @@
+{
+ "lesson": 125,
+ "title": "为人处世",
+ "words": [
+  {"word": "aggressive", "pos": "形容词", "meaning": "有攻击性的；好斗的", "ipa": "əˈɡrɛsɪv", "example": "He gets aggressive when people disagree with him.", "translation": "别人不同意他的看法时，他就变得很有攻击性。", "cue": "两个 g、两个 s，重音在 gres。说人是爱争爱吵、咄咄逼人，说动物是爱咬人。", "answers": ["咄咄逼人的", "凶的", "强势的", "爱挑衅的"]},
+  {"word": "decent", "pos": "形容词", "meaning": "正派的；像样的", "ipa": "ˈdisənt", "example": "He is a decent man who treats everyone fairly.", "translation": "他为人正派，对谁都很公平。", "cue": "c 读 s，重音在前。说人是正派、厚道；说东西是还不错：a decent meal「像样的一顿饭」。", "answers": ["得体的", "体面的", "正直的", "不错的"]},
+  {"word": "dishonest", "pos": "形容词", "meaning": "不诚实的", "ipa": "dɪˈsɑnəst", "example": "It is dishonest to copy answers from another student.", "translation": "抄别的同学的答案是不诚实的。", "cue": "dis「不」加学过的 honest。h 仍然不发音，读成 dis-onest，重音在 on。", "answers": ["不老实的", "骗人的", "欺诈的", "不正直的"]},
+  {"word": "enthusiasm", "pos": "名词", "meaning": "热情；热忱", "ipa": "ɪnˈθuziˌæzəm", "example": "The new teacher is full of enthusiasm.", "translation": "新来的老师充满热情。", "cue": "重音在 thu，th 要咬舌，结尾 asm 里的 s 读 z 的音。full of enthusiasm「充满热情」。", "answers": ["热心", "热诚", "干劲", "激情"]},
+  {"word": "enthusiastic", "pos": "形容词", "meaning": "热情的；热心的", "ipa": "ɪnˌθuziˈæstɪk", "example": "The kids are enthusiastic about the school trip.", "translation": "孩子们对学校组织的旅行充满热情。", "cue": "enthusiasm 的形容词，重音移到 as 上。be enthusiastic about… 对…很起劲。", "answers": ["热烈的", "积极的", "有热情的", "满腔热情的"]},
+  {"word": "humorous", "pos": "形容词", "meaning": "幽默的", "ipa": "ˈhjumɚəs", "example": "He gave a short, humorous speech at the wedding.", "translation": "他在婚礼上讲了一段简短又幽默的话。", "cue": "学过的 humor 加 ous。比 funny 正式，指说话、写东西有幽默感。重音在最前面。", "answers": ["诙谐的", "风趣的", "有幽默感的", "滑稽的"]},
+  {"word": "lively", "pos": "形容词", "meaning": "活泼的；热闹的", "ipa": "ˈlaɪvli", "example": "She is a lively girl with a loud laugh.", "translation": "她是个活泼的姑娘，笑声很响亮。", "cue": "前半和 five 押韵，不读成动词 live 的音。以 ly 结尾，却是形容词。", "answers": ["有活力的", "活跃的", "生气勃勃的", "充满活力的"]},
+  {"word": "sincere", "pos": "形容词", "meaning": "真诚的；诚恳的", "ipa": "sɪnˈsɪr", "example": "Please accept my sincere apology for the mistake.", "translation": "对于这次的错误，请接受我诚恳的道歉。", "cue": "重音在后面的 cere，和 here 押韵。信的结尾常写的 Sincerely 就是它加 ly。", "answers": ["诚挚的", "真心的", "由衷的", "真挚的"]},
+  {"word": "sensitive", "pos": "形容词", "meaning": "敏感的；体贴的", "ipa": "ˈsɛnsətɪv", "example": "He is sensitive, so be careful what you say.", "translation": "他很敏感，所以你说话要小心。", "cue": "sense「感觉」去 e 加 itive：感觉很灵，也容易受伤。别和学过的 sensible「明智的」弄混。", "answers": ["易受伤的", "善解人意的", "灵敏的"]},
+  {"word": "willing", "pos": "形容词", "meaning": "愿意的；乐意的", "ipa": "ˈwɪlɪŋ", "example": "She is always willing to help new workers.", "translation": "她总是乐意帮助新来的员工。", "cue": "will 加 ing。be willing to do「愿意做」：不一定很想做，但需要时不会拒绝。", "answers": ["情愿的", "心甘情愿的", "自愿的", "肯"]},
+  {"word": "courage", "pos": "名词", "meaning": "勇气", "ipa": "ˈkɝɪdʒ", "example": "It takes courage to say you were wrong.", "translation": "承认自己错了是需要勇气的。", "cue": "学过的 encourage 就是 en 加 courage：给人勇气。结尾 age 读得很轻，像 village。", "answers": ["胆量", "勇敢", "胆子", "魄力"]}
+ ],
+ "dialogue": {
+  "title": "新来的同事",
+  "scene": "公司来了一位新同事杰克，你和另一位同事聊起对他的印象。",
+  "lines": [
+   {"speaker": "A", "text": "What do you think of the new guy, Jack?", "translation": "你觉得新来的那个杰克怎么样？"},
+   {"speaker": "B", "text": "He seems decent. And he's full of enthusiasm.", "translation": "他看起来人挺正派的，而且充满热情。"},
+   {"speaker": "A", "text": "Yes, he's lively and humorous. Everyone laughed at lunch.", "translation": "是啊，他又活泼又幽默。午饭的时候大家都笑了。"},
+   {"speaker": "B", "text": "He's also willing to stay late when we're busy.", "translation": "我们忙的时候，他也愿意留下来加班。"},
+   {"speaker": "A", "text": "But is he a little aggressive in meetings?", "translation": "不过他开会的时候是不是有点咄咄逼人？"},
+   {"speaker": "B", "text": "Not aggressive. He just has the courage to disagree with the boss.", "translation": "不是咄咄逼人。他只是有勇气对老板说不同意。"},
+   {"speaker": "A", "text": "True. And his apology to Lucy yesterday sounded sincere.", "translation": "也是。而且他昨天向露西道歉，听起来很真诚。"},
+   {"speaker": "B", "text": "Right. He's more sensitive than he looks.", "translation": "对。他比看上去更体贴。"},
+   {"speaker": "A", "text": "I think he'll fit in well here.", "translation": "我觉得他会很好地融入这里。"}
+  ],
+  "questions": [
+   {"question": "你们在谈论谁？", "options": ["你们的老板", "新来的同事杰克", "露西的朋友"], "answer": 1},
+   {"question": "同事怎么看杰克在会上的表现？", "options": ["他太好斗了", "他话太少了", "他有勇气不同意老板的意见"], "answer": 2},
+   {"question": "杰克昨天做了什么？", "options": ["向露西道了歉", "和老板吵了一架", "请大家吃了午饭"], "answer": 0}
+  ]
+ }
+}

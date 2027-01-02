@@ -5,6 +5,7 @@ struct SpeakOrTypeField: View {
     let prompt: String
     let submit: (String) -> Void
 
+    @Environment(SpeechPlayer.self) private var speaker
     @State private var checker = SpeechChecker()
     @State private var typed = ""
     @FocusState private var typing: Bool
@@ -14,6 +15,8 @@ struct SpeakOrTypeField: View {
             Button {
                 if checker.isListening { checker.stop() } else {
                     typing = false
+                    // A sentence the phone is still making would otherwise start in the middle of the learner's own.
+                    if let id = speaker.activeID { speaker.stop(id: id) }
                     Task { await checker.listen { heard in if !heard.isEmpty { submit(heard) } } }
                 }
             } label: {

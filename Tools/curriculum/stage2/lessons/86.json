@@ -1,0 +1,39 @@
+{
+ "lesson": 86,
+ "title": "乡下和野外",
+ "words": [
+  {"word": "soil", "pos": "名词", "meaning": "土壤；泥土", "ipa": "sɔɪl", "example": "The soil here is good for growing vegetables.", "translation": "这里的土壤很适合种蔬菜。", "cue": "种东西用的土。就是 oil 前面加一个 s，两个词押韵。", "answers": ["土", "土地"]},
+  {"word": "mud", "pos": "名词", "meaning": "泥；烂泥", "ipa": "mʌd", "example": "His boots were covered in mud after the rain.", "translation": "雨后他的靴子上全是泥。", "cue": "土加上水就成了 mud。u 读 cup 里的短音，形容词是 muddy「泥泞的」。", "answers": ["泥巴", "泥浆", "淤泥"]},
+  {"word": "dirt", "pos": "名词", "meaning": "污垢；尘土", "ipa": "dɝt", "example": "Wash the dirt off your hands before dinner.", "translation": "吃晚饭前把手上的脏东西洗掉。", "cue": "dirty「脏的」就是 dirt 加 y。dirt 是手上、地上的脏东西，也指松散的干土。", "answers": ["脏东西", "灰尘", "泥土", "污物"]},
+  {"word": "shell", "pos": "名词", "meaning": "贝壳；壳", "ipa": "ʃɛl", "example": "The children collected shells on the beach.", "translation": "孩子们在海滩上捡贝壳。", "cue": "海边的贝壳、鸡蛋和坚果的硬壳都叫 shell。比 sell 多一个 h，开头读 sh。", "answers": ["外壳", "硬壳", "蛋壳"]},
+  {"word": "fur", "pos": "名词", "meaning": "（动物的）软毛；毛皮", "ipa": "fɝ", "example": "The cat has soft white fur.", "translation": "这只猫有一身柔软的白毛。", "cue": "猫狗身上的毛叫 fur，人的头发是 hair。ur 读卷舌音，和 her 押韵。", "answers": ["毛", "皮毛", "动物的毛"]},
+  {"word": "path", "pos": "名词", "meaning": "小路；小径", "ipa": "pæθ", "example": "Follow this path through the woods to the lake.", "translation": "沿着这条小路穿过树林就到湖边了。", "cue": "人走出来的小路，比 road 窄。a 读 cat 里的音，结尾是咬舌的 th。", "answers": ["小道", "路", "路线"]},
+  {"word": "countryside", "pos": "名词", "meaning": "乡下；农村", "ipa": "ˈkʌntriˌsaɪd", "example": "We love walking in the countryside on weekends.", "translation": "我们周末喜欢在乡下散步。", "cue": "country 加 side。城市外面有田有树的地方，前面要加 the：in the countryside。", "answers": ["乡村", "乡间", "郊外"]},
+  {"word": "cottage", "pos": "名词", "meaning": "小屋；村舍", "ipa": "ˈkɑtɪdʒ", "example": "They stayed in a small cottage by the sea.", "translation": "他们住在海边的一间小屋里。", "cue": "乡下的小房子，常用来度假。结尾 age 读得很轻，和 village 的结尾一样。", "answers": ["农舍", "乡间小屋", "小别墅"]},
+  {"word": "tent", "pos": "名词", "meaning": "帐篷", "ipa": "tɛnt", "example": "We put up our tent next to the river.", "translation": "我们把帐篷搭在了河边。", "cue": "ten 加一个 t。搭帐篷是 put up a tent，收帐篷是 take down a tent。", "answers": ["帐子", "营帐"]},
+  {"word": "rope", "pos": "名词", "meaning": "绳子；绳索", "ipa": "roʊp", "example": "He tied the boat to a tree with a rope.", "translation": "他用绳子把船系在一棵树上。", "cue": "比 string 粗得多，能拉船、能爬山。和 hope 押韵，结尾的 e 不发音。", "answers": ["绳", "粗绳", "缆绳"]},
+  {"word": "hunt", "pos": "动词", "meaning": "打猎；寻找", "ipa": "hʌnt", "example": "In the past, people hunted animals for food.", "translation": "过去，人们猎捕动物作为食物。", "cue": "追着抓野生动物。也可以是「到处找」：hunt for a job 是「找工作」。", "answers": ["狩猎", "猎捕", "搜寻"]},
+  {"word": "gather", "pos": "动词", "meaning": "收集；聚集", "ipa": "ˈɡæðɚ", "example": "We gathered some dry wood to make a fire.", "translation": "我们捡了些干木柴来生火。", "cue": "把东西一点点收到一起，人聚到一起也用它。th 读浊音，和 father 里的一样。", "answers": ["采集", "搜集", "集合", "聚拢"]}
+ ],
+ "dialogue": {
+  "title": "在野外搭帐篷",
+  "scene": "周末你和朋友到乡下露营，正在找地方搭帐篷。",
+  "lines": [
+   {"speaker": "A", "text": "I love the countryside. The air is so fresh.", "translation": "我真喜欢乡下。空气多新鲜啊。"},
+   {"speaker": "B", "text": "Me too. Let's put up the tent right here.", "translation": "我也是。我们就把帐篷搭在这儿吧。"},
+   {"speaker": "A", "text": "Not here. The ground is all mud after the rain.", "translation": "这儿不行。下过雨，地上全是泥。"},
+   {"speaker": "B", "text": "OK. How about next to that path, under the trees?", "translation": "好吧。那条小路旁边的树下怎么样？"},
+   {"speaker": "A", "text": "Good. The soil is dry there. Do you have the rope?", "translation": "不错，那里的土是干的。绳子在你那儿吗？"},
+   {"speaker": "B", "text": "Yes. Can you gather some wood for the fire?", "translation": "在。你能去捡些木柴来生火吗？"},
+   {"speaker": "A", "text": "Sure. Hey, look at that little animal! Its fur is all white.", "translation": "没问题。嘿，你看那只小动物！它的毛全是白的。"},
+   {"speaker": "B", "text": "Don't frighten it. We're not here to hunt.", "translation": "别吓着它。我们可不是来打猎的。"},
+   {"speaker": "A", "text": "I know. Next time, can we stay in a warm cottage?", "translation": "我知道。下次我们能住暖和的小屋吗？"},
+   {"speaker": "B", "text": "No way. Sleeping outdoors is the best part.", "translation": "才不要呢。睡在野外才是最棒的。"}
+  ],
+  "questions": [
+   {"question": "为什么不把帐篷搭在朋友一开始说的地方？", "options": ["那里离小路太远", "雨后地上全是泥", "那里没有树"], "answer": 1},
+   {"question": "朋友请你去做什么？", "options": ["捡些木柴来生火", "去买一根绳子", "去找一间小屋"], "answer": 0},
+   {"question": "你下次想怎么样？", "options": ["再来这里搭帐篷", "去打猎", "住在暖和的小屋里"], "answer": 2}
+  ]
+ }
+}

@@ -1,8 +1,14 @@
-"""Build the second-stage course (common Oxford A1–A2 words the 100-day course does not teach).
+"""Build the course that follows the 100 days (the Oxford 3000 words the 100-day course does not teach).
+
+The course comes in parts, one after another in the same list of lessons:
+  a    A1–A2 words, lessons 1–74
+  b1   B1 words, from lesson 75
+  b2   B2 words, after the B1 lessons
 
 Sources, all in this folder:
   oxford-a1-a2.tsv   the Oxford 3000 headwords at A1–A2
-  plan.tsv           lesson number | title | the lesson's words, in teaching order
+  oxford-b1-b2.tsv   the Oxford 3000 headwords at B1–B2
+  plan.tsv           lesson number | title | the lesson's words, in teaching order; a line "@b1" starts a part
   lessons/NN.json    the authored entries and the dialogue of lesson NN
 
 Output: WordRoot/Content/stage2-words.json (ids "stage2.<slug>") and stage2-course.json.
@@ -12,7 +18,7 @@ Usage: python3 Tools/curriculum/stage2/build_stage2.py            write the two 
        python3 Tools/curriculum/stage2/build_stage2.py --check --lesson 7   validate one lesson file only
        python3 Tools/curriculum/stage2/build_stage2.py --gap      print the gap computation
 
-An example sentence may only use first-stage words, second-stage words of earlier lessons, and the
+An example sentence may only use first-stage words, the words of earlier lessons of this course, and the
 words of its own lesson up to and including the one it illustrates. A dialogue may use every word
 of its own lesson. Nothing here edits basic-850.json, the 100-day path or the cut candidates.
 """
@@ -29,27 +35,41 @@ CONTENT = ROOT / "WordRoot" / "Content"
 sys.path.insert(0, str(HERE.parent))
 from validate_content import ALWAYS_KNOWN, stems  # noqa: E402
 
-LEVELS = ("A1", "A2")
+# A part closes the gap at its levels. Lessons of a part with a title carry it, so the app can list the parts apart.
+PARTS = {
+    "a": {"title": None, "levels": ("A1", "A2"), "list": "oxford-a1-a2.tsv", "category": "第二阶段常用词",
+          "lines": range(6, 9), "questions": 2},
+    "b1": {"title": "B1 词汇", "levels": ("B1",), "list": "oxford-b1-b2.tsv", "category": "B1 词汇",
+           "lines": range(8, 11), "questions": 3},
+    "b2": {"title": "B2 词汇", "levels": ("B2",), "list": "oxford-b1-b2.tsv", "category": "B2 词汇",
+           "lines": range(8, 11), "questions": 3},
+}
 # The same word under another spelling. The first stage already teaches the right-hand side,
 # or (None) the gap itself keeps the other spelling.
 ALIASES = {"OK": "okay", "colour": "color", "grey": "gray", "behaviour": "behavior", "traveller": "traveler",
-           "programme": None, "practise": None}
+           "programme": None, "practise": None, "enquiry": None, "disc": None}
 # The course uses American pronunciation, so these headwords take their American spelling.
 AMERICAN = {"centre": "center", "favourite": "favorite", "jewellery": "jewelry", "kilometre": "kilometer",
             "metre": "meter", "neighbour": "neighbor", "theatre": "theater", "maths": "math", "mum": "mom",
-            "per cent": "percent"}
+            "per cent": "percent",
+            "analyse": "analyze", "coloured": "colored", "favour": "favor", "neighbourhood": "neighborhood",
+            "tyre": "tire", "backwards": "backward",
+            "defence": "defense", "honour": "honor", "humour": "humor", "labour": "labor", "licence": "license",
+            "judgement": "judgment", "offence": "offense", "afterwards": "afterward", "downwards": "downward",
+            "upwards": "upward"}
 # British words in the Oxford list. The course teaches American English, so each one gives way to the
 # American word, or (None) is left out because the gap already teaches the American word.
 BRITISH = {"biscuit": "cookie", "cinema": "movie theater", "rubbish": "garbage", "bin": "trash",
            "trainer": "sneaker", "mobile": "cell phone", "term": "semester", "railway": "railroad",
            "underground": "subway", "towards": "toward", "any more": "anymore", "washing": "laundry",
-           "lorry": None, "petrol": None, "pub": None}
+           "lorry": None, "petrol": None, "pub": None, "queue": None}
 # American words the Oxford list has no entry for.
 AMERICAN_ONLY = ("fries",)
 LESSON_SIZES = (11, 12)
-LINE_COUNTS = range(6, 9)
 MAX_CUE_LENGTH = 60
-CATEGORY = "第二阶段常用词"
+# The coach voice reads the cue and the meaning aloud. It reads Chinese, English words and plain
+# punctuation, and nothing else: a phonetic symbol in a cue would be spoken as noise or stop the render.
+NOT_READ_ALOUD = re.compile(r"[^一-鿿A-Za-z0-9 ,.'’!?\-。，、「」：；…（）！？]")
 # Given names and place names a dialogue may use without teaching them.
 NAMES = set("tom anna amy ben lucy sam mary john lily jack emma david china chinese english england london "
             "beijing shanghai america american paris france".split())
@@ -80,14 +100,16 @@ def cut_candidates():
     return {row.lower() for row in rows if row and not row.startswith("#") and row.lower() not in ("word", "id")}
 
 
-def gap_words():
-    taken = {w["word"].lower() for w in first_stage()}
+def gap_words(key="a", earlier=()):
+    """The headwords at the part's levels that neither the first stage nor an earlier part teaches."""
+    part = PARTS[key]
+    taken = {w["word"].lower() for w in first_stage()} | {w.lower() for w in earlier}
     gap, dropped = [], []
-    for line in (HERE / "oxford-a1-a2.tsv").read_text().splitlines():
+    for line in (HERE / part["list"]).read_text().splitlines():
         if not line.strip() or line.startswith("#"):
             continue
         word, level = line.split("|")
-        if level not in LEVELS:
+        if level not in part["levels"]:
             continue
         if word.lower() in taken:
             continue
@@ -99,17 +121,28 @@ def gap_words():
                 dropped.append(word)
                 continue
             word = BRITISH[word]
-        gap.append(AMERICAN.get(word, word))
-    return gap + list(AMERICAN_ONLY), dropped
+        word = AMERICAN.get(word, word)
+        if word.lower() in taken:
+            # The American spelling is already taught, as with humour and humor.
+            dropped.append(word)
+            continue
+        gap.append(word)
+    return gap + (list(AMERICAN_ONLY) if key == "a" else []), dropped
 
 
 def read_plan():
-    lessons = []
+    lessons, part = [], "a"
     for line in (HERE / "plan.tsv").read_text().splitlines():
         if not line.strip() or line.startswith("#"):
             continue
+        if line.startswith("@"):
+            part = line[1:].strip()
+            if part not in PARTS:
+                raise SystemExit(f"plan.tsv: unknown part {line!r}")
+            continue
         number, title, words = line.split("|")
-        lessons.append({"lesson": int(number), "title": title.strip(), "words": [w.strip() for w in words.split(",")]})
+        lessons.append({"lesson": int(number), "title": title.strip(), "part": part,
+                        "words": [w.strip() for w in words.split(",")]})
     return lessons
 
 
@@ -171,18 +204,22 @@ def check_lesson(plan, source, known_before, ipa_letters, problems):
         cue = entry.get("cue", "")
         if not re.search(r"[一-鿿]", cue) or len(cue) > MAX_CUE_LENGTH or "\n" in cue:
             problems.append(f"{spot}: the cue must be one Chinese sentence of at most {MAX_CUE_LENGTH} characters")
+        stray = sorted(set(NOT_READ_ALOUD.findall(cue + entry.get("meaning", ""))))
+        if stray:
+            problems.append(f"{spot}: the cue and the meaning are read aloud, and the voice cannot read {stray}")
         if not re.search(r"[一-鿿]", entry.get("meaning", "")) or not re.search(r"[一-鿿]", entry.get("translation", "")):
             problems.append(f"{spot}: meaning and translation must be Chinese")
     dialogue = source.get("dialogue", {})
     lines, questions = dialogue.get("lines", []), dialogue.get("questions", [])
+    part = PARTS[plan["part"]]
     if not dialogue.get("title") or not dialogue.get("scene"):
         problems.append(f"{where}: the dialogue needs a title and a scene")
-    if len(lines) not in LINE_COUNTS:
-        problems.append(f"{where}: the dialogue needs 6-8 lines, has {len(lines)}")
+    if len(lines) not in part["lines"]:
+        problems.append(f"{where}: the dialogue needs {part['lines'][0]}-{part['lines'][-1]} lines, has {len(lines)}")
     if any(l.get("speaker") not in ("A", "B") or not l.get("text") or not l.get("translation") for l in lines):
         problems.append(f"{where}: every line needs speaker A/B, text and translation")
-    if len(questions) != 2:
-        problems.append(f"{where}: the dialogue needs 2 questions")
+    if len(questions) != part["questions"]:
+        problems.append(f"{where}: the dialogue needs {part['questions']} questions")
     for q in questions:
         options = q.get("options", [])
         if not q.get("question") or len(options) != 3 or len(set(options)) != 3 or q.get("answer") not in (0, 1, 2):
@@ -207,7 +244,7 @@ def build(lessons_plan):
             item = {
                 "id": "stage2." + slug(entry["word"]), "word": entry["word"], "meaning": shown,
                 "pronunciation": entry["ipa"], "example": entry["example"], "translation": entry["translation"],
-                "memoryCue": entry["cue"], "category": CATEGORY, "lesson": plan["lesson"],
+                "memoryCue": entry["cue"], "category": PARTS[plan["part"]]["category"], "lesson": plan["lesson"],
                 "partOfSpeech": entry["pos"], "acceptedAnswers": answers + ([shown] if len(senses) > 1 else []),
                 "formation": f"{entry['word']} · {shown}", "explanation": entry["cue"],
             }
@@ -216,11 +253,15 @@ def build(lessons_plan):
             words.append(item)
             ids.append(item["id"])
         dialogue = source["dialogue"]
-        course.append({
-            "lesson": plan["lesson"], "title": plan["title"], "wordIDs": ids,
+        lesson = {"lesson": plan["lesson"], "title": plan["title"]}
+        if PARTS[plan["part"]]["title"]:
+            lesson["part"] = PARTS[plan["part"]]["title"]
+        lesson.update({
+            "wordIDs": ids,
             "dialogue": {"day": plan["lesson"], "title": dialogue["title"], "scene": dialogue["scene"],
                          "lines": dialogue["lines"], "questions": dialogue["questions"]},
         })
+        course.append(lesson)
     return words, course
 
 
@@ -233,12 +274,21 @@ def main():
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--lesson", type=int, help="with --check: validate this lesson file only")
     parser.add_argument("--gap", action="store_true")
+    parser.add_argument("--part", choices=sorted(PARTS), default="a", help="with --gap: the part to print")
     args = parser.parse_args()
 
     stage1 = first_stage()
-    gap, dropped = gap_words()
     plan = read_plan()
+    order = list(PARTS)
+    if [order.index(lesson["part"]) for lesson in plan] != sorted(order.index(lesson["part"]) for lesson in plan):
+        raise SystemExit("plan.tsv: the parts must follow one another in the order a, b1, b2")
+    gaps, earlier = {}, []
+    for key in order:
+        gaps[key] = gap_words(key, earlier)
+        # A part that is not planned yet leaves its words to be taught later.
+        earlier += [w for lesson in plan if lesson["part"] == key for w in lesson["words"]]
     if args.gap:
+        gap, dropped = gaps[args.part]
         print(f"{len(gap)} gap words, {len(dropped)} dropped as aliases or British words: {', '.join(dropped)}")
         print(", ".join(gap))
         return 0
@@ -267,9 +317,16 @@ def main():
         problems.append(f"already taught in the first stage: {clash}")
     if {"stage2." + s for s in slugs} & taken_ids:
         problems.append("a stage2 id is already used by the first stage")
-    if set(planned) != set(gap):
-        problems.append(f"plan.tsv and the gap differ: only planned {sorted(set(planned) - set(gap))}, "
-                        f"only in the gap {sorted(set(gap) - set(planned))}")
+    for key in order:
+        in_part = {w for lesson in plan if lesson["part"] == key for w in lesson["words"]}
+        gap = set(gaps[key][0])
+        if not in_part:
+            if key != "a":
+                notes.append(f"part {key} is not planned yet: {len(gap)} words wait")
+            continue
+        if in_part != gap:
+            problems.append(f"plan.tsv and the gap of part {key} differ: only planned {sorted(in_part - gap)}, "
+                            f"only in the gap {sorted(gap - in_part)}")
     cut = cut_candidates()
     if cut is None:
         notes.append("cut-candidates-v2.tsv is not in the repository: the clash check against it did not run")

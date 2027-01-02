@@ -1,0 +1,38 @@
+{
+ "lesson": 155,
+ "title": "至关重要的",
+ "words": [
+  {"word": "crucial", "pos": "形容词", "meaning": "至关重要的；关键的", "ipa": "ˈkruʃəl", "example": "The next game is crucial for our team.", "translation": "下一场比赛对我们队至关重要。", "cue": "比 important 强得多，意思是「成败就看这个」。结尾 cial 的读法和 special 的结尾一样。", "answers": ["关键性的", "决定性的", "极其重要的"]},
+  {"word": "vital", "pos": "形容词", "meaning": "极其重要的；必不可少的", "ipa": "ˈvaɪtəl", "example": "Clean water is vital for our health.", "translation": "干净的水对我们的健康必不可少。", "cue": "词根 vit 是「生命」，学过的 vitamin 也来自它。像命一样少不了：vital for 或 vital to。", "answers": ["至关重要的", "生命攸关的", "不可缺少的"]},
+  {"word": "fundamental", "pos": "形容词", "meaning": "根本的；基本的", "ipa": "ˌfʌndəˈmɛntəl", "example": "There is a fundamental difference between the two plans.", "translation": "这两个计划有根本的区别。", "cue": "比学过的 basic 更正式，指最底层、最根本的。重音在 men：fun-da-MEN-tal。", "answers": ["基础的", "根本性的", "最基本的"]},
+  {"word": "prime", "pos": "形容词", "meaning": "首要的；主要的；最好的", "ipa": "praɪm", "example": "Our prime concern is the safety of the children.", "translation": "我们首要的考虑是孩子们的安全。", "cue": "和 time 押韵，意思是「排在第一的」。prime time 是电视的黄金时段。", "answers": ["最重要的", "第一位的", "头等的"]},
+  {"word": "core", "pos": "形容词", "meaning": "核心的；最重要的", "ipa": "kɔr", "example": "Reading and math are core skills for every child.", "translation": "阅读和数学是每个孩子的核心技能。", "cue": "和 more 押韵。本是名词「果核、核心」，苹果核叫 apple core。放在名词前是「核心的」。", "answers": ["核心", "中心的", "主要的"]},
+  {"word": "massive", "pos": "形容词", "meaning": "巨大的；大量的", "ipa": "ˈmæsɪv", "example": "They live in a massive house with twenty rooms.", "translation": "他们住在一栋巨大的房子里，有二十个房间。", "cue": "学过的 mass 加 ive。又大又重、分量十足，比 big 强得多，和 huge 差不多。", "answers": ["庞大的", "极大的", "大规模的"]},
+  {"word": "vast", "pos": "形容词", "meaning": "广阔的；巨大的", "ipa": "væst", "example": "From the plane we could see a vast forest below.", "translation": "从飞机上，我们能看到下面一片广阔的森林。", "cue": "和 last、past 押韵。多指面积或数量大得望不到边。the vast majority 是「绝大多数」。", "answers": ["辽阔的", "广大的", "大量的"]},
+  {"word": "grand", "pos": "形容词", "meaning": "宏伟的；盛大的", "ipa": "ɡrænd", "example": "They had their wedding in a grand old hotel.", "translation": "他们在一家气派的老酒店办了婚礼。", "cue": "grandfather 里的 grand 就是它，本义「大」。形容建筑、场面气派：a grand hotel。", "answers": ["壮丽的", "气派的", "豪华的", "隆重的"]},
+  {"word": "extraordinary", "pos": "形容词", "meaning": "非凡的；不同寻常的", "ipa": "ɪkˈstrɔrdəˌnɛri", "example": "She has an extraordinary memory for names.", "translation": "她记名字的本领非同一般。", "cue": "extra（超出）加 ordinary（普通），超出普通就是非凡。读的时候 a 不出声，重音在 or。", "answers": ["特别的", "非同寻常的", "了不起的", "卓越的"]},
+  {"word": "unique", "pos": "形容词", "meaning": "独特的；独一无二的", "ipa": "juˈnik", "example": "No two people have the same voice. Each voice is unique.", "translation": "没有两个人的声音是一样的，每个声音都独一无二。", "cue": "uni 是「一」，世上只此一个。结尾 que 读 k，和学过的 technique 一样，重音在后。", "answers": ["唯一的", "独有的", "特有的"]},
+  {"word": "dramatic", "pos": "形容词", "meaning": "急剧的；戏剧性的", "ipa": "drəˈmætɪk", "example": "There was a dramatic change in the weather last night.", "translation": "昨晚天气发生了剧烈的变化。", "cue": "学过的 drama 加 tic，像戏里的转折一样又突然又惊人。重音移到 ma 上，a 读得像 cat 里的 a。", "answers": ["剧烈的", "突然的", "戏剧般的", "引人注目的"]},
+  {"word": "intense", "pos": "形容词", "meaning": "强烈的；剧烈的", "ipa": "ɪnˈtɛns", "example": "The heat was so intense that we stayed inside.", "translation": "热得太厉害了，我们只好待在屋里。", "cue": "指程度极强：intense heat 是酷热，intense pain 是剧痛。重音在后面的 tense。", "answers": ["极度的", "激烈的", "紧张的", "高强度的"]}
+ ],
+ "dialogue": {
+  "title": "新图书馆",
+  "scene": "城里新开了一座图书馆，你向去过的朋友打听。",
+  "lines": [
+   {"speaker": "A", "text": "Have you been to the new city library? I hear it's massive.", "translation": "你去过新的市图书馆吗？听说特别大。"},
+   {"speaker": "B", "text": "Yes, I went to the grand opening on Saturday.", "translation": "去过，我星期六去参加了盛大的开馆仪式。"},
+   {"speaker": "A", "text": "What makes it so special?", "translation": "它特别在哪里？"},
+   {"speaker": "B", "text": "The design is unique. The roof looks like an open book.", "translation": "设计很独特，屋顶像一本打开的书。"},
+   {"speaker": "A", "text": "And inside?", "translation": "里面呢？"},
+   {"speaker": "B", "text": "There's a vast reading room with an extraordinary view of the river.", "translation": "有一间特别宽敞的阅览室，看出去的河景美极了。"},
+   {"speaker": "A", "text": "Wow. Is it easy to find a quiet seat?", "translation": "哇。安静的座位好找吗？"},
+   {"speaker": "B", "text": "That's the crucial question! Go early. By eleven it's full.", "translation": "这才是关键问题！要早点去，到十一点就坐满了。"},
+   {"speaker": "A", "text": "Good tip. A quiet place is vital when I study for exams.", "translation": "好建议。我备考的时候，安静的地方必不可少。"}
+  ],
+  "questions": [
+   {"question": "新图书馆的设计有什么独特之处？", "options": ["整面墙都是玻璃", "屋顶像一本打开的书", "外形像一艘船"], "answer": 1},
+   {"question": "朋友建议你怎样才能找到安静的座位？", "options": ["提前在网上订座", "等到星期六再去", "早点去"], "answer": 2},
+   {"question": "你为什么很需要一个安静的地方？", "options": ["要复习准备考试", "要在那里写小说", "想在那里睡午觉"], "answer": 0}
+  ]
+ }
+}

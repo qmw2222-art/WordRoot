@@ -1,0 +1,39 @@
+{
+ "lesson": 115,
+ "title": "扩大和分开",
+ "words": [
+  {"word": "expand", "pos": "动词", "meaning": "扩大；扩展", "ipa": "ɪkˈspænd", "example": "The company plans to expand into three new cities.", "translation": "这家公司计划把业务扩展到三个新城市。", "cue": "ex 是「向外」，向外变大。学过的 expansion 是它的名词。重音在后面的 pand。", "answers": ["扩张", "扩充", "膨胀"]},
+  {"word": "combine", "pos": "动词", "meaning": "混合；结合", "ipa": "kəmˈbaɪn", "example": "Combine the eggs and sugar in a large bowl.", "translation": "把鸡蛋和糖放在一个大碗里混合。", "cue": "com 是「一起」，把两样东西合到一起。重音在后面的 bine，和 line 押韵。", "answers": ["合并", "组合", "联合"]},
+  {"word": "divide", "pos": "动词", "meaning": "划分；分开；除", "ipa": "dɪˈvaɪd", "example": "The teacher divided the class into four groups.", "translation": "老师把全班分成了四个小组。", "cue": "把一个整体分成几份，常说 divide … into。算术里的「除以」是 divided by。", "answers": ["分", "分成", "分配"]},
+  {"word": "spread", "pos": "动词", "meaning": "传播；蔓延；涂", "ipa": "sprɛd", "example": "The news spread quickly through the village.", "translation": "消息很快在村子里传开了。", "cue": "ea 读短音，和 bread 押韵。过去式不变，还是 spread。把黄油涂在面包上也用它。", "answers": ["扩散", "传开", "散布", "展开"]},
+  {"word": "remain", "pos": "动词", "meaning": "保持；仍然是；留下", "ipa": "rɪˈmeɪn", "example": "The store will remain open until midnight.", "translation": "这家店会一直开到午夜。", "cue": "比 stay 正式。后面加形容词表示「保持不变」：remain open、remain quiet。", "answers": ["依然", "继续", "逗留", "剩下"]},
+  {"word": "occur", "pos": "动词", "meaning": "发生", "ipa": "əˈkɝ", "example": "The accident occurred at about six in the morning.", "translation": "事故发生在早上六点左右。", "cue": "比 happen 正式，新闻和报告里常用。重音在后面，过去式双写 r：occurred。", "answers": ["出现", "产生"]},
+  {"word": "indicate", "pos": "动词", "meaning": "表明；显示", "ipa": "ˈɪndəˌkeɪt", "example": "A red light indicates that the door is not closed.", "translation": "红灯亮表示门没有关好。", "cue": "比 show 正式，意思是「指给你看、让你知道」。重音在最前面的 in。", "answers": ["表示", "指出", "指示", "说明"]},
+  {"word": "highlight", "pos": "动词", "meaning": "强调；突出", "ipa": "ˈhaɪˌlaɪt", "example": "The report highlights the need for more teachers.", "translation": "这份报告强调需要更多的教师。", "cue": "high 加 light，打上亮光让人注意到。作名词是「最精彩的部分」。", "answers": ["使突出", "着重指出", "标出"]},
+  {"word": "concentrate", "pos": "动词", "meaning": "集中注意力；专心", "ipa": "ˈkɑnsənˌtreɪt", "example": "I can't concentrate with all this noise.", "translation": "这么吵，我没法集中注意力。", "cue": "中间的 centr 就是 center「中心」，把注意力收到一点上。concentrate on 是「专心于」。", "answers": ["专注", "集中", "全神贯注"]},
+  {"word": "contrast", "pos": "名词", "meaning": "对比；差别", "ipa": "ˈkɑntræst", "example": "I like the contrast between the white walls and the dark floor.", "translation": "我喜欢白墙和深色地板之间的对比。", "cue": "作名词重音在前面的 con，作动词重音在后面。in contrast 是「相比之下」。", "answers": ["反差", "对照", "差异"]},
+  {"word": "consist", "pos": "动词", "meaning": "由…组成", "ipa": "kənˈsɪst", "example": "The team consists of four doctors and six nurses.", "translation": "这个团队由四名医生和六名护士组成。", "cue": "总是和 of 连用：consist of。不用被动，不说 is consisted of。重音在后面。", "answers": ["组成", "构成", "由…构成", "包括"]},
+  {"word": "assist", "pos": "动词", "meaning": "协助；帮助", "ipa": "əˈsɪst", "example": "A nurse assisted the doctor during the operation.", "translation": "手术中，一名护士协助了医生。", "cue": "比 help 正式。学过的 assistant「助手」就是从它来的。重音在后面的 sist。", "answers": ["援助", "辅助", "帮忙"]}
+ ],
+ "dialogue": {
+  "title": "一起准备报告",
+  "scene": "你和同事要在周五前交一份报告，正在商量怎么分工。",
+  "lines": [
+   {"speaker": "A", "text": "The company wants to expand next year. We need to finish the report by Friday.", "translation": "公司明年想扩大规模。我们得在周五前完成这份报告。"},
+   {"speaker": "B", "text": "That's a lot of work. Let's divide it into two parts.", "translation": "工作量不小。我们把它分成两部分吧。"},
+   {"speaker": "A", "text": "Good idea. I'll write about the new stores. Can you do the numbers?", "translation": "好主意。我来写新店的部分。数字你来做行吗？"},
+   {"speaker": "B", "text": "Sure. Should we combine everything into one file at the end?", "translation": "没问题。最后要不要把所有内容合并成一个文件？"},
+   {"speaker": "A", "text": "Yes. And please highlight the most important numbers.", "translation": "要。另外请把最重要的数字标出来。"},
+   {"speaker": "B", "text": "Okay. The numbers indicate that sales are growing fast.", "translation": "好。数字显示销售额增长得很快。"},
+   {"speaker": "A", "text": "Great. Can anyone assist us with the pictures?", "translation": "太好了。有人能协助我们处理图片吗？"},
+   {"speaker": "B", "text": "Lucy can. But I can't concentrate here. It's too noisy.", "translation": "露西可以。不过我在这儿没法专心，太吵了。"},
+   {"speaker": "A", "text": "Then let's work in the meeting room. It will remain empty all afternoon.", "translation": "那我们去会议室做吧。那里整个下午都空着。"},
+   {"speaker": "B", "text": "Perfect. Let's go.", "translation": "太好了。走吧。"}
+  ],
+  "questions": [
+   {"question": "他们打算怎么完成这份报告？", "options": ["请露西全部写完", "周五以后再开始写", "分成两部分，各做一部分"], "answer": 2},
+   {"question": "同事负责哪一部分？", "options": ["新店的情况", "数字", "图片"], "answer": 1},
+   {"question": "他们为什么要去会议室？", "options": ["这里太吵，同事没法专心", "要在那里开会", "露西在那里等他们"], "answer": 0}
+  ]
+ }
+}

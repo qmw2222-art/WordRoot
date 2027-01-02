@@ -1,0 +1,36 @@
+{
+ "lesson": 94,
+ "title": "尽管、除非、因此",
+ "words": [
+  {"word": "despite", "pos": "介词", "meaning": "尽管；不管", "ipa": "dɪˈspaɪt", "example": "We went for a walk despite the heavy rain.", "translation": "尽管雨很大，我们还是出去散步了。", "cue": "后面直接跟名词，不加 of：despite the rain。although 后面才跟完整的句子。", "answers": ["虽然", "不顾", "即使"]},
+  {"word": "therefore", "pos": "副词", "meaning": "因此；所以", "ipa": "ˈðɛrˌfɔr", "example": "He was sick and therefore could not come to work.", "translation": "他病了，因此不能来上班。", "cue": "there 加 fore，意思同 so，但更正式，多用在书面语里。重音在前面的 there。", "answers": ["因而", "于是"]},
+  {"word": "unless", "pos": "连词", "meaning": "除非；如果不", "ipa": "ənˈlɛs", "example": "You will be late unless you leave right now.", "translation": "除非你现在就走，否则你会迟到。", "cue": "相当于 if…not：unless you leave 就是 if you don't leave。重音在 less。", "answers": ["要是不", "若不"]},
+  {"word": "whether", "pos": "连词", "meaning": "是否", "ipa": "ˈwɛðɚ", "example": "I don't know whether she will come tonight.", "translation": "我不知道她今晚会不会来。", "cue": "读音和 weather「天气」一样，注意拼写。常说 whether…or not「是不是」。", "answers": ["是不是"]},
+  {"word": "whatever", "pos": "代词", "meaning": "无论什么；任何…的东西", "ipa": "ˌwʌtˈɛvɚ", "example": "Whatever happens, I will always help you.", "translation": "无论发生什么，我都会帮你。", "cue": "what 加 ever，ever 表示「无论」。下一个词 whenever 也是这样造出来的。", "answers": ["不管什么", "不论什么", "任何事物"]},
+  {"word": "whenever", "pos": "连词", "meaning": "无论何时；每当", "ipa": "wɛˈnɛvɚ", "example": "Call me whenever you need help.", "translation": "无论什么时候需要帮忙，都可以给我打电话。", "cue": "when 加 ever。也表示「每次…都」：whenever it rains「每次下雨」。重音在 ev。", "answers": ["不管什么时候", "随时", "每次"]},
+  {"word": "within", "pos": "介词", "meaning": "在…之内；不超过", "ipa": "wɪˈðɪn", "example": "The package will arrive within three days.", "translation": "包裹会在三天之内送到。", "cue": "with 加 in。within three days 是「三天之内」，in three days 多指「三天之后」。", "answers": ["在…以内", "在…内", "之内"]},
+  {"word": "throughout", "pos": "介词", "meaning": "自始至终；遍及", "ipa": "θruˈaʊt", "example": "It rained heavily throughout the night.", "translation": "大雨下了整整一夜。", "cue": "through 加 out，从头穿到尾。throughout the year 是「一整年」，重音在 out。", "answers": ["贯穿", "整个…期间", "到处", "各处"]},
+  {"word": "upon", "pos": "介词", "meaning": "在…上；一…就", "ipa": "əˈpɑn", "example": "The old castle stands upon a hill.", "translation": "那座古老的城堡矗立在一座小山上。", "cue": "up 加 on，意思同 on，但更正式。故事开头常说 once upon a time「很久以前」。", "answers": ["在…之上", "在…上面"]},
+  {"word": "nor", "pos": "连词", "meaning": "也不", "ipa": "nɔr", "example": "Neither my brother nor my sister can drive.", "translation": "我哥哥和我姐姐都不会开车。", "cue": "最常见的是 neither A nor B「A 和 B 都不」。单独用时后面要倒装：nor do I。", "answers": ["也没有", "也不是", "又不"]},
+  {"word": "indeed", "pos": "副词", "meaning": "的确；确实", "ipa": "ɪnˈdid", "example": "It was indeed a very cold winter.", "translation": "那的确是一个非常寒冷的冬天。", "cue": "in 加 deed「事实」，就是「事实上、确实」。very good indeed 比 very good 语气更强。", "answers": ["真的", "实在", "当然"]}
+ ],
+ "dialogue": {
+  "title": "下雨也去露营",
+  "scene": "周末要下雨，你和朋友商量还去不去露营。",
+  "lines": [
+   {"speaker": "A", "text": "The weather report says rain throughout the weekend.", "translation": "天气预报说整个周末都有雨。"},
+   {"speaker": "B", "text": "I know. But I still want to go camping, despite the rain.", "translation": "我知道。不过就算下雨，我还是想去露营。"},
+   {"speaker": "A", "text": "We'll get wet unless it stops. And I don't know whether Tom is coming.", "translation": "雨不停的话我们会淋湿的。而且我不知道汤姆来不来。"},
+   {"speaker": "B", "text": "He said he'll do whatever we decide.", "translation": "他说我们决定什么，他就做什么。"},
+   {"speaker": "A", "text": "He always says that. He never decides anything, nor does he bring any food.", "translation": "他总是这么说。他从来不做决定，也不带吃的。"},
+   {"speaker": "B", "text": "That's very true indeed. So let's buy the food ourselves.", "translation": "确实是这样。那我们自己买吃的吧。"},
+   {"speaker": "A", "text": "OK. Call me whenever you're ready to go shopping.", "translation": "好。你什么时候准备好去买东西，就给我打电话。"},
+   {"speaker": "B", "text": "I'll be ready within an hour.", "translation": "我一个小时之内就能准备好。"}
+  ],
+  "questions": [
+   {"question": "天气预报说周末天气怎么样？", "options": ["一直下雨", "会下大雪", "又晴又热"], "answer": 0},
+   {"question": "汤姆对这次露营是什么态度？", "options": ["他不想去", "大家决定什么他就做什么", "他想自己决定去哪儿"], "answer": 1},
+   {"question": "吃的东西最后怎么解决？", "options": ["让汤姆带", "到了营地再买", "他们自己去买"], "answer": 2}
+  ]
+ }
+}

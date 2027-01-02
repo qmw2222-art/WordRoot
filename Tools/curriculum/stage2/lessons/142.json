@@ -1,0 +1,38 @@
+{
+ "lesson": 142,
+ "title": "改变和适应",
+ "words": [
+  {"word": "adapt", "pos": "动词", "meaning": "适应；改编", "ipa": "əˈdæpt", "example": "It took me a year to adapt to the cold weather.", "translation": "我花了一年才适应寒冷的天气。", "cue": "adapt to 是「适应」，to 别漏掉。和下一个词 adopt 只差一个字母，中间的 a 像 cat 里的 a。", "answers": ["使适应", "习惯", "改写"]},
+  {"word": "adopt", "pos": "动词", "meaning": "采用；收养", "ipa": "əˈdɑpt", "example": "The school adopted a new way of teaching math.", "translation": "学校采用了一种新的数学教学方法。", "cue": "和 adapt 只差一个字母：adapt 适应，adopt 采用。adopt a child 是「收养孩子」。", "answers": ["采纳", "采取", "领养"]},
+  {"word": "alter", "pos": "动词", "meaning": "改变；修改", "ipa": "ˈɔltɚ", "example": "We had to alter our plans because of the rain.", "translation": "因为下雨，我们不得不改变计划。", "cue": "比 change 正式，多指改动一部分。开头 al 读得和单词 all 一样。改衣服的大小也用 alter。", "answers": ["更改", "变更", "改动"]},
+  {"word": "convert", "pos": "动词", "meaning": "改造；转变", "ipa": "kənˈvɝt", "example": "They converted the old factory into apartments.", "translation": "他们把旧工厂改造成了公寓。", "cue": "convert A into B 是「把 A 变成 B」。作动词重音在后面的 vert。换钱、换单位也用它。", "answers": ["转换", "改建", "转化", "改装"]},
+  {"word": "modify", "pos": "动词", "meaning": "修改；调整", "ipa": "ˈmɑdəˌfaɪ", "example": "He modified the design to make it safer.", "translation": "他修改了设计，让它更安全。", "cue": "小幅度地改，让它更合适，而不是整个换掉。重音在开头 mod，结尾 fy 和 my 押韵。", "answers": ["改进", "更改", "改动", "修正"]},
+  {"word": "transition", "pos": "名词", "meaning": "过渡；转变", "ipa": "trænˈzɪʃən", "example": "The transition from school to work can be hard.", "translation": "从学校到职场的过渡可能很难。", "cue": "从一个阶段慢慢变到另一个阶段，常说 the transition from A to B。重音在中间，s 读 z。", "answers": ["转型", "变迁", "过渡期"]},
+  {"word": "decline", "pos": "动词", "meaning": "下降；谢绝", "ipa": "dɪˈklaɪn", "example": "The number of visitors has declined this year.", "translation": "今年游客人数下降了。", "cue": "de 表示「向下」，数量、质量慢慢往下走。也指客气地拒绝：decline an invitation。", "answers": ["减少", "衰退", "下滑", "婉拒"]},
+  {"word": "decrease", "pos": "动词", "meaning": "减少；降低", "ipa": "dɪˈkris", "example": "Sales usually decrease after the holidays.", "translation": "假期过后，销量通常会减少。", "cue": "学过的 increase 的反义词：in 换成 de，「增加」就变成「减少」。作动词重音在后面。", "answers": ["下降", "减小", "变少"]},
+  {"word": "collapse", "pos": "动词", "meaning": "倒塌；倒下", "ipa": "kəˈlæps", "example": "The old bridge collapsed during the storm.", "translation": "那座旧桥在暴风雨中倒塌了。", "cue": "建筑突然塌下来，也指人突然倒下。重音在后面的 lapse，两个 l，结尾的 e 不发音。", "answers": ["坍塌", "垮掉", "塌", "崩溃"]},
+  {"word": "emerge", "pos": "动词", "meaning": "出现；浮现", "ipa": "ɪˈmɝdʒ", "example": "The sun emerged from behind the clouds.", "translation": "太阳从云层后面露了出来。", "cue": "从看不见的地方冒出来，常说 emerge from。学过的 emergency 就是「突然冒出来的事」。", "answers": ["露出", "显现", "冒出", "兴起"]},
+  {"word": "arise", "pos": "动词", "meaning": "出现；产生", "ipa": "əˈraɪz", "example": "Call me if any problems arise.", "translation": "要是出现什么问题，就给我打电话。", "cue": "学过的 rise 前面加 a。主语多是问题、机会、需要。过去式是 arose，不加 ed。", "answers": ["发生"]},
+  {"word": "vary", "pos": "动词", "meaning": "变化；不同", "ipa": "ˈvɛri", "example": "Prices vary from store to store.", "translation": "每家店的价格都不一样。", "cue": "和学过的 various、variety 同根，美式读音和 very 几乎一样。常说 vary from … to …。", "answers": ["有差异", "各不相同", "变动", "改变"]}
+ ],
+ "dialogue": {
+  "title": "餐馆的变化",
+  "scene": "朋友开了一家小餐馆，你问他最近生意怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How is your restaurant doing these days?", "translation": "你的餐馆最近生意怎么样？"},
+   {"speaker": "B", "text": "Not bad now. But sales declined a lot last winter.", "translation": "现在还不错。不过去年冬天营业额掉了很多。"},
+   {"speaker": "A", "text": "Oh no. What did you do?", "translation": "天哪。那你们怎么办的？"},
+   {"speaker": "B", "text": "We had to adapt. We modified the menu and adopted an online ordering system.", "translation": "我们只能去适应。我们调整了菜单，还用上了网上点餐系统。"},
+   {"speaker": "A", "text": "Did that help?", "translation": "有用吗？"},
+   {"speaker": "B", "text": "Yes. The number of customers varies from day to day, but it's growing.", "translation": "有用。客人的数量每天都不一样，不过一直在增加。"},
+   {"speaker": "A", "text": "Were there any problems during the transition?", "translation": "转变的过程中有没有遇到问题？"},
+   {"speaker": "B", "text": "Problems always arise, but we solve them one by one.", "translation": "问题总会出现，不过我们一个一个地解决。"},
+   {"speaker": "A", "text": "Good for you. I'll come for dinner this weekend.", "translation": "真不错。这个周末我去你那儿吃晚饭。"}
+  ],
+  "questions": [
+   {"question": "去年冬天餐馆怎么了？", "options": ["营业额掉了很多", "搬到了别的地方", "换了一位厨师"], "answer": 0},
+   {"question": "他们做了哪些改变？", "options": ["把所有的菜都降了价", "缩短了营业时间", "调整了菜单，用上了网上点餐"], "answer": 2},
+   {"question": "现在客人的数量怎么样？", "options": ["一天比一天少", "每天不一样，但在增加", "和去年冬天差不多"], "answer": 1}
+  ]
+ }
+}

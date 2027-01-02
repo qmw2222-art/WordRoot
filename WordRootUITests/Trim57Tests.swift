@@ -35,7 +35,6 @@ final class Trim57Tests: XCTestCase {
     }
 
     func testNewLearnerGetsThirteenWordsOnDay31() async throws {
-        try await usePurchasedCourse()
         launch("new")
         XCTAssertEqual(app.staticTexts["course.learnedSenses"].label.replacingOccurrences(of: ",", with: ""), "已学 0 / 1262 个词")
         tap("course.phase.daily")
@@ -53,7 +52,6 @@ final class Trim57Tests: XCTestCase {
     }
 
     func testEverydayWordsWaitForADayWithRoom() async throws {
-        try await usePurchasedCourse()
         launch("new")
         tap("course.phase.daily")
         tap("course.day.17")
@@ -71,7 +69,6 @@ final class Trim57Tests: XCTestCase {
     }
 
     func testLessonsOpenedInBuild56StayAndLaterOnesAreLighter() async throws {
-        try await usePurchasedCourse()
         launch("paced-20")
         XCTAssertEqual(app.staticTexts["course.completedCount"].label, "已完成 20 / 100 天")
         XCTAssertEqual(app.staticTexts["course.suggestedDay"].label, "第 21 天")

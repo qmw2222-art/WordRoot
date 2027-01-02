@@ -1,0 +1,38 @@
+{
+ "lesson": 128,
+ "title": "政府和议会",
+ "words": [
+  {"word": "administration", "pos": "名词", "meaning": "管理；行政；（某届）政府", "ipa": "ədˌmɪnɪˈstreɪʃən", "example": "She works in hospital administration, not as a doctor.", "translation": "她在医院做行政管理工作，不是当医生。", "cue": "词很长，重音在 stra。美国人说 the administration，常指某位总统的那一届政府。", "answers": ["行政管理", "管理工作", "行政部门"]},
+  {"word": "council", "pos": "名词", "meaning": "（市、镇的）议会；委员会", "ipa": "ˈkaʊnsəl", "example": "The city council voted to build a new park.", "translation": "市议会投票决定建一座新公园。", "cue": "管理一个市或镇的一群人。city council 是「市议会」，student council 是「学生会」。", "answers": ["议会", "市议会", "理事会", "地方议会"]},
+  {"word": "county", "pos": "名词", "meaning": "县；郡", "ipa": "ˈkaʊnti", "example": "Our county has three small towns and many farms.", "translation": "我们县有三个小镇和许多农场。", "cue": "比 country 少一个 r，意思差得远：country 是国家，county 是州下面的「县、郡」。", "answers": ["郡县"]},
+  {"word": "district", "pos": "名词", "meaning": "区；地区", "ipa": "ˈdɪstrɪkt", "example": "They live in a quiet district near the river.", "translation": "他们住在河边一个安静的区。", "cue": "城市或国家里划出来的一个区：school district「学区」，business district「商业区」。", "answers": ["区域", "行政区", "地带"]},
+  {"word": "parliament", "pos": "名词", "meaning": "议会；国会", "ipa": "ˈpɑrləmənt", "example": "The country's parliament passed a new law on clean air.", "translation": "这个国家的议会通过了一项关于清洁空气的新法律。", "cue": "中间的 i 不发音，读成 PAR-luh-ment。许多国家制定法律的机构都叫 parliament。", "answers": ["议院"]},
+  {"word": "minister", "pos": "名词", "meaning": "部长；大臣", "ipa": "ˈmɪnəstɚ", "example": "The minister of education visited our school yesterday.", "translation": "教育部长昨天来我们学校参观了。", "cue": "政府里主管一个部的人。prime minister 是「首相、总理」。重音在最前面的 min。"},
+  {"word": "elect", "pos": "动词", "meaning": "选举；推选", "ipa": "ɪˈlɛkt", "example": "They elected her president of the club.", "translation": "他们选她当了俱乐部主席。", "cue": "election 去掉 ion 就是动词。elect her president「选她当主席」，职位前不加 the。", "answers": ["选出", "推举", "选"]},
+  {"word": "govern", "pos": "动词", "meaning": "治理；统治", "ipa": "ˈɡʌvɚn", "example": "It is not easy to govern such a large country.", "translation": "治理这么大的一个国家并不容易。", "cue": "government 去掉 ment 就是动词。o 读得和 love 里的 o 一样。", "answers": ["管理", "管辖", "执政"]},
+  {"word": "citizen", "pos": "名词", "meaning": "公民；市民", "ipa": "ˈsɪtəzən", "example": "Every citizen has the right to vote.", "translation": "每个公民都有投票的权利。", "cue": "从 city 变来，本来指城里的人。an American citizen 是「美国公民」，重音在最前面。", "answers": ["国民", "居民"]},
+  {"word": "civil", "pos": "形容词", "meaning": "公民的；民事的", "ipa": "ˈsɪvəl", "example": "The law protects the civil rights of everyone.", "translation": "法律保护每个人的公民权利。", "cue": "和 citizen 同源，指普通公民的。civil rights「公民权利」，civil servant「公务员」。", "answers": ["国民的", "平民的", "市民的"]},
+  {"word": "conservative", "pos": "形容词", "meaning": "保守的；传统的", "ipa": "kənˈsɝvətɪv", "example": "My father is conservative and dislikes sudden changes.", "translation": "我父亲很保守，不喜欢突然的变化。", "cue": "不喜欢变化、偏爱老办法。也说穿着：a conservative suit「款式保守的西装」。重音在 ser。", "answers": ["守旧的", "保守"]},
+  {"word": "opposition", "pos": "名词", "meaning": "反对；反对派", "ipa": "ˌɑpəˈzɪʃən", "example": "There was strong opposition to the plan for a new road.", "translation": "修新路的计划遭到了强烈反对。", "cue": "和学过的 opposite 同源，站到对面就是反对。后面用 to；the opposition 指反对党。", "answers": ["反对意见", "反对党", "对立"]}
+ ],
+ "dialogue": {
+  "title": "图书馆要关了？",
+  "scene": "你和住在同一个区的朋友聊起市议会的一个新打算。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear? The city council wants to close the library in our district.", "translation": "你听说了吗？市议会想关掉我们区的图书馆。"},
+   {"speaker": "B", "text": "Really? There will be a lot of opposition to that.", "translation": "真的吗？那肯定会有很多人反对。"},
+   {"speaker": "A", "text": "I know. Every citizen can speak at the meeting on Friday.", "translation": "是啊。星期五的会上，每个市民都可以发言。"},
+   {"speaker": "B", "text": "Good. We elected them, so they should listen to us.", "translation": "很好。他们是我们选出来的，就应该听我们的意见。"},
+   {"speaker": "A", "text": "The council says the county gave them less money this year.", "translation": "议会说，今年县里给他们的钱少了。"},
+   {"speaker": "B", "text": "They're too conservative with money. A library isn't a waste.", "translation": "他们花钱太保守了。办图书馆又不是浪费。"},
+   {"speaker": "A", "text": "I agree. Will you come to the meeting with me?", "translation": "我同意。你愿意和我一起去开会吗？"},
+   {"speaker": "B", "text": "Sure. I'll ask my neighbors to come too.", "translation": "当然。我会叫邻居们也一起来。"},
+   {"speaker": "A", "text": "Great. The more people, the better.", "translation": "太好了。人越多越好。"}
+  ],
+  "questions": [
+   {"question": "市议会打算做什么？", "options": ["在本区新建一座图书馆", "关闭本区的图书馆", "把图书馆搬到别的县"], "answer": 1},
+   {"question": "星期五的会议上谁可以发言？", "options": ["每一位市民", "只有议会的成员", "只有图书馆的员工"], "answer": 0},
+   {"question": "B 最后打算怎么做？", "options": ["给议会写一封信", "自己一个人去开会", "叫上邻居一起去开会"], "answer": 2}
+  ]
+ }
+}

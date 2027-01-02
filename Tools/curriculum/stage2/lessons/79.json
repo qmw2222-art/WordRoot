@@ -1,0 +1,39 @@
+{
+ "lesson": 79,
+ "title": "屋里屋外",
+ "words": [
+  {"word": "indoor", "pos": "形容词", "meaning": "室内的", "ipa": "ˈɪnˌdɔr", "example": "The hotel has an indoor swimming pool.", "translation": "这家酒店有一个室内游泳池。", "cue": "in 加 door，在门里面就是室内。只放在名词前：an indoor pool 是「室内泳池」。", "answers": ["户内的", "屋内的"]},
+  {"word": "indoors", "pos": "副词", "meaning": "在室内", "ipa": "ˌɪnˈdɔrz", "example": "It's raining, so the kids are playing indoors.", "translation": "下雨了，所以孩子们在屋里玩。", "cue": "indoor 加 s 变成副词，跟在动词后面：stay indoors 是「待在屋里」，后面不接名词。", "answers": ["在屋里", "在户内", "室内"]},
+  {"word": "outdoor", "pos": "形容词", "meaning": "户外的；室外的", "ipa": "ˈaʊtˌdɔr", "example": "We had lunch at an outdoor restaurant by the sea.", "translation": "我们在海边一家露天餐厅吃了午饭。", "cue": "out 加 door，门外面的。也只放在名词前：outdoor activities 是「户外活动」。", "answers": ["露天的", "野外的"]},
+  {"word": "outdoors", "pos": "副词", "meaning": "在户外", "ipa": "ˌaʊtˈdɔrz", "example": "In summer we often eat dinner outdoors.", "translation": "夏天我们常常在户外吃晚饭。", "cue": "outdoor 加 s 是副词：play outdoors 是「在户外玩」，和 outside 意思差不多。", "answers": ["在室外", "在外面", "在野外", "户外"]},
+  {"word": "ceiling", "pos": "名词", "meaning": "天花板", "ipa": "ˈsilɪŋ", "example": "He is tall enough to touch the ceiling.", "translation": "他个子高得能摸到天花板。", "cue": "头顶上是 ceiling，脚底下是 floor。开头的 c 读 s 的音，ei 读成长音，像 see。", "answers": ["顶棚", "天棚"]},
+  {"word": "entrance", "pos": "名词", "meaning": "入口；大门", "ipa": "ˈɛntrəns", "example": "Let's meet at the main entrance of the park at six.", "translation": "我们六点在公园正门见吧。", "cue": "enter「进入」的名词，指进去的那个门口。the main entrance 是「正门」。重音在前面的 en。", "answers": ["门口", "进口", "入口处"]},
+  {"word": "entry", "pos": "名词", "meaning": "进入；入场", "ipa": "ˈɛntri", "example": "Entry to the museum is free on Sundays.", "translation": "博物馆星期天免费入场。", "cue": "也来自 enter，多指「进去」这件事或进去的资格：No entry 是「禁止入内」。", "answers": ["入内", "进场", "准入"]},
+  {"word": "garage", "pos": "名词", "meaning": "车库", "ipa": "ɡəˈrɑʒ", "example": "He parked the car in the garage.", "translation": "他把车停进了车库。", "cue": "停车的屋子。美式读法重音在后半 rage，结尾的 ge 读成 measure 里 s 的那个音。", "answers": ["车房", "停车房"]},
+  {"word": "fence", "pos": "名词", "meaning": "栅栏；围栏", "ipa": "fɛns", "example": "The dog jumped over the fence and ran away.", "translation": "狗跳过栅栏跑掉了。", "cue": "围在院子四周的木栏或铁栏，不是砖砌的 wall。和 sense 押韵。", "answers": ["篱笆", "围篱"]},
+  {"word": "yard", "pos": "名词", "meaning": "院子；码", "ipa": "jɑrd", "example": "Our house has a small yard with two apple trees.", "translation": "我们家有个小院子，里面有两棵苹果树。", "cue": "美国人说的 yard 是房子前后的院子，back 加 yard 就是「后院」。也是长度单位「码」。", "answers": ["庭院", "院落"]},
+  {"word": "decorate", "pos": "动词", "meaning": "装饰；布置", "ipa": "ˈdɛkɚˌeɪt", "example": "We decorated the room with flowers for her birthday.", "translation": "我们用鲜花把房间布置了一下，给她过生日。", "cue": "把房间、蛋糕打扮漂亮。decorate A with B 是「用 B 装饰 A」。重音在最前面的 de。", "answers": ["装点", "打扮", "装修"]},
+  {"word": "heating", "pos": "名词", "meaning": "暖气；供暖", "ipa": "ˈhitɪŋ", "example": "Our heating bill is always high in winter.", "translation": "我们家冬天的暖气费总是很高。", "cue": "heat 是「热、加热」，heating 指让整座房子变暖的暖气。heating bill 是「暖气费」。", "answers": ["供暖系统", "暖气设备", "取暖", "供热"]}
+ ],
+ "dialogue": {
+  "title": "看房子",
+  "scene": "你想租一套房子，房东带你进屋看一看。",
+  "lines": [
+   {"speaker": "A", "text": "Come in. This is the living room.", "translation": "请进。这是客厅。"},
+   {"speaker": "B", "text": "Wow, the ceiling is so high. Is the heating new?", "translation": "哇，天花板真高。暖气是新的吗？"},
+   {"speaker": "A", "text": "Yes, we put it in last year. It's warm indoors all winter.", "translation": "是的，去年才装的。整个冬天屋里都很暖和。"},
+   {"speaker": "B", "text": "Great. Is there a garage?", "translation": "太好了。有车库吗？"},
+   {"speaker": "A", "text": "Yes, behind the house. It's big enough for two cars.", "translation": "有，在房子后面，停得下两辆车。"},
+   {"speaker": "B", "text": "And is there a yard? I love eating outdoors.", "translation": "那有院子吗？我喜欢在户外吃饭。"},
+   {"speaker": "A", "text": "There's a small yard with a new fence, so it's safe for kids.", "translation": "有个小院子，围着新栅栏，孩子在里面玩很安全。"},
+   {"speaker": "B", "text": "Perfect. Can I decorate the rooms the way I like?", "translation": "太好了。我可以按自己喜欢的样子布置房间吗？"},
+   {"speaker": "A", "text": "Sure, but please don't paint the walls black!", "translation": "当然可以，不过请别把墙刷成黑色！"},
+   {"speaker": "B", "text": "Don't worry. I only like light colors.", "translation": "别担心，我只喜欢浅颜色。"}
+  ],
+  "questions": [
+   {"question": "暖气是什么时候装的？", "options": ["上个月", "十年前", "去年"], "answer": 2},
+   {"question": "车库能停几辆车？", "options": ["一辆", "两辆", "三辆"], "answer": 1},
+   {"question": "关于布置房间，房东提了什么要求？", "options": ["别把墙刷成黑色", "不能在墙上挂画", "不能换家具"], "answer": 0}
+  ]
+ }
+}

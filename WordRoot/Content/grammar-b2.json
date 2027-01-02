@@ -1,0 +1,1374 @@
+[
+ {
+  "day": 30011,
+  "pattern": "had + 过去分词",
+  "meaning": "过去完成时",
+  "explain": "讲过去的事，又提到在那之前已经发生的另一件事，先发生的用 had 加动词的过去分词，后发生的用一般过去时。它常和 when、before、after、by the time 连用，也常带 already 和 never。最常见的错是先发生的那件事也用一般过去时，别人就听不出哪件在先。",
+  "examples": [
+   {
+    "text": "When I woke up, the rain had stopped.",
+    "translation": "我醒来的时候，雨已经停了。"
+   },
+   {
+    "text": "I realized I hadn't locked the front door.",
+    "translation": "我发现自己没锁大门。"
+   },
+   {
+    "text": "I had never lived alone before I went to college.",
+    "translation": "上大学以前，我从来没有一个人住过。"
+   },
+   {
+    "text": "After they had eaten, they went for a walk.",
+    "translation": "他们吃完饭以后，出去散步了。"
+   },
+   {
+    "text": "Had he already left when you got to the office?",
+    "translation": "你到办公室的时候，他已经走了吗？"
+   },
+   {
+    "text": "By the time I got home, the kids had gone to bed.",
+    "translation": "等我到家的时候，孩子们已经上床睡觉了。"
+   },
+   {
+    "text": "He had just fallen asleep when the baby started crying.",
+    "translation": "他刚睡着，宝宝就哭了起来。"
+   },
+   {
+    "text": "She had worked there for twenty years when the company closed.",
+    "translation": "公司关门的时候，她已经在那儿工作二十年了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我到的时候，会议已经开始了。",
+    "answer": "The meeting had already started when I arrived.",
+    "accept": [
+     "When I arrived, the meeting had already started.",
+     "The meeting had already started when I got there.",
+     "When I got there, the meeting had already started.",
+     "The meeting had already begun when I arrived.",
+     "The meeting had started when I arrived."
+    ]
+   },
+   {
+    "prompt": "我以为你已经走了。",
+    "answer": "I thought you had already left.",
+    "accept": [
+     "I thought that you had already left.",
+     "I thought you had left already.",
+     "I thought you had already gone.",
+     "I thought you had left."
+    ]
+   },
+   {
+    "prompt": "在那之前，我从来没坐过飞机。",
+    "answer": "I had never been on a plane before that.",
+    "accept": [
+     "Before that, I had never been on a plane.",
+     "I had never flown before that.",
+     "I had never taken a plane before that.",
+     "I had never been on a plane before."
+    ]
+   },
+   {
+    "prompt": "我当时不饿，因为我已经吃过午饭了。",
+    "answer": "I wasn't hungry because I had already had lunch.",
+    "accept": [
+     "I wasn't hungry because I had already eaten lunch.",
+     "I wasn't hungry because I had already eaten.",
+     "I wasn't hungry because I had had lunch."
+    ]
+   },
+   {
+    "prompt": "你去年搬来之前，来过上海吗？",
+    "answer": "Had you been to Shanghai before you moved here last year?",
+    "accept": [
+     "Had you ever been to Shanghai before you moved here last year?",
+     "Had you visited Shanghai before you moved here last year?",
+     "Had you been to Shanghai before moving here last year?",
+     "Before you moved here last year, had you been to Shanghai?"
+    ]
+   },
+   {
+    "prompt": "我刚坐下，就有人敲门了。",
+    "answer": "I had just sat down when someone knocked on the door.",
+    "accept": [
+     "I had just sat down when somebody knocked on the door.",
+     "I had just sat down when someone knocked at the door.",
+     "I had just sat down when someone knocked."
+    ]
+   },
+   {
+    "prompt": "到了车站我才发现，车票忘在家里了。",
+    "answer": "When I got to the station, I realized I had left my ticket at home.",
+    "accept": [
+     "When I got to the station, I realized that I had left my ticket at home.",
+     "When I arrived at the station, I realized I had left my ticket at home.",
+     "When I got to the station, I found that I had left my ticket at home.",
+     "When I got to the station, I found I had left my ticket at home.",
+     "I realized I had left my ticket at home when I got to the station.",
+     "When I got to the station, I realized I had forgotten my ticket.",
+     "I didn't realize I had left my ticket at home until I got to the station."
+    ]
+   },
+   {
+    "prompt": "他没认出我，因为我们很多年没见了。",
+    "answer": "He didn't recognize me because we hadn't seen each other for years.",
+    "accept": [
+     "He didn't recognize me because we had not seen each other for years.",
+     "He didn't recognize me because we hadn't seen each other in years.",
+     "He didn't recognize me because we had not seen each other in years.",
+     "He didn't recognize me because we hadn't seen each other for many years.",
+     "He didn't recognize me because we had not seen each other for many years."
+    ]
+   },
+   {
+    "prompt": "等我们到机场的时候，飞机已经起飞了。",
+    "answer": "By the time we got to the airport, the plane had already taken off.",
+    "accept": [
+     "By the time we got to the airport, the plane had taken off.",
+     "By the time we arrived at the airport, the plane had already taken off.",
+     "The plane had already taken off by the time we got to the airport.",
+     "When we got to the airport, the plane had already taken off.",
+     "By the time we got to the airport, the plane had already left."
+    ]
+   },
+   {
+    "prompt": "他们结婚的时候，已经认识十年了。",
+    "answer": "They had known each other for ten years when they got married.",
+    "accept": [
+     "When they got married, they had known each other for ten years.",
+     "They had already known each other for ten years when they got married.",
+     "When they got married, they had already known each other for ten years.",
+     "They had known each other for ten years before they got married."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30012,
+  "pattern": "have / has been + 动词-ing",
+  "meaning": "现在完成进行时",
+  "explain": "一件事从过去一直做到现在，还在做或者刚停下，就用 have 或 has 加 been，再加动词的 ing 形式，常和 for、since、all day、lately 连用。它说的是一直在做，要说做完了多少，用现在完成时。最常见的错是用现在进行时说做了多久，比如 I am waiting for an hour。",
+  "examples": [
+   {
+    "text": "We have been driving for three hours.",
+    "translation": "我们已经开了三个小时的车了。"
+   },
+   {
+    "text": "It has been raining all day.",
+    "translation": "雨下了一整天了。"
+   },
+   {
+    "text": "She has been working here since last year.",
+    "translation": "她从去年起就一直在这儿上班。"
+   },
+   {
+    "text": "I haven't been exercising much lately.",
+    "translation": "我最近没怎么锻炼。"
+   },
+   {
+    "text": "How long has your son been playing the piano?",
+    "translation": "你儿子弹钢琴弹了多久了？"
+   },
+   {
+    "text": "Have you been taking your medicine every day?",
+    "translation": "你这些天每天都在吃药吗？"
+   },
+   {
+    "text": "I'm tired because I've been cleaning the house all morning.",
+    "translation": "我很累，因为我打扫了一上午房子。"
+   },
+   {
+    "text": "I've been reading for two hours, but I've only read ten pages.",
+    "translation": "我看了两个小时的书，可是只看了十页。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我已经等了半个小时了。",
+    "answer": "I have been waiting for half an hour.",
+    "accept": [
+     "I have been waiting for thirty minutes.",
+     "I have been waiting half an hour.",
+     "I have already been waiting for half an hour."
+    ]
+   },
+   {
+    "prompt": "她已经打了一上午电话了。",
+    "answer": "She has been talking on the phone all morning.",
+    "accept": [
+     "She has been making phone calls all morning.",
+     "She has been talking on the phone the whole morning."
+    ]
+   },
+   {
+    "prompt": "你学英语学了多久了？",
+    "answer": "How long have you been learning English?",
+    "accept": [
+     "How long have you been studying English?"
+    ]
+   },
+   {
+    "prompt": "他最近身体一直不太舒服。",
+    "answer": "He hasn't been feeling well lately.",
+    "accept": [
+     "He has not been feeling well lately.",
+     "He hasn't been feeling well recently.",
+     "He has not been feeling well recently.",
+     "He hasn't been feeling very well lately.",
+     "He has not been feeling very well lately."
+    ]
+   },
+   {
+    "prompt": "你最近都在忙什么？",
+    "answer": "What have you been doing lately?",
+    "accept": [
+     "What have you been doing recently?",
+     "What have you been up to lately?",
+     "What have you been up to recently?",
+     "What have you been busy with lately?"
+    ]
+   },
+   {
+    "prompt": "他从早上起就一直在修那台电脑。",
+    "answer": "He has been fixing that computer since this morning.",
+    "accept": [
+     "He has been repairing that computer since this morning.",
+     "He has been trying to fix that computer since this morning.",
+     "He has been fixing the computer since this morning."
+    ]
+   },
+   {
+    "prompt": "我最近一直在考虑换工作。",
+    "answer": "I have been thinking about changing jobs lately.",
+    "accept": [
+     "I have been thinking about changing jobs recently.",
+     "Lately I have been thinking about changing jobs.",
+     "I have been thinking about changing my job lately.",
+     "I have been thinking of changing jobs lately.",
+     "I have been considering changing jobs lately."
+    ]
+   },
+   {
+    "prompt": "我们来这家饭店吃饭已经很多年了。",
+    "answer": "We have been coming to this restaurant for years.",
+    "accept": [
+     "We've been coming to this restaurant for years.",
+     "We have been coming to this restaurant for many years.",
+     "We've been coming to this restaurant for many years.",
+     "We have been eating at this restaurant for years.",
+     "We've been eating at this restaurant for years."
+    ]
+   },
+   {
+    "prompt": "我眼睛疼，因为盯着电脑看了一整天。",
+    "answer": "My eyes hurt because I have been looking at the computer all day.",
+    "accept": [
+     "My eyes hurt because I have been looking at a computer all day.",
+     "My eyes hurt because I have been looking at my computer all day.",
+     "My eyes hurt because I have been looking at a screen all day.",
+     "My eyes hurt because I have been looking at the screen all day.",
+     "My eyes hurt because I have been staring at the computer all day.",
+     "My eyes hurt because I have been staring at a screen all day."
+    ]
+   },
+   {
+    "prompt": "我一直在找钥匙，可是还没找到。",
+    "answer": "I have been looking for my keys, but I haven't found them yet.",
+    "accept": [
+     "I have been looking for my keys, but I have not found them yet.",
+     "I have been looking for my keys, but I still haven't found them.",
+     "I have been looking for my keys, but I still have not found them.",
+     "I have been looking for the keys, but I haven't found them yet.",
+     "I have been looking for my key, but I haven't found it yet.",
+     "I have been looking for my key, but I have not found it yet."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30013,
+  "pattern": "will be + 动词-ing",
+  "meaning": "将来进行时",
+  "explain": "说将来某个时刻正在做的事，用 will be 加动词的 ing 形式，常和明天这个时候、今晚八点这样的时间连用。说已经安排好、到时候自然会做的事也用它，所以用它问别人的打算，听起来更客气。最常见的错是漏掉 be，说成 will working。",
+  "examples": [
+   {
+    "text": "I'll be watching the game at eight tonight.",
+    "translation": "今晚八点我会在看比赛。"
+   },
+   {
+    "text": "This time tomorrow, we'll be flying to Paris.",
+    "translation": "明天这个时候，我们正在飞往巴黎的飞机上。"
+   },
+   {
+    "text": "They will be painting the house all weekend.",
+    "translation": "他们整个周末都要粉刷房子。"
+   },
+   {
+    "text": "I won't be using my car this weekend.",
+    "translation": "这个周末我不用车。"
+   },
+   {
+    "text": "What will you be doing this time next year?",
+    "translation": "明年这个时候，你会在做什么？"
+   },
+   {
+    "text": "Will you be staying for dinner tonight?",
+    "translation": "你今晚留下来吃晚饭吗？"
+   },
+   {
+    "text": "When you arrive, we'll probably be having dinner.",
+    "translation": "你到的时候，我们大概正在吃晚饭。"
+   },
+   {
+    "text": "I'll be seeing Tom tomorrow, so I can give him your message.",
+    "translation": "我明天会见到汤姆，可以把你的话带给他。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "明天我要开一整天的车。",
+    "answer": "I'll be driving all day tomorrow.",
+    "accept": [
+     "Tomorrow I'll be driving all day.",
+     "I'll be driving the whole day tomorrow."
+    ]
+   },
+   {
+    "prompt": "明天这个时候，我正坐在海滩上呢。",
+    "answer": "This time tomorrow, I'll be sitting on the beach.",
+    "accept": [
+     "I'll be sitting on the beach this time tomorrow.",
+     "At this time tomorrow, I'll be sitting on the beach.",
+     "Tomorrow at this time, I'll be sitting on the beach.",
+     "I'll be sitting on the beach at this time tomorrow."
+    ]
+   },
+   {
+    "prompt": "今晚九点我还在上班呢。",
+    "answer": "I'll still be working at nine tonight.",
+    "accept": [
+     "At nine tonight, I'll still be working.",
+     "I'll still be working at nine o'clock tonight.",
+     "At nine o'clock tonight, I'll still be working."
+    ]
+   },
+   {
+    "prompt": "他今晚不来参加聚会了。",
+    "answer": "He won't be coming to the party tonight.",
+    "accept": [
+     "He won't be coming to tonight's party.",
+     "He won't be coming to the party this evening."
+    ]
+   },
+   {
+    "prompt": "明天下午三点你会在做什么？",
+    "answer": "What will you be doing at three tomorrow afternoon?",
+    "accept": [
+     "What will you be doing at three o'clock tomorrow afternoon?",
+     "What will you be doing tomorrow afternoon at three?",
+     "What will you be doing tomorrow afternoon at three o'clock?"
+    ]
+   },
+   {
+    "prompt": "你今晚要用电脑吗？",
+    "answer": "Will you be using the computer tonight?",
+    "accept": [
+     "Will you be using your computer tonight?",
+     "Will you be using the computer this evening?"
+    ]
+   },
+   {
+    "prompt": "你们打算在这儿住多久？",
+    "answer": "How long will you be staying here?",
+    "accept": [
+     "How long will you be staying?",
+     "How long will you be living here?"
+    ]
+   },
+   {
+    "prompt": "你下火车的时候，我会在站台上等你。",
+    "answer": "I'll be waiting for you on the platform when you get off the train.",
+    "accept": [
+     "When you get off the train, I'll be waiting for you on the platform.",
+     "I'll be waiting on the platform for you when you get off the train.",
+     "I'll be waiting for you at the platform when you get off the train.",
+     "I'll be waiting for you on the platform when your train arrives."
+    ]
+   },
+   {
+    "prompt": "十点以后别给我打电话，我那时候在睡觉。",
+    "answer": "Don't call me after ten, because I'll be sleeping.",
+    "accept": [
+     "Don't call me after ten. I'll be sleeping.",
+     "Don't call me after ten. I'll be sleeping then.",
+     "Don't call me after ten o'clock. I'll be sleeping."
+    ]
+   },
+   {
+    "prompt": "下个月这个时候，我们就住在新房子里了。",
+    "answer": "This time next month, we'll be living in our new house.",
+    "accept": [
+     "This time next month, we will be living in our new house.",
+     "We'll be living in our new house this time next month.",
+     "We will be living in our new house this time next month.",
+     "This time next month, we'll be living in the new house.",
+     "This time next month, we will be living in the new house."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30014,
+  "pattern": "If … had …, would have …",
+  "meaning": "第三条件句",
+  "explain": "事情已经过去了，想象当时要是不一样，结果会怎样，就用第三条件句。if 那半句用 had 加过去分词，另外半句用 would have 加过去分词，也可以把 would 换成 could 或者 might。两个半句谁先谁后都行。最常见的错是在 if 那半句里也用 would have。",
+  "examples": [
+   {
+    "text": "If I had known, I would have told you.",
+    "translation": "要是我早知道，就告诉你了。"
+   },
+   {
+    "text": "If we had had more time, we would have visited the museum.",
+    "translation": "要是我们当时时间多一点，就去参观博物馆了。"
+   },
+   {
+    "text": "If I had taken the subway, I wouldn't have missed the meeting.",
+    "translation": "要是我坐了地铁，就不会错过会议了。"
+   },
+   {
+    "text": "I would have called you if I hadn't lost your number.",
+    "translation": "要不是把你的号码弄丢了，我早就给你打电话了。"
+   },
+   {
+    "text": "What would you have done if you had missed the flight?",
+    "translation": "要是你没赶上那班飞机，你会怎么办？"
+   },
+   {
+    "text": "If you had called me, I could have picked you up.",
+    "translation": "要是你给我打了电话，我本来可以去接你的。"
+   },
+   {
+    "text": "If she had studied harder, she might have passed the exam.",
+    "translation": "要是她当时再用功一点，也许就通过考试了。"
+   },
+   {
+    "text": "If I hadn't taken that job, I would never have met my wife.",
+    "translation": "要是我当初没接受那份工作，就永远不会遇见我妻子。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "要是你早点告诉我，我就帮你了。",
+    "answer": "If you had told me earlier, I would have helped you.",
+    "accept": [
+     "I would have helped you if you had told me earlier.",
+     "If you had told me sooner, I would have helped you.",
+     "I would have helped you if you had told me sooner."
+    ]
+   },
+   {
+    "prompt": "要是昨天没下雨，我们就去海边了。",
+    "answer": "If it hadn't rained yesterday, we would have gone to the beach.",
+    "accept": [
+     "If it had not rained yesterday, we would have gone to the beach.",
+     "We would have gone to the beach if it hadn't rained yesterday.",
+     "We would have gone to the beach if it had not rained yesterday."
+    ]
+   },
+   {
+    "prompt": "要是我们早点出门，就不会迟到了。",
+    "answer": "If we had left earlier, we wouldn't have been late.",
+    "accept": [
+     "If we had left earlier, we would not have been late.",
+     "We wouldn't have been late if we had left earlier.",
+     "We would not have been late if we had left earlier.",
+     "If we had left home earlier, we wouldn't have been late.",
+     "If we had left home earlier, we would not have been late."
+    ]
+   },
+   {
+    "prompt": "要是我当时请了你，你会来吗？",
+    "answer": "Would you have come if I had invited you?",
+    "accept": [
+     "If I had invited you, would you have come?",
+     "Would you have come if I had asked you?",
+     "If I had asked you, would you have come?"
+    ]
+   },
+   {
+    "prompt": "要不是你提醒我，我就忘了。",
+    "answer": "If you hadn't reminded me, I would have forgotten.",
+    "accept": [
+     "If you had not reminded me, I would have forgotten.",
+     "I would have forgotten if you hadn't reminded me.",
+     "I would have forgotten if you had not reminded me."
+    ]
+   },
+   {
+    "prompt": "要是我听了你的话，就不会买这部手机了。",
+    "answer": "If I had listened to you, I wouldn't have bought this phone.",
+    "accept": [
+     "If I had listened to you, I would not have bought this phone.",
+     "I wouldn't have bought this phone if I had listened to you.",
+     "I would not have bought this phone if I had listened to you."
+    ]
+   },
+   {
+    "prompt": "要是你早点到，本来可以见到她的。",
+    "answer": "If you had arrived earlier, you could have seen her.",
+    "accept": [
+     "If you had arrived earlier, you could have met her.",
+     "If you had come earlier, you could have seen her.",
+     "If you had come earlier, you could have met her.",
+     "If you had gotten here earlier, you could have seen her.",
+     "You could have seen her if you had arrived earlier."
+    ]
+   },
+   {
+    "prompt": "要是我们当时打车去，也许就赶上火车了。",
+    "answer": "If we had taken a taxi, we might have caught the train.",
+    "accept": [
+     "We might have caught the train if we had taken a taxi.",
+     "If we had gone by taxi, we might have caught the train.",
+     "If we had taken a taxi, maybe we would have caught the train."
+    ]
+   },
+   {
+    "prompt": "要是当时没有人帮你，你会怎么办？",
+    "answer": "What would you have done if nobody had helped you?",
+    "accept": [
+     "What would you have done if no one had helped you?",
+     "If nobody had helped you, what would you have done?",
+     "If no one had helped you, what would you have done?"
+    ]
+   },
+   {
+    "prompt": "要是我早知道票这么贵，我就不来了。",
+    "answer": "If I had known the tickets were so expensive, I wouldn't have come.",
+    "accept": [
+     "If I had known the tickets were so expensive, I would not have come.",
+     "If I had known that the tickets were so expensive, I wouldn't have come.",
+     "If I had known that the tickets were so expensive, I would not have come.",
+     "I wouldn't have come if I had known the tickets were so expensive.",
+     "I would not have come if I had known the tickets were so expensive.",
+     "If I had known the tickets were this expensive, I wouldn't have come."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30015,
+  "pattern": "I wish … / If only …",
+  "meaning": "wish 和 if only",
+  "explain": "希望现在的情况不是这样，在 I wish 后面用过去时。后悔过去做了或者没做的事，后面用 had 加过去分词。嫌别人老是做某件事，盼着他改，用 wish 加 would。If only 用法一样，语气更强。最常见的错是 wish 后面用现在时，要记得往过去退一步。",
+  "examples": [
+   {
+    "text": "I wish I had more free time.",
+    "translation": "要是我的空闲时间多一点就好了。"
+   },
+   {
+    "text": "I wish I could stay longer, but I have to go.",
+    "translation": "我真想多待一会儿，可是我得走了。"
+   },
+   {
+    "text": "I wish it weren't so cold today.",
+    "translation": "今天要是没这么冷就好了。"
+   },
+   {
+    "text": "If only I knew her phone number.",
+    "translation": "要是我知道她的电话号码该多好。"
+   },
+   {
+    "text": "I wish I had studied harder in college.",
+    "translation": "要是我上大学的时候再用功一点就好了。"
+   },
+   {
+    "text": "I wish I hadn't eaten so much.",
+    "translation": "我要是没吃那么多就好了。"
+   },
+   {
+    "text": "If only I had listened to my mother's advice.",
+    "translation": "要是我当初听了妈妈的话该多好。"
+   },
+   {
+    "text": "I wish the neighbors would turn down their music.",
+    "translation": "真希望邻居把音乐声关小一点。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "要是我有一辆车就好了。",
+    "answer": "I wish I had a car.",
+    "accept": [
+     "If only I had a car."
+    ]
+   },
+   {
+    "prompt": "要是我能跟你一起去就好了。",
+    "answer": "I wish I could go with you.",
+    "accept": [
+     "If only I could go with you.",
+     "I wish I could come with you.",
+     "If only I could come with you."
+    ]
+   },
+   {
+    "prompt": "要是今天不用上班就好了。",
+    "answer": "I wish I didn't have to work today.",
+    "accept": [
+     "If only I didn't have to work today.",
+     "I wish I didn't have to go to work today.",
+     "If only I didn't have to go to work today.",
+     "I wish I didn't need to work today."
+    ]
+   },
+   {
+    "prompt": "要是这部手机没这么贵就好了。",
+    "answer": "I wish this phone weren't so expensive.",
+    "accept": [
+     "I wish this phone wasn't so expensive.",
+     "If only this phone weren't so expensive.",
+     "If only this phone wasn't so expensive.",
+     "I wish this phone were cheaper.",
+     "I wish this phone was cheaper."
+    ]
+   },
+   {
+    "prompt": "要是我知道该怎么帮他就好了。",
+    "answer": "I wish I knew how to help him.",
+    "accept": [
+     "If only I knew how to help him.",
+     "I wish I knew how I could help him."
+    ]
+   },
+   {
+    "prompt": "要是我带了相机就好了。",
+    "answer": "I wish I had brought my camera.",
+    "accept": [
+     "If only I had brought my camera.",
+     "I wish I had brought a camera.",
+     "If only I had brought a camera.",
+     "I wish I had taken my camera."
+    ]
+   },
+   {
+    "prompt": "要是我昨晚没熬夜就好了。",
+    "answer": "I wish I hadn't stayed up late last night.",
+    "accept": [
+     "I wish I had not stayed up late last night.",
+     "If only I hadn't stayed up late last night.",
+     "If only I had not stayed up late last night.",
+     "I wish I hadn't stayed up so late last night.",
+     "I wish I had not stayed up so late last night."
+    ]
+   },
+   {
+    "prompt": "真希望这雨快点停。",
+    "answer": "I wish it would stop raining.",
+    "accept": [
+     "I wish the rain would stop.",
+     "If only it would stop raining.",
+     "If only the rain would stop.",
+     "I wish the rain would stop soon."
+    ]
+   },
+   {
+    "prompt": "真希望他开车别那么快。",
+    "answer": "I wish he wouldn't drive so fast.",
+    "accept": [
+     "I wish he would not drive so fast.",
+     "I wish he didn't drive so fast.",
+     "I wish he would drive more slowly.",
+     "I wish he would drive slower.",
+     "If only he wouldn't drive so fast."
+    ]
+   },
+   {
+    "prompt": "唉，要是我没把我那辆旧车卖掉该多好！",
+    "answer": "If only I hadn't sold my old car.",
+    "accept": [
+     "If only I had not sold my old car.",
+     "I wish I hadn't sold my old car.",
+     "I wish I had not sold my old car."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30016,
+  "pattern": "should / could / must + have + 过去分词",
+  "meaning": "情态动词加完成式",
+  "explain": "说过去的事，在 should、could、must 后面加 have 和过去分词。should have 是该做没做，带点后悔或责备。could have 是本来可以，结果没做。猜过去的事，有把握，用 must have，说不准，用 might have，肯定不是，用 can't have。最常见的错是漏掉 have。",
+  "examples": [
+   {
+    "text": "You should have told me earlier.",
+    "translation": "你应该早点告诉我的。"
+   },
+   {
+    "text": "We shouldn't have left the windows open all night.",
+    "translation": "我们不该让窗户开一整夜的。"
+   },
+   {
+    "text": "We could have taken a taxi, but we decided to walk.",
+    "translation": "我们本来可以打车的，不过我们决定走路。"
+   },
+   {
+    "text": "She must have forgotten about the meeting.",
+    "translation": "她一定是把开会的事忘了。"
+   },
+   {
+    "text": "He might not have seen your message yet.",
+    "translation": "他可能还没看到你的消息。"
+   },
+   {
+    "text": "They can't have finished the work so quickly.",
+    "translation": "他们不可能这么快就把活儿干完了。"
+   },
+   {
+    "text": "What should I have said to him?",
+    "translation": "我当时应该跟他说什么呢？"
+   },
+   {
+    "text": "Nobody answered the door, so they must have gone out.",
+    "translation": "没人来开门，他们一定是出去了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "你应该先问问我的。",
+    "answer": "You should have asked me first.",
+    "accept": [
+     "You should've asked me first."
+    ]
+   },
+   {
+    "prompt": "我昨晚应该早点睡的。",
+    "answer": "I should have gone to bed earlier last night.",
+    "accept": [
+     "I should've gone to bed earlier last night.",
+     "I should have gone to sleep earlier last night.",
+     "I should have gone to bed early last night.",
+     "Last night I should have gone to bed earlier."
+    ]
+   },
+   {
+    "prompt": "我不该花那么多钱的。",
+    "answer": "I shouldn't have spent so much money.",
+    "accept": [
+     "I should not have spent so much money.",
+     "I shouldn't have spent that much money.",
+     "I should not have spent that much money."
+    ]
+   },
+   {
+    "prompt": "我们本来可以坐早一班的火车。",
+    "answer": "We could have taken an earlier train.",
+    "accept": [
+     "We could've taken an earlier train.",
+     "We could have caught an earlier train.",
+     "We could have taken the earlier train."
+    ]
+   },
+   {
+    "prompt": "他一定是坐错公交车了。",
+    "answer": "He must have taken the wrong bus.",
+    "accept": [
+     "He must've taken the wrong bus.",
+     "He must have gotten on the wrong bus.",
+     "He must have got on the wrong bus.",
+     "He must have caught the wrong bus."
+    ]
+   },
+   {
+    "prompt": "我可能把手机落在车里了。",
+    "answer": "I might have left my phone in the car.",
+    "accept": [
+     "I may have left my phone in the car.",
+     "I could have left my phone in the car.",
+     "I might've left my phone in the car.",
+     "I might have left my phone in my car."
+    ]
+   },
+   {
+    "prompt": "这封信不可能是汤姆写的。",
+    "answer": "Tom can't have written this letter.",
+    "accept": [
+     "Tom couldn't have written this letter.",
+     "Tom could not have written this letter.",
+     "This letter can't have been written by Tom.",
+     "This letter couldn't have been written by Tom."
+    ]
+   },
+   {
+    "prompt": "我本来可以赢的，可是我太紧张了。",
+    "answer": "I could have won, but I was too nervous.",
+    "accept": [
+     "I could've won, but I was too nervous.",
+     "I could have won, but I got too nervous."
+    ]
+   },
+   {
+    "prompt": "你觉得我当时应该怎么做？",
+    "answer": "What do you think I should have done?",
+    "accept": [
+     "What do you think I should've done?",
+     "What do you think I should have done then?",
+     "What do you think I should have done at that time?"
+    ]
+   },
+   {
+    "prompt": "没有你的帮助，我当时是做不到的。",
+    "answer": "I couldn't have done it without your help.",
+    "accept": [
+     "I could not have done it without your help.",
+     "I couldn't have done it without you.",
+     "I could not have done it without you.",
+     "Without your help, I couldn't have done it.",
+     "Without your help, I could not have done it.",
+     "I couldn't have made it without your help."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30017,
+  "pattern": "is being / has been / will be + 过去分词",
+  "meaning": "各种时态的被动",
+  "explain": "被动语态也能用在别的时态里，变的只是 be。事情正在进行，用 is being。已经完成，用 has been。将来的事，用 will be。can、must、should 后面用 be。它们后面都接过去分词。中文说路正在修，英语要说 is being repaired，最常见的错是漏掉 being 或 been。",
+  "examples": [
+   {
+    "text": "A new hospital is being built near the station.",
+    "translation": "车站附近正在建一家新医院。"
+   },
+   {
+    "text": "The meeting has been moved to Friday.",
+    "translation": "会议改到星期五了。"
+   },
+   {
+    "text": "The winner will be announced tomorrow night.",
+    "translation": "获胜者明天晚上公布。"
+   },
+   {
+    "text": "This medicine must be kept in the fridge.",
+    "translation": "这种药必须放在冰箱里。"
+   },
+   {
+    "text": "Your order hasn't been sent yet.",
+    "translation": "您的订单还没有发货。"
+   },
+   {
+    "text": "Has your car been fixed yet?",
+    "translation": "你的车修好了吗？"
+   },
+   {
+    "text": "Tickets can be bought online or at the door.",
+    "translation": "票可以在网上买，也可以在门口买。"
+   },
+   {
+    "text": "The road was being repaired, so we had to go another way.",
+    "translation": "那条路当时正在修，所以我们只好走另一条路。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我的手机还在修。",
+    "answer": "My phone is still being repaired.",
+    "accept": [
+     "My phone is still being fixed."
+    ]
+   },
+   {
+    "prompt": "你的房间已经打扫好了。",
+    "answer": "Your room has already been cleaned.",
+    "accept": [
+     "Your room has been cleaned already.",
+     "Your room has been cleaned."
+    ]
+   },
+   {
+    "prompt": "会议将在三楼举行。",
+    "answer": "The meeting will be held on the third floor.",
+    "accept": [
+     "The meeting is going to be held on the third floor."
+    ]
+   },
+   {
+    "prompt": "这个问题必须在星期五之前解决。",
+    "answer": "This problem must be solved by Friday.",
+    "accept": [
+     "This problem has to be solved by Friday.",
+     "This problem must be solved before Friday.",
+     "This problem has to be solved before Friday.",
+     "This problem needs to be solved by Friday.",
+     "This problem must be resolved by Friday."
+    ]
+   },
+   {
+    "prompt": "这封邮件发出去了吗？",
+    "answer": "Has the email been sent yet?",
+    "accept": [
+     "Has the email been sent?",
+     "Has this email been sent yet?",
+     "Has this email been sent?",
+     "Has the email been sent out yet?"
+    ]
+   },
+   {
+    "prompt": "日期还没定下来。",
+    "answer": "The date hasn't been decided yet.",
+    "accept": [
+     "The date has not been decided yet.",
+     "The date hasn't been set yet.",
+     "The date has not been set yet."
+    ]
+   },
+   {
+    "prompt": "这件毛衣不能用热水洗。",
+    "answer": "This sweater can't be washed in hot water.",
+    "accept": [
+     "This sweater can't be washed with hot water.",
+     "This sweater shouldn't be washed in hot water.",
+     "This sweater should not be washed in hot water.",
+     "This sweater must not be washed in hot water."
+    ]
+   },
+   {
+    "prompt": "那座新桥还在建吗？",
+    "answer": "Is the new bridge still being built?",
+    "accept": [
+     "Is that new bridge still being built?",
+     "Is the new bridge still under construction?"
+    ]
+   },
+   {
+    "prompt": "这些灯晚上应该关掉。",
+    "answer": "These lights should be turned off at night.",
+    "accept": [
+     "These lights should be switched off at night.",
+     "The lights should be turned off at night."
+    ]
+   },
+   {
+    "prompt": "我们到的时候，房间还在打扫。",
+    "answer": "When we arrived, the room was still being cleaned.",
+    "accept": [
+     "The room was still being cleaned when we arrived.",
+     "When we got there, the room was still being cleaned.",
+     "The room was still being cleaned when we got there.",
+     "When we arrived, our room was still being cleaned.",
+     "Our room was still being cleaned when we arrived."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30018,
+  "pattern": "have / get + 东西 + 过去分词",
+  "meaning": "请别人替自己做事",
+  "explain": "事情不是自己动手，而是请别人或者花钱让人替你做，就用 have 加东西再加过去分词，比如 have my hair cut，口语里也常用 get。时态只变 have 或 get，问句和否定句要用 do 或 did。最常见的错是说 I cut my hair，这听起来像是你自己剪的。",
+  "examples": [
+   {
+    "text": "I had my hair cut yesterday.",
+    "translation": "我昨天去理发了。"
+   },
+   {
+    "text": "We get the windows cleaned once a month.",
+    "translation": "我们每个月请人擦一次窗户。"
+   },
+   {
+    "text": "I need to get this key copied.",
+    "translation": "我得去配一把这样的钥匙。"
+   },
+   {
+    "text": "Where did you get your phone repaired?",
+    "translation": "你的手机是在哪儿修的？"
+   },
+   {
+    "text": "We're having the kitchen painted next week.",
+    "translation": "我们下周请人来刷厨房。"
+   },
+   {
+    "text": "I didn't get the car fixed because it cost too much.",
+    "translation": "修车太贵了，所以我没送去修。"
+   },
+   {
+    "text": "Have you had your eyes checked recently?",
+    "translation": "你最近去检查过眼睛吗？"
+   },
+   {
+    "text": "You should get that tooth looked at before it gets worse.",
+    "translation": "那颗牙你该找医生看看，别等它更严重了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我昨天去洗牙了。",
+    "answer": "I had my teeth cleaned yesterday.",
+    "accept": [
+     "I got my teeth cleaned yesterday."
+    ]
+   },
+   {
+    "prompt": "你多久去洗一次车？",
+    "answer": "How often do you get your car washed?",
+    "accept": [
+     "How often do you have your car washed?",
+     "How often do you get the car washed?",
+     "How often do you have the car washed?"
+    ]
+   },
+   {
+    "prompt": "我得找人修一下电脑。",
+    "answer": "I need to get my computer fixed.",
+    "accept": [
+     "I need to have my computer fixed.",
+     "I need to get my computer repaired.",
+     "I need to have my computer repaired.",
+     "I have to get my computer fixed.",
+     "I have to have my computer fixed."
+    ]
+   },
+   {
+    "prompt": "你这套西装是在哪儿做的？",
+    "answer": "Where did you have your suit made?",
+    "accept": [
+     "Where did you get your suit made?",
+     "Where did you have this suit made?",
+     "Where did you get this suit made?",
+     "Where did you have that suit made?",
+     "Where did you get that suit made?"
+    ]
+   },
+   {
+    "prompt": "去年我没把车送去保养。",
+    "answer": "I didn't have my car serviced last year.",
+    "accept": [
+     "I didn't get my car serviced last year.",
+     "I didn't have the car serviced last year.",
+     "I didn't get the car serviced last year.",
+     "Last year I didn't have my car serviced."
+    ]
+   },
+   {
+    "prompt": "我每天都叫人把午饭送到办公室。",
+    "answer": "I have lunch delivered to my office every day.",
+    "accept": [
+     "I get lunch delivered to my office every day.",
+     "I have lunch delivered to the office every day.",
+     "I get lunch delivered to the office every day.",
+     "I have my lunch delivered to my office every day.",
+     "I have my lunch delivered to the office every day."
+    ]
+   },
+   {
+    "prompt": "你应该找人检查一下刹车。",
+    "answer": "You should have the brakes checked.",
+    "accept": [
+     "You should get the brakes checked.",
+     "You should have your brakes checked.",
+     "You should get your brakes checked."
+    ]
+   },
+   {
+    "prompt": "我们下个月要请人来装新窗户。",
+    "answer": "We're having new windows installed next month.",
+    "accept": [
+     "We're going to have new windows installed next month.",
+     "We're getting new windows installed next month.",
+     "We're going to get new windows installed next month.",
+     "We're having new windows put in next month."
+    ]
+   },
+   {
+    "prompt": "我已经请人把这份文件翻译成英文了。",
+    "answer": "I have already had the document translated into English.",
+    "accept": [
+     "I already had the document translated into English.",
+     "I have already had this document translated into English.",
+     "I already had this document translated into English.",
+     "I already got the document translated into English.",
+     "I already got this document translated into English."
+    ]
+   },
+   {
+    "prompt": "你上次理发是什么时候？",
+    "answer": "When did you last have your hair cut?",
+    "accept": [
+     "When did you last get your hair cut?",
+     "When was the last time you had your hair cut?",
+     "When was the last time you got your hair cut?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30019,
+  "pattern": "…, which … / …, who …",
+  "meaning": "非限制性定语从句",
+  "explain": "名词指的是谁、是什么已经很清楚，只是想顺便多说一点，就在它后面加一小句话，前后用逗号隔开，说的时候稍微停一下。说人用 who，说东西用 which，which 还能指前面整件事，另外还有 whose 和 where。最常见的错是用 that，这种句子里不能用 that，who 和 which 也不能省。",
+  "examples": [
+   {
+    "text": "My mother, who is seventy, still swims every day.",
+    "translation": "我妈妈七十岁了，还每天游泳。"
+   },
+   {
+    "text": "I had lunch with Anna, who just came back from London.",
+    "translation": "我和安娜一起吃了午饭，她刚从伦敦回来。"
+   },
+   {
+    "text": "Our hotel, which was near the beach, was very quiet.",
+    "translation": "我们住的酒店离海边很近，非常安静。"
+   },
+   {
+    "text": "Last summer we went to Paris, where my sister lives.",
+    "translation": "去年夏天我们去了巴黎，我姐姐住在那儿。"
+   },
+   {
+    "text": "Lily, whose parents are both doctors, wants to study medicine.",
+    "translation": "莉莉的父母都是医生，她自己也想学医。"
+   },
+   {
+    "text": "He was late again, which made his boss angry.",
+    "translation": "他又迟到了，这让他的老板很生气。"
+   },
+   {
+    "text": "My new phone, which I only bought last month, has already stopped working.",
+    "translation": "我的新手机上个月才买的，现在已经坏了。"
+   },
+   {
+    "text": "Jack offered to drive us to the airport, which was very kind of him.",
+    "translation": "杰克主动提出开车送我们去机场，他人真好。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这是我弟弟杰克，他在银行上班。",
+    "answer": "This is my brother Jack, who works at a bank.",
+    "accept": [
+     "This is my brother Jack, who works in a bank.",
+     "This is my younger brother Jack, who works at a bank.",
+     "This is my younger brother Jack, who works in a bank.",
+     "This is my little brother Jack, who works at a bank.",
+     "This is my little brother Jack, who works in a bank."
+    ]
+   },
+   {
+    "prompt": "我问了我姐姐，她也不知道。",
+    "answer": "I asked my sister, who didn't know either.",
+    "accept": [
+     "I asked my older sister, who didn't know either.",
+     "I asked my big sister, who didn't know either."
+    ]
+   },
+   {
+    "prompt": "我们去了上海，在那儿见到了很多老朋友。",
+    "answer": "We went to Shanghai, where we met a lot of old friends.",
+    "accept": [
+     "We went to Shanghai, where we met many old friends.",
+     "We went to Shanghai, where we met lots of old friends.",
+     "We went to Shanghai, where we saw a lot of old friends.",
+     "We went to Shanghai, where we saw many old friends."
+    ]
+   },
+   {
+    "prompt": "我妈妈当了三十年老师，去年退休了。",
+    "answer": "My mother, who was a teacher for thirty years, retired last year.",
+    "accept": [
+     "My mom, who was a teacher for thirty years, retired last year.",
+     "My mother, who taught for thirty years, retired last year.",
+     "My mother, who worked as a teacher for thirty years, retired last year.",
+     "My mother, who had been a teacher for thirty years, retired last year."
+    ]
+   },
+   {
+    "prompt": "他把我的生日忘了，这让我很难过。",
+    "answer": "He forgot my birthday, which made me very sad.",
+    "accept": [
+     "He forgot my birthday, which made me sad.",
+     "He forgot my birthday, which made me really sad.",
+     "He forgot my birthday, which made me very upset.",
+     "He forgot about my birthday, which made me very sad."
+    ]
+   },
+   {
+    "prompt": "我们的房子是一百年前建的，没有车库。",
+    "answer": "Our house, which was built a hundred years ago, doesn't have a garage.",
+    "accept": [
+     "Our house, which was built one hundred years ago, doesn't have a garage.",
+     "Our house, which was built a hundred years ago, has no garage.",
+     "Our house, which was built one hundred years ago, has no garage."
+    ]
+   },
+   {
+    "prompt": "汤姆的太太是厨师，可他自己不会做饭。",
+    "answer": "Tom, whose wife is a chef, can't cook.",
+    "accept": [
+     "Tom, whose wife is a chef, can't cook at all.",
+     "Tom, whose wife is a cook, can't cook.",
+     "Tom, whose wife is a chef, doesn't know how to cook."
+    ]
+   },
+   {
+    "prompt": "他通过了考试，这让所有人都很吃惊。",
+    "answer": "He passed the exam, which surprised everyone.",
+    "accept": [
+     "He passed the exam, which surprised everybody.",
+     "He passed the test, which surprised everyone.",
+     "He passed his exam, which surprised everyone.",
+     "He passed the exam, which was a surprise to everyone."
+    ]
+   },
+   {
+    "prompt": "他的第一本书我读过两遍，写的是他的童年。",
+    "answer": "His first book, which I have read twice, is about his childhood.",
+    "accept": [
+     "His first book, which I have read two times, is about his childhood.",
+     "His first book, which I read twice, is about his childhood."
+    ]
+   },
+   {
+    "prompt": "我的老板你昨天见过，他下个月就要走了。",
+    "answer": "My boss, who you met yesterday, is leaving next month.",
+    "accept": [
+     "My boss, whom you met yesterday, is leaving next month.",
+     "My boss, who you met yesterday, will leave next month.",
+     "My boss, who you met yesterday, is going to leave next month.",
+     "My boss, who you saw yesterday, is leaving next month."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30020,
+  "pattern": "asked where … / told me to …",
+  "meaning": "转述问句和要求",
+  "explain": "转述问题，用 asked 加 where、what 这样的词，没有这种词就用 if 或 whether，后面照平常句子的顺序说，不加 do 或 did，动词往过去退一步。转述要求或命令，用 asked 或 told 加人，再加 to 和动词原形，叫人别做用 not to。最常见的错是说成 told me don't。",
+  "examples": [
+   {
+    "text": "He asked me what time the meeting started.",
+    "translation": "他问我会议几点开始。"
+   },
+   {
+    "text": "She asked me to close the window.",
+    "translation": "她让我把窗户关上。"
+   },
+   {
+    "text": "The doctor told me to drink more water.",
+    "translation": "医生叫我多喝水。"
+   },
+   {
+    "text": "My mother told me not to stay out late.",
+    "translation": "妈妈叫我别在外面待到太晚。"
+   },
+   {
+    "text": "She asked if I had ever been to China.",
+    "translation": "她问我有没有去过中国。"
+   },
+   {
+    "text": "I asked her why she hadn't answered my calls.",
+    "translation": "我问她为什么没接我的电话。"
+   },
+   {
+    "text": "She wanted to know whether I would be free on Saturday.",
+    "translation": "她想知道我星期六有没有空。"
+   },
+   {
+    "text": "He asked me not to tell anyone what had happened.",
+    "translation": "他请我不要把发生的事告诉任何人。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "他让我在外面等他。",
+    "answer": "He asked me to wait for him outside.",
+    "accept": [
+     "He told me to wait for him outside.",
+     "He asked me to wait outside for him.",
+     "He told me to wait outside for him."
+    ]
+   },
+   {
+    "prompt": "她叫我别担心她。",
+    "answer": "She told me not to worry about her.",
+    "accept": [
+     "She asked me not to worry about her."
+    ]
+   },
+   {
+    "prompt": "她问我认不认识她哥哥。",
+    "answer": "She asked me if I knew her brother.",
+    "accept": [
+     "She asked if I knew her brother.",
+     "She asked me whether I knew her brother.",
+     "She asked whether I knew her brother.",
+     "She asked me if I knew her older brother."
+    ]
+   },
+   {
+    "prompt": "我问服务员洗手间在哪儿。",
+    "answer": "I asked the waiter where the bathroom was.",
+    "accept": [
+     "I asked the waiter where the toilet was.",
+     "I asked the server where the bathroom was."
+    ]
+   },
+   {
+    "prompt": "她请我给她拍张照片。",
+    "answer": "She asked me to take a picture of her.",
+    "accept": [
+     "She asked me to take a photo of her.",
+     "She asked me to take her picture.",
+     "She asked me to take her photo."
+    ]
+   },
+   {
+    "prompt": "他们叫我们不要碰任何东西。",
+    "answer": "They told us not to touch anything.",
+    "accept": [
+     "They asked us not to touch anything."
+    ]
+   },
+   {
+    "prompt": "她问我以前有没有来过这里。",
+    "answer": "She asked me if I had been here before.",
+    "accept": [
+     "She asked if I had been here before.",
+     "She asked me whether I had been here before.",
+     "She asked me if I had ever been here before."
+    ]
+   },
+   {
+    "prompt": "他问我愿不愿意帮他搬家。",
+    "answer": "He asked me if I would help him move.",
+    "accept": [
+     "He asked if I would help him move.",
+     "He asked me whether I would help him move.",
+     "He asked me if I could help him move.",
+     "He asked me if I was willing to help him move."
+    ]
+   },
+   {
+    "prompt": "老板问我为什么没来开会。",
+    "answer": "My boss asked me why I hadn't come to the meeting.",
+    "accept": [
+     "My boss asked me why I had not come to the meeting.",
+     "My boss asked why I hadn't come to the meeting.",
+     "My boss asked me why I didn't come to the meeting.",
+     "My boss asked me why I wasn't at the meeting.",
+     "The boss asked me why I hadn't come to the meeting."
+    ]
+   },
+   {
+    "prompt": "她想知道我是怎么学会英语的。",
+    "answer": "She wanted to know how I had learned English.",
+    "accept": [
+     "She wanted to know how I learned English.",
+     "She asked me how I had learned English.",
+     "She asked me how I learned English."
+    ]
+   }
+  ]
+ }
+]

@@ -18,7 +18,6 @@
       <BuildableProductRunnable runnableDebuggingMode="0">
          <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A00000000000000000000008" BuildableName="WordRoot.app" BlueprintName="WordRoot" ReferencedContainer="container:WordRoot.xcodeproj"/>
       </BuildableProductRunnable>
-      <StoreKitConfigurationFileReference identifier="../../WordRoot.storekit"/>
    </LaunchAction>
    <AnalyzeAction buildConfiguration="Debug"/>
    <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES"/>

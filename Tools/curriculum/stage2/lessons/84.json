@@ -1,0 +1,39 @@
+{
+ "lesson": 84,
+ "title": "出发和到达",
+ "words": [
+  {"word": "accommodation", "pos": "名词", "meaning": "住处；住宿", "ipa": "əˌkɑməˈdeɪʃən", "example": "We need to find accommodations near the airport.", "translation": "我们需要在机场附近找个住处。", "cue": "旅行时住的地方，酒店、民宿都算。美式多用复数 accommodations。两个 c、两个 m，重音在 da。", "answers": ["住的地方", "住所", "食宿"]},
+  {"word": "arrival", "pos": "名词", "meaning": "到达；抵达", "ipa": "əˈraɪvəl", "example": "We waited at the airport for her arrival.", "translation": "我们在机场等她到达。", "cue": "arrive 去掉 e 加 al 变名词。机场的 Arrivals 是到达口，on arrival 是「一到就」。", "answers": ["到来", "来到"]},
+  {"word": "departure", "pos": "名词", "meaning": "出发；离开", "ipa": "dɪˈpɑrtʃɚ", "example": "Please be at the gate thirty minutes before departure.", "translation": "请在出发前三十分钟到登机口。", "cue": "和 arrival 是一对。机场的 Departures 是出发口，结尾 ture 读起来像 cher。", "answers": ["启程", "起飞", "离去"]},
+  {"word": "reservation", "pos": "名词", "meaning": "预订；预约", "ipa": "ˌrɛzɚˈveɪʃən", "example": "I'd like to make a reservation for two nights.", "translation": "我想预订两个晚上。", "cue": "订房、订桌都说 make a reservation。中间的 s 读 z，重音在 va。", "answers": ["预定", "订位", "订房"]},
+  {"word": "expedition", "pos": "名词", "meaning": "探险；考察", "ipa": "ˌɛkspəˈdɪʃən", "example": "They are planning an expedition across the desert.", "translation": "他们正在计划一次穿越沙漠的探险。", "cue": "ex 是「出去」，ped 是「脚」：迈开脚走向远方。常说 go on an expedition。", "answers": ["远征", "探险队", "考察队"]},
+  {"word": "explore", "pos": "动词", "meaning": "探索；探险", "ipa": "ɪkˈsplɔr", "example": "We explored the old town on foot all afternoon.", "translation": "我们整个下午都在步行游览老城。", "cue": "到没去过的地方到处走走看看。在新城市闲逛就说 explore the city，重音在后。", "answers": ["考察", "探究", "游览"]},
+  {"word": "helicopter", "pos": "名词", "meaning": "直升机", "ipa": "ˈhɛlɪˌkɑptɚ", "example": "A helicopter took the injured man to the hospital.", "translation": "一架直升机把受伤的男子送到了医院。", "cue": "头顶有螺旋桨、能直上直下的飞机。四个音节，重音在最前面的 hel。", "answers": ["直升飞机"]},
+  {"word": "sailor", "pos": "名词", "meaning": "水手；海员", "ipa": "ˈseɪlɚ", "example": "The sailors cleaned the ship every morning.", "translation": "水手们每天早上打扫船。", "cue": "sail「航行」加 or 表示人，和 actor、visitor 一样，不要写成 sailer。", "answers": ["船员", "水兵"]},
+  {"word": "captain", "pos": "名词", "meaning": "船长；队长", "ipa": "ˈkæptən", "example": "The captain has been at sea for thirty years.", "translation": "这位船长已经在海上待了三十年。", "cue": "船上、飞机上和球队里带头的人都叫 captain。后半 tain 读得很轻，不读 tane。", "answers": ["机长", "舰长"]},
+  {"word": "tire", "pos": "名词", "meaning": "轮胎", "ipa": "ˈtaɪɚ", "example": "We had to change a tire on the way.", "translation": "我们在路上不得不换了一个轮胎。", "cue": "tired 去掉 d 就是它的拼写。车胎瘪了说 a flat tire，换胎是 change a tire。", "answers": ["车胎", "外胎"]},
+  {"word": "hurry", "pos": "动词", "meaning": "赶快；匆忙", "ipa": "ˈhɝi", "example": "Hurry up, or we will miss the train.", "translation": "快点，不然我们就赶不上火车了。", "cue": "催人快一点就说 Hurry up。in a hurry 是「匆匆忙忙」，这时它是名词。", "answers": ["赶紧", "急忙", "赶忙"]},
+  {"word": "worldwide", "pos": "副词", "meaning": "在全世界", "ipa": "ˌwɝldˈwaɪd", "example": "This company has more than fifty offices worldwide.", "translation": "这家公司在全世界有五十多个办事处。", "cue": "world 加 wide「宽」：像世界那么宽。常放在句子最后，前面不用加 in。", "answers": ["全世界", "全球", "世界各地", "遍及全球"]}
+ ],
+ "dialogue": {
+  "title": "快点，要出发了",
+  "scene": "你和朋友正要出门去海边度假，你催他快一点。",
+  "lines": [
+   {"speaker": "A", "text": "Hurry up! Our departure time is ten thirty.", "translation": "快点！我们的出发时间是十点半。"},
+   {"speaker": "B", "text": "Relax, we have plenty of time. Did you make the hotel reservation?", "translation": "别急，我们时间多得很。酒店你订了吗？"},
+   {"speaker": "A", "text": "Yes. I found cheap accommodations right next to the beach.", "translation": "订了。我找到了一个就在海滩旁边的便宜住处。"},
+   {"speaker": "B", "text": "Great. What's the plan after our arrival?", "translation": "太好了。到了以后有什么安排？"},
+   {"speaker": "A", "text": "We rest first. Then we can explore the old town.", "translation": "我们先休息，然后可以去老城逛逛。"},
+   {"speaker": "B", "text": "I also want to take a helicopter ride over the island.", "translation": "我还想坐直升机在岛的上空转一圈。"},
+   {"speaker": "A", "text": "That sounds expensive. How about a boat trip?", "translation": "那听起来很贵。坐船出海怎么样？"},
+   {"speaker": "B", "text": "Fine. Maybe the captain will let me drive the boat.", "translation": "行啊。说不定船长会让我开船呢。"},
+   {"speaker": "A", "text": "I hope not. Now get in the car, please.", "translation": "但愿不会。好了，请上车吧。"},
+   {"speaker": "B", "text": "Oh no. Look at the front tire. It's flat!", "translation": "糟了。你看前轮胎，瘪了！"}
+  ],
+  "questions": [
+   {"question": "你为什么催朋友快一点？", "options": ["因为十点半就要出发", "因为酒店还没有订", "因为船长在等你们"], "answer": 0},
+   {"question": "到了以后，你们打算先做什么？", "options": ["坐直升机", "去老城逛逛", "先休息"], "answer": 2},
+   {"question": "最后出了什么问题？", "options": ["酒店订不上了", "汽车的前轮胎瘪了", "坐船出海太贵了"], "answer": 1}
+  ]
+ }
+}

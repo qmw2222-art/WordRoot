@@ -1,0 +1,221 @@
+# Readings the Mandarin coaching voice gets wrong without help. See mandarin_readings.py.
+#
+#   word   one syllable per character, tone 1 to 5 (5 is the neutral tone)
+#   =      read this character as the stock frontend does
+#   ^字$   applies only when the voice is handed nothing but this, as in 「变 y 为 i」
+#
+# An entry applies to one word of the cut line or to several whole words in a row, never inside a
+# word, and the longest entry wins. After an edit run `python Tools/mandarin_readings.py --lines`
+# and read every line it changes.
+
+# ── Words that stand alone ─────────────────────────────────────────────────────────────────────
+# 的 after a verb or adjective, 地 after an adverb: neutral tone. The exceptions follow.
+得 de5
+得走 dei3 =
+得靠 dei3 =
+车得 = dei3
+得了癌症 de2 = = =
+得的 de2 =
+地 de5
+脚不离地 = = = di4
+到达某地 = = = di4
+抓地 = di4
+某地 = di4
+旅游地 = = di4
+
+教 jiao1
+脏 zang1
+弹 tan2
+切 qie1
+调 tiao2
+缝 feng2
+干 gan1
+撒 sa3
+铺 pu1
+炸 zha2
+待 dai1
+挣 zheng4
+晃 huang4
+系 ji4
+生物群系 = = = xi4
+长 chang2
+才能长 = = zhang3
+长在 zhang3 =
+
+# ── 得 written into the word before it ─────────────────────────────────────────────────────────
+读得 = de5
+变得 = de5
+长得 = de5
+词长得 = zhang3 de5
+强得 = de5
+重得 = de5
+离得 = de5
+老得 = de5
+写得 = de5
+贵得 = de5
+玩得 = de5
+伤得 = de5
+大得 = de5
+讲得 = de5
+聊得 = de5
+轻得 = de5
+开得 = de5
+涨得 = de5
+听得 = de5
+看得 = de5
+差得 = de5
+粗得 = de5
+学得 = de5
+压得 = de5
+做得好 = de5 =
+跑得快 = de5 =
+小得多 = de5 =
+大得多 = de5 =
+大得望 = de5 =
+用得上 = de5 =
+看得见 = de5 =
+站得住脚 = de5 = =
+没得选 = de5 =
+
+# ── 地 written into the word beside it ─────────────────────────────────────────────────────────
+地说 de5 =
+地问 de5 =
+地看 de5 =
+地变 de5 =
+地快 de5 =
+地改 de5 =
+地写 de5 =
+地压 de5 =
+地摆出 de5 = =
+地数 de5 shu3
+默默地 = = de5
+深深地 = = de5
+难过地 = = de5
+差地 = de5
+
+# ── One character, two readings ────────────────────────────────────────────────────────────────
+# 长 cháng
+长词 chang2 =
+加长 = chang2
+很长 = chang2
+等长 = chang2
+长柄 chang2 =
+长宽 chang2 =
+长时间 chang2 = =
+可长可短 = chang2 = =
+从长 = chang2
+# 数 shǔ, to count
+不可数 = = shu3
+可数 = shu3
+能数 = shu3
+不能数 = = shu3
+数过去 shu3 = =
+一个一个数 = = = = shu3
+意思是数 = = = shu3
+倒着数 = zhe5 shu3
+# 行 háng, a line or a trade
+一行 = hang2
+这行 = hang2
+那行 = hang2
+两行 = hang2
+每行 = hang2
+# 重: 重读 is zhòng for stress and chóng for reading again, which the stock reading already is
+重读后 zhong4 = =
+重读前 zhong4 = =
+重读前面 zhong4 = = =
+重读开头 zhong4 = = =
+重写 chong2 =
+# 弹 tán
+弹出 tan2 =
+弹出来 tan2 = =
+弹出去 tan2 = =
+外弹 = tan2
+# 调 tiáo
+调大 tiao2 =
+调小是 tiao2 = =
+微调 = tiao2
+钟调 = tiao2
+# 切 qiē
+切开 qie1 =
+切下来 qie1 = =
+切换 qie1 =
+# 脏 zāng
+脏东西 zang1 = =
+脏乱 zang1 =
+脏处 zang1 =
+不脏 = zang1
+# 干 gān
+干土 gan1 =
+嘴干 = gan1
+# 量 liáng, to measure
+量时间 liang2 = =
+量出来 liang2 = =
+量重量 liang2 = =
+量尺寸 liang2 = =
+成量 = liang2
+# 还 huán, to give back
+还款 huan2 =
+还钱 huan2 =
+还回去 huan2 = =
+还没还 = = huan2
+该还 = huan2
+还东西 huan2 = =
+还不上 huan2 = =
+# 为 wéi
+^为$ wei2
+为中心 wei2 = =
+为基础 wei2 = =
+生物为研究 = = wei2 = =
+降为 = wei2
+重量为 = = wei2
+视为 = wei2
+二为 = wei2
+# 只 zhī, the measure word
+有只 = zhi1
+这只 = zhi1
+# 种 zhòng, to plant
+种在 zhong4 =
+种东西 zhong4 = =
+# 转 zhuàn, to go round
+转了一年 zhuan4 = = =
+轮子转 = = zhuan4
+沿着它转 = = = zhuan4
+转起来 zhuan4 = =
+# 背 bēi, to carry
+背在背上 bei1 = = =
+包背 = bei1
+# 系 jì, to tie
+系牢 ji4 =
+要系 = ji4
+# 处
+所处 = chu3
+用处 = chu4
+无处 = chu4
+# 当 dàng
+当回事 dang4 = =
+先当 = dang4
+# The rest
+锤子钉 = = ding4
+炸薯条 zha2 = =
+炸出来 zha2 = =
+待会儿 dai1 = =
+挣到 zheng4 =
+铺上去 pu1 = =
+铺成 pu1 =
+空出来 kong4 = =
+冲他 chong4 =
+指想吐 = = tu4
+撇号 pie3 =
+滑倒 = dao3
+卡住 qia3 =
+一晃 = huang4
+用不着 = = zhao2
+少不了 shao3 = =
+偏好 = hao4
+所得 = de2
+没过 mei2 =
+照片 = pian4
+拍照片 = = pian4
+夹克 jia1 =
+一场精彩 = chang3 = =
+一场比赛 = chang3 = =

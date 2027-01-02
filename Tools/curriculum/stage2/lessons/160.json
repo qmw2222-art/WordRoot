@@ -1,0 +1,38 @@
+{
+ "lesson": 160,
+ "title": "纯的、严格的",
+ "words": [
+  {"word": "capable", "pos": "形容词", "meaning": "有能力的；能干的", "ipa": "ˈkeɪpəbəl", "example": "She is capable of running the whole office alone.", "translation": "她有能力独自管好整个办公室。", "cue": "和 able 意思相近：able 后面跟 to do，capable 后面跟 of doing。重音在最前面的 ca。", "answers": ["能胜任的", "有才能的", "能够的", "有本事的"]},
+  {"word": "pure", "pos": "形容词", "meaning": "纯的；纯净的", "ipa": "pjʊr", "example": "The ring is made of pure gold.", "translation": "这枚戒指是纯金做的。", "cue": "和 sure 押韵，p 后面带一个 j 音。pure gold 是纯金，pure water 是纯净水。", "answers": ["纯粹的", "纯正的", "纯洁的", "干净的"]},
+  {"word": "raw", "pos": "形容词", "meaning": "生的；未加工的", "ipa": "rɔ", "example": "Wash your hands after you touch raw meat.", "translation": "摸过生肉以后要洗手。", "cue": "和 law 押韵。raw fish 是生鱼，raw materials 是「原材料」。和 cooked 相反。", "answers": ["未煮的", "没煮过的", "原始的", "生"]},
+  {"word": "plain", "pos": "形容词", "meaning": "朴素的；简单的；清楚的", "ipa": "pleɪn", "example": "The room was plain, with white walls and one small table.", "translation": "房间很朴素，只有白墙和一张小桌子。", "cue": "和 plane「飞机」读音一样。没有花样叫 plain，in plain English 是「用大白话说」。", "answers": ["素的", "普通的", "明白的", "原味的"]},
+  {"word": "neat", "pos": "形容词", "meaning": "整洁的；整齐的", "ipa": "nit", "example": "He always keeps his desk neat and clean.", "translation": "他总是把书桌收拾得整洁干净。", "cue": "和 eat 押韵。neat and tidy 常连着说。美国口语里 That's neat! 是「真不错」。", "answers": ["干净的", "利落的", "工整的", "整齐"]},
+  {"word": "tough", "pos": "形容词", "meaning": "艰难的；坚强的；严厉的", "ipa": "tʌf", "example": "It was a tough decision, but we had to make it.", "translation": "这是个艰难的决定，但我们必须做。", "cue": "读音和 enough 的后半一样，gh 读 f 的音。a tough day 是难熬的一天，说人 tough 是坚强。", "answers": ["困难的", "强硬的", "坚韧的", "棘手的"]},
+  {"word": "strict", "pos": "形容词", "meaning": "严格的；严厉的", "ipa": "strɪkt", "example": "My parents were very strict about homework.", "translation": "我父母对作业要求很严。", "cue": "对人严格用 strict with，对事严格用 strict about。strict rules 是「严格的规定」。", "answers": ["严的", "严谨的", "严密的"]},
+  {"word": "broad", "pos": "形容词", "meaning": "宽的；广泛的", "ipa": "brɔd", "example": "He is a tall man with broad shoulders.", "translation": "他是个肩膀很宽的高个子男人。", "cue": "oa 在这里读得像 law 里的 aw，别照 road 念。比 wide 正式，也指范围广：a broad range。", "answers": ["宽阔的", "广阔的", "宽广的", "广的"]},
+  {"word": "mysterious", "pos": "形容词", "meaning": "神秘的；难以理解的", "ipa": "mɪˈstɪriəs", "example": "A mysterious light appeared in the night sky.", "translation": "夜空中出现了一道神秘的光。", "cue": "学过的 mystery 把 y 变成 i 加 ous，重音从 mys 移到后面的 ste。", "answers": ["诡秘的", "不可思议的", "神秘"]},
+  {"word": "artistic", "pos": "形容词", "meaning": "有艺术天赋的；艺术的", "ipa": "ɑrˈtɪstɪk", "example": "Their daughter is very artistic and loves to paint.", "translation": "他们的女儿很有艺术天赋，喜欢画画。", "cue": "学过的 artist「艺术家」加 ic，重音移到 tis。说人是「有艺术细胞」，说东西是「有美感」。", "answers": ["有艺术才能的", "有艺术细胞的", "艺术性的", "有美感的"]},
+  {"word": "deliberate", "pos": "形容词", "meaning": "故意的；深思熟虑的", "ipa": "dɪˈlɪbɚət", "example": "Leaving the last page empty was a deliberate choice.", "translation": "把最后一页留空是有意的选择。", "cue": "学过的 deliberately 去掉 ly。作形容词时结尾 ate 读得很轻。意思和 on purpose 相近。", "answers": ["有意的", "蓄意的", "存心的", "刻意的"]},
+  {"word": "matching", "pos": "形容词", "meaning": "相配的；成套的", "ipa": "ˈmætʃɪŋ", "example": "She bought a blue dress and matching shoes.", "translation": "她买了一条蓝裙子和一双相配的鞋。", "cue": "match 作动词是「相配」，加 ing 是「搭配好的」，只放名词前：a matching hat and scarf。", "answers": ["匹配的", "配套的", "搭配的", "相称的"]}
+ ],
+ "dialogue": {
+  "title": "面试穿什么",
+  "scene": "你下周要去面试，朋友陪你在商店挑衣服。",
+  "lines": [
+   {"speaker": "A", "text": "I need something for my interview. What do you think of this shirt?", "translation": "我得买件面试穿的衣服。你觉得这件衬衫怎么样？"},
+   {"speaker": "B", "text": "It's too bright. Choose something plain, like this white one.", "translation": "太鲜艳了。选件素一点的，比如这件白的。"},
+   {"speaker": "A", "text": "Is it pure cotton? I can't wear anything else.", "translation": "是纯棉的吗？别的料子我穿不了。"},
+   {"speaker": "B", "text": "Yes, it is. And look, there's a matching tie.", "translation": "是的。你看，还有一条相配的领带。"},
+   {"speaker": "A", "text": "Nice. But is this jacket too big for me?", "translation": "不错。不过这件外套我穿是不是太大了？"},
+   {"speaker": "B", "text": "No, it fits you well. You look very neat.", "translation": "不大，很合身。你看起来很整洁。"},
+   {"speaker": "A", "text": "Thanks. The interview will be tough, so I want to look capable.", "translation": "谢谢。这次面试会很难，所以我想显得能干一点。"},
+   {"speaker": "B", "text": "You will. But don't be late, because the manager is very strict.", "translation": "你会的。不过别迟到，因为那位经理很严格。"},
+   {"speaker": "A", "text": "Don't worry. I'll be there thirty minutes early.", "translation": "别担心。我会提前三十分钟到。"}
+  ],
+  "questions": [
+   {"question": "朋友建议你选什么样的衬衫？", "options": ["颜色鲜艳的", "便宜一点的", "素一点的白衬衫"], "answer": 2},
+   {"question": "你为什么想显得能干一点？", "options": ["经理是你的朋友", "这次面试会很难", "你以前面试迟到过"], "answer": 1},
+   {"question": "朋友说那位经理怎么样？", "options": ["很严格", "很随和", "经常迟到"], "answer": 0}
+  ]
+ }
+}

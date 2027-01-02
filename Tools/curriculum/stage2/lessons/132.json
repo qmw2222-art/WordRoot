@@ -1,0 +1,38 @@
+{
+ "lesson": 132,
+ "title": "预算和收入",
+ "words": [
+  {"word": "budget", "pos": "名词", "meaning": "预算", "ipa": "ˈbʌdʒət", "example": "We have a small budget for our vacation this year.", "translation": "我们今年度假的预算不多。", "cue": "计划好要花多少钱。on a budget 是「精打细算、手头不宽」。dg 读 j 的音。", "answers": ["预算案", "预算额"]},
+  {"word": "finance", "pos": "名词", "meaning": "金融；财务", "ipa": "fəˈnæns", "example": "She studied finance and now works at a bank.", "translation": "她学的是金融，现在在银行工作。", "cue": "学过的 financial 就是它的形容词。重音在前在后都有人读。复数 finances 指「财务状况」。", "answers": ["财政", "理财"]},
+  {"word": "fund", "pos": "名词", "meaning": "基金；专款", "ipa": "fʌnd", "example": "The school started a fund to buy new computers.", "translation": "学校设立了一项基金，用来买新电脑。", "cue": "为某个目的专门存的一笔钱。复数 funds 泛指「资金」：short of funds「缺钱」。", "answers": ["资金", "专项资金"]},
+  {"word": "funding", "pos": "名词", "meaning": "资金；拨款", "ipa": "ˈfʌndɪŋ", "example": "The hospital needs more funding from the government.", "translation": "这家医院需要政府提供更多资金。", "cue": "fund 加 ing，指政府或机构拨给某个项目的钱。不可数，不能加 s。", "answers": ["经费", "资助"]},
+  {"word": "investment", "pos": "名词", "meaning": "投资", "ipa": "ɪnˈvɛstmənt", "example": "Buying this house was a good investment.", "translation": "买这套房子是一项不错的投资。", "cue": "学过的 invest 加 ment 变名词。make an investment in 是「在…上投资」。", "answers": ["投入", "投资额"]},
+  {"word": "income", "pos": "名词", "meaning": "收入", "ipa": "ˈɪnˌkʌm", "example": "Half of her income goes to rent.", "translation": "她一半的收入都用来付房租。", "cue": "in 加 come，进来的钱就是收入。工资、租金、利息都算。重音在前面的 in。", "answers": ["所得", "进账", "收益"]},
+  {"word": "loan", "pos": "名词", "meaning": "贷款；借款", "ipa": "loʊn", "example": "They took out a loan to buy their first car.", "translation": "他们贷款买了第一辆车。", "cue": "take out a loan「贷款」，pay off a loan「还清贷款」。oa 读得和 road 里的一样。", "answers": ["借贷", "贷款额"]},
+  {"word": "wage", "pos": "名词", "meaning": "工资；工钱", "ipa": "weɪdʒ", "example": "The workers asked for higher wages.", "translation": "工人们要求提高工资。", "cue": "按小时或按周算的工钱，常用复数。按月按年拿的叫 salary。和 page 押韵。", "answers": ["薪水", "报酬", "薪资", "时薪"]},
+  {"word": "pension", "pos": "名词", "meaning": "养老金；退休金", "ipa": "ˈpɛnʃən", "example": "My grandfather lives on a small pension.", "translation": "我爷爷靠一小笔养老金生活。", "cue": "退休以后按月领的钱。live on a pension「靠养老金生活」。结尾 sion 读得像 shun。", "answers": ["退休工资", "养老钱"]},
+  {"word": "expense", "pos": "名词", "meaning": "费用；开支", "ipa": "ɪkˈspɛns", "example": "Rent is our biggest expense every month.", "translation": "房租是我们每个月最大的一笔开支。", "cue": "学过的 expensive 就是从它变来的。living expenses 是「生活费」，常用复数。", "answers": ["花费", "支出", "开销", "花销"]},
+  {"word": "fee", "pos": "名词", "meaning": "费用；服务费", "ipa": "fi", "example": "The gym charges a monthly fee of thirty dollars.", "translation": "这家健身房每月收三十美元的费用。", "cue": "交给学校、医生、律师或机构的固定费用：lawyer's fees「律师费」，entrance fee「入场费」。", "answers": ["收费", "手续费", "费", "会费"]},
+  {"word": "saving", "pos": "名词", "meaning": "积蓄；存款；节省", "ipa": "ˈseɪvɪŋ", "example": "She used her savings to open a small coffee shop.", "translation": "她用自己的积蓄开了一家小咖啡店。", "cue": "save 去 e 加 ing。指「存款」时用复数 savings；savings account 是「储蓄账户」。", "answers": ["储蓄", "存的钱", "节约"]}
+ ],
+ "dialogue": {
+  "title": "想买一套小公寓",
+  "scene": "你有一个大计划，和朋友聊了聊钱的事。",
+  "lines": [
+   {"speaker": "A", "text": "I want to buy a small apartment next year.", "translation": "我想明年买一套小公寓。"},
+   {"speaker": "B", "text": "Wow. Do you have enough savings?", "translation": "哇。你的存款够吗？"},
+   {"speaker": "A", "text": "Not yet. I'll need a loan from the bank.", "translation": "还不够。我得向银行贷款。"},
+   {"speaker": "B", "text": "Is your income high enough for that?", "translation": "你的收入够高，能贷得下来吗？"},
+   {"speaker": "A", "text": "I think so. My wages went up in June.", "translation": "我觉得可以。我六月份涨工资了。"},
+   {"speaker": "B", "text": "Don't forget the other expenses, like the lawyer's fees.", "translation": "别忘了还有其他开支，比如律师费。"},
+   {"speaker": "A", "text": "You're right. I should make a budget first.", "translation": "你说得对。我应该先做个预算。"},
+   {"speaker": "B", "text": "Good idea. A home is a big investment.", "translation": "好主意。买房可是一笔很大的投资。"},
+   {"speaker": "A", "text": "I know. Can you help me with the numbers this weekend?", "translation": "我知道。这个周末你能帮我算算账吗？"}
+  ],
+  "questions": [
+   {"question": "A 明年想做什么？", "options": ["开一家公司", "换一份工作", "买一套小公寓"], "answer": 2},
+   {"question": "存款不够，A 打算怎么办？", "options": ["向父母借钱", "向银行贷款", "卖掉自己的车"], "answer": 1},
+   {"question": "B 提醒 A 别忘了什么？", "options": ["律师费等其他开支", "每个月的房租", "先还清以前的贷款"], "answer": 0}
+  ]
+ }
+}

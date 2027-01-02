@@ -144,6 +144,7 @@ func nextRecallDescription(_ due: Date, now: Date = .now) -> String {
     let seconds = due.timeIntervalSince(now)
     let days = Calendar.current.dateComponents([.day], from: Calendar.current.startOfDay(for: now),
                                                to: Calendar.current.startOfDay(for: due)).day ?? 0
-    let interval = days > 0 ? "\(days) 天后" : seconds < 3600 ? "\(max(1, Int(ceil(seconds / 60)))) 分钟后" : "今天稍后"
+    // Minutes first: a card that comes back in ten minutes at 23:55 is ten minutes away, not a day.
+    let interval = seconds < 3600 ? "\(max(1, Int(ceil(seconds / 60)))) 分钟后" : days > 0 ? "\(days) 天后" : "今天稍后"
     return interval + "（" + reviewDate(due) + "）"
 }

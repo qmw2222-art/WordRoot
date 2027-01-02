@@ -1,0 +1,38 @@
+{
+ "lesson": 93,
+ "title": "货物和包装",
+ "words": [
+  {"word": "consumer", "pos": "名词", "meaning": "消费者", "ipa": "kənˈsumɚ", "example": "Consumers want good products at low prices.", "translation": "消费者想要物美价廉的产品。", "cue": "花钱买东西、用东西的普通人。customer 是某家店的顾客，consumer 泛指大众。重音在 su。", "answers": ["用户", "购买者"]},
+  {"word": "consume", "pos": "动词", "meaning": "消耗；消费", "ipa": "kənˈsum", "example": "This old car consumes too much gas.", "translation": "这辆旧车太费油了。", "cue": "consumer 去掉 r 就是动词。用掉、吃掉、喝掉都可以说 consume，比 use 正式。", "answers": ["耗费", "用掉", "吃喝"]},
+  {"word": "goods", "pos": "名词", "meaning": "商品；货物", "ipa": "ɡʊdz", "example": "The store sells goods from all over the world.", "translation": "这家商店出售来自世界各地的商品。", "cue": "永远带 s，没有单数，动词也用复数：The goods are here。意思不是 good「好」，是「货」。", "answers": ["货品", "货", "物品"]},
+  {"word": "supply", "pos": "名词", "meaning": "供应；供应量", "ipa": "səˈplaɪ", "example": "The city's water supply comes from this river.", "translation": "这座城市的供水来自这条河。", "cue": "也作动词「供应」：supply food。复数 supplies 指「用品、补给」。重音在 ply。", "answers": ["供给", "补给", "提供", "供应品"]},
+  {"word": "deliver", "pos": "动词", "meaning": "递送；送货", "ipa": "dɪˈlɪvɚ", "example": "They can deliver the table to your home tomorrow.", "translation": "他们明天可以把桌子送到你家。", "cue": "把东西送到人手里。名词 delivery 就是「送货、外卖、快递」。重音在 li。", "answers": ["送", "运送", "投递", "配送"]},
+  {"word": "package", "pos": "名词", "meaning": "包裹；包装盒", "ipa": "ˈpækɪdʒ", "example": "A package arrived for you this morning.", "translation": "今天上午有你的一个包裹到了。", "cue": "pack「打包」加 age：包好要寄送的一件东西。结尾 age 读得很轻，不读成单词 age 的音。", "answers": ["邮包", "包", "一包"]},
+  {"word": "label", "pos": "名词", "meaning": "标签", "ipa": "ˈleɪbəl", "example": "Read the label before you wash the shirt.", "translation": "洗这件衬衫之前先看一下标签。", "cue": "贴在衣服、瓶子、箱子上写着说明的小条。a 读成字母 A 的音，和 table 押韵。", "answers": ["标记", "标牌"]},
+  {"word": "sample", "pos": "名词", "meaning": "样品；试用品", "ipa": "ˈsæmpəl", "example": "The store gave me a free sample of the cheese.", "translation": "商店给了我一份免费试吃的奶酪。", "cue": "先给你试的一小份：free sample 是「免费试用品」。和 example 同源，都是「拿出来的例子」。", "answers": ["样本", "试吃品", "小样", "样例"]},
+  {"word": "container", "pos": "名词", "meaning": "容器；集装箱", "ipa": "kənˈteɪnɚ", "example": "Put the rice in a plastic container.", "translation": "把米饭装进一个塑料容器里。", "cue": "contain（装有）加 er：用来装东西的。饭盒、瓶子、罐子，大到集装箱都算。", "answers": ["盒子", "器皿", "箱子", "货柜"]},
+  {"word": "luxury", "pos": "名词", "meaning": "奢侈品；奢侈", "ipa": "ˈlʌɡʒɚi", "example": "A big house is a luxury we can't afford.", "translation": "大房子是我们负担不起的奢侈品。", "cue": "贵而不是必需的享受。可直接放名词前：luxury hotel 是豪华酒店。重音在开头 lux。", "answers": ["奢华", "豪华", "奢侈的东西"]},
+  {"word": "total", "pos": "名词", "meaning": "总数；总额", "ipa": "ˈtoʊtəl", "example": "Add the numbers and tell me the total.", "translation": "把这些数字加起来，告诉我总数。", "cue": "in total 是「总共」。也作形容词：the total cost 是「总费用」。o 读成字母 O 的音。", "answers": ["合计", "总计", "总共", "总和"]},
+  {"word": "charge", "pos": "动词", "meaning": "收费；要价", "ipa": "tʃɑrdʒ", "example": "The hotel charges ten dollars for parking.", "translation": "这家酒店停车收十美元。", "cue": "charge 加钱数再加 for：为某事收多少钱。作名词是「费用」，free of charge 是「免费」。", "answers": ["收钱", "收取", "要钱", "费用"]}
+ ],
+ "dialogue": {
+  "title": "包裹里装错了",
+  "scene": "你收到的包裹里东西不对，于是打电话给商店。",
+  "lines": [
+   {"speaker": "A", "text": "Hello. My package arrived today, but something is wrong.", "translation": "你好。我的包裹今天到了，但是有点问题。"},
+   {"speaker": "B", "text": "I'm sorry to hear that. What is the problem?", "translation": "很抱歉。是什么问题呢？"},
+   {"speaker": "A", "text": "The label says coffee, but the container is full of tea.", "translation": "标签上写的是咖啡，可罐子里装的全是茶。"},
+   {"speaker": "B", "text": "I see. We will deliver the right goods tomorrow morning.", "translation": "明白了。我们明天上午把正确的商品给您送过去。"},
+   {"speaker": "A", "text": "Will you charge me for that?", "translation": "这个要收我的钱吗？"},
+   {"speaker": "B", "text": "No, there is no charge. And you can keep the tea.", "translation": "不，不收费。那些茶您也可以留着。"},
+   {"speaker": "A", "text": "Thank you. That's very kind of you.", "translation": "谢谢。你们真是太好了。"},
+   {"speaker": "B", "text": "We will also send you a free sample of our new coffee.", "translation": "我们还会送您一份新款咖啡的免费试用品。"},
+   {"speaker": "A", "text": "Great. I'll be home all morning.", "translation": "太好了。我整个上午都在家。"}
+  ],
+  "questions": [
+   {"question": "包裹出了什么问题？", "options": ["包裹一直没有送到", "里面装的是茶，不是咖啡", "包装盒摔坏了"], "answer": 1},
+   {"question": "商店重新送货要收费吗？", "options": ["要再付一次钱", "只收运费", "不收费"], "answer": 2},
+   {"question": "商店还会另外送什么？", "options": ["新款咖啡的免费试用品", "一个新的容器", "一张折扣券"], "answer": 0}
+  ]
+ }
+}

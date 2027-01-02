@@ -9,7 +9,6 @@ final class EverydaySceneTests: XCTestCase {
 
     // Build 53 moved ice and bottle out of the first lesson; they keep their sentences on their new days.
     func testIceMatchesTheIllustratedSentence() async throws {
-        try await usePurchasedCourse()
         let app = openWord("basic.ice", day: 76)
         XCTAssertEqual(app.staticTexts["course.word"].label, "ice")
         XCTAssertEqual(app.staticTexts["course.context.line"].label, "Can I get some ice?")
@@ -21,7 +20,6 @@ final class EverydaySceneTests: XCTestCase {
     }
 
     func testBottleIllustratesEmptyAndFullInTheirOwnSentences() async throws {
-        try await usePurchasedCourse()
         let app = openWord("basic.bottle", day: 89)
         XCTAssertEqual(app.staticTexts["course.context.line"].label, "This bottle is empty.")
         XCTAssertTrue(app.images["course.context.scene"].label.contains("空"))

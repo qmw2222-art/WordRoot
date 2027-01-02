@@ -1,0 +1,39 @@
+{
+ "lesson": 111,
+ "title": "犯罪和法庭",
+ "words": [
+  {"word": "arrest", "pos": "动词", "meaning": "逮捕", "ipa": "əˈrɛst", "example": "The police arrested two men outside the bank.", "translation": "警察在银行外面逮捕了两名男子。", "cue": "警察把人抓走。两个 r，重音在后面的 rest。「被捕」说 be arrested。", "answers": ["拘捕", "抓捕", "抓", "拘留"]},
+  {"word": "court", "pos": "名词", "meaning": "法庭；法院", "ipa": "kɔrt", "example": "He will appear in court tomorrow morning.", "translation": "他明天上午将出庭。", "cue": "和 short 押韵。go to court 是「打官司」，in court 是「在法庭上」。"},
+  {"word": "guilty", "pos": "形容词", "meaning": "有罪的；内疚的", "ipa": "ˈɡɪlti", "example": "The court decided that he was guilty.", "translation": "法庭判定他有罪。", "cue": "u 不发音。在法庭上是「有罪」，平时说 feel guilty 是「觉得内疚」。", "answers": ["犯了罪的", "愧疚的", "有愧的"]},
+  {"word": "innocent", "pos": "形容词", "meaning": "无罪的；无辜的", "ipa": "ˈɪnəsənt", "example": "She says she is innocent and did not take the money.", "translation": "她说自己是无辜的，没有拿那笔钱。", "cue": "guilty 的反义词。两个 n，c 读 s，重音在最前面。也指孩子天真单纯。", "answers": ["清白的", "没有罪的", "无罪"]},
+  {"word": "legal", "pos": "形容词", "meaning": "合法的；法律的", "ipa": "ˈliɡəl", "example": "In some countries it is legal to drive at sixteen.", "translation": "在有些国家，十六岁开车是合法的。", "cue": "上一课的 illegal 去掉 il 就是它。e 读长音。legal advice 是法律方面的建议。", "answers": ["法定的", "法律上的", "依法的"]},
+  {"word": "murder", "pos": "名词", "meaning": "谋杀；凶杀", "ipa": "ˈmɝdɚ", "example": "The whole city was shocked by the murder.", "translation": "整个城市都为这起谋杀案感到震惊。", "cue": "故意杀人。ur 和 er 都读卷舌音。也能当动词用，凶手是 murderer。", "answers": ["谋杀案", "凶杀案", "杀人"]},
+  {"word": "victim", "pos": "名词", "meaning": "受害者；遇难者", "ipa": "ˈvɪktəm", "example": "The victims of the fire were taken to the hospital.", "translation": "火灾的受害者被送往医院。", "cue": "在犯罪、事故、灾害里受到伤害的人都叫 victim。重音在前面的 vic。", "answers": ["受害人", "牺牲品", "受灾者"]},
+  {"word": "prisoner", "pos": "名词", "meaning": "囚犯；犯人", "ipa": "ˈprɪzənɚ", "example": "The prisoners can see their families once a month.", "translation": "囚犯们每个月可以见一次家人。", "cue": "学过的 prison 加 er：关在监狱里的人。中间的 s 读成 z 的音。", "answers": ["囚徒", "在押犯", "俘虏"]},
+  {"word": "punish", "pos": "动词", "meaning": "惩罚；处罚", "ipa": "ˈpʌnɪʃ", "example": "The school punished him for breaking the rules.", "translation": "学校因为他违反规定而处罚了他。", "cue": "学过的 punishment 去掉 ment 就是动词。因为什么事受罚用 punish…for。", "answers": ["处分", "罚", "责罚", "惩处"]},
+  {"word": "cheat", "pos": "动词", "meaning": "作弊；欺骗", "ipa": "tʃit", "example": "Two students cheated on the math exam.", "translation": "两个学生在数学考试中作弊了。", "cue": "考试作弊、打牌耍赖都是 cheat。考试作弊说 cheat on a test，ea 读长音。", "answers": ["骗", "耍赖", "舞弊", "欺诈"]},
+  {"word": "shoot", "pos": "动词", "meaning": "射击；开枪", "ipa": "ʃut", "example": "The police told him to stop or they would shoot.", "translation": "警察叫他站住，否则就开枪。", "cue": "过去式不规则，是 shot。除了开枪，射门、拍照片、拍电影也都用 shoot。", "answers": ["射", "射杀", "枪击", "打枪"]},
+  {"word": "clue", "pos": "名词", "meaning": "线索", "ipa": "klu", "example": "The detective found a clue under the kitchen window.", "translation": "侦探在厨房的窗户下面发现了一条线索。", "cue": "帮人找到答案的线索，和 blue 押韵。I have no clue 是「我一点也不知道」。", "answers": ["提示", "头绪", "迹象"]}
+ ],
+ "dialogue": {
+  "title": "昨晚的侦探剧",
+  "scene": "你和朋友聊起昨晚都看了的一部侦探剧。",
+  "lines": [
+   {"speaker": "A", "text": "Did you watch the detective show last night?", "translation": "你昨晚看那部侦探剧了吗？"},
+   {"speaker": "B", "text": "Yes! I was sure the neighbor was guilty.", "translation": "看了！我当时很肯定邻居有罪。"},
+   {"speaker": "A", "text": "Me too. The police arrested him right after the murder.", "translation": "我也是。谋杀案一发生，警察就把他抓了。"},
+   {"speaker": "B", "text": "But he was innocent. Poor man.", "translation": "可他是无辜的。真可怜。"},
+   {"speaker": "A", "text": "What was the clue that changed everything?", "translation": "是哪条线索让一切都变了？"},
+   {"speaker": "B", "text": "The victim's phone. It proved her husband lied.", "translation": "受害者的手机。它证明她丈夫撒了谎。"},
+   {"speaker": "A", "text": "Right. And he cheated her out of a lot of money.", "translation": "对。而且他还骗了她一大笔钱。"},
+   {"speaker": "B", "text": "Now he has to go to court.", "translation": "现在他得上法庭了。"},
+   {"speaker": "A", "text": "I hope they punish him. He should go to prison for life.", "translation": "我希望他们惩罚他。他应该在监狱里关一辈子。"},
+   {"speaker": "B", "text": "We'll see next week. I can't wait!", "translation": "下周就知道了。我等不及了！"}
+  ],
+  "questions": [
+   {"question": "他们在聊什么？", "options": ["邻居家发生的一件事", "昨晚看的一部侦探剧", "报纸上的一条新闻"], "answer": 1},
+   {"question": "被警察逮捕的那个邻居其实怎么样？", "options": ["他就是凶手", "他逃到了国外", "他是无辜的"], "answer": 2},
+   {"question": "是哪条线索改变了一切？", "options": ["受害者的手机", "一封旧信", "邻居说的话"], "answer": 0}
+  ]
+ }
+}

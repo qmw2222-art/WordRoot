@@ -1,0 +1,38 @@
+{
+ "lesson": 127,
+ "title": "伤害和恢复",
+ "words": [
+  {"word": "blind", "pos": "形容词", "meaning": "失明的；盲的", "ipa": "blaɪnd", "example": "My grandmother is almost blind in one eye.", "translation": "我奶奶有一只眼睛几乎看不见了。", "cue": "i 读成字母 I 的音，和 kind、find 押韵。blind in one eye 是「一只眼睛失明」。", "answers": ["瞎的", "看不见的", "眼盲的"]},
+  {"word": "pregnant", "pos": "形容词", "meaning": "怀孕的", "ipa": "ˈprɛɡnənt", "example": "My sister is pregnant with her first child.", "translation": "我姐姐怀了第一个孩子。", "cue": "重音在前面的 preg，g 要读出来。「怀孕五个月」说 five months pregnant。", "answers": ["有身孕的", "怀孕", "有孕的"]},
+  {"word": "unconscious", "pos": "形容词", "meaning": "昏迷的；不省人事的", "ipa": "ʌnˈkɑnʃəs", "example": "He hit his head and was unconscious for a minute.", "translation": "他撞到了头，昏迷了一分钟。", "cue": "un「不」加学过的 conscious「清醒的」。sci 读 sh 的音，重音在 con。", "answers": ["失去知觉的", "昏过去的", "无意识的", "昏迷"]},
+  {"word": "elderly", "pos": "形容词", "meaning": "年老的；上了年纪的", "ipa": "ˈɛldɚli", "example": "Please give your seat to elderly passengers.", "translation": "请给年长的乘客让座。", "cue": "比 old 客气，说人「上了年纪」。the elderly 指所有老年人。以 ly 结尾，却是形容词。", "answers": ["年长的", "年迈的", "老年的", "老的"]},
+  {"word": "recover", "pos": "动词", "meaning": "恢复；康复", "ipa": "rɪˈkʌvɚ", "example": "It took her two weeks to recover from the flu.", "translation": "她得了流感，过了两个星期才康复。", "cue": "re「重新」加 cover。recover from…：从病痛、打击中恢复过来。名词是 recovery。", "answers": ["痊愈", "复原", "好转", "恢复健康"]},
+  {"word": "relief", "pos": "名词", "meaning": "宽慰；缓解", "ipa": "rɪˈlif", "example": "It was a relief to hear that everyone was safe.", "translation": "听说大家都平安，真让人松了一口气。", "cue": "担心的事没有发生，心里一松。What a relief!「总算放心了！」和 belief 押韵。", "answers": ["安心", "解脱", "减轻", "松一口气"]},
+  {"word": "harm", "pos": "名词", "meaning": "伤害；损害", "ipa": "hɑrm", "example": "A little cold water won't do you any harm.", "translation": "一点冷水不会对你有什么害处。", "cue": "do harm「造成伤害」，no harm done「没什么大碍」。也作动词，形式不变。和 arm 押韵。", "answers": ["危害", "害处", "损伤", "坏处"]},
+  {"word": "harmful", "pos": "形容词", "meaning": "有害的", "ipa": "ˈhɑrmfəl", "example": "Too much sugar is harmful to your teeth.", "translation": "吃太多糖对牙齿有害。", "cue": "harm 加 ful「充满」。be harmful to… 对…有害。反义词是 harmless「无害的」。", "answers": ["有危害的", "有损的", "伤身的", "有害"]},
+  {"word": "severe", "pos": "形容词", "meaning": "严重的；剧烈的；严厉的", "ipa": "səˈvɪr", "example": "His injuries were not severe, so he went home the same day.", "translation": "他的伤不严重，所以当天就回家了。", "cue": "比 serious 更重，常说伤病、疼痛、天气：severe pain「剧痛」。重音在后，和 here 押韵。", "answers": ["恶劣的", "厉害的", "重度的"]},
+  {"word": "weakness", "pos": "名词", "meaning": "弱点；虚弱", "ipa": "ˈwiknəs", "example": "Everyone has their own strengths and weaknesses.", "translation": "每个人都有自己的长处和短处。", "cue": "学过的 weak 加 ness 变名词。strengths and weaknesses 是「长处和短处」。", "answers": ["缺点", "短处", "软弱", "无力"]},
+  {"word": "nightmare", "pos": "名词", "meaning": "噩梦；可怕的经历", "ipa": "ˈnaɪtˌmɛr", "example": "I had a nightmare about being late for an exam.", "translation": "我做了个噩梦，梦见自己考试迟到了。", "cue": "night 加 mare（古时指夜里害人的妖怪）。做噩梦用 have：have a nightmare。", "answers": ["恶梦", "梦魇", "可怕的事"]},
+  {"word": "scream", "pos": "动词", "meaning": "尖叫", "ipa": "skrim", "example": "She screamed when she saw a mouse in the kitchen.", "translation": "她在厨房里看到一只老鼠，尖叫了起来。", "cue": "比 shout 更尖、更响，多因为害怕、疼痛或激动。也作名词。和 dream 押韵。", "answers": ["尖声叫", "惊叫", "大叫", "尖叫声"]}
+ ],
+ "dialogue": {
+  "title": "虚惊一场",
+  "scene": "朋友看起来很累，你问她昨晚发生了什么事。",
+  "lines": [
+   {"speaker": "A", "text": "You look tired. Did something happen last night?", "translation": "你看起来很累。昨晚出什么事了吗？"},
+   {"speaker": "B", "text": "My elderly neighbor had a fall on the stairs. I heard her scream.", "translation": "我那位上了年纪的邻居在楼梯上摔了一跤。我听到了她的尖叫声。"},
+   {"speaker": "A", "text": "Oh no! Was she badly hurt?", "translation": "天哪！她伤得重吗？"},
+   {"speaker": "B", "text": "She was unconscious for a minute. It was like a nightmare.", "translation": "她昏迷了一分钟。简直像一场噩梦。"},
+   {"speaker": "A", "text": "Did you call for help?", "translation": "你打电话求救了吗？"},
+   {"speaker": "B", "text": "Yes, right away. The doctors said her injuries aren't severe.", "translation": "打了，马上就打了。医生说她的伤不严重。"},
+   {"speaker": "A", "text": "What a relief! Will she recover soon?", "translation": "总算放心了！她很快就能康复吗？"},
+   {"speaker": "B", "text": "Yes, she should be home in a few days.", "translation": "能，过几天她应该就能回家了。"},
+   {"speaker": "A", "text": "Good. Let's visit her together this weekend.", "translation": "那就好。这个周末我们一起去看看她吧。"}
+  ],
+  "questions": [
+   {"question": "昨晚发生了什么事？", "options": ["朋友做了一个噩梦", "朋友在楼梯上摔了一跤", "朋友的邻居在楼梯上摔了一跤"], "answer": 2},
+   {"question": "医生怎么说？", "options": ["邻居需要马上做手术", "邻居的伤不严重", "邻居还没有醒过来"], "answer": 1},
+   {"question": "你们周末打算做什么？", "options": ["一起去看望邻居", "帮邻居搬家", "在家好好休息"], "answer": 0}
+  ]
+ }
+}

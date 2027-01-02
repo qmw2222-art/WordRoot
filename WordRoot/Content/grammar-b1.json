@@ -1,0 +1,1229 @@
+[
+ {
+  "day": 30001,
+  "pattern": "have / has + 过去分词",
+  "meaning": "现在完成时",
+  "explain": "说到现在为止的经历，说从过去一直持续到现在的事，或者说刚做完、对现在有影响的事，用 have 或 has 加动词的过去分词。持续多久用 for，从什么时候开始用 since。最常见的错是句子里有昨天、去年这样明确的过去时间还用它，这时要改用一般过去时。",
+  "examples": [
+   {
+    "text": "I have been to London twice.",
+    "translation": "我去过伦敦两次。"
+   },
+   {
+    "text": "She has just left the office.",
+    "translation": "她刚刚离开办公室。"
+   },
+   {
+    "text": "I have never seen snow.",
+    "translation": "我从来没见过雪。"
+   },
+   {
+    "text": "Have you ever been to Paris?",
+    "translation": "你去过巴黎吗？"
+   },
+   {
+    "text": "We have lived here for ten years.",
+    "translation": "我们在这儿住了十年了。"
+   },
+   {
+    "text": "I haven't seen him since Monday.",
+    "translation": "从星期一起我就没见过他。"
+   },
+   {
+    "text": "Have you finished the report yet?",
+    "translation": "报告你写完了吗？"
+   },
+   {
+    "text": "I've already seen that movie, so let's watch something else.",
+    "translation": "那部电影我已经看过了，我们看点别的吧。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我去过北京三次。",
+    "answer": "I have been to Beijing three times.",
+    "accept": []
+   },
+   {
+    "prompt": "火车刚刚开走。",
+    "answer": "The train has just left.",
+    "accept": [
+     "The train just left."
+    ]
+   },
+   {
+    "prompt": "你吃过中国菜吗？",
+    "answer": "Have you ever eaten Chinese food?",
+    "accept": [
+     "Have you eaten Chinese food?",
+     "Have you ever had Chinese food?",
+     "Have you ever tried Chinese food?"
+    ]
+   },
+   {
+    "prompt": "我还没吃晚饭。",
+    "answer": "I haven't had dinner yet.",
+    "accept": [
+     "I have not had dinner yet.",
+     "I haven't eaten dinner yet.",
+     "I have not eaten dinner yet."
+    ]
+   },
+   {
+    "prompt": "她从来没学过开车。",
+    "answer": "She has never learned to drive.",
+    "accept": [
+     "She has never learned how to drive."
+    ]
+   },
+   {
+    "prompt": "你在这儿住多久了？",
+    "answer": "How long have you lived here?",
+    "accept": [
+     "How long have you been living here?"
+    ]
+   },
+   {
+    "prompt": "她在这家公司工作五年了。",
+    "answer": "She has worked at this company for five years.",
+    "accept": [
+     "She has worked for this company for five years.",
+     "She has been working at this company for five years."
+    ]
+   },
+   {
+    "prompt": "你订好酒店了吗？",
+    "answer": "Have you booked the hotel yet?",
+    "accept": [
+     "Have you booked the hotel?",
+     "Have you booked a hotel yet?",
+     "Have you already booked the hotel?"
+    ]
+   },
+   {
+    "prompt": "我从小就认识他。",
+    "answer": "I have known him since I was a child.",
+    "accept": [
+     "I have known him since I was a kid.",
+     "I have known him since I was little.",
+     "I have known him since childhood."
+    ]
+   },
+   {
+    "prompt": "这是我看过的最好的电影。",
+    "answer": "This is the best movie I have ever seen.",
+    "accept": [
+     "This is the best film I have ever seen.",
+     "This is the best movie I have seen.",
+     "This is the best movie that I have ever seen."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30002,
+  "pattern": "was / were + 动词-ing",
+  "meaning": "过去进行时",
+  "explain": "说过去某个时刻正在做的事，用 was 或 were 加动词的 ing 形式。它常和 when 连用，表示一件事正做着，另一件事突然发生了，突然发生的那件事用一般过去时。两件事同时在进行，用 while 连起来。最常见的错是漏掉 was 或 were。",
+  "examples": [
+   {
+    "text": "I was cooking dinner at seven.",
+    "translation": "七点的时候我正在做晚饭。"
+   },
+   {
+    "text": "They were waiting for the bus.",
+    "translation": "他们当时在等公交车。"
+   },
+   {
+    "text": "It wasn't raining when I left home.",
+    "translation": "我出门的时候没在下雨。"
+   },
+   {
+    "text": "What were you doing at ten last night?",
+    "translation": "昨晚十点你在做什么？"
+   },
+   {
+    "text": "I was taking a shower when you called.",
+    "translation": "你打电话来的时候，我正在洗澡。"
+   },
+   {
+    "text": "She was reading while the children were sleeping.",
+    "translation": "孩子们睡觉的时候，她在看书。"
+   },
+   {
+    "text": "While I was walking home, I met an old friend.",
+    "translation": "我走路回家的时候，遇到了一位老朋友。"
+   },
+   {
+    "text": "We were having dinner when the lights suddenly went out.",
+    "translation": "我们正吃着晚饭，灯突然灭了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "昨晚九点我在看电视。",
+    "answer": "I was watching TV at nine last night.",
+    "accept": [
+     "I was watching television at nine last night.",
+     "I was watching TV at nine o'clock last night.",
+     "At nine last night I was watching TV."
+    ]
+   },
+   {
+    "prompt": "对不起，我刚才没在听。",
+    "answer": "Sorry, I wasn't listening just now.",
+    "accept": [
+     "I'm sorry, I wasn't listening just now.",
+     "Sorry, I wasn't listening."
+    ]
+   },
+   {
+    "prompt": "他们当时在聊什么？",
+    "answer": "What were they talking about?",
+    "accept": [
+     "What were they talking about then?",
+     "What were they talking about at that time?"
+    ]
+   },
+   {
+    "prompt": "你打电话的时候我在开车。",
+    "answer": "I was driving when you called.",
+    "accept": [
+     "I was driving when you called me.",
+     "When you called, I was driving.",
+     "I was driving when you phoned."
+    ]
+   },
+   {
+    "prompt": "昨天下午三点你在做什么？",
+    "answer": "What were you doing at three yesterday afternoon?",
+    "accept": [
+     "What were you doing at three o'clock yesterday afternoon?",
+     "What were you doing yesterday afternoon at three?"
+    ]
+   },
+   {
+    "prompt": "我到的时候，他正在打电话。",
+    "answer": "He was talking on the phone when I arrived.",
+    "accept": [
+     "When I arrived, he was talking on the phone.",
+     "He was talking on the phone when I got there.",
+     "He was making a phone call when I arrived."
+    ]
+   },
+   {
+    "prompt": "我做饭的时候，他在打扫房间。",
+    "answer": "While I was cooking, he was cleaning the room.",
+    "accept": [
+     "He was cleaning the room while I was cooking.",
+     "When I was cooking, he was cleaning the room."
+    ]
+   },
+   {
+    "prompt": "我在等公交的时候看见了汤姆。",
+    "answer": "I saw Tom while I was waiting for the bus.",
+    "accept": [
+     "I saw Tom when I was waiting for the bus.",
+     "While I was waiting for the bus, I saw Tom.",
+     "When I was waiting for the bus, I saw Tom."
+    ]
+   },
+   {
+    "prompt": "我敲门的时候你在睡觉吗？",
+    "answer": "Were you sleeping when I knocked on the door?",
+    "accept": [
+     "Were you sleeping when I knocked?",
+     "Were you sleeping when I knocked at the door?",
+     "Were you asleep when I knocked on the door?"
+    ]
+   },
+   {
+    "prompt": "我们正在公园里散步，突然下起雨来了。",
+    "answer": "We were walking in the park when it suddenly started to rain.",
+    "accept": [
+     "We were walking in the park when it suddenly started raining.",
+     "We were walking in the park when it suddenly began to rain.",
+     "We were walking in the park when suddenly it started to rain."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30003,
+  "pattern": "used to + 动词原形",
+  "meaning": "used to：过去常常",
+  "explain": "说过去经常做、现在不做了的事，或者过去是那样、现在变了的情况，用 used to 加动词原形。否定句和疑问句里有了 did，就写成 use to。别把它和 be used to 弄混，be used to 说的是习惯了某件事，后面接名词或者动词的 ing 形式。",
+  "examples": [
+   {
+    "text": "I used to walk to school.",
+    "translation": "我以前走路上学。"
+   },
+   {
+    "text": "She used to have long hair.",
+    "translation": "她以前留长发。"
+   },
+   {
+    "text": "We used to play here every day after school.",
+    "translation": "我们以前每天放学后都在这儿玩。"
+   },
+   {
+    "text": "I didn't use to like coffee.",
+    "translation": "我以前不喜欢喝咖啡。"
+   },
+   {
+    "text": "Did you use to play the piano?",
+    "translation": "你以前弹钢琴吗？"
+   },
+   {
+    "text": "He used to smoke, but he stopped last year.",
+    "translation": "他以前抽烟，去年戒了。"
+   },
+   {
+    "text": "There used to be a bank on this corner.",
+    "translation": "这个街角以前有一家银行。"
+   },
+   {
+    "text": "I used to hate getting up early, but now I'm used to it.",
+    "translation": "我以前很讨厌早起，不过现在已经习惯了。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我以前住在北京。",
+    "answer": "I used to live in Beijing.",
+    "accept": []
+   },
+   {
+    "prompt": "他以前每天都跑步。",
+    "answer": "He used to run every day.",
+    "accept": [
+     "He used to go running every day."
+    ]
+   },
+   {
+    "prompt": "我以前不戴眼镜。",
+    "answer": "I didn't use to wear glasses.",
+    "accept": [
+     "I never used to wear glasses."
+    ]
+   },
+   {
+    "prompt": "你以前住在这附近吗？",
+    "answer": "Did you use to live near here?",
+    "accept": [
+     "Did you use to live around here?"
+    ]
+   },
+   {
+    "prompt": "这里以前有一座图书馆。",
+    "answer": "There used to be a library here.",
+    "accept": []
+   },
+   {
+    "prompt": "我们以前每个周末都去看电影。",
+    "answer": "We used to go to the movies every weekend.",
+    "accept": [
+     "We used to see a movie every weekend.",
+     "We used to watch a movie every weekend.",
+     "We used to watch movies every weekend."
+    ]
+   },
+   {
+    "prompt": "你以前在哪儿上班？",
+    "answer": "Where did you use to work?",
+    "accept": []
+   },
+   {
+    "prompt": "她以前是老师，现在是医生。",
+    "answer": "She used to be a teacher, but now she's a doctor.",
+    "accept": [
+     "She used to be a teacher, but she's a doctor now.",
+     "She used to be a teacher, and now she's a doctor.",
+     "She used to be a teacher. Now she's a doctor."
+    ]
+   },
+   {
+    "prompt": "我以前怕狗，现在不怕了。",
+    "answer": "I used to be afraid of dogs, but I'm not anymore.",
+    "accept": [
+     "I used to be afraid of dogs, but not anymore.",
+     "I used to be afraid of dogs, but now I'm not.",
+     "I used to be scared of dogs, but I'm not anymore."
+    ]
+   },
+   {
+    "prompt": "这座城市以前没有这么多车。",
+    "answer": "There didn't use to be so many cars in this city.",
+    "accept": [
+     "There didn't use to be this many cars in this city.",
+     "This city didn't use to have so many cars.",
+     "There never used to be so many cars in this city."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30004,
+  "pattern": "be + 过去分词",
+  "meaning": "被动语态",
+  "explain": "不知道是谁做的，或者不用说是谁做的，只想说事情本身，就用 be 加动词的过去分词，是现在还是过去，看 be 怎么变。要说出是谁做的，在后面加 by。中文常常不说被字，比如桥建好了，英语照样要用被动，最常见的错就是漏掉 be。",
+  "examples": [
+   {
+    "text": "The windows are cleaned every week.",
+    "translation": "窗户每个星期都擦。"
+   },
+   {
+    "text": "My bike was stolen last night.",
+    "translation": "我的自行车昨晚被偷了。"
+   },
+   {
+    "text": "English is spoken all over the world.",
+    "translation": "全世界都有人说英语。"
+   },
+   {
+    "text": "This house was built fifty years ago.",
+    "translation": "这座房子是五十年前建的。"
+   },
+   {
+    "text": "The door wasn't locked last night.",
+    "translation": "昨晚门没锁。"
+   },
+   {
+    "text": "Where were these photos taken?",
+    "translation": "这些照片是在哪儿拍的？"
+   },
+   {
+    "text": "This book was written by a young doctor.",
+    "translation": "这本书是一位年轻医生写的。"
+   },
+   {
+    "text": "The results will be sent to you next week.",
+    "translation": "结果下周会发给你。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这座桥是去年建的。",
+    "answer": "This bridge was built last year.",
+    "accept": [
+     "The bridge was built last year."
+    ]
+   },
+   {
+    "prompt": "房间每天都有人打扫。",
+    "answer": "The room is cleaned every day.",
+    "accept": [
+     "The rooms are cleaned every day."
+    ]
+   },
+   {
+    "prompt": "这些车是在中国生产的。",
+    "answer": "These cars are made in China.",
+    "accept": [
+     "These cars are produced in China.",
+     "These cars were made in China."
+    ]
+   },
+   {
+    "prompt": "他在事故中受伤了。",
+    "answer": "He was injured in the accident.",
+    "accept": [
+     "He was hurt in the accident.",
+     "He got hurt in the accident.",
+     "He was injured in an accident."
+    ]
+   },
+   {
+    "prompt": "这里不允许吸烟。",
+    "answer": "Smoking is not allowed here.",
+    "accept": [
+     "Smoking is not permitted here.",
+     "You're not allowed to smoke here."
+    ]
+   },
+   {
+    "prompt": "这封信是我爷爷写的。",
+    "answer": "This letter was written by my grandfather.",
+    "accept": [
+     "The letter was written by my grandfather."
+    ]
+   },
+   {
+    "prompt": "价格里包含午饭吗？",
+    "answer": "Is lunch included in the price?",
+    "accept": [
+     "Is lunch included?"
+    ]
+   },
+   {
+    "prompt": "你父母是在哪儿出生的？",
+    "answer": "Where were your parents born?",
+    "accept": []
+   },
+   {
+    "prompt": "我们没被邀请参加婚礼。",
+    "answer": "We weren't invited to the wedding.",
+    "accept": []
+   },
+   {
+    "prompt": "你的包裹明天会送到。",
+    "answer": "Your package will be delivered tomorrow.",
+    "accept": [
+     "Your parcel will be delivered tomorrow."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30005,
+  "pattern": "who / which / that …",
+  "meaning": "定语从句",
+  "explain": "想说清楚是哪个人、哪样东西，就在名词后面接一小句话，说人用 who，说东西用 which 或 that。中文把这句话放在名词前面，英语放在后面。名词要是这小句里动作的对象，这几个词可以省掉，但后面不要再加 it 或 him，这是最常见的错。",
+  "examples": [
+   {
+    "text": "I have a friend who lives in London.",
+    "translation": "我有一个住在伦敦的朋友。"
+   },
+   {
+    "text": "This is the bus that goes to the airport.",
+    "translation": "这就是去机场的那趟公交车。"
+   },
+   {
+    "text": "She works for a company which makes toys.",
+    "translation": "她在一家做玩具的公司上班。"
+   },
+   {
+    "text": "I don't like people who talk loudly on the phone.",
+    "translation": "我不喜欢打电话声音很大的人。"
+   },
+   {
+    "text": "The man who called you is my boss.",
+    "translation": "给你打电话的那个人是我老板。"
+   },
+   {
+    "text": "The book I bought yesterday is very interesting.",
+    "translation": "我昨天买的那本书很有意思。"
+   },
+   {
+    "text": "Is this the phone that you lost yesterday?",
+    "translation": "这是你昨天丢的那部手机吗？"
+   },
+   {
+    "text": "The restaurant we went to last night was really good.",
+    "translation": "我们昨晚去的那家饭店真不错。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我有一个在银行工作的姐姐。",
+    "answer": "I have a sister who works in a bank.",
+    "accept": [
+     "I have a sister who works at a bank.",
+     "I have a sister that works in a bank.",
+     "I have an older sister who works in a bank."
+    ]
+   },
+   {
+    "prompt": "我在找一家卖雨伞的店。",
+    "answer": "I'm looking for a store that sells umbrellas.",
+    "accept": [
+     "I'm looking for a shop that sells umbrellas.",
+     "I'm looking for a store which sells umbrellas.",
+     "I'm looking for a shop which sells umbrellas."
+    ]
+   },
+   {
+    "prompt": "住在隔壁的那个女人是医生。",
+    "answer": "The woman who lives next door is a doctor.",
+    "accept": [
+     "The woman that lives next door is a doctor.",
+     "The lady who lives next door is a doctor."
+    ]
+   },
+   {
+    "prompt": "这些是我在巴黎拍的照片。",
+    "answer": "These are the photos I took in Paris.",
+    "accept": [
+     "These are the photos that I took in Paris.",
+     "These are the pictures I took in Paris.",
+     "These are the pictures that I took in Paris."
+    ]
+   },
+   {
+    "prompt": "给我修车的那个人是我邻居。",
+    "answer": "The man who fixed my car is my neighbor.",
+    "accept": [
+     "The man that fixed my car is my neighbor.",
+     "The man who repaired my car is my neighbor.",
+     "The person who fixed my car is my neighbor."
+    ]
+   },
+   {
+    "prompt": "你昨天看的那部电影怎么样？",
+    "answer": "How was the movie you saw yesterday?",
+    "accept": [
+     "How was the movie you watched yesterday?",
+     "How was the movie that you saw yesterday?",
+     "How was the film you saw yesterday?"
+    ]
+   },
+   {
+    "prompt": "她就是我在火车上遇到的那个女孩。",
+    "answer": "She's the girl I met on the train.",
+    "accept": [
+     "She's the girl that I met on the train.",
+     "She's the girl who I met on the train."
+    ]
+   },
+   {
+    "prompt": "你找到你丢的那把钥匙了吗？",
+    "answer": "Did you find the key you lost?",
+    "accept": [
+     "Did you find the key that you lost?",
+     "Have you found the key you lost?",
+     "Have you found the key that you lost?"
+    ]
+   },
+   {
+    "prompt": "我上周买的那双鞋太小了。",
+    "answer": "The shoes I bought last week are too small.",
+    "accept": [
+     "The shoes that I bought last week are too small.",
+     "The shoes which I bought last week are too small."
+    ]
+   },
+   {
+    "prompt": "这就是我跟你说过的那家酒店。",
+    "answer": "This is the hotel I told you about.",
+    "accept": [
+     "This is the hotel that I told you about.",
+     "That's the hotel I told you about.",
+     "This is the hotel which I told you about."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30006,
+  "pattern": "If …, will … / If …, would …",
+  "meaning": "第一和第二条件句",
+  "explain": "真有可能发生的事，if 那半句用现在时，另外半句用 will。只是想象、和现实不一样的事，if 那半句用过去时，另外半句用 would，比如 If I were you。最常见的错是在 if 那半句里也加 will，这半句是不加 will 的。",
+  "examples": [
+   {
+    "text": "If I finish early, I'll come and help you.",
+    "translation": "如果我早点做完，就过来帮你。"
+   },
+   {
+    "text": "If you don't hurry, you'll be late for work.",
+    "translation": "你要是不快点，上班就要迟到了。"
+   },
+   {
+    "text": "We won't go to the beach if it rains tomorrow.",
+    "translation": "如果明天下雨，我们就不去海边了。"
+   },
+   {
+    "text": "What will you do if the shop is closed?",
+    "translation": "如果商店关门了，你怎么办？"
+   },
+   {
+    "text": "If I had more time, I would learn to cook.",
+    "translation": "要是我有更多时间，我就去学做饭。"
+   },
+   {
+    "text": "If I were you, I would talk to her.",
+    "translation": "要是我是你，我会跟她谈一谈。"
+   },
+   {
+    "text": "If I had a car, I wouldn't take the bus every day.",
+    "translation": "要是我有车，就不会每天坐公交了。"
+   },
+   {
+    "text": "What would you do if you lost your phone?",
+    "translation": "要是你的手机丢了，你会怎么办？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "如果明天天气好，我就去跑步。",
+    "answer": "If the weather is nice tomorrow, I'll go running.",
+    "accept": [
+     "If the weather is good tomorrow, I'll go running.",
+     "If the weather is nice tomorrow, I'll go for a run.",
+     "I'll go running if the weather is nice tomorrow."
+    ]
+   },
+   {
+    "prompt": "如果你现在出发，就能赶上火车。",
+    "answer": "If you leave now, you'll catch the train.",
+    "accept": [
+     "If you leave now, you will catch the train.",
+     "If you leave now, you can catch the train.",
+     "You'll catch the train if you leave now."
+    ]
+   },
+   {
+    "prompt": "如果她不给我打电话，我就不去了。",
+    "answer": "If she doesn't call me, I won't go.",
+    "accept": [
+     "I won't go if she doesn't call me."
+    ]
+   },
+   {
+    "prompt": "如果我迟到了，你会等我吗？",
+    "answer": "Will you wait for me if I'm late?",
+    "accept": [
+     "If I'm late, will you wait for me?"
+    ]
+   },
+   {
+    "prompt": "如果你不穿外套，会感冒的。",
+    "answer": "If you don't wear a coat, you'll catch a cold.",
+    "accept": [
+     "If you don't wear a coat, you will catch a cold.",
+     "If you don't wear a coat, you'll get a cold.",
+     "You'll catch a cold if you don't wear a coat."
+    ]
+   },
+   {
+    "prompt": "要是我是你，我就接受这份工作。",
+    "answer": "If I were you, I'd take the job.",
+    "accept": [
+     "If I were you, I'd accept the job.",
+     "If I were you, I'd take this job.",
+     "I'd take the job if I were you."
+    ]
+   },
+   {
+    "prompt": "要是我有一百万美元，我就在海边买一栋房子。",
+    "answer": "If I had a million dollars, I'd buy a house by the sea.",
+    "accept": [
+     "If I had one million dollars, I'd buy a house by the sea.",
+     "If I had a million dollars, I'd buy a house near the sea.",
+     "If I had a million dollars, I'd buy a house on the beach."
+    ]
+   },
+   {
+    "prompt": "要是今天不用上班，我就睡到十点。",
+    "answer": "If I didn't have to work today, I'd sleep until ten.",
+    "accept": [
+     "If I didn't have to work today, I'd sleep till ten.",
+     "If I didn't have to go to work today, I'd sleep until ten."
+    ]
+   },
+   {
+    "prompt": "要是我是老板，我不会让大家周末上班。",
+    "answer": "If I were the boss, I wouldn't make people work on weekends.",
+    "accept": [
+     "If I were the boss, I would not make people work on weekends.",
+     "If I were the boss, I wouldn't make everyone work on weekends.",
+     "If I were the boss, I wouldn't make people work on the weekend."
+    ]
+   },
+   {
+    "prompt": "要是你赢了一大笔钱，你会做什么？",
+    "answer": "What would you do if you won a lot of money?",
+    "accept": [
+     "If you won a lot of money, what would you do?",
+     "What would you do if you won lots of money?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30007,
+  "pattern": "said (that) … / asked if …",
+  "meaning": "间接引语",
+  "explain": "转述别人的话，用 said 或者 told me 接一句话，里面的动词往过去退一步，比如 am 变 was，will 变 would。转述问题用 asked，再接 if 或者 where 这样的词。最常见的错是后面还用问句的顺序，要说 asked where I lived，不说 where did I live。",
+  "examples": [
+   {
+    "text": "She said she was busy.",
+    "translation": "她说她很忙。"
+   },
+   {
+    "text": "He said that he liked his new job.",
+    "translation": "他说他喜欢他的新工作。"
+   },
+   {
+    "text": "Anna told me she didn't feel well.",
+    "translation": "安娜告诉我她不太舒服。"
+   },
+   {
+    "text": "Ben said he could drive us to the airport.",
+    "translation": "本说他可以开车送我们去机场。"
+   },
+   {
+    "text": "Tom told us that he had lost his keys.",
+    "translation": "汤姆告诉我们他把钥匙弄丢了。"
+   },
+   {
+    "text": "She asked me if I wanted some coffee.",
+    "translation": "她问我要不要喝点咖啡。"
+   },
+   {
+    "text": "I asked him where he worked.",
+    "translation": "我问他在哪儿工作。"
+   },
+   {
+    "text": "Did she say what time she would be back?",
+    "translation": "她说了几点回来吗？"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "他说他累了。",
+    "answer": "He said he was tired.",
+    "accept": [
+     "He said that he was tired."
+    ]
+   },
+   {
+    "prompt": "她说她今晚不能来。",
+    "answer": "She said she couldn't come tonight.",
+    "accept": [
+     "She said she could not come tonight.",
+     "She said that she couldn't come tonight.",
+     "She said that she could not come tonight."
+    ]
+   },
+   {
+    "prompt": "汤姆告诉我他不想去。",
+    "answer": "Tom told me he didn't want to go.",
+    "accept": [
+     "Tom told me that he didn't want to go."
+    ]
+   },
+   {
+    "prompt": "他告诉我他会晚一点到。",
+    "answer": "He told me he would be a little late.",
+    "accept": [
+     "He told me that he would be a little late.",
+     "He told me he'd be a little late.",
+     "He told me he would be a bit late."
+    ]
+   },
+   {
+    "prompt": "她说她已经吃过午饭了。",
+    "answer": "She said she had already had lunch.",
+    "accept": [
+     "She said that she had already had lunch.",
+     "She said she had already eaten lunch."
+    ]
+   },
+   {
+    "prompt": "她问我住在哪里。",
+    "answer": "She asked me where I lived.",
+    "accept": [
+     "She asked where I lived."
+    ]
+   },
+   {
+    "prompt": "他问我会不会开车。",
+    "answer": "He asked me if I could drive.",
+    "accept": [
+     "He asked if I could drive.",
+     "He asked me whether I could drive."
+    ]
+   },
+   {
+    "prompt": "我问他想吃什么。",
+    "answer": "I asked him what he wanted to eat.",
+    "accept": [
+     "I asked what he wanted to eat."
+    ]
+   },
+   {
+    "prompt": "老师问我们为什么迟到。",
+    "answer": "The teacher asked us why we were late.",
+    "accept": [
+     "The teacher asked why we were late."
+    ]
+   },
+   {
+    "prompt": "妈妈问我作业做完了没有。",
+    "answer": "My mother asked me if I had finished my homework.",
+    "accept": [
+     "My mom asked me if I had finished my homework.",
+     "Mom asked me if I had finished my homework.",
+     "My mother asked me whether I had finished my homework."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30008,
+  "pattern": "enjoy doing / want to do",
+  "meaning": "动名词和不定式",
+  "explain": "有些动词后面再接一个动作，要用加 ing 的形式，比如 enjoy、finish、mind。有些要用 to 加动词原形，比如 want、decide、hope。把动作放在句子开头当话题，也用加 ing 的形式。最常见的错是说 enjoy to do，要说 enjoy doing。",
+  "examples": [
+   {
+    "text": "I enjoy cooking for my friends.",
+    "translation": "我喜欢给朋友们做饭。"
+   },
+   {
+    "text": "We want to visit Paris next year.",
+    "translation": "我们明年想去巴黎看看。"
+   },
+   {
+    "text": "They decided to sell their house.",
+    "translation": "他们决定把房子卖了。"
+   },
+   {
+    "text": "I don't mind waiting a few minutes.",
+    "translation": "我不介意等几分钟。"
+   },
+   {
+    "text": "Have you finished cleaning the kitchen?",
+    "translation": "厨房你打扫完了吗？"
+   },
+   {
+    "text": "He promised not to be late again.",
+    "translation": "他保证不再迟到了。"
+   },
+   {
+    "text": "Swimming is good for your health.",
+    "translation": "游泳对身体有好处。"
+   },
+   {
+    "text": "She keeps forgetting to lock the door.",
+    "translation": "她老是忘记锁门。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "我想学开车。",
+    "answer": "I want to learn to drive.",
+    "accept": [
+     "I want to learn how to drive.",
+     "I'd like to learn to drive."
+    ]
+   },
+   {
+    "prompt": "我喜欢在海边散步。",
+    "answer": "I enjoy walking on the beach.",
+    "accept": [
+     "I like walking on the beach.",
+     "I love walking on the beach.",
+     "I like to walk on the beach.",
+     "I enjoy walking by the sea."
+    ]
+   },
+   {
+    "prompt": "她决定搬到上海去。",
+    "answer": "She decided to move to Shanghai.",
+    "accept": [
+     "She has decided to move to Shanghai."
+    ]
+   },
+   {
+    "prompt": "你看完那本书了吗？",
+    "answer": "Have you finished reading that book?",
+    "accept": [
+     "Have you finished reading the book?",
+     "Did you finish reading that book?"
+    ]
+   },
+   {
+    "prompt": "我们计划明年买房子。",
+    "answer": "We plan to buy a house next year.",
+    "accept": [
+     "We're planning to buy a house next year."
+    ]
+   },
+   {
+    "prompt": "你介意把窗户打开吗？",
+    "answer": "Do you mind opening the window?",
+    "accept": [
+     "Would you mind opening the window?"
+    ]
+   },
+   {
+    "prompt": "他答应帮我搬家。",
+    "answer": "He promised to help me move.",
+    "accept": [
+     "He promised he would help me move."
+    ]
+   },
+   {
+    "prompt": "学一门外语需要很多时间。",
+    "answer": "Learning a foreign language takes a lot of time.",
+    "accept": [
+     "Learning a foreign language takes lots of time.",
+     "Learning a foreign language takes a long time."
+    ]
+   },
+   {
+    "prompt": "我尽量避免晚上喝咖啡。",
+    "answer": "I try to avoid drinking coffee at night.",
+    "accept": [
+     "I try to avoid drinking coffee in the evening.",
+     "I try not to drink coffee at night."
+    ]
+   },
+   {
+    "prompt": "他老是问我同一个问题。",
+    "answer": "He keeps asking me the same question.",
+    "accept": [
+     "He keeps asking me the same thing.",
+     "He always asks me the same question."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30009,
+  "pattern": "must / might / can't + 动词原形",
+  "meaning": "情态动词表推测",
+  "explain": "看到一些情况，猜事情是怎样的，就用这几个词。很有把握是这样，用 must。觉得有可能，用 might，也可以用 may 或者 could。很有把握不是这样，用 can't。后面都接动词原形。最常见的错是用 mustn't 表示肯定不是，要说 can't。",
+  "examples": [
+   {
+    "text": "You must be tired after such a long trip.",
+    "translation": "走了这么远的路，你一定累了。"
+   },
+   {
+    "text": "She might be at home now.",
+    "translation": "她现在可能在家。"
+   },
+   {
+    "text": "That can't be the right answer.",
+    "translation": "那不可能是正确答案。"
+   },
+   {
+    "text": "It may rain this afternoon.",
+    "translation": "今天下午可能会下雨。"
+   },
+   {
+    "text": "He might not remember my name.",
+    "translation": "他可能不记得我的名字了。"
+   },
+   {
+    "text": "Your keys could be in your coat pocket.",
+    "translation": "你的钥匙可能在外套口袋里。"
+   },
+   {
+    "text": "Could that be Tom at the door?",
+    "translation": "门口会不会是汤姆？"
+   },
+   {
+    "text": "The street is wet, so it must have rained last night.",
+    "translation": "路面是湿的，昨晚一定下过雨。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "这个包一定很贵。",
+    "answer": "This bag must be very expensive.",
+    "accept": [
+     "This bag must be expensive.",
+     "This bag must be really expensive.",
+     "That bag must be very expensive."
+    ]
+   },
+   {
+    "prompt": "她可能在开会。",
+    "answer": "She might be in a meeting.",
+    "accept": [
+     "She may be in a meeting.",
+     "She could be in a meeting."
+    ]
+   },
+   {
+    "prompt": "他不可能有五十岁。",
+    "answer": "He can't be fifty years old.",
+    "accept": [
+     "He can't be fifty."
+    ]
+   },
+   {
+    "prompt": "明天早上可能会下雪。",
+    "answer": "It might snow tomorrow morning.",
+    "accept": [
+     "It may snow tomorrow morning.",
+     "It could snow tomorrow morning."
+    ]
+   },
+   {
+    "prompt": "他今天可能不来上班。",
+    "answer": "He might not come to work today.",
+    "accept": [
+     "He may not come to work today."
+    ]
+   },
+   {
+    "prompt": "灯亮着，他们一定在家。",
+    "answer": "The lights are on, so they must be home.",
+    "accept": [
+     "The lights are on, so they must be at home.",
+     "The light is on, so they must be home.",
+     "The light is on, so they must be at home."
+    ]
+   },
+   {
+    "prompt": "这个地址不可能是对的。",
+    "answer": "This address can't be right.",
+    "accept": [
+     "This address can't be correct.",
+     "This can't be the right address."
+    ]
+   },
+   {
+    "prompt": "他刚吃过午饭，不可能饿。",
+    "answer": "He just had lunch, so he can't be hungry.",
+    "accept": [
+     "He has just had lunch, so he can't be hungry.",
+     "He just ate lunch, so he can't be hungry.",
+     "He can't be hungry because he just had lunch."
+    ]
+   },
+   {
+    "prompt": "他可能错过了公交车。",
+    "answer": "He might have missed the bus.",
+    "accept": [
+     "He may have missed the bus.",
+     "He could have missed the bus."
+    ]
+   },
+   {
+    "prompt": "他一定是把钥匙忘在办公室了。",
+    "answer": "He must have left his keys at the office.",
+    "accept": [
+     "He must have left his keys in the office.",
+     "He must have forgotten his keys at the office."
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30010,
+  "pattern": "when / while / before / after / until",
+  "meaning": "时间状语从句",
+  "explain": "用 when、while、before、after、until 把两句话连起来，说清楚两件事谁先谁后，还是同时发生。一做完马上就做另一件，用 as soon as。说将来的事，带这些词的半句用现在时，不加 will。最常见的错是说 when I will arrive，要说 when I arrive。",
+  "examples": [
+   {
+    "text": "I'll call you when I arrive.",
+    "translation": "我到了就给你打电话。"
+   },
+   {
+    "text": "Wash your hands before you eat.",
+    "translation": "吃饭前先洗手。"
+   },
+   {
+    "text": "Tom called while I was taking a shower.",
+    "translation": "我洗澡的时候，汤姆来过电话。"
+   },
+   {
+    "text": "Go straight until you see the station.",
+    "translation": "一直往前走，直到看见车站。"
+   },
+   {
+    "text": "After we have lunch, we'll visit the museum.",
+    "translation": "吃完午饭，我们去参观博物馆。"
+   },
+   {
+    "text": "She didn't learn to swim until she was thirty.",
+    "translation": "她三十岁才学会游泳。"
+   },
+   {
+    "text": "What will you do when you finish school?",
+    "translation": "你毕业以后打算做什么？"
+   },
+   {
+    "text": "I'll send you the photos as soon as I get home.",
+    "translation": "我一到家就把照片发给你。"
+   }
+  ],
+  "drills": [
+   {
+    "prompt": "睡觉前把灯关掉。",
+    "answer": "Turn off the lights before you go to bed.",
+    "accept": [
+     "Turn off the light before you go to bed.",
+     "Turn the lights off before you go to bed.",
+     "Turn off the lights before going to bed."
+    ]
+   },
+   {
+    "prompt": "我到了酒店就给你发消息。",
+    "answer": "I'll text you when I get to the hotel.",
+    "accept": [
+     "I'll send you a message when I get to the hotel.",
+     "I'll text you when I arrive at the hotel.",
+     "I'll text you as soon as I get to the hotel."
+    ]
+   },
+   {
+    "prompt": "我做饭的时候，他在看电视。",
+    "answer": "He was watching TV while I was cooking.",
+    "accept": [
+     "While I was cooking, he was watching TV.",
+     "He watched TV while I was cooking.",
+     "He was watching TV when I was cooking."
+    ]
+   },
+   {
+    "prompt": "我会在这儿等到你回来。",
+    "answer": "I'll wait here until you come back.",
+    "accept": [
+     "I'll wait here until you get back.",
+     "I'll wait here till you come back.",
+     "I'll wait here until you return."
+    ]
+   },
+   {
+    "prompt": "等你下班以后，我们去看电影吧。",
+    "answer": "Let's see a movie after you finish work.",
+    "accept": [
+     "Let's go to a movie after you finish work.",
+     "Let's watch a movie after you finish work.",
+     "Let's see a movie after you get off work.",
+     "After you finish work, let's see a movie."
+    ]
+   },
+   {
+    "prompt": "我小时候住在一个小镇上。",
+    "answer": "When I was a child, I lived in a small town.",
+    "accept": [
+     "I lived in a small town when I was a child.",
+     "When I was young, I lived in a small town.",
+     "When I was little, I lived in a small town.",
+     "When I was a kid, I lived in a small town."
+    ]
+   },
+   {
+    "prompt": "你等的时候可以看看这本杂志。",
+    "answer": "You can read this magazine while you wait.",
+    "accept": [
+     "You can read this magazine while you're waiting.",
+     "While you wait, you can read this magazine."
+    ]
+   },
+   {
+    "prompt": "会议一结束我就给你回电话。",
+    "answer": "I'll call you back as soon as the meeting ends.",
+    "accept": [
+     "I'll call you back as soon as the meeting is over.",
+     "I'll call you back as soon as the meeting finishes.",
+     "As soon as the meeting ends, I'll call you back."
+    ]
+   },
+   {
+    "prompt": "你到了北京以后打算做什么？",
+    "answer": "What are you going to do when you get to Beijing?",
+    "accept": [
+     "What will you do when you get to Beijing?",
+     "What are you going to do after you get to Beijing?",
+     "What will you do after you get to Beijing?",
+     "What are you going to do when you arrive in Beijing?"
+    ]
+   },
+   {
+    "prompt": "我做完这份报告才能回家。",
+    "answer": "I can't go home until I finish this report.",
+    "accept": [
+     "I can't go home until I've finished this report.",
+     "I can't go home until I finish the report.",
+     "I can go home after I finish this report."
+    ]
+   }
+  ]
+ }
+]

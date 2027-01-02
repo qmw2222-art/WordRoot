@@ -14,18 +14,19 @@ final class Stage2CourseTests: XCTestCase {
         app.launchArguments = ["-wordroot.course.autoGuide", "NO"]
     }
 
-    func testOnlyTheFirstLessonIsFree() {
+    func testLaterLessonOpensWithoutUnlocking() {
         app.launch()
         openStage2()
         XCTAssertEqual(element("stage2.completedCount").label, "已完成 0 / 74 课")
         XCTAssertEqual(element("stage2.lesson.1").value as? String, "")
         XCTAssertTrue(element("stage2.lesson.1").label.contains("数到一百"))
-        XCTAssertEqual(element("stage2.lesson.2").value as? String, "开通后学习")
+        XCTAssertEqual(element("stage2.lesson.2").value as? String, "")
         snapshot("list")
         element("stage2.lesson.2").tap()
-        XCTAssertTrue(app.buttons["membership.buy.lifetime"].waitForExistence(timeout: 12))
-        XCTAssertFalse(app.staticTexts["stage2.word"].exists)
-        snapshot("gate")
+        let word = app.staticTexts["stage2.word"]
+        XCTAssertTrue(word.waitForExistence(timeout: 12))
+        XCTAssertEqual(word.label, "fourteen")
+        snapshot("second-lesson")
     }
 
     func testFirstLessonGoesFromCardsToPracticeToDialogueAndIsRecorded() {
@@ -71,9 +72,9 @@ final class Stage2CourseTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["stage2.done"].waitForExistence(timeout: 6))
         snapshot("done")
 
-        // The next lesson is paid. It takes this lesson's place, so one step back is the list.
+        // The next lesson takes this lesson's place, so one step back is the list.
         tap("stage2.nextLesson")
-        XCTAssertTrue(app.buttons["membership.buy.lifetime"].waitForExistence(timeout: 12))
+        XCTAssertTrue(app.staticTexts["stage2.word"].waitForExistence(timeout: 12))
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue(element("stage2.lesson.1").waitForExistence(timeout: 6))
         XCTAssertEqual(element("stage2.lesson.1").value as? String, "已完成")
@@ -96,7 +97,6 @@ final class Stage2CourseTests: XCTestCase {
     }
 
     func testRestoredLessonStaysFinishedAndNextLessonReplacesIt() async throws {
-        try await usePurchasedCourse()
         app.launchEnvironment["WORDROOT_TEST_STAGE2"] = "finished-1"
         app.launch()
         openStage2()

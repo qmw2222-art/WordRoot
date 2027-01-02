@@ -1,0 +1,39 @@
+{
+ "lesson": 110,
+ "title": "un- 和 dis-",
+ "words": [
+  {"word": "unable", "pos": "形容词", "meaning": "不能的；无法的", "ipa": "ʌnˈeɪbəl", "example": "She was unable to sleep because of the noise.", "translation": "因为噪音，她无法入睡。", "cue": "able 前面加 un 就是「不」。be unable to 比 can't 正式，通知和邮件里常见。", "answers": ["不能", "无法", "没办法的"]},
+  {"word": "uncomfortable", "pos": "形容词", "meaning": "不舒服的；不自在的", "ipa": "ʌnˈkʌmftɚbəl", "example": "These new shoes are really uncomfortable.", "translation": "这双新鞋穿着真不舒服。", "cue": "comfortable 加 un。鞋子、椅子不舒服用它，场面让人不自在也用它。", "answers": ["不舒适的", "难受的", "不安的"]},
+  {"word": "unfair", "pos": "形容词", "meaning": "不公平的", "ipa": "ʌnˈfɛr", "example": "It is unfair that she does all the work.", "translation": "所有的活都是她干，这不公平。", "cue": "fair 前面加 un。觉得吃亏了就可以说 That's unfair「这不公平」。", "answers": ["不公正的", "不公平", "不公道的"]},
+  {"word": "unlike", "pos": "介词", "meaning": "不像；和…不同", "ipa": "ʌnˈlaɪk", "example": "Unlike his brother, he is very quiet.", "translation": "和他哥哥不一样，他很安静。", "cue": "这里的 like 是「像」，所以 unlike 是「不像」。「不喜欢」是后面的 dislike。", "answers": ["与…不同", "不同于", "跟…不一样"]},
+  {"word": "unlikely", "pos": "形容词", "meaning": "不太可能的", "ipa": "ʌnˈlaɪkli", "example": "It is unlikely to rain today. The sky is clear.", "translation": "今天不太可能下雨，天很晴。", "cue": "likely 加 un。虽然以 ly 结尾，却是形容词。常说 be unlikely to 做某事。", "answers": ["不大可能的", "不太可能", "未必会发生的"]},
+  {"word": "unnecessary", "pos": "形容词", "meaning": "不必要的；多余的", "ipa": "ʌnˈnɛsəˌsɛri", "example": "We can walk there, so a taxi is unnecessary.", "translation": "我们可以走过去，所以没必要打车。", "cue": "necessary 加 un，所以有两个 n 连在一起，拼写时别漏掉一个。", "answers": ["没必要的", "不需要的", "不必要"]},
+  {"word": "unpleasant", "pos": "形容词", "meaning": "令人不快的；讨厌的", "ipa": "ʌnˈplɛzənt", "example": "There is an unpleasant smell in the kitchen.", "translation": "厨房里有一股难闻的气味。", "cue": "前面学的 pleasant 加 un。气味、天气、经历、人都可以说 unpleasant。", "answers": ["不愉快的", "难闻的", "令人不舒服的", "令人讨厌的"]},
+  {"word": "unemployed", "pos": "形容词", "meaning": "失业的", "ipa": "ˌʌnɪmˈplɔɪd", "example": "He has been unemployed since the factory closed.", "translation": "工厂关门以后，他一直失业。", "cue": "employ 是「雇用」，employed 是有人雇的，再加 un 就是没有工作的。", "answers": ["没工作的", "待业的", "失业", "下岗的"]},
+  {"word": "disadvantage", "pos": "名词", "meaning": "缺点；不利条件", "ipa": "ˌdɪsədˈvæntɪdʒ", "example": "The only disadvantage of this job is the long hours.", "translation": "这份工作唯一的缺点就是工作时间长。", "cue": "advantage 加 dis。谈利弊时常成对说：advantages and disadvantages。", "answers": ["劣势", "坏处", "不利因素", "弊端"]},
+  {"word": "dislike", "pos": "动词", "meaning": "不喜欢；讨厌", "ipa": "dɪˈslaɪk", "example": "I dislike driving in heavy traffic.", "translation": "我不喜欢在车多的时候开车。", "cue": "like 加 dis。比 don't like 正式，比 hate 轻。后面的动词要用 ing 形式。", "answers": ["厌恶", "不爱", "反感"]},
+  {"word": "indirect", "pos": "形容词", "meaning": "间接的", "ipa": "ˌɪndɚˈɛkt", "example": "He gave an indirect answer to my question.", "translation": "他没有正面回答我的问题，只给了一个间接的答复。", "cue": "direct 加 in，这个 in 也表示「不」。不直说、路绕着走，都是 indirect。", "answers": ["非直接的", "不直接的", "迂回的", "拐弯抹角的"]},
+  {"word": "illegal", "pos": "形容词", "meaning": "非法的；违法的", "ipa": "ɪˈliɡəl", "example": "It is illegal to park your car here.", "translation": "在这里停车是违法的。", "cue": "legal 是「合法的」。表示「不」的 in 碰到 l 开头的词就变成 il，所以有两个 l。", "answers": ["不合法的", "犯法的", "违禁的"]}
+ ],
+ "dialogue": {
+  "title": "不喜欢的新工作",
+  "scene": "朋友刚换了工作，你问他做得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How is the new job?", "translation": "新工作怎么样？"},
+   {"speaker": "B", "text": "Honestly, I dislike it. My boss is really unpleasant.", "translation": "说实话，我不喜欢。我的老板真的很讨厌。"},
+   {"speaker": "A", "text": "Oh no. What does he do?", "translation": "啊，不会吧。他都干什么了？"},
+   {"speaker": "B", "text": "He makes us work on Sundays without extra pay.", "translation": "他让我们星期天上班，还不多给钱。"},
+   {"speaker": "A", "text": "That's unfair. I think it's illegal, too.", "translation": "这不公平。我觉得这也是违法的。"},
+   {"speaker": "B", "text": "I know. But I was unemployed for six months before this.", "translation": "我知道。可是在这之前我失业了六个月。"},
+   {"speaker": "A", "text": "So you feel unable to leave?", "translation": "所以你觉得自己没法辞职？"},
+   {"speaker": "B", "text": "Yes. I'm unlikely to find another job quickly.", "translation": "是啊。我不太可能很快找到另一份工作。"},
+   {"speaker": "A", "text": "I'm not so sure. You have a lot of experience.", "translation": "那可不一定。你的经验很丰富。"},
+   {"speaker": "B", "text": "Thanks. Maybe I should start looking.", "translation": "谢谢。也许我该开始找找了。"}
+  ],
+  "questions": [
+   {"question": "朋友觉得新工作怎么样？", "options": ["非常满意", "不喜欢", "太轻松了"], "answer": 1},
+   {"question": "老板做了什么让人觉得不公平的事？", "options": ["让他们星期天上班却不多给钱", "让他们每天工作到半夜", "六个月没有发工资"], "answer": 0},
+   {"question": "朋友为什么觉得自己没法辞职？", "options": ["因为他很喜欢同事", "因为这份工作离家近", "因为他怕很难很快找到新工作"], "answer": 2}
+  ]
+ }
+}

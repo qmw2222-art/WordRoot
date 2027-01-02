@@ -1,0 +1,39 @@
+{
+ "lesson": 98,
+ "title": "诗和故事",
+ "words": [
+  {"word": "clause", "pos": "名词", "meaning": "分句；从句；条款", "ipa": "klɔz", "example": "This long sentence has three clauses.", "translation": "这个长句子由三个分句组成。", "cue": "句子里自带主语和谓语的一段。au 的读音和 cause 里一样。合同的「条款」也叫 clause。", "answers": ["子句", "合同条款"]},
+  {"word": "quotation", "pos": "名词", "meaning": "引语；引文", "ipa": "kwoʊˈteɪʃən", "example": "The book begins with a quotation from a famous writer.", "translation": "这本书的开头引用了一位著名作家的话。", "cue": "从别人那里原样引来的话。引号叫 quotation marks。重音在 ta 上。", "answers": ["引用", "引述", "语录", "名言"]},
+  {"word": "quote", "pos": "动词", "meaning": "引用；引述", "ipa": "kwoʊt", "example": "He quoted a line from his favorite movie.", "translation": "他引用了他最喜欢的电影里的一句台词。", "cue": "把别人的原话照搬过来。qu 读 kw。口语里也当名词用，意思同 quotation。", "answers": ["援引", "引证", "引"]},
+  {"word": "narrative", "pos": "名词", "meaning": "叙述；故事", "ipa": "ˈnærətɪv", "example": "The book is a narrative of her life in the countryside.", "translation": "这本书讲述了她在乡下的生活。", "cue": "narrat 是「讲述」，按顺序讲出来的一段经历。比 story 正式，重音在最前面。", "answers": ["叙事", "记叙", "讲述"]},
+  {"word": "theme", "pos": "名词", "meaning": "主题", "ipa": "θim", "example": "Love is the main theme of the movie.", "translation": "爱是这部电影的主题。", "cue": "th 要咬舌，结尾的 e 不发音，和 team 只差开头的音。theme park 是「主题公园」。", "answers": ["主旨", "题材", "主题思想"]},
+  {"word": "plot", "pos": "名词", "meaning": "情节", "ipa": "plɑt", "example": "The movie has a simple plot but great actors.", "translation": "这部电影情节简单，但演员很棒。", "cue": "故事里一件接一件发生的事。theme 是故事想说什么，plot 是故事里发生了什么。", "answers": ["剧情", "故事情节"]},
+  {"word": "poem", "pos": "名词", "meaning": "诗", "ipa": "ˈpoʊəm", "example": "She wrote a short poem about the sea.", "translation": "她写了一首关于大海的短诗。", "cue": "读两个音节：po-em。它可数，指一首一首的诗：a poem、two poems。", "answers": ["一首诗", "诗歌", "诗篇"]},
+  {"word": "poet", "pos": "名词", "meaning": "诗人", "ipa": "ˈpoʊət", "example": "The poet read her new work to the audience.", "translation": "诗人向观众朗读了她的新作品。", "cue": "和 poem 只差最后一个字母：写 poem 的人是 poet。也读两个音节：po-et。", "answers": ["写诗的人"]},
+  {"word": "poetry", "pos": "名词", "meaning": "诗歌（总称）", "ipa": "ˈpoʊətri", "example": "He enjoys reading poetry before bed.", "translation": "他喜欢在睡前读诗。", "cue": "poet 加 ry，是诗的总称，不可数，不加 s。说一首诗要用 a poem。", "answers": ["诗歌", "诗", "诗作"]},
+  {"word": "translate", "pos": "动词", "meaning": "翻译", "ipa": "trænzˈleɪt", "example": "The book has been translated into more than twenty languages.", "translation": "这本书已经被翻译成二十多种语言。", "cue": "trans 是「从一边到另一边」，把话从一种语言搬到另一种。「译成」用 into。", "answers": ["译", "翻译成"]},
+  {"word": "translation", "pos": "名词", "meaning": "翻译；译文", "ipa": "trænzˈleɪʃən", "example": "This is a good translation of the poem.", "translation": "这是这首诗的一个好译本。", "cue": "translate 去 e 加 ion。既指翻译这件事，也指译出来的文字，这时可数。", "answers": ["译本", "译作", "翻译作品"]},
+  {"word": "written", "pos": "形容词", "meaning": "书面的", "ipa": "ˈrɪtən", "example": "We have to take a written test next week.", "translation": "我们下周要参加笔试。", "cue": "write 的过去分词当形容词用。w 不发音，两个 t，i 读短音。written test 是「笔试」。", "answers": ["笔头的", "成文的", "写下来的", "书写的"]}
+ ],
+ "dialogue": {
+  "title": "一本诗集",
+  "scene": "朋友正在读一本诗集，你正好在为一篇作业找材料。",
+  "lines": [
+   {"speaker": "A", "text": "What are you reading?", "translation": "你在读什么？"},
+   {"speaker": "B", "text": "A book of poetry. It's a translation from Chinese.", "translation": "一本诗集，是从中文翻译过来的。"},
+   {"speaker": "A", "text": "Who translated it?", "translation": "谁翻译的？"},
+   {"speaker": "B", "text": "A famous American poet. Listen to this poem about the moon.", "translation": "一位著名的美国诗人。你听听这首写月亮的诗。"},
+   {"speaker": "A", "text": "It's beautiful. Can I quote it in my written assignment?", "translation": "真美。我能在书面作业里引用它吗？"},
+   {"speaker": "B", "text": "Sure. What's the theme of your assignment?", "translation": "当然可以。你的作业是什么主题？"},
+   {"speaker": "A", "text": "Love in old stories. Most of them have the same plot.", "translation": "老故事里的爱情。这些故事的情节大多一样。"},
+   {"speaker": "B", "text": "Then this quotation is perfect for you.", "translation": "那这段引文对你再合适不过了。"},
+   {"speaker": "A", "text": "Thanks. Can I borrow the book when you finish it?", "translation": "谢谢。等你读完了，我能借这本书吗？"},
+   {"speaker": "B", "text": "Of course. I'll finish it tonight.", "translation": "当然。我今晚就能读完。"}
+  ],
+  "questions": [
+   {"question": "朋友读的是什么书？", "options": ["一本美国小说", "一本从中文翻译过来的诗集", "一本关于月亮的科学书"], "answer": 1},
+   {"question": "你想用这首诗做什么？", "options": ["在书面作业里引用它", "把它翻译成中文", "在课上读给大家听"], "answer": 0},
+   {"question": "你的作业是什么主题？", "options": ["著名的诗人", "月亮的故事", "老故事里的爱情"], "answer": 2}
+  ]
+ }
+}

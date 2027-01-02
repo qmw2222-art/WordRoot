@@ -1,0 +1,38 @@
+{
+ "lesson": 121,
+ "title": "历史的、科学的",
+ "words": [
+  {"word": "powerful", "pos": "形容词", "meaning": "强大的；有力的", "ipa": "ˈpaʊɚfəl", "example": "The new computer is small but very powerful.", "translation": "这台新电脑虽然小，性能却很强。", "cue": "power「力量」加 ful「充满」。说人是有权势，说机器是性能强，说话是有感染力。", "answers": ["强有力的", "有权势的", "强劲的", "有影响力的"]},
+  {"word": "peaceful", "pos": "形容词", "meaning": "平静的；和平的", "ipa": "ˈpisfəl", "example": "The lake is quiet and peaceful in the morning.", "translation": "早晨的湖边安静又祥和。", "cue": "peace「和平」加 ful。说地方是宁静，说生活、国家是没有争吵和战争。", "answers": ["宁静的", "安宁的", "祥和的", "安静的"]},
+  {"word": "historic", "pos": "形容词", "meaning": "有历史意义的；历史上著名的", "ipa": "hɪˈstɔrɪk", "example": "It was a historic day for the whole country.", "translation": "对整个国家来说，那是具有历史意义的一天。", "cue": "history 加 ic：在历史上很重要、值得记住的，如 a historic moment。重音在 stor。", "answers": ["历史性的", "有历史价值的", "历史悠久的"]},
+  {"word": "historical", "pos": "形容词", "meaning": "历史的；与历史有关的", "ipa": "hɪˈstɔrɪkəl", "example": "My father likes to read historical novels on the train.", "translation": "我父亲喜欢在火车上读历史小说。", "cue": "只是「和历史有关」，不一定重要：historical novel。别和 historic「意义重大的」混。", "answers": ["历史上的", "有关历史的", "历史学的"]},
+  {"word": "cultural", "pos": "形容词", "meaning": "文化的", "ipa": "ˈkʌltʃɚəl", "example": "There are cultural differences between the two countries.", "translation": "这两个国家之间存在文化差异。", "cue": "culture 去掉 e 加 al 变形容词。cultural differences「文化差异」是常见搭配。", "answers": ["文化上的", "与文化有关的", "文化方面的"]},
+  {"word": "environmental", "pos": "形容词", "meaning": "环境的；环保的", "ipa": "ɪnˌvaɪrənˈmɛntəl", "example": "Air pollution is a serious environmental problem.", "translation": "空气污染是一个严重的环境问题。", "cue": "environment 加 al，重音移到 men 上。拼写时 ron 后面的 n 别漏掉。", "answers": ["环境上的", "有关环境的", "环境保护的"]},
+  {"word": "scientific", "pos": "形容词", "meaning": "科学的", "ipa": "ˌsaɪənˈtɪfɪk", "example": "There is no scientific evidence for this idea.", "translation": "这个想法没有科学依据。", "cue": "science 的形容词，结尾变成 tific，重音在 tif。scientific research 是「科学研究」。", "answers": ["科学上的", "有科学依据的", "科研的"]},
+  {"word": "romantic", "pos": "形容词", "meaning": "浪漫的", "ipa": "roʊˈmæntɪk", "example": "They had a romantic dinner by the sea.", "translation": "他们在海边吃了一顿浪漫的晚餐。", "cue": "「罗曼蒂克」就是照它的读音译来的，「浪漫」也是音译词。重音在中间的 man，和单词 man 读得一样。", "answers": ["有情调的", "爱情的", "罗曼蒂克的"]},
+  {"word": "poisonous", "pos": "形容词", "meaning": "有毒的", "ipa": "ˈpɔɪzənəs", "example": "The leaves of this plant are poisonous to cats.", "translation": "这种植物的叶子对猫有毒。", "cue": "poison「毒」加 ous 变形容词。s 读 z，重音在最前面。poisonous to…「对…有毒」。", "answers": ["有毒性的", "带毒的", "含毒的"]},
+  {"word": "silent", "pos": "形容词", "meaning": "寂静的；沉默的", "ipa": "ˈsaɪlənt", "example": "The room was silent when the teacher came in.", "translation": "老师进来的时候，教室里一片寂静。", "cue": "比 quiet 更静：一点声音都没有。不发音的字母也叫 silent，如 know 里的 k。", "answers": ["安静的", "无声的", "不说话的", "沉寂的"]},
+  {"word": "spoken", "pos": "形容词", "meaning": "口头的；口语的", "ipa": "ˈspoʊkən", "example": "The test has a written part and a spoken part.", "translation": "考试分笔试和口试两部分。", "cue": "speak 的过去分词当形容词用：说出来的。和 written「书面的」是一对。", "answers": ["口述的", "口头上的"]},
+  {"word": "sexual", "pos": "形容词", "meaning": "性的；性别的", "ipa": "ˈsɛkʃuəl", "example": "The school teaches students about sexual health.", "translation": "学校向学生讲授性健康知识。", "cue": "sex「性；性别」加 ual 变形容词。x 读成 k 加 sh 的音，重音在最前面。多见于健康、教育的话题。", "answers": ["两性的", "有关性的", "性方面的"]}
+ ],
+ "dialogue": {
+  "title": "周末去古镇",
+  "scene": "你想周末带父母出去走走，问朋友有什么好地方。",
+  "lines": [
+   {"speaker": "A", "text": "Do you know a good place for a weekend trip?", "translation": "你知道周末去哪儿玩比较好吗？"},
+   {"speaker": "B", "text": "How about the old town by the lake? It's a historic place.", "translation": "去湖边那座古镇怎么样？那是个很有历史意义的地方。"},
+   {"speaker": "A", "text": "Is there much to see?", "translation": "那里有很多可看的吗？"},
+   {"speaker": "B", "text": "Yes. There's a museum with historical photos, and a lot of cultural events.", "translation": "有。有一家展出历史照片的博物馆，还有很多文化活动。"},
+   {"speaker": "A", "text": "I'd like somewhere peaceful. The city is too noisy.", "translation": "我想去个宁静的地方。城里太吵了。"},
+   {"speaker": "B", "text": "It's very peaceful. At night the streets are almost silent.", "translation": "那里非常宁静。到了晚上，街上几乎一点声音都没有。"},
+   {"speaker": "A", "text": "Sounds romantic. Maybe too romantic for a trip with my parents!", "translation": "听起来很浪漫。带着爸妈去，也许太浪漫了点！"},
+   {"speaker": "B", "text": "They'll love it too. But some plants in the woods are poisonous, so be careful.", "translation": "他们也会喜欢的。不过树林里有些植物有毒，要小心。"},
+   {"speaker": "A", "text": "Thanks for telling me. We'll go on Saturday.", "translation": "谢谢你告诉我。我们星期六就去。"}
+  ],
+  "questions": [
+   {"question": "朋友建议周末去哪里？", "options": ["海边的城市", "山上的村子", "湖边的古镇"], "answer": 2},
+   {"question": "你为什么想去一个宁静的地方？", "options": ["你最近睡得不好", "城里太吵了", "你父母不喜欢人多"], "answer": 1},
+   {"question": "朋友提醒你要小心什么？", "options": ["树林里有些植物有毒", "晚上街上不安全", "博物馆星期六不开门"], "answer": 0}
+  ]
+ }
+}

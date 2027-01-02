@@ -75,7 +75,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testSearchAndAnotherFamilyUseTheSameDetails() async throws {
-        try await usePurchasedCourse(relaunch: app)
         selectFamily("form")
         tap("branch.form.transform")
         assertWord("transform")
@@ -107,7 +106,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testFullCatalogIsBrowsableWithFullAccess() async throws {
-        try await usePurchasedCourse(relaunch: app)
         app.tabBars.buttons["地图"].tap()
         let search = app.textFields["map.search"]
         XCTAssertTrue(search.waitForExistence(timeout: 8))
@@ -248,7 +246,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testCourseStagesAndLinkToWordMap() async throws {
-        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.travel")
         tap("course.day.42")
         XCTAssertEqual(app.staticTexts["course.root"].label, "port")
@@ -267,7 +264,6 @@ final class WordMapTests: XCTestCase {
     }
 
     func testLastDayReturnsToPlan() async throws {
-        try await usePurchasedCourse(relaunch: app)
         tap("course.phase.other")
         let lastDay = app.buttons["course.day.100"]
         for _ in 0..<16 where !lastDay.isHittable { app.swipeUp() }
@@ -297,6 +293,42 @@ final class WordMapTests: XCTestCase {
         attach("主讲音色试听")
         sample.tap()
         XCTAssertEqual(sample.label, "试听声音")
+    }
+
+    func testAnotherVoiceCanBeChosenAndIsKept() {
+        app.tabBars.buttons["设置"].tap()
+        let voice = app.staticTexts["settings.voice"]
+        XCTAssertTrue(voice.waitForExistence(timeout: 4))
+        XCTAssertEqual(voice.label, "Heart · 美式女声")
+        for label in ["Michael · 美式男声", "Bella · 美式女声"] {
+            tap("settings.voice.choice")
+            let option = app.buttons[label]
+            XCTAssertTrue(option.waitForExistence(timeout: 4), label)
+            option.tap()
+            XCTAssertEqual(voice.label, label)
+            let sample = app.buttons["settings.voice.audition"]
+            tap("settings.voice.audition")
+            let started = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == %@", "朗读中"), object: sample)
+            XCTAssertEqual(XCTWaiter.wait(for: [started], timeout: 4), .completed, label)
+            // Choosing again stops the sample: the next one must not start in the voice before.
+            tap("settings.voice.choice")
+            let heart = app.buttons["Heart · 美式女声"]
+            XCTAssertTrue(heart.waitForExistence(timeout: 4))
+            heart.tap()
+            XCTAssertEqual(sample.label, "试听声音")
+        }
+        tap("settings.voice.choice")
+        app.buttons["Michael · 美式男声"].tap()
+        attach("选了另一个声音")
+        app.terminate(); app.launch(); app.tabBars.buttons["设置"].tap()
+        XCTAssertTrue(voice.waitForExistence(timeout: 4))
+        XCTAssertEqual(voice.label, "Michael · 美式男声")
+        app.buttons["录音说明"].tap()
+        // The row reads its title and value as one label.
+        let reader = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "英文朗读、Michael")).firstMatch
+        XCTAssertTrue(reader.waitForExistence(timeout: 4))
+        XCTAssertTrue(app.staticTexts["settings.voice.madeHow"].exists)
+        XCTAssertTrue(app.staticTexts["settings.voice.heartNote"].exists)
     }
 
     private func selectFamily(_ root: String) {

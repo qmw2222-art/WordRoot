@@ -1,0 +1,39 @@
+{
+ "lesson": 136,
+ "title": "评估和调查",
+ "words": [
+  {"word": "assess", "pos": "动词", "meaning": "评估；评定", "ipa": "əˈsɛs", "example": "A specialist came to assess the value of the house.", "translation": "一位专家来评估这栋房子的价值。", "cue": "仔细看过之后下判断：assess the damage 是评估损失。两组 ss，重音在后面。", "answers": ["评价", "估价", "估算"]},
+  {"word": "assessment", "pos": "名词", "meaning": "评估；评价", "ipa": "əˈsɛsmənt", "example": "The doctor made a full assessment of his health.", "translation": "医生对他的健康状况做了全面评估。", "cue": "assess 加 ment 变名词。常说 make an assessment of…：对…做出评估。", "answers": ["评定", "估价", "评估结果"]},
+  {"word": "evaluate", "pos": "动词", "meaning": "评价；评估", "ipa": "ɪˈvæljuˌeɪt", "example": "We need to evaluate the results before we continue.", "translation": "继续做下去之前，我们需要先评价一下结果。", "cue": "中间的 valu 就是 value（价值）：判断一样东西有多大价值、做得好不好。和 assess 意思很近。", "answers": ["评定", "估量"]},
+  {"word": "estimate", "pos": "动词", "meaning": "估计；估算", "ipa": "ˈɛstəˌmeɪt", "example": "I estimate that the trip will take three hours.", "translation": "我估计这趟路要花三个小时。", "cue": "没有准确数字时大概估一下。作动词时结尾和 late 押韵；作名词「估计数」时结尾读得很轻。", "answers": ["估价", "预计"]},
+  {"word": "calculate", "pos": "动词", "meaning": "计算", "ipa": "ˈkælkjəˌleɪt", "example": "Can you calculate the total cost for me?", "translation": "你能帮我算一下总费用吗？", "cue": "用数字算出准确结果，calculator 就是计算器。大概估算用 estimate，精确计算用 calculate。", "answers": ["算出", "核算", "推算"]},
+  {"word": "measurement", "pos": "名词", "meaning": "尺寸；测量", "ipa": "ˈmɛʒɚmənt", "example": "Take the measurements of the window before you buy curtains.", "translation": "买窗帘之前，先量一下窗户的尺寸。", "cue": "measure 加 ment。量出来的长宽高常用复数：take the measurements 是量尺寸。", "answers": ["大小", "量度", "测量结果"]},
+  {"word": "finding", "pos": "名词", "meaning": "调查结果；发现", "ipa": "ˈfaɪndɪŋ", "example": "The main finding of the study surprised everyone.", "translation": "这项研究的主要结果让所有人都感到意外。", "cue": "find 加 ing：研究或调查「找到」的结果。常用复数：the findings of the report。", "answers": ["研究结果", "研究发现", "结论"]},
+  {"word": "investigation", "pos": "名词", "meaning": "调查", "ipa": "ɪnˌvɛstəˈɡeɪʃən", "example": "An investigation into the accident will start next week.", "translation": "对这起事故的调查将于下周开始。", "cue": "investigate 去 e 加 ion，重音移到 ga。常说 an investigation into…。", "answers": ["侦查", "调查研究"]},
+  {"word": "examination", "pos": "名词", "meaning": "检查；考试", "ipa": "ɪɡˌzæməˈneɪʃən", "example": "After a short examination, the doctor said I was fine.", "translation": "简单检查之后，医生说我没事。", "cue": "examine 去 e 加 ation。exam 就是它的缩写；也指医生给病人做的检查。", "answers": ["审查", "检验", "体检"]},
+  {"word": "proof", "pos": "名词", "meaning": "证据；证明", "ipa": "pruf", "example": "Do you have any proof that you paid?", "translation": "你有什么证据能证明你付过钱吗？", "cue": "动词 prove 的名词，ve 换成 of，结尾读 f。不可数：proof of payment 是付款证明。", "answers": ["凭证", "证物"]},
+  {"word": "criterion", "pos": "名词", "meaning": "标准；准则", "ipa": "kraɪˈtɪriən", "example": "Price was the main criterion when we chose a hotel.", "translation": "我们选酒店时，价格是主要标准。", "cue": "判断或选择时依据的标准。复数很特别：criteria，而且复数更常见。重音在 ter。", "answers": ["尺度", "原则"]},
+  {"word": "objective", "pos": "名词", "meaning": "目标；目的", "ipa": "əbˈdʒɛktɪv", "example": "Our main objective is to finish the project on time.", "translation": "我们的主要目标是按时完成这个项目。", "cue": "比 goal 正式，计划书里常见：our main objective。也作形容词「客观的」。重音在 jec。", "answers": ["宗旨"]}
+ ],
+ "dialogue": {
+  "title": "漏水查清了",
+  "scene": "楼里前几天漏水，你向邻居打听调查的结果。",
+  "lines": [
+   {"speaker": "A", "text": "Did the building manager finish the investigation into the water problem?", "translation": "大楼经理把漏水的问题调查完了吗？"},
+   {"speaker": "B", "text": "Yes. The main finding is that an old pipe is broken.", "translation": "调查完了。主要结论是一根旧水管坏了。"},
+   {"speaker": "A", "text": "Do they have proof?", "translation": "他们有证据吗？"},
+   {"speaker": "B", "text": "Yes, they took photos and measurements.", "translation": "有，他们拍了照片，还做了测量。"},
+   {"speaker": "A", "text": "Have they assessed the damage?", "translation": "损失评估过了吗？"},
+   {"speaker": "B", "text": "They estimate it will cost two thousand dollars to fix.", "translation": "他们估计修好要花两千美元。"},
+   {"speaker": "A", "text": "Who calculated that?", "translation": "这是谁算出来的？"},
+   {"speaker": "B", "text": "A specialist. He did a careful examination of every floor.", "translation": "一位专家。他把每层楼都仔细检查了一遍。"},
+   {"speaker": "A", "text": "Good. What's the objective now?", "translation": "那就好。现在的目标是什么？"},
+   {"speaker": "B", "text": "To fix everything before winter.", "translation": "在冬天到来之前把所有问题都修好。"}
+  ],
+  "questions": [
+   {"question": "调查发现问题出在哪里？", "options": ["一根旧水管坏了", "屋顶漏雨", "有人忘了关水"], "answer": 0},
+   {"question": "修理估计要花多少钱？", "options": ["两百美元", "两万美元", "两千美元"], "answer": 2},
+   {"question": "他们现在的目标是什么？", "options": ["再做一次调查", "在冬天之前全部修好", "换一位专家"], "answer": 1}
+  ]
+ }
+}

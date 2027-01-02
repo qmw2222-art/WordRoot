@@ -1,0 +1,38 @@
+{
+ "lesson": 103,
+ "title": "办一场活动",
+ "words": [
+  {"word": "organizer", "pos": "名词", "meaning": "组织者；主办者", "ipa": "ˈɔrɡəˌnaɪzɚ", "example": "The organizers expect about two hundred people.", "translation": "主办方预计会来两百人左右。", "cue": "学过的 organize 加 r，就是组织活动的人。活动的「主办方」常用复数 the organizers。", "answers": ["主办方", "主办人", "组织人"]},
+  {"word": "volunteer", "pos": "名词", "meaning": "志愿者", "ipa": "ˌvɑlənˈtɪr", "example": "We need more volunteers to help at the event.", "translation": "我们需要更多志愿者来活动现场帮忙。", "cue": "重音在最后的 teer，和 engineer 一样。也作动词：volunteer to help 是「主动来帮忙」。", "answers": ["义工", "自愿者", "志愿人员"]},
+  {"word": "donate", "pos": "动词", "meaning": "捐赠；捐献", "ipa": "ˈdoʊˌneɪt", "example": "He donated a lot of money to the hospital.", "translation": "他给医院捐了很多钱。", "cue": "donate A to B 是「把 A 捐给 B」。捐钱、捐书、捐血都能用。名词是 donation。", "answers": ["捐", "捐款", "捐助", "赠送"]},
+  {"word": "participate", "pos": "动词", "meaning": "参加；参与", "ipa": "pɑrˈtɪsəˌpeɪt", "example": "Over fifty students participated in the event.", "translation": "五十多名学生参加了这次活动。", "cue": "和 take part 同义，part 就藏在词里。后面一定跟 in：participate in a game。", "answers": ["加入", "参加活动"]},
+  {"word": "ad", "pos": "名词", "meaning": "广告", "ipa": "æd", "example": "I saw an ad for the concert online.", "translation": "我在网上看到了这场音乐会的广告。", "cue": "advertisement 的简短说法，口语里几乎都说 ad。和 add「加」读音一样，只少一个 d。"},
+  {"word": "printing", "pos": "名词", "meaning": "印刷；打印", "ipa": "ˈprɪntɪŋ", "example": "The printing costs were higher than we expected.", "translation": "印刷费比我们预想的要高。", "cue": "print 加 ing 变名词，指印刷这件事。3D printing 就是「3D 打印」。", "answers": ["印制", "印刷术", "印刷业"]},
+  {"word": "mall", "pos": "名词", "meaning": "购物中心；商场", "ipa": "mɔl", "example": "The new mall has a movie theater and many restaurants.", "translation": "新开的商场里有一家电影院和很多餐厅。", "cue": "shopping mall 的简称，美国人常只说 the mall。a 读「奥」的音，和 ball、tall 押韵。", "answers": ["购物广场", "商城", "大型商场"]},
+  {"word": "setting", "pos": "名词", "meaning": "环境；背景；设置", "ipa": "ˈsɛtɪŋ", "example": "The park by the lake is a perfect setting for a wedding.", "translation": "湖边的公园是办婚礼的理想环境。", "cue": "来自 set「放、设定」，双写 t 加 ing。指事情发生的环境、故事的背景；手机「设置」用复数 settings。", "answers": ["场景", "场所", "场地", "设定"]},
+  {"word": "campaign", "pos": "名词", "meaning": "（宣传）活动；运动", "ipa": "kæmˈpeɪn", "example": "The school started a campaign to save water.", "translation": "学校发起了一场节约用水的活动。", "cue": "为一个目标做的一系列宣传活动。g 不发音，结尾读成 pain。常说 start a campaign。", "answers": ["宣传活动", "活动", "运动", "竞选活动"]},
+  {"word": "exhibition", "pos": "名词", "meaning": "展览；展览会", "ipa": "ˌɛksəˈbɪʃən", "example": "There is a photo exhibition at the mall this week.", "translation": "这周商场里有个摄影展。", "cue": "h 不发音，重音在 bi。画展是 an art exhibition，动词「展出」是 exhibit。", "answers": ["展会", "展出", "展"]},
+  {"word": "celebration", "pos": "名词", "meaning": "庆祝；庆祝活动", "ipa": "ˌsɛləˈbreɪʃən", "example": "The whole town joined the New Year celebration.", "translation": "全镇的人都参加了新年庆祝活动。", "cue": "学过的 celebrate 去 e 加 ion 变名词，重音移到 bra。开头的 c 读 s。", "answers": ["庆典", "庆祝会", "庆贺"]}
+ ],
+ "dialogue": {
+  "title": "我想当志愿者",
+  "scene": "你在商场看到一个艺术展的广告，去找组织者报名帮忙。",
+  "lines": [
+   {"speaker": "A", "text": "Hi, are you one of the organizers of the art exhibition?", "translation": "你好，请问你是这次艺术展的组织者之一吗？"},
+   {"speaker": "B", "text": "Yes, I am. Do you want to participate?", "translation": "是的。你想参加吗？"},
+   {"speaker": "A", "text": "I'd like to be a volunteer. I saw your ad at the mall.", "translation": "我想当志愿者。我在商场看到了你们的广告。"},
+   {"speaker": "B", "text": "Wonderful. We need help with the printing this week.", "translation": "太好了。我们这周印刷方面正需要人帮忙。"},
+   {"speaker": "A", "text": "No problem. Where is the exhibition?", "translation": "没问题。展览在哪里办？"},
+   {"speaker": "B", "text": "In the old train station. It's a beautiful setting.", "translation": "在老火车站。那儿的环境很美。"},
+   {"speaker": "A", "text": "And is it free?", "translation": "是免费的吗？"},
+   {"speaker": "B", "text": "Yes, but visitors can donate. The money goes to our campaign for children's art classes.", "translation": "是的，不过参观的人可以捐款。钱会用在我们为儿童美术课发起的活动上。"},
+   {"speaker": "A", "text": "Great. Will there be a celebration at the end?", "translation": "真好。结束的时候会有庆祝活动吗？"},
+   {"speaker": "B", "text": "Of course. A big party on Sunday night!", "translation": "当然。周日晚上有个大派对！"}
+  ],
+  "questions": [
+   {"question": "A 来找组织者是想做什么？", "options": ["买一幅画", "登一则广告", "当志愿者"], "answer": 2},
+   {"question": "展览在哪里举办？", "options": ["商场里", "老火车站", "一所学校"], "answer": 1},
+   {"question": "参观者捐的钱会用来做什么？", "options": ["支持儿童美术课", "付印刷费", "办周日的派对"], "answer": 0}
+  ]
+ }
+}

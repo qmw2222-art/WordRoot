@@ -1,0 +1,38 @@
+{
+ "lesson": 126,
+ "title": "身体和疾病",
+ "words": [
+  {"word": "cancer", "pos": "名词", "meaning": "癌症", "ipa": "ˈkænsɚ", "example": "Doctors can now treat many kinds of cancer.", "translation": "现在医生能治疗很多种癌症。", "cue": "第二个 c 读 s，重音在前面的 can。have cancer「得了癌症」，前面不加 a。", "answers": ["癌", "恶性肿瘤"]},
+  {"word": "cell", "pos": "名词", "meaning": "细胞；牢房", "ipa": "sɛl", "example": "Every part of your body is made of cells.", "translation": "你身体的每一个部分都是由细胞组成的。", "cue": "和 sell 读音完全一样。本义是「小格子」，学过的 cell phone 里的 cell 就是它。", "answers": ["囚室", "单人牢房"]},
+  {"word": "bacteria", "pos": "名词", "meaning": "细菌", "ipa": "bækˈtɪriə", "example": "Hot water and soap remove most bacteria from your hands.", "translation": "热水和肥皂能洗掉手上的大部分细菌。", "cue": "重音在 te。它本身就是复数，后面不加 s，动词也用复数：bacteria are…。", "answers": ["病菌"]},
+  {"word": "infection", "pos": "名词", "meaning": "感染；传染", "ipa": "ɪnˈfɛkʃən", "example": "He has an ear infection and can't go swimming.", "translation": "他耳朵感染了，不能去游泳。", "cue": "动词 infect「感染」加 ion。前面常加身体部位：an ear infection「耳部感染」。", "answers": ["传染病"]},
+  {"word": "lung", "pos": "名词", "meaning": "肺", "ipa": "lʌŋ", "example": "Smoking is bad for your lungs.", "translation": "吸烟对肺不好。", "cue": "人有两片肺，所以常用复数 lungs。和 young 押韵，结尾是鼻音，不要读出 g。", "answers": ["肺部", "肺脏"]},
+  {"word": "organ", "pos": "名词", "meaning": "器官；风琴", "ipa": "ˈɔrɡən", "example": "The skin is the largest organ of the body.", "translation": "皮肤是人体最大的器官。", "cue": "学过的 organize「组织」就是从它来的。重音在前，别和 orange「橙子」看混。", "answers": ["脏器", "管风琴"]},
+  {"word": "breast", "pos": "名词", "meaning": "乳房；（鸡的）胸肉", "ipa": "brɛst", "example": "The baby drinks breast milk every three hours.", "translation": "宝宝每三个小时喝一次母乳。", "cue": "ea 读短音，和 bread 里的一样。breast milk 是母乳；chicken breast 是鸡胸肉。", "answers": ["胸部", "胸脯", "胸"]},
+  {"word": "heel", "pos": "名词", "meaning": "脚后跟；鞋跟", "ipa": "hil", "example": "These new shoes hurt my heels.", "translation": "这双新鞋磨得我脚后跟疼。", "cue": "和 feel 押韵。high heels 是「高跟鞋」。脚后跟磨疼了，就说 My heels hurt。", "answers": ["脚跟", "后跟", "足跟"]},
+  {"word": "surgery", "pos": "名词", "meaning": "手术；外科手术", "ipa": "ˈsɝdʒɚi", "example": "He needs surgery on his knee next month.", "translation": "他下个月要做膝盖手术。", "cue": "have surgery「做手术」，一般不加 a。g 读 j 的音，重音在最前面。", "answers": ["外科", "开刀", "动手术"]},
+  {"word": "therapy", "pos": "名词", "meaning": "治疗；疗法", "ipa": "ˈθɛrəpi", "example": "After the accident, she had physical therapy twice a week.", "translation": "事故之后，她每周做两次物理治疗。", "cue": "th 要咬舌，重音在最前面。多指不靠开刀的长期治疗：physical therapy「物理治疗」。", "answers": ["理疗", "治疗法", "心理治疗"]},
+  {"word": "cure", "pos": "动词", "meaning": "治愈；治好", "ipa": "kjʊr", "example": "This medicine cured my cough in three days.", "translation": "这种药三天就治好了我的咳嗽。", "cue": "treat 是「给人治」，cure 是「治好了」。也作名词：a cure for…「治…的办法」。和 sure 押韵。", "answers": ["医好", "根治", "治疗好"]},
+  {"word": "vitamin", "pos": "名词", "meaning": "维生素", "ipa": "ˈvaɪtəmən", "example": "Fresh fruit and vegetables are full of vitamins.", "translation": "新鲜的水果和蔬菜富含维生素。", "cue": "「维他命」就是它的音译。美式读法第一个 i 读成字母 I 的音，重音在最前面。", "answers": ["维他命"]}
+ ],
+ "dialogue": {
+  "title": "脚后跟的手术",
+  "scene": "你看到朋友走路一瘸一拐，问他怎么了。",
+  "lines": [
+   {"speaker": "A", "text": "Why are you walking like that? Does your foot hurt?", "translation": "你怎么这样走路？脚疼吗？"},
+   {"speaker": "B", "text": "It's my heel. I had surgery on it last week.", "translation": "是脚后跟。我上周做了个手术。"},
+   {"speaker": "A", "text": "Surgery? Was it serious?", "translation": "手术？严重吗？"},
+   {"speaker": "B", "text": "Not really. There was an infection, and medicine couldn't cure it.", "translation": "不算严重。那里感染了，吃药治不好。"},
+   {"speaker": "A", "text": "Is it getting better now?", "translation": "现在好些了吗？"},
+   {"speaker": "B", "text": "Yes. I have physical therapy twice a week.", "translation": "好多了。我每周做两次物理治疗。"},
+   {"speaker": "A", "text": "Good. Are you taking any vitamins?", "translation": "那就好。你在吃维生素吗？"},
+   {"speaker": "B", "text": "No. The doctor told me to eat more fruit and stop smoking, to protect my lungs.", "translation": "没有。医生让我多吃水果，还要戒烟，好保护我的肺。"},
+   {"speaker": "A", "text": "That's good advice for all of us.", "translation": "这个建议对我们每个人都有用。"}
+  ],
+  "questions": [
+   {"question": "朋友上周做了什么？", "options": ["脚后跟做了手术", "去医院看望病人", "开始吃维生素"], "answer": 0},
+   {"question": "他为什么需要做手术？", "options": ["他走路时摔伤了脚", "脚后跟感染了，吃药治不好", "他的肺出了问题"], "answer": 1},
+   {"question": "医生建议他怎么做？", "options": ["每天吃维生素", "少走路、多休息", "多吃水果并且戒烟"], "answer": 2}
+  ]
+ }
+}

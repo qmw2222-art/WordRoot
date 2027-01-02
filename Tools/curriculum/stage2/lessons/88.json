@@ -1,0 +1,38 @@
+{
+ "lesson": 88,
+ "title": "经常、很少、最终",
+ "words": [
+  {"word": "currently", "pos": "副词", "meaning": "目前；现在", "ipa": "ˈkɝəntli", "example": "She is currently looking for a new job.", "translation": "她目前正在找新工作。", "cue": "current（现在的）加 ly。比 now 正式，常放在 be 动词后面：is currently working。", "answers": ["当前", "眼下", "现阶段"]},
+  {"word": "eventually", "pos": "副词", "meaning": "最终；终于", "ipa": "ɪˈvɛntʃəwəli", "example": "We got lost, but eventually we found the hotel.", "translation": "我们迷了路，不过最后还是找到了酒店。", "cue": "意思和 event 无关，接近 finally：过了很久、费了事之后「终于」。重音在 ven。", "answers": ["最后", "终究", "到头来"]},
+  {"word": "frequently", "pos": "副词", "meaning": "经常；频繁地", "ipa": "ˈfrikwəntli", "example": "Buses run frequently during the day.", "translation": "白天公交车班次很多。", "cue": "frequent（频繁的）加 ly，就是正式一点的 often。重音在开头 fre，qu 读 kw。", "answers": ["常常", "时常", "频繁"]},
+  {"word": "meanwhile", "pos": "副词", "meaning": "与此同时；在此期间", "ipa": "ˈminˌwaɪl", "example": "I'll cook dinner. Meanwhile, you can wash the vegetables.", "translation": "我来做晚饭。与此同时，你可以把菜洗了。", "cue": "mean 加 while（一段时间）：就在这段时间里。说两件事同时进行，常放句首，后面加逗号。", "answers": ["同时", "这期间", "在这期间", "期间"]},
+  {"word": "originally", "pos": "副词", "meaning": "原来；起初", "ipa": "əˈrɪdʒənəli", "example": "This building was originally a school.", "translation": "这栋楼原来是一所学校。", "cue": "original（最初的）加 ly。originally from… 是「老家在…」。重音在 rig。", "answers": ["原本", "最初", "本来"]},
+  {"word": "previously", "pos": "副词", "meaning": "以前；先前", "ipa": "ˈpriviəsli", "example": "She previously worked as a nurse.", "translation": "她以前当过护士。", "cue": "比 before 正式，简历里常见：previously worked at…。开头 pre 表示「在前」，读 pri。", "answers": ["之前", "此前", "从前"]},
+  {"word": "rarely", "pos": "副词", "meaning": "很少；难得", "ipa": "ˈrɛrli", "example": "He rarely eats breakfast on weekdays.", "translation": "他工作日很少吃早饭。", "cue": "意思是 not often，本身已带否定，句中不要再加 not。位置和 often 一样，放在动词前。", "answers": ["不常", "极少", "很少有"]},
+  {"word": "regularly", "pos": "副词", "meaning": "定期地；经常", "ipa": "ˈrɛɡjəlɚli", "example": "You should exercise regularly to stay healthy.", "translation": "想保持健康，就应该定期锻炼。", "cue": "regular（有规律的）加 ly。强调隔一段固定时间就做一次：exercise regularly。", "answers": ["定期", "有规律地", "按时"]},
+  {"word": "forever", "pos": "副词", "meaning": "永远", "ipa": "fɚˈɛvɚ", "example": "I will remember this day forever.", "translation": "我会永远记住这一天。", "cue": "for 加 ever，写成一个词。口语里也夸张地表示「老半天」：It took forever。", "answers": ["永久", "永远地"]},
+  {"word": "typically", "pos": "副词", "meaning": "通常；典型地", "ipa": "ˈtɪpɪkli", "example": "A meeting typically lasts about an hour.", "translation": "一次会议通常开一个小时左右。", "cue": "typical（典型的）加 ly。说「一般情况下」时和 usually 差不多。结尾 cally 只读 kli。", "answers": ["一般", "一般来说", "往往"]},
+  {"word": "generally", "pos": "副词", "meaning": "通常；普遍地", "ipa": "ˈdʒɛnɚəli", "example": "People here are generally very friendly.", "translation": "这里的人一般都很友好。", "cue": "general（一般的）加 ly。generally speaking 是「一般来说」，常放在句首。", "answers": ["一般", "一般地", "大体上", "普遍"]},
+  {"word": "mainly", "pos": "副词", "meaning": "主要地", "ipa": "ˈmeɪnli", "example": "I mainly use my phone to take pictures.", "translation": "我的手机主要用来拍照。", "cue": "main（主要的）加 ly，表示「大部分是」。放在它强调的词前面：mainly because…。", "answers": ["主要", "大部分", "多半"]}
+ ],
+ "dialogue": {
+  "title": "老家在上海",
+  "scene": "你在北京认识了一位新同事，聊起她的老家和平时的生活。",
+  "lines": [
+   {"speaker": "A", "text": "Where are you from originally?", "translation": "你老家是哪里的？"},
+   {"speaker": "B", "text": "I'm originally from Shanghai, but I currently live in Beijing.", "translation": "我老家在上海，不过现在住在北京。"},
+   {"speaker": "A", "text": "Do you go back home frequently?", "translation": "你经常回老家吗？"},
+   {"speaker": "B", "text": "Not really. I rarely have time. Generally, I go twice a year.", "translation": "不算经常。我很少有时间，一般一年回去两次。"},
+   {"speaker": "A", "text": "Do you think you'll stay in Beijing forever?", "translation": "你觉得你会一直留在北京吗？"},
+   {"speaker": "B", "text": "I don't know. Eventually I want to move back near my parents.", "translation": "不知道。我最终还是想搬回父母身边。"},
+   {"speaker": "A", "text": "I see. What do you typically do on weekends here?", "translation": "明白了。你在这儿周末一般做什么？"},
+   {"speaker": "B", "text": "I mainly stay home and rest. And I regularly call my mom.", "translation": "我主要待在家里休息，还会定期给我妈妈打电话。"},
+   {"speaker": "A", "text": "That sounds nice. I should call mine more often.", "translation": "听起来不错。我也该多给我妈妈打打电话。"}
+  ],
+  "questions": [
+   {"question": "她现在住在哪里？", "options": ["北京", "上海", "伦敦"], "answer": 0},
+   {"question": "她一般多久回一次老家？", "options": ["每个月一次", "一年两次", "每个周末"], "answer": 1},
+   {"question": "她周末主要做什么？", "options": ["和朋友出去玩", "去公司加班", "待在家里休息"], "answer": 2}
+  ]
+ }
+}

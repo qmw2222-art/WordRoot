@@ -22,7 +22,6 @@ private struct SnapshotDocument: FileDocument {
 
 struct DataSettingsView: View {
     @Environment(\.modelContext) private var context
-    @Environment(SubscriptionService.self) private var subscription
     @Environment(SpeechPlayer.self) private var speaker
     let studyDefaults: UserDefaults
     let onLearningDataChanged: () -> Void
@@ -37,6 +36,16 @@ struct DataSettingsView: View {
     @AppStorage(StudyJournal.storageKey) private var journalData = Data()
     @State private var reminderDenied = false
     @AppStorage(SpeechPace.storageKey) private var pace = SpeechPace.standard
+    @AppStorage(EnglishVoice.storageKey) private var voice = EnglishVoice.standard
+    @AppStorage(PhraseMeanings.storageKey) private var phraseMeanings = PhraseMeanings.standard
+
+    /// "1.0（60）": the version, then the build the updater on the Mac names.
+    static let version: String = {
+        let info = Bundle.main.infoDictionary
+        let number = info?["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info?["CFBundleVersion"] as? String ?? "?"
+        return "\(number)（\(build)）"
+    }()
 
     private var journal: StudyJournal { StudyJournal.decode(journalData) }
 
@@ -83,39 +92,59 @@ struct DataSettingsView: View {
             } header: { Text("学习计划") } footer: {
                 Text("时长决定每天开口说的词数：30 分钟 4 个，45 分钟 6 个，60 分钟 10 个。")
             }
-            Section("英语发音") {
+            Section {
                 Label {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("Heart · 美式女声").font(.system(.title3, design: .serif, weight: .semibold))
+                        Text(voice.label).font(.system(.title3, design: .serif, weight: .semibold))
                             .accessibilityIdentifier("settings.voice")
                         Text("用于单词、词根、例句和听音卡").font(.footnote).foregroundStyle(MapStyle.secondary)
                     }
                 } icon: {
                     Image(systemName: "waveform").foregroundStyle(MapStyle.accent)
                 }.padding(.vertical, 5)
-                NavigationLink("朗读声音") { WordAudioSources() }
+                if speaker.voices.count > 1 {
+                    Picker("选择声音", selection: $voice) {
+                        ForEach(speaker.voices) { Text($0.label).tag($0) }
+                    }.accessibilityIdentifier("settings.voice.choice")
+                }
+                NavigationLink("录音说明") { WordAudioSources() }
                 Picker("朗读语速", selection: $pace) {
                     ForEach(SpeechPace.allCases) { Text($0.label).tag($0) }
                 }.accessibilityIdentifier("settings.pace")
-                SpeechButton(id: SpeechPlayer.auditionID,
-                             text: "Hello. It’s nice to meet you. How are you today?",
+                SpeechButton(id: SpeechPlayer.auditionID, text: EnglishVoice.sample,
                              label: "试听声音", identifier: SpeechPlayer.auditionID)
+            } header: { Text("英语发音") } footer: {
+                if voice != .standard {
+                    Text("这个声音的整句由手机现场合成，不联网。一句话第一次听可能要等一两秒，合成过的会存着，再听不用等。")
+                        .accessibilityIdentifier("settings.voice.madeNote")
+                }
+            }
+            Section {
+                Picker("逐段看意思", selection: $phraseMeanings) {
+                    ForEach(PhraseMeanings.allCases) { Text($0.label).tag($0) }
+                }.accessibilityIdentifier("settings.phraseMeanings")
+            } header: { Text("例句") } footer: {
+                Text("例句下面按短语列出的中文意思。直接显示时，打开单词就能看到。")
             }
             Section("学习记录") {
                 Button("导出备份") { export() }
                 Button("从备份恢复") { importing = true }
                 if let message { Text(message).foregroundStyle(.secondary) }
             }
-            Section(subscription.isPersonalTest ? "课程权限" : "课程与购买") {
-                NavigationLink(subscription.isPersonalTest ? "个人测试 · 已永久解锁" : "开通完整课程与恢复购买") { SubscriptionView() }
-                    .accessibilityIdentifier("settings.membership")
-            }
             Section { Button("删除本机学习记录", role: .destructive) { confirmingDelete = true } }
+            Section {
+                LabeledContent("版本", value: Self.version).accessibilityIdentifier("settings.version")
+            } footer: {
+                Text("括号里是构建号，和「iPhone 应用更新」里的一致。")
+            }
         }
         .scrollContentBackground(.hidden)
         .background(MapStyle.page)
         .navigationTitle("设置")
         .onChange(of: pace) { speaker.stop(id: SpeechPlayer.auditionID) }
+        .onChange(of: voice) { speaker.stop(id: SpeechPlayer.auditionID) }
+        // A choice kept from a library that had more voices falls back to the one every library has.
+        .onAppear { if !speaker.voices.contains(voice) { voice = .standard } }
         .onDisappear { speaker.stop(id: SpeechPlayer.auditionID) }
         .fileExporter(isPresented: $exporting, document: document, contentType: .json, defaultFilename: "WordRoot-Backup") { result in
             message = switch result {
@@ -175,7 +204,6 @@ struct DataSettingsView: View {
             try BackupService.restore(pendingRestore, into: context, defaults: studyDefaults)
             clearPreviousNavigation()
             message = "已恢复学习记录。"
-            Task { await subscription.refresh() }
         } catch {
             message = "恢复未完成。请检查备份版本与内容。"
         }
@@ -197,7 +225,6 @@ struct DataSettingsView: View {
             StudyReminder.cancel()
             clearPreviousNavigation()
             message = "学习进度已重置，可以从第 1 天开始。"
-            Task { await subscription.refresh() }
         } catch {
             context.rollback()
             message = "未能删除学习记录。"

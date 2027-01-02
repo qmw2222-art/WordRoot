@@ -46,7 +46,6 @@ final class CourseUpgradeTests: XCTestCase {
     }
 
     func testPressConnectsToButtonBeforeLongFamily() async throws {
-        try await usePurchasedCourse()
         launch("start-22")
         tap("course.start")
         XCTAssertEqual(app.staticTexts["course.root"].label, "press")
@@ -75,7 +74,6 @@ final class CourseUpgradeTests: XCTestCase {
     }
 
     func testReplayKeepsWordsInTheSameTeachingOrder() async throws {
-        try await usePurchasedCourse()
         launch("replay-41")
         tap("course.phase.travel")
         tap("course.day.41")
@@ -106,7 +104,6 @@ final class CourseUpgradeTests: XCTestCase {
     }
 
     func testHotelGuestAndChangedCondition() async throws {
-        try await usePurchasedCourse()
         launch("finished-41")
         openFinished(41)
         tap("course.talk")
@@ -126,7 +123,6 @@ final class CourseUpgradeTests: XCTestCase {
     }
 
     func testWetlandAndStationRoles() async throws {
-        try await usePurchasedCourse()
         for (day, expected) in [(75, "Which animals live here?"), (100, "Yes. Could you carry this parcel to the ticket desk?")] {
             app.launchEnvironment["WORDROOT_UI_TEST_RUN"] = UUID().uuidString
             launch("finished-\(day)")

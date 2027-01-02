@@ -1,0 +1,39 @@
+{
+ "lesson": 114,
+ "title": "影响和鼓励",
+ "words": [
+  {"word": "influence", "pos": "名词", "meaning": "影响；影响力", "ipa": "ˈɪnfluəns", "example": "Her grandmother had a great influence on her life.", "translation": "祖母对她的一生影响很大。", "cue": "慢慢改变人的想法或做法的那种影响。常说 have an influence on，重音在最前面。", "answers": ["作用", "感化"]},
+  {"word": "impact", "pos": "名词", "meaning": "影响；冲击", "ipa": "ˈɪmpækt", "example": "The new law will have a big impact on small stores.", "translation": "这项新法律会对小商店产生很大的影响。", "cue": "比 influence 更强、更直接，像东西撞上来的那一下。也说 have an impact on。", "answers": ["冲击力", "作用", "撞击"]},
+  {"word": "encourage", "pos": "动词", "meaning": "鼓励", "ipa": "ɪnˈkɝɪdʒ", "example": "My parents always encouraged me to try new things.", "translation": "我父母一直鼓励我尝试新事物。", "cue": "en 是「使有」，courage 是「勇气」，给人勇气就是鼓励。常说 encourage 某人 to do。", "answers": ["激励", "鼓舞"]},
+  {"word": "appreciate", "pos": "动词", "meaning": "感激；欣赏", "ipa": "əˈpriʃiˌeɪt", "example": "Thanks for your help. I really appreciate it.", "translation": "谢谢你的帮助，我真的很感激。", "cue": "比 thank you 更正式的道谢。后面跟事情，比如 I appreciate your help。", "answers": ["感谢", "赏识"]},
+  {"word": "admire", "pos": "动词", "meaning": "钦佩；欣赏", "ipa": "ədˈmaɪɚ", "example": "I admire people who can speak in front of a crowd.", "translation": "我很佩服能在一大群人面前讲话的人。", "cue": "觉得某人了不起、值得学习。admire 某人 for 某事。重音在后面，和 fire 押韵。", "answers": ["佩服", "敬佩", "羡慕", "仰慕"]},
+  {"word": "ignore", "pos": "动词", "meaning": "不理睬；忽视", "ipa": "ɪɡˈnɔr", "example": "She said hello, but he ignored her.", "translation": "她打了招呼，可他没理她。", "cue": "明明看到或听到了，却故意不理。重音在后面的 nore，和 more 押韵。", "answers": ["无视", "忽略", "不理", "不顾"]},
+  {"word": "bother", "pos": "动词", "meaning": "打扰；烦扰", "ipa": "ˈbɑðɚ", "example": "Sorry to bother you, but can I ask a question?", "translation": "抱歉打扰你，我能问个问题吗？", "cue": "Sorry to bother you 是打扰别人前的客气话。Don't bother 是「不用麻烦了」。", "answers": ["麻烦", "烦", "困扰"]},
+  {"word": "require", "pos": "动词", "meaning": "需要；要求", "ipa": "rɪˈkwaɪɚ", "example": "This job requires two years of experience.", "translation": "这份工作需要两年的经验。", "cue": "比 need 正式，常见于规定和招聘要求。be required to do 是「按规定必须做」。", "answers": ["必须有", "规定"]},
+  {"word": "represent", "pos": "动词", "meaning": "代表；象征", "ipa": "ˌrɛprɪˈzɛnt", "example": "She will represent our company at the meeting tomorrow.", "translation": "她明天将代表我们公司出席会议。", "cue": "re 加学过的 present。替一群人出面、发言，就是代表他们。重音在最后的 sent。", "answers": ["表示", "代理"]},
+  {"word": "reflect", "pos": "动词", "meaning": "映出；反射；反映", "ipa": "rɪˈflɛkt", "example": "The lake reflected the mountains like a mirror.", "translation": "湖水像镜子一样映出了群山。", "cue": "re 是「回」，flect 是「弯」，光弯回来就是反射。也指「反映」出某种情况或想法。", "answers": ["倒映", "映照", "照出"]},
+  {"word": "relate", "pos": "动词", "meaning": "有关联；把…联系起来", "ipa": "rɪˈleɪt", "example": "I don't see how this relates to our plan.", "translation": "我看不出这和我们的计划有什么关系。", "cue": "学过的 relation、relationship 都从它来。relate to 是「和…有关」。", "answers": ["相关", "有关", "关联", "涉及"]},
+  {"word": "involved", "pos": "形容词", "meaning": "参与的；有关联的", "ipa": "ɪnˈvɑlvd", "example": "She is very involved in her children's school.", "translation": "她积极参与孩子学校里的各种事情。", "cue": "学过的 involve 加 d 变形容词。be involved in 是「参与其中」，也指「卷入」麻烦。", "answers": ["卷入的", "投入的", "牵涉的", "有关的"]}
+ ],
+ "dialogue": {
+  "title": "影响我最大的人",
+  "scene": "你和朋友聊起小时候对自己影响最大的人。",
+  "lines": [
+   {"speaker": "A", "text": "Who had the biggest influence on you when you were young?", "translation": "你小时候，谁对你的影响最大？"},
+   {"speaker": "B", "text": "My high school art teacher. She always encouraged me to draw.", "translation": "我高中的美术老师。她总是鼓励我画画。"},
+   {"speaker": "A", "text": "Did your parents support you too?", "translation": "你父母也支持你吗？"},
+   {"speaker": "B", "text": "Not at first. They ignored my drawings and wanted me to study math.", "translation": "一开始不支持。他们不把我的画当回事，想让我学数学。"},
+   {"speaker": "A", "text": "So how did you become a designer?", "translation": "那你是怎么成为设计师的？"},
+   {"speaker": "B", "text": "My teacher got involved. She showed my work to my parents.", "translation": "我的老师出面了。她把我的作品拿给我父母看。"},
+   {"speaker": "A", "text": "Wow. That must have had a big impact on them.", "translation": "哇。那一定对他们触动很大。"},
+   {"speaker": "B", "text": "It did. I still admire her, and I really appreciate what she did.", "translation": "确实。我到现在还很敬佩她，也非常感激她做的一切。"},
+   {"speaker": "A", "text": "Have you ever told her that?", "translation": "你跟她说过这些吗？"},
+   {"speaker": "B", "text": "Not yet. I don't want to bother her, but maybe I should write to her.", "translation": "还没有。我不想打扰她，不过也许我应该给她写封信。"}
+  ],
+  "questions": [
+   {"question": "谁对朋友的影响最大？", "options": ["他的高中美术老师", "他的父母", "他的数学老师"], "answer": 0},
+   {"question": "朋友的父母一开始是什么态度？", "options": ["很支持他画画", "带着他的作品去找老师", "不重视他的画，想让他学数学"], "answer": 2},
+   {"question": "朋友最后想到要做什么？", "options": ["回去看望父母", "给老师写信", "换一份工作"], "answer": 1}
+  ]
+ }
+}

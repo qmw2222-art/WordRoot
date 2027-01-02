@@ -12,3 +12,5 @@ Evidence/
 work/
 STATUS.md
 __pycache__/
+.loopx/
+.codex/

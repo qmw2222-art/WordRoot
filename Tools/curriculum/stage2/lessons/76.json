@@ -1,0 +1,38 @@
+{
+ "lesson": 76,
+ "title": "害怕和勇敢",
+ "words": [
+  {"word": "frighten", "pos": "动词", "meaning": "使害怕；吓唬", "ipa": "ˈfraɪtən", "example": "Sorry, I didn't mean to frighten you.", "translation": "对不起，我不是故意吓你的。", "cue": "名词 fright 是「惊吓」，加 en 变成动词「使受惊」。gh 不发音，前半和 light 押韵。", "answers": ["吓", "吓到", "惊吓", "使惊恐"]},
+  {"word": "frightened", "pos": "形容词", "meaning": "害怕的；受惊的", "ipa": "ˈfraɪtənd", "example": "The little boy was frightened of the big dog.", "translation": "小男孩很怕那只大狗。", "cue": "人自己害怕用 ed。frightened of 后面跟怕的东西，用法和 afraid of 一样。", "answers": ["恐惧的", "吓坏的", "惊恐的"]},
+  {"word": "frightening", "pos": "形容词", "meaning": "吓人的；可怕的", "ipa": "ˈfraɪtənɪŋ", "example": "Driving in heavy snow can be frightening.", "translation": "在大雪里开车有时很吓人。", "cue": "吓人的事或东西用 ing：a frightening story。人感到害怕是 frightened。", "answers": ["令人害怕的", "让人害怕的", "恐怖的"]},
+  {"word": "brave", "pos": "形容词", "meaning": "勇敢的", "ipa": "breɪv", "example": "It takes a brave person to say sorry first.", "translation": "先开口道歉的人是很勇敢的。", "cue": "有危险、有困难也敢去做。和 save 押韵。brave enough to do 是「有勇气做」。", "answers": ["英勇的", "有勇气的", "无畏的"]},
+  {"word": "calm", "pos": "形容词", "meaning": "冷静的；平静的", "ipa": "kɑm", "example": "Take a deep breath and try to stay calm.", "translation": "深吸一口气，尽量保持冷静。", "cue": "字母 l 不发音。stay calm 是「保持冷静」，calm down 是「冷静下来」。", "answers": ["镇定的", "沉着的", "镇静的"]},
+  {"word": "shy", "pos": "形容词", "meaning": "害羞的；腼腆的", "ipa": "ʃaɪ", "example": "He is too shy to talk to new people.", "translation": "他太害羞了，不敢和不认识的人说话。", "cue": "在生人面前不敢开口的那种害羞。too shy to do 是「害羞得不敢做」。和 my 押韵。", "answers": ["怕羞的", "羞怯的", "怕生的"]},
+  {"word": "proud", "pos": "形容词", "meaning": "自豪的；骄傲的", "ipa": "praʊd", "example": "Her parents are very proud of her.", "translation": "她的父母非常为她骄傲。", "cue": "后面跟 of：I'm proud of you 是「我为你骄傲」。ou 的读音和 out 里一样。", "answers": ["得意的", "引以为荣的"]},
+  {"word": "glad", "pos": "形容词", "meaning": "高兴的；乐意的", "ipa": "ɡlæd", "example": "I'm so glad you could come tonight.", "translation": "你今晚能来，我真高兴。", "cue": "和 happy 接近，多指为某件事高兴：glad to see you，glad you came。", "answers": ["开心的", "愉快的", "欣慰的"]},
+  {"word": "lonely", "pos": "形容词", "meaning": "孤独的；寂寞的", "ipa": "ˈloʊnli", "example": "She felt lonely after her children moved away.", "translation": "孩子们搬走以后，她觉得很孤独。", "cue": "alone 只是「独自一人」，lonely 是心里觉得孤单。以 ly 结尾，却是形容词。", "answers": ["孤单的"]},
+  {"word": "grateful", "pos": "形容词", "meaning": "感激的", "ipa": "ˈɡreɪtfəl", "example": "I am grateful for all your help.", "translation": "我很感激你给我的所有帮助。", "cue": "比说 thank you 更郑重。grateful for 加事情，grateful to 加人。开头不是 great。", "answers": ["感谢的", "感恩的"]},
+  {"word": "mad", "pos": "形容词", "meaning": "生气的；疯狂的", "ipa": "mæd", "example": "Don't be mad at me. I said I was sorry.", "translation": "别生我的气了，我都说对不起了。", "cue": "美国口语里 mad 最常指「生气」，和 angry 一样。mad at 加人：生某人的气。", "answers": ["愤怒的", "恼火的", "发火的", "疯的"]},
+  {"word": "cheerful", "pos": "形容词", "meaning": "快乐的；开朗的", "ipa": "ˈtʃɪrfəl", "example": "She is always cheerful, even on Monday mornings.", "translation": "她总是高高兴兴的，连星期一早上也一样。", "cue": "cheer 是「欢呼」，加 ful 表示充满，指人总是高高兴兴、笑呵呵的样子。", "answers": ["愉快的", "快活的", "兴高采烈的"]}
+ ],
+ "dialogue": {
+  "title": "第一次上台",
+  "scene": "朋友昨晚第一次上台唱歌，今天你和她聊起这件事。",
+  "lines": [
+   {"speaker": "A", "text": "You were great on stage last night! Were you nervous?", "translation": "你昨晚在台上太棒了！紧张吗？"},
+   {"speaker": "B", "text": "Nervous? I was frightened! My legs were shaking.", "translation": "紧张？我都吓坏了！两条腿一直在抖。"},
+   {"speaker": "A", "text": "Really? You looked so calm up there.", "translation": "真的吗？你在台上看起来很镇定啊。"},
+   {"speaker": "B", "text": "I'm glad it looked that way. I'm usually too shy to sing for people.", "translation": "看起来是那样就好。我平时很害羞，不敢唱给别人听。"},
+   {"speaker": "A", "text": "Well, it was brave of you. Your mom looked so proud.", "translation": "嗯，你真的很勇敢。你妈妈看起来特别自豪。"},
+   {"speaker": "B", "text": "She cried! I'm grateful she came all the way from Shanghai.", "translation": "她都哭了！她大老远从上海赶来，我很感激。"},
+   {"speaker": "A", "text": "Will you sing again next month?", "translation": "下个月你还会再唱吗？"},
+   {"speaker": "B", "text": "Yes. It was frightening at first, but now I can't wait.", "translation": "会。一开始挺吓人的，可现在我都等不及了。"},
+   {"speaker": "A", "text": "Great. You sound really cheerful today.", "translation": "太好了。你今天听起来心情真不错。"}
+  ],
+  "questions": [
+   {"question": "她昨晚在台上的真实感受是什么？", "options": ["非常害怕", "十分平静", "有点无聊"], "answer": 0},
+   {"question": "她妈妈是从哪里赶来的？", "options": ["北京", "上海", "伦敦"], "answer": 1},
+   {"question": "关于下个月，她是怎么打算的？", "options": ["不想再唱了", "只想坐在台下听", "还要再上台唱"], "answer": 2}
+  ]
+ }
+}

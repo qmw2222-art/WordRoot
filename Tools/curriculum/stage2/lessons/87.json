@@ -1,0 +1,38 @@
+{
+ "lesson": 87,
+ "title": "地震和洪水",
+ "words": [
+  {"word": "earthquake", "pos": "名词", "meaning": "地震", "ipa": "ˈɝθˌkweɪk", "example": "A strong earthquake hit the city early this morning.", "translation": "今天清晨，一场强烈的地震袭击了这座城市。", "cue": "earth「大地」加 quake「抖动」：大地在抖。重音在前面的 earth。"},
+  {"word": "flood", "pos": "名词", "meaning": "洪水；水灾", "ipa": "flʌd", "example": "The flood destroyed hundreds of homes near the river.", "translation": "洪水冲毁了河边的几百户人家。", "cue": "两个 o 不读 food 里的长音，要读 blood 里的短音。也可以当动词「淹没」。", "answers": ["大水", "洪灾", "水患"]},
+  {"word": "hurricane", "pos": "名词", "meaning": "飓风", "ipa": "ˈhɝəˌkeɪn", "example": "The hurricane brought strong winds and heavy rain.", "translation": "飓风带来了狂风暴雨。", "cue": "海上来的特大风暴。同一种风暴，在美国那边叫 hurricane，在中国这边叫「台风」。", "answers": ["台风"]},
+  {"word": "emergency", "pos": "名词", "meaning": "紧急情况；突发事件", "ipa": "ɪˈmɝdʒənsi", "example": "In an emergency, call this number right away.", "translation": "遇到紧急情况，马上打这个电话。", "cue": "必须马上处理的危险情况。医院的急诊室叫 emergency room，重音在 mer。", "answers": ["紧急事件", "急事", "突发状况"]},
+  {"word": "survive", "pos": "动词", "meaning": "幸存；活下来", "ipa": "sɚˈvaɪv", "example": "Only two people survived the accident.", "translation": "这次事故中只有两个人活了下来。", "cue": "sur 是「超过」，vive 是「活」：熬过了危险。后面直接跟事情，不加 from。", "answers": ["存活", "生还", "挺过"]},
+  {"word": "freeze", "pos": "动词", "meaning": "结冰；冷冻", "ipa": "friz", "example": "The lake freezes in winter, so we can walk on it.", "translation": "这个湖冬天会结冰，所以我们可以在上面走。", "cue": "水变成冰。不规则：过去式 froze，过去分词 frozen。很冷时说 I'm freezing。", "answers": ["冻结", "结冻", "冻住"]},
+  {"word": "frozen", "pos": "形容词", "meaning": "冷冻的；结冰的", "ipa": "ˈfroʊzən", "example": "I bought some frozen vegetables for dinner.", "translation": "我买了些冷冻蔬菜做晚饭。", "cue": "freeze 的过去分词当形容词用。frozen food 是「冷冻食品」，a frozen lake 是结冰的湖。", "answers": ["冰冻的", "冻住的", "冻僵的"]},
+  {"word": "mild", "pos": "形容词", "meaning": "温和的；轻微的", "ipa": "maɪld", "example": "The winters here are mild, with very little snow.", "translation": "这里的冬天很温和，几乎不下雪。", "cue": "天气不冷不热、病不重、味道不辣都能用。i 读长音，和 child 押韵。", "answers": ["暖和的", "不严重的", "柔和的"]},
+  {"word": "fuel", "pos": "名词", "meaning": "燃料", "ipa": "ˈfjuəl", "example": "The car stopped because it ran out of fuel.", "translation": "车停了，因为没油了。", "cue": "让车和机器动起来的东西，汽油、煤、木柴都算。读起来像 few 后面加 l。", "answers": ["燃油", "油料"]},
+  {"word": "alarm", "pos": "名词", "meaning": "警报；闹钟", "ipa": "əˈlɑrm", "example": "When the fire alarm rings, leave the building right away.", "translation": "火警一响，就马上离开大楼。", "cue": "fire alarm 是「火警」，alarm clock 是「闹钟」。重音在后面的 larm。", "answers": ["警报器", "警铃", "闹铃"]},
+  {"word": "risk", "pos": "名词", "meaning": "风险；危险", "ipa": "rɪsk", "example": "Smoking increases the risk of heart disease.", "translation": "吸烟会增加得心脏病的风险。", "cue": "可能出坏事的机会。take a risk 是「冒险」，at risk 是「有危险」。", "answers": ["危险性", "隐患", "冒险"]}
+ ],
+ "dialogue": {
+  "title": "飓风要来了",
+  "scene": "新闻说今晚有飓风，你和室友商量该怎么准备。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear the news? A hurricane is coming tonight.", "translation": "你听新闻了吗？今晚飓风要来了。"},
+   {"speaker": "B", "text": "Yes. They say there's a high risk of floods near the river.", "translation": "听了。他们说河边发生洪水的风险很高。"},
+   {"speaker": "A", "text": "Our street is low. Should we leave?", "translation": "我们这条街地势低。我们要不要离开？"},
+   {"speaker": "B", "text": "Not yet. But let's get ready for an emergency.", "translation": "先不用。不过我们得做好应急准备。"},
+   {"speaker": "A", "text": "Good idea. I'll make sure the car has plenty of fuel.", "translation": "好主意。我去把车的油加足。"},
+   {"speaker": "B", "text": "And I'll buy water and some frozen food.", "translation": "我去买水和一些冷冻食品。"},
+   {"speaker": "A", "text": "Frozen food? What if the power goes out?", "translation": "冷冻食品？万一停电了怎么办？"},
+   {"speaker": "B", "text": "You're right. I'll get bread and fruit instead.", "translation": "你说得对。那我改买面包和水果。"},
+   {"speaker": "A", "text": "I'll keep my phone on. The alarm will tell us if we have to leave.", "translation": "我会让手机一直开着。要是必须离开，警报会通知我们的。"},
+   {"speaker": "B", "text": "Good. Don't worry. We survived the last one, remember?", "translation": "好。别担心。上一次我们不也挺过来了吗？"}
+  ],
+  "questions": [
+   {"question": "今晚要来的是什么？", "options": ["地震", "飓风", "大雪"], "answer": 1},
+   {"question": "室友为什么改了主意，不买冷冻食品了？", "options": ["因为冷冻食品太贵", "因为商店已经关门了", "因为可能会停电"], "answer": 2},
+   {"question": "你们现在决定怎么做？", "options": ["先不走，做好应急准备", "马上离开家", "去河边看看情况"], "answer": 0}
+  ]
+ }
+}

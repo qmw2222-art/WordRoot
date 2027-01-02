@@ -1,0 +1,39 @@
+{
+ "lesson": 149,
+ "title": "比赛和学校",
+ "words": [
+  {"word": "contest", "pos": "名词", "meaning": "比赛；竞赛", "ipa": "ˈkɑntɛst", "example": "She won first prize in a singing contest.", "translation": "她在歌唱比赛中获得了一等奖。", "cue": "拼写是 con 加 test。唱歌、画画、做菜这类比高低的比赛多用它。作名词重音在前。", "answers": ["大赛", "赛事", "角逐"]},
+  {"word": "league", "pos": "名词", "meaning": "联赛；联盟", "ipa": "liɡ", "example": "Our team plays in a local soccer league.", "translation": "我们队在本地的足球联赛里踢球。", "cue": "结尾的 ue 不发音，读起来像 leeg。一批球队年年互相比赛，就组成一个 league。", "answers": ["同盟", "联合会"]},
+  {"word": "rank", "pos": "动词", "meaning": "排名；位居", "ipa": "ræŋk", "example": "She ranks third in the world in tennis.", "translation": "她的网球排名世界第三。", "cue": "后面直接跟名次：rank first 是「排第一」。作名词是「等级、军衔」。", "answers": ["名列", "排行", "排在"]},
+  {"word": "pitch", "pos": "名词", "meaning": "投球；音高", "ipa": "pɪtʃ", "example": "The first pitch of the game was very fast.", "translation": "这场比赛的第一个投球非常快。", "cue": "棒球里投手投出的一球，作动词是「投」。声音的高低也叫 pitch。英国人还用它指足球场。", "answers": ["一投", "投掷", "音调"]},
+  {"word": "pace", "pos": "名词", "meaning": "速度；步伐", "ipa": "peɪs", "example": "She walks at a fast pace every morning.", "translation": "她每天早上都快步走。", "cue": "走路、做事的快慢。keep pace with 是「跟上」，at your own pace 是「按自己的节奏」。", "answers": ["节奏", "步速", "步调", "步子"]},
+  {"word": "hunting", "pos": "名词", "meaning": "打猎；狩猎", "ipa": "ˈhʌntɪŋ", "example": "Hunting is not allowed in this forest.", "translation": "这片森林里不准打猎。", "cue": "学过的 hunt 加 ing 变名词。job hunting 是「找工作」，house hunting 是「找房子」。", "answers": ["捕猎", "猎捕", "打猎活动"]},
+  {"word": "master", "pos": "动词", "meaning": "掌握；精通", "ipa": "ˈmæstɚ", "example": "It takes years to master a foreign language.", "translation": "要掌握一门外语得花好多年。", "cue": "作名词是「大师、主人」，作动词就是学到大师的水平。master's degree 是硕士学位。", "answers": ["熟练掌握", "学会", "通晓"]},
+  {"word": "junior", "pos": "形容词", "meaning": "职位较低的；初级的", "ipa": "ˈdʒunjɚ", "example": "She started as a junior designer two years ago.", "translation": "两年前她从初级设计师做起。", "cue": "资历浅、级别低的。在美国，高中和大学的三年级学生也叫 junior。", "answers": ["级别低的", "资历浅的", "下级的"]},
+  {"word": "senior", "pos": "形容词", "meaning": "级别高的；资深的", "ipa": "ˈsinjɚ", "example": "He is a senior manager at a big bank.", "translation": "他是一家大银行的高级经理。", "cue": "和 junior 相反。美国的毕业班学生叫 senior，senior citizen 是对老年人的客气说法。", "answers": ["高级的", "资历深的", "上级的"]},
+  {"word": "pupil", "pos": "名词", "meaning": "小学生；学生", "ipa": "ˈpjupəl", "example": "There are only twenty pupils in the class.", "translation": "这个班只有二十名学生。", "cue": "多指中小学生，美国人平时更常说 student。它还有一个意思：眼睛的「瞳孔」。", "answers": ["学童", "中小学生", "弟子"]},
+  {"word": "discipline", "pos": "名词", "meaning": "纪律；自律", "ipa": "ˈdɪsəplən", "example": "The new teacher keeps good discipline in her class.", "translation": "新老师把班上的纪律管得很好。", "cue": "sc 只读 s，c 不出声。也指管得住自己的「自律」，还能指大学里的一门「学科」。", "answers": ["自制力", "管教", "规矩"]},
+  {"word": "debate", "pos": "名词", "meaning": "辩论；讨论", "ipa": "dɪˈbeɪt", "example": "The students had a lively debate about school uniforms.", "translation": "学生们就校服问题进行了一场热烈的辩论。", "cue": "正式地摆出两边的理由来争。也作动词：debate an issue。重音在后面的 bate。", "answers": ["争论", "辩论赛", "争辩"]}
+ ],
+ "dialogue": {
+  "title": "女儿进了辩论队",
+  "scene": "同事的女儿加入了学校的辩论队，你问起她最近的情况。",
+  "lines": [
+   {"speaker": "A", "text": "I heard your daughter joined the school debate team.", "translation": "听说你女儿加入了学校的辩论队。"},
+   {"speaker": "B", "text": "Yes. She's a junior member, but she already speaks very well.", "translation": "是啊。她在队里资历还浅，不过已经讲得很好了。"},
+   {"speaker": "A", "text": "Wow. Did they have a contest last week?", "translation": "哇。他们上周是不是有比赛？"},
+   {"speaker": "B", "text": "They did. Her team now ranks second in the city league.", "translation": "有。她们队现在在全市联赛里排第二。"},
+   {"speaker": "A", "text": "That's great. How did she master public speaking so fast?", "translation": "太棒了。她怎么这么快就掌握了当众演讲？"},
+   {"speaker": "B", "text": "She practices every evening. She has real discipline.", "translation": "她每天晚上都练。她真的很自律。"},
+   {"speaker": "A", "text": "Is it hard to keep up that pace with her homework too?", "translation": "还有作业要做，保持这样的节奏难不难？"},
+   {"speaker": "B", "text": "A little. But the senior members help her a lot.", "translation": "有一点。不过老队员们帮了她很多。"},
+   {"speaker": "A", "text": "Good for her. When is the next debate?", "translation": "真不错。下一场辩论是什么时候？"},
+   {"speaker": "B", "text": "Next Friday. You should come and watch.", "translation": "下周五。你应该来看看。"}
+  ],
+  "questions": [
+   {"question": "她女儿所在的队现在排名怎样？", "options": ["全市联赛第一", "全市联赛第二", "还没有参加过联赛"], "answer": 1},
+   {"question": "她女儿是怎么练好当众演讲的？", "options": ["每天晚上练习，很自律", "请了一位私人教练", "参加了暑期培训班"], "answer": 0},
+   {"question": "下一场辩论是什么时候？", "options": ["今天晚上", "下个月", "下周五"], "answer": 2}
+  ]
+ }
+}

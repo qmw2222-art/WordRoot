@@ -1,0 +1,2646 @@
+[
+ {
+  "number": 1,
+  "level": "B1",
+  "title": "A New City, a New Job",
+  "titleTranslation": "新城市，新工作",
+  "paragraphs": [
+   [
+    {
+     "text": "Last spring, Lucy was hired by a small company in Shanghai, a city she had never visited.",
+     "translation": "去年春天，露西被上海的一家小公司录用了，那是一座她从没去过的城市。"
+    },
+    {
+     "text": "She was proud of the new job, but she didn't know anyone there.",
+     "translation": "她为这份新工作感到自豪，可是她在那里一个人也不认识。"
+    },
+    {
+     "text": "Her first problem was where to live.",
+     "translation": "她遇到的第一个问题是住在哪儿。"
+    },
+    {
+     "text": "She could not afford the rent near the office, so she chose a tiny apartment an hour away.",
+     "translation": "公司附近的房租她负担不起，所以她选了一间很小的公寓，离公司有一个小时的路程。"
+    }
+   ],
+   [
+    {
+     "text": "Every morning she took a crowded train with hundreds of strangers.",
+     "translation": "每天早上，她都和几百个陌生人一起坐一趟拥挤的列车。"
+    },
+    {
+     "text": "Her colleagues were friendly, but everyone seemed busy.",
+     "translation": "她的同事们都很友好，但每个人看起来都很忙。"
+    },
+    {
+     "text": "In the evenings she ate alone and felt lonely.",
+     "translation": "晚上，她总是一个人吃饭，觉得很孤单。"
+    }
+   ],
+   [
+    {
+     "text": "Then one Saturday she decided to explore her neighborhood on foot.",
+     "translation": "后来，在一个星期六，她决定走路去逛一逛自己住的这一带。"
+    },
+    {
+     "text": "She found a quiet park and a cheap restaurant near her building.",
+     "translation": "她在自己住的楼附近发现了一个安静的公园和一家便宜的餐馆。"
+    },
+    {
+     "text": "The owner of the restaurant asked where she was from, and they talked for half an hour.",
+     "translation": "餐馆的老板问她是哪里人，两个人聊了半个小时。"
+    }
+   ],
+   [
+    {
+     "text": "Eventually, the streets became familiar, and so did the faces.",
+     "translation": "久而久之，街道变得熟悉了，一张张面孔也熟悉了。"
+    },
+    {
+     "text": "Lucy now has lunch with two people from her team every Friday.",
+     "translation": "现在，露西每个星期五都和团队里的两个同事一起吃午饭。"
+    },
+    {
+     "text": "Despite the difficult start, she is glad she came.",
+     "translation": "尽管开头很难，她还是很高兴自己来了。"
+    },
+    {
+     "text": "She tells new staff that a city only feels like home after you walk around it.",
+     "translation": "她告诉新来的同事，一座城市只有亲自走一走，才会有家的感觉。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the story mainly about?",
+    "options": [
+     "How Lucy began to feel at home in a new city",
+     "How Lucy found a better job at another company",
+     "Why Lucy decided to move back to her old town"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why did Lucy choose an apartment far from the office?",
+    "options": [
+     "She wanted to live next to a quiet park.",
+     "Apartments near the office cost too much.",
+     "Her company chose the apartment for her."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What will Lucy probably tell a new worker to do?",
+    "options": [
+     "Stay home and rest on the weekend",
+     "Find an apartment close to the office",
+     "Go out and walk around the area"
+    ],
+    "answer": 2
+   }
+  ],
+  "topic": {
+   "prompt": "说说你刚到一个新地方时的感受和经历。",
+   "hints": [
+    "When I first arrived, I …",
+    "At first, I felt …",
+    "The hardest part was …",
+    "After a few weeks, …",
+    "Now I …"
+   ],
+   "sample": [
+    {
+     "text": "Three years ago, I moved to Beijing to study.",
+     "translation": "三年前，我搬到北京上学。"
+    },
+    {
+     "text": "At first, I felt lonely because all my friends were far away.",
+     "translation": "一开始我觉得很孤单，因为朋友们都离得很远。"
+    },
+    {
+     "text": "The hardest part was the food, because it was very different from the food at home.",
+     "translation": "最难适应的是吃的，因为和家里的饭菜很不一样。"
+    },
+    {
+     "text": "After a few weeks, I joined a running group and met some kind people.",
+     "translation": "过了几个星期，我加入了一个跑步小组，认识了一些很好的人。"
+    },
+    {
+     "text": "Now I know the city well, and I don't want to leave.",
+     "translation": "现在我对这座城市很熟悉，都不想离开了。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 2,
+  "level": "B1",
+  "title": "Why I Started Running",
+  "titleTranslation": "我为什么开始跑步",
+  "paragraphs": [
+   [
+    {
+     "text": "Two years ago, I rarely exercised.",
+     "translation": "两年前，我很少运动。"
+    },
+    {
+     "text": "One evening I ran for a bus and could hardly breathe when I got on.",
+     "translation": "有一天晚上，我跑着去赶公交车，上车的时候几乎喘不过气来。"
+    },
+    {
+     "text": "I was only thirty-four, and I felt embarrassed.",
+     "translation": "我才三十四岁，这让我觉得很难堪。"
+    }
+   ],
+   [
+    {
+     "text": "The next morning I put on my old sneakers and went to the path by the river.",
+     "translation": "第二天早上，我穿上旧运动鞋，去了河边的小路。"
+    },
+    {
+     "text": "My aim was to run for ten minutes without stopping.",
+     "translation": "我的目标是连续跑十分钟不停下来。"
+    },
+    {
+     "text": "That first day, I only managed four minutes.",
+     "translation": "第一天，我只坚持了四分钟。"
+    },
+    {
+     "text": "I wanted to quit, but I came back two days later.",
+     "translation": "我想放弃，可是两天后我又去了。"
+    }
+   ],
+   [
+    {
+     "text": "From then on, I simply ran three times a week and added a little more whenever it felt easy.",
+     "translation": "从那以后，我只是每周跑三次，每当觉得轻松了，就多跑一点。"
+    },
+    {
+     "text": "The improvement was slow, but I could see it.",
+     "translation": "进步很慢，但我看得见。"
+    },
+    {
+     "text": "After six months, I ran five kilometers for the first time, and I was incredibly proud.",
+     "translation": "六个月后，我第一次跑完了五公里，心里特别自豪。"
+    }
+   ],
+   [
+    {
+     "text": "My fitness is better now, but that is not the main reason I continue.",
+     "translation": "现在我的体能更好了，但这不是我坚持下来的主要原因。"
+    },
+    {
+     "text": "Running outdoors puts me in a good mood.",
+     "translation": "在户外跑步让我心情很好。"
+    },
+    {
+     "text": "After a difficult day, half an hour by the river makes me calm again.",
+     "translation": "过完不顺心的一天，在河边待上半个小时，我就又平静下来了。"
+    },
+    {
+     "text": "It is the one part of my day that belongs only to me.",
+     "translation": "那是我一天里唯一只属于自己的一段时间。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What happened when the writer ran for a bus?",
+    "options": [
+     "The writer missed the bus and walked home.",
+     "The writer got on but was out of breath.",
+     "The writer fell down and hurt a leg."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What will the writer probably do after a hard day at work?",
+    "options": [
+     "Watch a long movie at home",
+     "Call a friend to talk about it",
+     "Go running by the river"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why did the writer write this passage?",
+    "options": [
+     "To describe how running became a regular habit",
+     "To teach readers the right way to run fast",
+     "To show readers that office work is bad for everyone"
+    ],
+    "answer": 0
+   }
+  ],
+  "topic": {
+   "prompt": "说说你坚持的一个好习惯，它是怎么开始的。",
+   "hints": [
+    "A habit I'm proud of is …",
+    "I started because …",
+    "In the beginning, it was …",
+    "These days, I …",
+    "It makes me feel …"
+   ],
+   "sample": [
+    {
+     "text": "A habit I'm proud of is reading before bed.",
+     "translation": "我引以为豪的一个习惯是睡前看书。"
+    },
+    {
+     "text": "I started because I was looking at my phone too much at night.",
+     "translation": "我开始这样做，是因为晚上看手机看得太多了。"
+    },
+    {
+     "text": "In the beginning, it was hard to read more than five pages.",
+     "translation": "刚开始的时候，看五页以上都很难。"
+    },
+    {
+     "text": "These days, I read for about thirty minutes every evening.",
+     "translation": "现在，我每天晚上大约看三十分钟的书。"
+    },
+    {
+     "text": "It makes me feel calm, and I've finished twelve books this year.",
+     "translation": "这让我心里很平静，今年我已经读完了十二本书。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 3,
+  "level": "B1",
+  "title": "An Email to the Hotel",
+  "titleTranslation": "写给酒店的一封邮件",
+  "paragraphs": [
+   [
+    {
+     "text": "Dear Manager, my name is Anna, and I am a guest in room twelve.",
+     "translation": "尊敬的经理：我叫安娜，是十二号房间的客人。"
+    },
+    {
+     "text": "I arrived yesterday evening with a reservation for three nights.",
+     "translation": "我昨天晚上到的，预订了三个晚上。"
+    },
+    {
+     "text": "Your staff was friendly, and the room is clean and quiet.",
+     "translation": "你们的工作人员很友好，房间也很干净、安静。"
+    }
+   ],
+   [
+    {
+     "text": "I am sorry to make a complaint, but the heating in my room does not work properly.",
+     "translation": "很抱歉我要投诉一件事，我房间的暖气不能正常工作。"
+    },
+    {
+     "text": "The room was cold all night, and I was too uncomfortable to sleep well.",
+     "translation": "房间整晚都很冷，我难受得没能睡好。"
+    },
+    {
+     "text": "I told a staff member at breakfast, but nobody has come yet.",
+     "translation": "吃早饭的时候我告诉了一位工作人员，但到现在还没有人来。"
+    }
+   ],
+   [
+    {
+     "text": "I understand that the hotel is very busy this week.",
+     "translation": "我理解酒店这个星期非常忙。"
+    },
+    {
+     "text": "However, I have an important meeting tomorrow, and I need to rest tonight.",
+     "translation": "不过，我明天有一个重要的会议，今晚需要好好休息。"
+    },
+    {
+     "text": "Could you please send someone to repair the heating this afternoon?",
+     "translation": "能不能请您今天下午派人来修一下暖气？"
+    },
+    {
+     "text": "If that is not possible, I would appreciate a move to another room.",
+     "translation": "如果做不到，能给我换一个房间的话，我会非常感谢。"
+    }
+   ],
+   [
+    {
+     "text": "Please call my room to confirm what you can do.",
+     "translation": "请打电话到我的房间，确认一下您能怎么处理。"
+    },
+    {
+     "text": "I will be here until four o'clock, so any time before then is convenient.",
+     "translation": "四点之前我都在这里，所以在那之前什么时候都方便。"
+    },
+    {
+     "text": "I would be grateful for a quick reply.",
+     "translation": "如果能尽快回复，我将十分感激。"
+    },
+    {
+     "text": "Thank you very much for your help with this.",
+     "translation": "非常感谢您在这件事上的帮助。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "Why is Anna writing to the manager?",
+    "options": [
+     "To thank the staff for a pleasant stay",
+     "To change the dates of her reservation",
+     "To ask the hotel to fix a problem"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What did Anna do before she wrote the email?",
+    "options": [
+     "She told a staff member about the heating.",
+     "She tried to repair the heating herself.",
+     "She moved her bags to a different room."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why does Anna mention her meeting tomorrow?",
+    "options": [
+     "To invite the manager to come to the meeting",
+     "To show why she needs the problem fixed today",
+     "To explain why she will leave the hotel early"
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "说说你住酒店或租房时遇到的一个问题，你是怎么解决的。",
+   "hints": [
+    "Once, I stayed in …",
+    "The problem was that …",
+    "I asked the staff to …",
+    "In the end, …"
+   ],
+   "sample": [
+    {
+     "text": "Once, I stayed in a small hotel near the sea.",
+     "translation": "有一次，我住在海边的一家小酒店。"
+    },
+    {
+     "text": "The problem was that the room next to mine was very noisy at night.",
+     "translation": "问题是我隔壁的房间晚上特别吵。"
+    },
+    {
+     "text": "I asked the staff to give me a different room.",
+     "translation": "我请工作人员给我换一个房间。"
+    },
+    {
+     "text": "They were kind and moved me to a quiet room on the top floor.",
+     "translation": "他们很热心，把我换到了顶楼一个安静的房间。"
+    },
+    {
+     "text": "In the end, I slept well and enjoyed the rest of the trip.",
+     "translation": "最后，我睡得很好，后面的旅行也很愉快。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 4,
+  "level": "B1",
+  "title": "A Stranger Taught Me to Cook",
+  "titleTranslation": "一个陌生人教会了我做饭",
+  "paragraphs": [
+   [
+    {
+     "text": "A year ago, I could hardly fry an egg, so I ate out most days.",
+     "translation": "一年前，我连鸡蛋都几乎不会煎，所以大多数日子都在外面吃。"
+    },
+    {
+     "text": "Then a friend sent me a link to a cooking channel.",
+     "translation": "后来，一个朋友给我发了一个做饭频道的链接。"
+    },
+    {
+     "text": "The cheerful host cooked simple dinners in a tiny kitchen.",
+     "translation": "那位开朗的主持人在一间很小的厨房里做简单的晚饭。"
+    }
+   ],
+   [
+    {
+     "text": "I started with the easiest video, fried rice with eggs.",
+     "translation": "我从最简单的那个视频开始，做的是蛋炒饭。"
+    },
+    {
+     "text": "The video was eight minutes long, but my dinner took an hour.",
+     "translation": "视频有八分钟长，可我那顿晚饭做了一个小时。"
+    },
+    {
+     "text": "I stopped the video again and again to see how the host sliced an onion.",
+     "translation": "我一次又一次把视频停下来，看主持人是怎么切洋葱的。"
+    },
+    {
+     "text": "By the end, the kitchen was a mess, but the rice tasted fairly good.",
+     "translation": "做完的时候，厨房里一团糟，不过那盘饭吃起来还挺不错。"
+    }
+   ],
+   [
+    {
+     "text": "After that, I followed one video every weekend.",
+     "translation": "从那以后，我每个周末都跟着一个视频做。"
+    },
+    {
+     "text": "I learned to prepare all the ingredients before I turned on the heat.",
+     "translation": "我学会了在开火之前把所有的配料都准备好。"
+    },
+    {
+     "text": "Videos are practical because you see each technique, not just read about it.",
+     "translation": "视频很实用，因为每一种技巧你都能看到，而不只是读到。"
+    }
+   ],
+   [
+    {
+     "text": "Now I cook at home four nights a week.",
+     "translation": "现在，我每个星期有四个晚上在家做饭。"
+    },
+    {
+     "text": "Last month, I made a spicy chicken dish for my parents without a video.",
+     "translation": "上个月，我没看视频，就给父母做了一道辣味鸡肉。"
+    },
+    {
+     "text": "My mother asked for more and wanted to know who had taught me.",
+     "translation": "妈妈还要再添一些，还想知道是谁教我的。"
+    },
+    {
+     "text": "I told her it was a cheerful stranger on the internet.",
+     "translation": "我告诉她，是网上一个很开朗的陌生人。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "Why did the writer's first dish take an hour?",
+    "options": [
+     "The writer stopped the video many times.",
+     "The writer had to go out and buy more food.",
+     "The video itself was almost an hour long."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What is the passage mainly about?",
+    "options": [
+     "Why eating in restaurants costs too much",
+     "How to become the host of a cooking channel",
+     "How the writer learned to cook from videos"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What did the writer's mother probably think of the chicken dish?",
+    "options": [
+     "She thought it was too spicy to eat.",
+     "She thought it tasted very good.",
+     "She thought it took too long to make."
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "说说你从网上学会的一样东西。",
+   "hints": [
+    "I learned how to …",
+    "I found a video about …",
+    "The first time I tried, …",
+    "What I liked most was …",
+    "Now I can …"
+   ],
+   "sample": [
+    {
+     "text": "I learned how to fix my bike from videos on the internet.",
+     "translation": "我是看网上的视频学会修自行车的。"
+    },
+    {
+     "text": "I found a video about changing a tire, and I watched it three times.",
+     "translation": "我找到一个讲怎么换轮胎的视频，看了三遍。"
+    },
+    {
+     "text": "The first time I tried, it took me more than an hour.",
+     "translation": "我第一次试的时候，花了一个多小时。"
+    },
+    {
+     "text": "What I liked most was that I did it without any help.",
+     "translation": "我最喜欢的一点是，我没靠任何人帮忙就做成了。"
+    },
+    {
+     "text": "Now I can do small repairs myself, and I save money.",
+     "translation": "现在一些小修小补我自己就能做，还省了钱。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 5,
+  "level": "B1",
+  "title": "A Weekend Without My Phone",
+  "titleTranslation": "一个不看手机的周末",
+  "paragraphs": [
+   [
+    {
+     "text": "Last month, I noticed that I picked up my phone whenever I had a free minute.",
+     "translation": "上个月，我发现自己只要有一分钟空闲，就会拿起手机。"
+    },
+    {
+     "text": "So I decided to try a weekend without my phone.",
+     "translation": "于是我决定试着过一个没有手机的周末。"
+    },
+    {
+     "text": "On Friday night, I told my family to contact my neighbor in an emergency and switched the phone off.",
+     "translation": "星期五晚上，我告诉家人有急事就联系我的邻居，然后把手机关掉了。"
+    }
+   ],
+   [
+    {
+     "text": "Saturday morning felt odd.",
+     "translation": "星期六早上感觉怪怪的。"
+    },
+    {
+     "text": "My hand kept reaching for my pocket, and I wondered what I was missing.",
+     "translation": "我的手老是往口袋里伸，我也在想自己错过了什么。"
+    },
+    {
+     "text": "But I had plenty of time, so I opened a novel and read sixty pages.",
+     "translation": "不过我的时间多得很，于是我翻开一本小说，读了六十页。"
+    },
+    {
+     "text": "For once, I could really concentrate on the story.",
+     "translation": "难得有一次，我真的能专心读这个故事。"
+    }
+   ],
+   [
+    {
+     "text": "By the afternoon, the odd feeling was gone, and I felt relaxed.",
+     "translation": "到了下午，那种怪怪的感觉没有了，我觉得很放松。"
+    },
+    {
+     "text": "I walked to a friend's home without a map and got slightly lost.",
+     "translation": "我没看地图，走路去一个朋友家，稍微迷了一下路。"
+    },
+    {
+     "text": "We cooked dinner together, and nobody looked at a screen while we talked.",
+     "translation": "我们一起做了晚饭，聊天的时候谁也没有看屏幕。"
+    }
+   ],
+   [
+    {
+     "text": "On Sunday night, I switched the phone on again.",
+     "translation": "星期天晚上，我重新打开了手机。"
+    },
+    {
+     "text": "There were forty messages, but none of them was important.",
+     "translation": "有四十条消息，可是没有一条是重要的。"
+    },
+    {
+     "text": "I am not going to give up my phone, because it is too useful.",
+     "translation": "我不打算放弃手机，因为它太有用了。"
+    },
+    {
+     "text": "Still, the weekend reminded me that most things can wait.",
+     "translation": "不过，这个周末提醒了我，大多数事情都可以等一等。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "Why did Saturday morning feel odd to the writer?",
+    "options": [
+     "The writer had nothing to do at home that day.",
+     "The writer was used to checking the phone often.",
+     "The writer's family was away for the weekend."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What did the writer learn from the weekend?",
+    "options": [
+     "Most messages do not need an answer right away.",
+     "Phones are bad, and people should stop using them.",
+     "A weekend without a phone is too hard to repeat."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What did the writer do on Saturday afternoon?",
+    "options": [
+     "Read sixty pages of a novel",
+     "Answered forty messages",
+     "Walked to a friend's home"
+    ],
+    "answer": 2
+   }
+  ],
+  "topic": {
+   "prompt": "说说你每天怎么用手机，想不想少用一点。",
+   "hints": [
+    "I use my phone to …",
+    "I usually spend about …",
+    "The first thing I check is …",
+    "I think I should …",
+    "If I had no phone for a day, …"
+   ],
+   "sample": [
+    {
+     "text": "I use my phone to read the news, chat with friends and pay for things.",
+     "translation": "我用手机看新闻、和朋友聊天，还用它付钱。"
+    },
+    {
+     "text": "I usually spend about four hours a day on it, which is too much.",
+     "translation": "我通常每天在手机上花四个小时左右，这太多了。"
+    },
+    {
+     "text": "The first thing I check is my messages, even before I get out of bed.",
+     "translation": "我最先看的是消息，甚至还没起床就看。"
+    },
+    {
+     "text": "I think I should stop using it during meals.",
+     "translation": "我觉得吃饭的时候不应该用手机。"
+    },
+    {
+     "text": "If I had no phone for a day, I would probably go for a long walk.",
+     "translation": "如果有一天没有手机，我大概会出去散很久的步。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 6,
+  "level": "B1",
+  "title": "An Evening at the Night Market",
+  "titleTranslation": "逛夜市的一个晚上",
+  "paragraphs": [
+   [
+    {
+     "text": "On the last evening of our trip, Lily and I explored the night market near our hotel.",
+     "translation": "旅行的最后一个晚上，莉莉和我去逛了酒店附近的夜市。"
+    },
+    {
+     "text": "From the entrance, we could already hear music and smell hot food.",
+     "translation": "刚到入口，我们就已经听到了音乐，闻到了热乎乎的食物香味。"
+    },
+    {
+     "text": "Strings of colored lights hung above the narrow street, and the atmosphere was cheerful.",
+     "translation": "一串串彩灯挂在狭窄的街道上方，气氛很欢快。"
+    }
+   ],
+   [
+    {
+     "text": "One man was frying rice in a giant pan, while a woman poured sweet tea into tiny cups.",
+     "translation": "一个男人正用一口巨大的锅炒饭，一位女士则把甜茶倒进小小的杯子里。"
+    },
+    {
+     "text": "We tried a spicy soup that made my eyes water, and Lily laughed at my red face.",
+     "translation": "我们尝了一种辣汤，辣得我眼泪直流，莉莉看着我通红的脸笑了起来。"
+    }
+   ],
+   [
+    {
+     "text": "Further along the street, some young people were playing folk music with drums.",
+     "translation": "沿着街再往前走，几个年轻人正打着鼓演奏民间音乐。"
+    },
+    {
+     "text": "A crowd had gathered, and even strangers were smiling at each other.",
+     "translation": "那里聚起了一群人，就连陌生人之间也相视而笑。"
+    },
+    {
+     "text": "I bought a small shiny bowl for my mother.",
+     "translation": "我给妈妈买了一只亮闪闪的小碗。"
+    },
+    {
+     "text": "The seller gave me a discount when I thanked her in her own language.",
+     "translation": "我用摊主自己的语言向她道谢时，她给我打了折。"
+    }
+   ],
+   [
+    {
+     "text": "We walked back to the hotel late, tired but in a very good mood.",
+     "translation": "我们很晚才走回酒店，虽然累，心情却非常好。"
+    },
+    {
+     "text": "The whole evening had cost less than one dinner in a restaurant.",
+     "translation": "整个晚上花的钱，还不到在餐厅吃一顿晚饭的价钱。"
+    },
+    {
+     "text": "Still, it is the part of the trip that I remember best.",
+     "translation": "然而，这却是整趟旅行中我记得最清楚的一段。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the passage mainly about?",
+    "options": [
+     "How to find cheap food on a trip",
+     "Why the writer dislikes busy streets",
+     "A pleasant evening at a night market"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What did the writer buy as a present?",
+    "options": [
+     "A small folk drum",
+     "A small shiny bowl",
+     "A set of tiny cups"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What does the writer probably think after this evening?",
+    "options": [
+     "The best moments of a trip can be cheap.",
+     "Night markets are too crowded to enjoy.",
+     "Good food on a trip is always expensive."
+    ],
+    "answer": 0
+   }
+  ],
+  "topic": {
+   "prompt": "说说你逛过的一个夜市或市场。",
+   "hints": [
+    "The market I remember best is …",
+    "It was full of …",
+    "I tried …",
+    "My favorite part was …"
+   ],
+   "sample": [
+    {
+     "text": "The market I remember best is a small weekend market near my old home.",
+     "translation": "我印象最深的市场，是我以前的家附近的一个周末小集市。"
+    },
+    {
+     "text": "It was full of families, and the smell of fresh bread was everywhere.",
+     "translation": "那里到处是一家一家的人，空气里满是新鲜面包的香味。"
+    },
+    {
+     "text": "I tried a warm rice cake there for the first time.",
+     "translation": "我在那儿第一次尝了热乎乎的米糕。"
+    },
+    {
+     "text": "My favorite part was talking to the old man who sold bread.",
+     "translation": "我最喜欢的，是和那位卖面包的老人聊天。"
+    },
+    {
+     "text": "I rarely bought much, but I loved walking around and looking.",
+     "translation": "我很少买很多东西，但我很喜欢四处走走看看。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 7,
+  "level": "B1",
+  "title": "Working from Home: Good or Bad?",
+  "titleTranslation": "在家上班：是好是坏？",
+  "paragraphs": [
+   [
+    {
+     "text": "Two years ago, my company allowed its staff to work from home, and I was glad to try it.",
+     "translation": "两年前，我的公司允许员工在家上班，我很高兴能试一试。"
+    },
+    {
+     "text": "At first, the new life seemed perfect.",
+     "translation": "一开始，这种新生活似乎很完美。"
+    },
+    {
+     "text": "I no longer had to hurry to catch a crowded train every morning.",
+     "translation": "我再也不用每天早上急着去赶拥挤的火车了。"
+    }
+   ],
+   [
+    {
+     "text": "Working at home is obviously convenient.",
+     "translation": "在家上班显然很方便。"
+    },
+    {
+     "text": "I save almost two hours a day, and I concentrate better because nobody stops to chat.",
+     "translation": "我每天能省下将近两个小时，而且没有人停下来找我闲聊，我更能集中注意力。"
+    },
+    {
+     "text": "I also feel more relaxed, and I can cook a proper lunch.",
+     "translation": "我也觉得更放松，还能做一顿像样的午饭。"
+    }
+   ],
+   [
+    {
+     "text": "However, there are disadvantages too.",
+     "translation": "不过，坏处也是有的。"
+    },
+    {
+     "text": "Some days I hardly speak to anyone, and I start to feel lonely.",
+     "translation": "有些日子我几乎不和任何人说话，就开始觉得孤单。"
+    },
+    {
+     "text": "Communication with my team is slower, because every simple question needs an email.",
+     "translation": "和团队的沟通变慢了，因为每一个简单的问题都得发一封邮件。"
+    },
+    {
+     "text": "It is also hard to stop working when your office is your kitchen table.",
+     "translation": "而且，当厨房的餐桌就是你的办公室时，想停下工作也很难。"
+    }
+   ],
+   [
+    {
+     "text": "Personally, I think the best answer is a mixture of home and office.",
+     "translation": "就我个人而言，我认为最好的办法是把在家和去办公室结合起来。"
+    },
+    {
+     "text": "I now go to the office twice a week and stay home on the other days.",
+     "translation": "现在我每周去两次办公室，其余的日子待在家里。"
+    },
+    {
+     "text": "Unless your job requires you to be in the office every day, working from home is worth trying.",
+     "translation": "除非你的工作要求你每天都到办公室，否则在家上班值得一试。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the writer's main purpose?",
+    "options": [
+     "To weigh the good and bad of working from home",
+     "To complain about crowded morning trains",
+     "To show readers how to find a job at home"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "How often does the writer go to the office now?",
+    "options": [
+     "Five days a week",
+     "Two days a week",
+     "Two days a month"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Why is it hard for the writer to stop working at home?",
+    "options": [
+     "The manager calls the writer late at night.",
+     "The team sends too many emails each day.",
+     "Work and home life share the same place."
+    ],
+    "answer": 2
+   }
+  ],
+  "topic": {
+   "prompt": "你更喜欢在家上班还是去办公室？为什么？",
+   "hints": [
+    "I prefer to …",
+    "The best thing about it is …",
+    "One problem is …",
+    "In my opinion, …"
+   ],
+   "sample": [
+    {
+     "text": "I prefer to work in the office most of the time.",
+     "translation": "大多数时候，我更喜欢在办公室上班。"
+    },
+    {
+     "text": "The best thing about it is that I can talk to people face to face.",
+     "translation": "这样最大的好处是我可以和人面对面交流。"
+    },
+    {
+     "text": "One problem is the long trip, which takes me an hour each way.",
+     "translation": "有一个问题是路程太远，单程就要花我一个小时。"
+    },
+    {
+     "text": "At home, I get bored and look at my phone too often.",
+     "translation": "在家的时候，我容易觉得无聊，老是看手机。"
+    },
+    {
+     "text": "In my opinion, one day at home each week would be perfect.",
+     "translation": "在我看来，每周在家上一天班就再好不过了。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 8,
+  "level": "B1",
+  "title": "The Handbag That Came Back",
+  "titleTranslation": "失而复得的手提包",
+  "paragraphs": [
+   [
+    {
+     "text": "Last Friday, Lucy was hurrying to catch her train after work.",
+     "translation": "上周五下班后，露西急着去赶火车。"
+    },
+    {
+     "text": "She bought a coffee at the station and jumped on the train as the doors were closing.",
+     "translation": "她在车站买了一杯咖啡，在车门快要关上的时候跳上了火车。"
+    },
+    {
+     "text": "Ten minutes later, she noticed that her handbag was gone.",
+     "translation": "十分钟后，她发现自己的手提包不见了。"
+    }
+   ],
+   [
+    {
+     "text": "Lucy was upset and annoyed with herself for being so careless.",
+     "translation": "露西很难过，也气自己怎么这么粗心。"
+    },
+    {
+     "text": "The bag held her bank cards, her keys, and an old photo of her grandfather.",
+     "translation": "包里装着她的银行卡、钥匙，还有一张她爷爷的老照片。"
+    },
+    {
+     "text": "She went back and asked the station staff, but nobody had seen it.",
+     "translation": "她回去问了车站的工作人员，但谁也没见过那个包。"
+    }
+   ],
+   [
+    {
+     "text": "That evening, a man with a gentle voice called her.",
+     "translation": "那天晚上，一个声音温和的男人给她打来了电话。"
+    },
+    {
+     "text": "He had found the bag near the coffee shop, and her business card was inside.",
+     "translation": "他在咖啡店附近捡到了那个包，里面有她的名片。"
+    },
+    {
+     "text": "The stranger, a retired bus driver named Sam, met her at the station an hour later.",
+     "translation": "这位陌生人名叫山姆，是一位退休的公交车司机，一小时后他在车站和她见了面。"
+    },
+    {
+     "text": "Everything was still there, even the coins.",
+     "translation": "所有东西都还在，连硬币也一个不少。"
+    }
+   ],
+   [
+    {
+     "text": "Lucy was so grateful that she offered him some money, but he refused with a smile.",
+     "translation": "露西非常感激，想给他一些钱，但他笑着拒绝了。"
+    },
+    {
+     "text": "He only asked her to do the same for someone else.",
+     "translation": "他只请她也为别人做同样的事。"
+    },
+    {
+     "text": "Since then, Lucy has believed that most strangers are honest.",
+     "translation": "从那以后，露西一直相信大多数陌生人都是诚实的。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the story mainly about?",
+    "options": [
+     "A woman who misses her last train",
+     "A stranger who returns a lost bag",
+     "A driver who retires from his job"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Where did Sam find the handbag?",
+    "options": [
+     "On a seat of the train",
+     "In the station office",
+     "Near the coffee shop"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why did Sam probably refuse the money?",
+    "options": [
+     "He wanted Lucy to help others instead.",
+     "He thought the amount was too small.",
+     "He was afraid of getting into trouble."
+    ],
+    "answer": 0
+   }
+  ],
+  "topic": {
+   "prompt": "说说你丢过东西或捡到东西的一次经历。",
+   "hints": [
+    "Once, I lost …",
+    "I was very …",
+    "In the end, …",
+    "Since then, I …"
+   ],
+   "sample": [
+    {
+     "text": "Once, I lost my phone in a taxi late at night.",
+     "translation": "有一次，我深夜把手机丢在了出租车上。"
+    },
+    {
+     "text": "I was very upset, because all my photos were on it.",
+     "translation": "我非常难过，因为我所有的照片都在里面。"
+    },
+    {
+     "text": "I called my own number from a friend's phone, and the driver answered.",
+     "translation": "我用朋友的手机拨了自己的号码，司机接了电话。"
+    },
+    {
+     "text": "In the end, he drove back and returned it to me.",
+     "translation": "最后，他开车回来把手机还给了我。"
+    },
+    {
+     "text": "Since then, I have always checked the seat before I get out of a car.",
+     "translation": "从那以后，我下车前总会检查一下座位。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 9,
+  "level": "B1",
+  "title": "Saving Up for a Trip",
+  "titleTranslation": "为一次旅行存钱",
+  "paragraphs": [
+   [
+    {
+     "text": "Last year, my sister Amy and I planned a summer trip to France.",
+     "translation": "去年，我和姐姐艾米计划夏天去法国旅行。"
+    },
+    {
+     "text": "There was only one problem.",
+     "translation": "只有一个问题。"
+    },
+    {
+     "text": "Flights and accommodations would cost approximately four thousand dollars, and we could not afford it.",
+     "translation": "机票和住宿大约要花四千美元，而我们负担不起。"
+    }
+   ],
+   [
+    {
+     "text": "First, I wrote down all my spending for a month, and the total surprised me.",
+     "translation": "首先，我把一个月的全部开销都记了下来，总数让我吃了一惊。"
+    },
+    {
+     "text": "I was paying for a gym I rarely visited and buying lunch in restaurants every day.",
+     "translation": "我在为一家很少去的健身房付钱，还每天在餐厅买午饭。"
+    },
+    {
+     "text": "These costs were unnecessary, so I quit the gym and started bringing lunch from home.",
+     "translation": "这些花费都没有必要，于是我退掉了健身房，开始从家里带午饭。"
+    }
+   ],
+   [
+    {
+     "text": "Every month, I moved a fixed amount into a separate account before spending anything else.",
+     "translation": "每个月，在花任何别的钱之前，我先把一笔固定的钱转进一个单独的账户。"
+    },
+    {
+     "text": "Meanwhile, Amy found discounts and made our reservations early, when prices were still low.",
+     "translation": "与此同时，艾米找到了一些折扣，并趁价格还低的时候早早把该订的都订好了。"
+    },
+    {
+     "text": "It was a challenge at first, but saving regularly soon became a habit.",
+     "translation": "一开始这是个挑战，但定期存钱很快就成了习惯。"
+    }
+   ],
+   [
+    {
+     "text": "By June, we had enough for the trip, plus a little extra for presents.",
+     "translation": "到六月，我们已经攒够了旅行的钱，还多出一点可以买礼物。"
+    },
+    {
+     "text": "The trip was wonderful, and it felt even better because we had paid for it ourselves.",
+     "translation": "那次旅行很棒，而因为钱是我们自己出的，感觉就更好了。"
+    },
+    {
+     "text": "I am still proud of that achievement, and I still write down what I spend.",
+     "translation": "我至今仍为这个成就感到自豪，也仍然在记录自己的开销。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the passage mainly about?",
+    "options": [
+     "Why a trip to France costs so much",
+     "Where to find cheap summer flights",
+     "How the writer saved up for a trip"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What did the writer stop paying for?",
+    "options": [
+     "A gym that was rarely used",
+     "A summer flight to France",
+     "A separate bank account"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why did the writer move money before spending anything else?",
+    "options": [
+     "To keep the money a secret from Amy",
+     "To make sure the saving really happened",
+     "To get a better discount from the bank"
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "说说你为了一个目标存钱的经历。",
+   "hints": [
+    "I was saving for …",
+    "Every month, I …",
+    "The hardest part was …",
+    "It took me …"
+   ],
+   "sample": [
+    {
+     "text": "Two years ago, I was saving for a new computer.",
+     "translation": "两年前，我在为买一台新电脑存钱。"
+    },
+    {
+     "text": "Every month, I put a small part of my pay in a box under my bed.",
+     "translation": "每个月，我都把工资的一小部分放进床底下的一个盒子里。"
+    },
+    {
+     "text": "The hardest part was saying no when my friends went out for dinner.",
+     "translation": "最难的是朋友们出去吃晚饭时，我得说不去。"
+    },
+    {
+     "text": "It took me eight months to reach the amount I needed.",
+     "translation": "我花了八个月才攒够需要的数目。"
+    },
+    {
+     "text": "I felt proud when I finally paid for it, and I still use that computer today.",
+     "translation": "最终付款的时候我感到很自豪，那台电脑我今天还在用。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 10,
+  "level": "B1",
+  "title": "My Grandmother's Vegetable Garden",
+  "titleTranslation": "奶奶的菜园子",
+  "paragraphs": [
+   [
+    {
+     "text": "As a child, I spent every summer at my grandmother's cottage in the countryside.",
+     "translation": "小时候，每个夏天我都在乡下奶奶的小屋里度过。"
+    },
+    {
+     "text": "Behind the house, inside a low wooden fence, was her vegetable garden.",
+     "translation": "屋子后面，一圈矮矮的木篱笆里，就是她的菜园子。"
+    },
+    {
+     "text": "To me, it was the most fascinating place in the world.",
+     "translation": "对我来说，那是世界上最迷人的地方。"
+    }
+   ],
+   [
+    {
+     "text": "Every morning, my grandmother put on her old cap and walked along the path between the plants.",
+     "translation": "每天早上，奶奶戴上她那顶旧帽子，沿着菜地中间的小路走过去。"
+    },
+    {
+     "text": "She bent down to touch the soil and see whether it needed water.",
+     "translation": "她弯下腰摸摸泥土，看看是不是该浇水了。"
+    },
+    {
+     "text": "I followed her with a basket and gathered tomatoes, beans, and tiny green peppers.",
+     "translation": "我提着篮子跟在她后面，采摘西红柿、豆子和小小的青椒。"
+    },
+    {
+     "text": "My shoes were always covered in mud, but she never got mad.",
+     "translation": "我的鞋子总是沾满了泥，可她从来不生气。"
+    }
+   ],
+   [
+    {
+     "text": "She liked to remind me that nobody can hurry a plant.",
+     "translation": "她喜欢提醒我，谁也没法催一棵植物快点长。"
+    },
+    {
+     "text": "In the evening, we sliced the vegetables and fried them with oil and salt.",
+     "translation": "到了晚上，我们把蔬菜切成片，用油和盐炒一炒。"
+    },
+    {
+     "text": "They tasted better than anything from a store.",
+     "translation": "它们比商店里买的任何东西都好吃。"
+    }
+   ],
+   [
+    {
+     "text": "The cottage was sold years ago, and I now live in a city apartment.",
+     "translation": "那座小屋好多年前就卖掉了，我现在住在城里的公寓里。"
+    },
+    {
+     "text": "Still, I grow tomatoes in a container by my kitchen window.",
+     "translation": "不过，我还是在厨房窗边的一个花盆里种着西红柿。"
+    },
+    {
+     "text": "Whenever I smell wet soil after rain, I am back in that peaceful garden.",
+     "translation": "每当我在雨后闻到湿润的泥土味，就仿佛回到了那个宁静的菜园。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the writer mainly doing in this passage?",
+    "options": [
+     "Remembering summers in a garden",
+     "Explaining how to grow tomatoes",
+     "Describing life in a city apartment"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What did the writer carry in the garden?",
+    "options": [
+     "A cap for the summer sun",
+     "A cup of water for the plants",
+     "A basket for the vegetables"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why does the writer probably grow tomatoes now?",
+    "options": [
+     "To save money on fresh food",
+     "To feel close to those summers",
+     "To sell them to the neighbors"
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "说说你小时候和一位长辈一起做过的事。",
+   "hints": [
+    "When I was a child, …",
+    "We used to …",
+    "I still remember …",
+    "It taught me …"
+   ],
+   "sample": [
+    {
+     "text": "When I was a child, I often stayed with my grandfather on weekends.",
+     "translation": "小时候，我周末常常住在爷爷家。"
+    },
+    {
+     "text": "We used to go fishing at a small lake near his house.",
+     "translation": "我们过去常去他家附近的一个小湖钓鱼。"
+    },
+    {
+     "text": "I still remember how silent he was while we waited.",
+     "translation": "我至今还记得我们等鱼上钩时他有多安静。"
+    },
+    {
+     "text": "We rarely caught anything, but I loved those mornings.",
+     "translation": "我们很少钓到什么，但我很喜欢那些早晨。"
+    },
+    {
+     "text": "It taught me that you do not need to talk much to feel close to someone.",
+     "translation": "这让我明白，要和一个人亲近，并不需要说很多话。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 11,
+  "level": "B2",
+  "title": "Should Children Have Their Own Phones?",
+  "titleTranslation": "孩子该不该有自己的手机？",
+  "paragraphs": [
+   [
+    {
+     "text": "When should a child get a first phone?",
+     "translation": "孩子什么时候该有第一部手机？"
+    },
+    {
+     "text": "Almost every parent faces this question sooner or later, and there is no easy answer.",
+     "translation": "几乎每位家长迟早都要面对这个问题，而它并没有简单的答案。"
+    }
+   ],
+   [
+    {
+     "text": "Some parents are concerned that a phone will do more harm than good.",
+     "translation": "有些家长担心，手机带来的坏处会多于好处。"
+    },
+    {
+     "text": "They argue that a phone destroys a child's concentration and takes time away from sleep, sports and real friends.",
+     "translation": "他们认为，手机会破坏孩子的专注力，还会占掉睡觉、运动和跟现实中的朋友相处的时间。"
+    },
+    {
+     "text": "In addition, a young child is not capable of judging what is appropriate online.",
+     "translation": "此外，年幼的孩子还没有能力判断网上哪些内容是合适的。"
+    },
+    {
+     "text": "For these parents, waiting until a child is fourteen seems reasonable.",
+     "translation": "在这些家长看来，等孩子到了十四岁再说似乎是合理的。"
+    }
+   ],
+   [
+    {
+     "text": "Other parents insist that a phone is a form of protection.",
+     "translation": "另一些家长则坚持认为，手机是一种保护。"
+    },
+    {
+     "text": "A child with a phone can call home when a bus is late or a plan changes.",
+     "translation": "有手机的孩子在公交车晚点或者计划有变的时候，可以打电话回家。"
+    },
+    {
+     "text": "These parents also point out that most students already use phones to discuss homework and arrange activities.",
+     "translation": "这些家长还指出，大多数学生已经在用手机讨论作业、安排活动了。"
+    },
+    {
+     "text": "A child without one may feel left out of the group.",
+     "translation": "没有手机的孩子可能会觉得自己被排除在集体之外。"
+    }
+   ],
+   [
+    {
+     "text": "In my view, both sides are partly right.",
+     "translation": "在我看来，双方都有一部分道理。"
+    },
+    {
+     "text": "A phone is neither good nor bad in itself, and what matters is how it is used.",
+     "translation": "手机本身无所谓好坏，关键在于怎么用。"
+    },
+    {
+     "text": "I believe a child should start with a simple phone and clear, strict rules about screen time.",
+     "translation": "我认为，孩子应该先从一部简单的手机开始，并且在使用时间上有明确而严格的规定。"
+    },
+    {
+     "text": "Parents can then gradually give more freedom as their children show that they deserve trust.",
+     "translation": "之后，随着孩子证明自己值得信任，家长可以逐步给他们更多的自由。"
+    },
+    {
+     "text": "In the end, the goal is not to control children but to teach them to control themselves.",
+     "translation": "说到底，目的不是管住孩子，而是教会他们管住自己。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the writer's main point?",
+    "options": [
+     "Children should not use phones before they are fourteen.",
+     "Children can have phones, with rules and growing freedom.",
+     "Parents should let children decide about phones themselves."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "According to the passage, how can a phone protect a child?",
+    "options": [
+     "The child can call home when plans change.",
+     "The child can find the way home on a map.",
+     "The child can read about dangers online."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why does the writer suggest starting with a simple phone?",
+    "options": [
+     "Simple phones cost the family much less money.",
+     "Schools do not allow students to bring smartphones.",
+     "Children should learn to use a phone well step by step."
+    ],
+    "answer": 2
+   }
+  ],
+  "topic": {
+   "prompt": "你觉得孩子几岁可以有自己的手机？说说理由。",
+   "hints": [
+    "In my opinion, …",
+    "The main reason is that …",
+    "When I was a child, …",
+    "On the other hand, …"
+   ],
+   "sample": [
+    {
+     "text": "In my opinion, twelve is a reasonable age for a first phone.",
+     "translation": "在我看来，十二岁有第一部手机是比较合理的。"
+    },
+    {
+     "text": "The main reason is that children start going to school alone at that age, and parents want to reach them.",
+     "translation": "主要原因是，孩子到了这个年龄开始自己上学，家长希望能联系上他们。"
+    },
+    {
+     "text": "When I was a child, I had no phone, and I spent my free time playing outside.",
+     "translation": "我小时候没有手机，空闲时间都在外面玩。"
+    },
+    {
+     "text": "On the other hand, children today need the internet for their homework.",
+     "translation": "但另一方面，现在的孩子做作业也需要上网。"
+    },
+    {
+     "text": "So I would give my child a phone, but I would keep it in the living room at night.",
+     "translation": "所以我会给孩子一部手机，不过晚上我会把它放在客厅里。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 12,
+  "level": "B2",
+  "title": "Working Four Days a Week",
+  "titleTranslation": "一周上四天班",
+  "paragraphs": [
+   [
+    {
+     "text": "Last spring, a small software firm began an unusual experiment.",
+     "translation": "去年春天，一家小型软件公司开始了一项不寻常的试验。"
+    },
+    {
+     "text": "The firm's owners proposed a four-day week for all staff, with no change in wages.",
+     "translation": "公司的老板们提议，全体员工每周工作四天，工资不变。"
+    },
+    {
+     "text": "At first, the plan was temporary and would last only six months.",
+     "translation": "起初，这个计划只是临时的，只持续六个月。"
+    }
+   ],
+   [
+    {
+     "text": "Some managers had doubts about the idea.",
+     "translation": "有些经理对这个想法心存疑虑。"
+    },
+    {
+     "text": "They assumed that customers would have to wait longer and that projects would be late.",
+     "translation": "他们料想，客户得等更久，项目也会延期。"
+    },
+    {
+     "text": "To prevent this, the firm canceled most long meetings and asked each team to set clear priorities.",
+     "translation": "为了避免这种情况，公司取消了大部分长会，并要求每个团队分清工作的轻重缓急。"
+    },
+    {
+     "text": "Half of the staff took Friday off and the other half took Monday, so the office stayed open five days a week.",
+     "translation": "一半员工周五休息，另一半周一休息，所以办公室每周照常开五天。"
+    }
+   ],
+   [
+    {
+     "text": "After six months, the firm assessed the outcome carefully.",
+     "translation": "六个月后，公司认真评估了结果。"
+    },
+    {
+     "text": "The amount of work completed remained steady, and the number of sick days fell by a third.",
+     "translation": "完成的工作量保持稳定，病假天数减少了三分之一。"
+    },
+    {
+     "text": "According to the feedback, most employees felt less tired and more satisfied with their jobs.",
+     "translation": "反馈显示，大多数员工觉得没那么累了，对工作也更满意了。"
+    },
+    {
+     "text": "However, a few people said that four busy days were harder than five normal ones.",
+     "translation": "不过，也有少数人说，忙碌的四天比平常的五天还要辛苦。"
+    }
+   ],
+   [
+    {
+     "text": "Overall, the results were good enough for the firm to make the change permanent.",
+     "translation": "总的来说，结果足够好，公司把这项改变变成了永久的制度。"
+    },
+    {
+     "text": "The experiment suggests that working longer is not the same as working better.",
+     "translation": "这次试验说明，工作时间更长并不等于工作做得更好。"
+    },
+    {
+     "text": "Nevertheless, the same idea may not suit places that must stay open every day, such as hospitals and restaurants.",
+     "translation": "尽管如此，同样的做法未必适合医院、餐馆这类必须天天开门的地方。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "How did the firm keep its office open five days a week?",
+    "options": [
+     "It hired extra staff for Mondays and Fridays.",
+     "It asked everyone to work from home one day a week.",
+     "It split the staff into two groups with different days off."
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What is the passage mainly about?",
+    "options": [
+     "How one firm tried a shorter week and what happened",
+     "Why most firms refuse to change their working hours",
+     "How software firms choose and train their employees"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Why did a few people probably find the four days harder?",
+    "options": [
+     "They had to learn new software very quickly.",
+     "They had to finish the same work in less time.",
+     "They were paid less than before the experiment."
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "如果每周只上四天班，多出的一天你想做什么？",
+   "hints": [
+    "If I had an extra day off, I would …",
+    "I have always wanted to …",
+    "It would also give me time to …",
+    "The only problem is that …"
+   ],
+   "sample": [
+    {
+     "text": "If I had an extra day off every week, I would spend the morning learning to swim.",
+     "translation": "如果每周多一天休息，我会用上午的时间学游泳。"
+    },
+    {
+     "text": "I have always wanted to swim well, but I am too tired after work.",
+     "translation": "我一直想把游泳学好，可是下班以后太累了。"
+    },
+    {
+     "text": "It would also give me time to visit my parents, who live in another city.",
+     "translation": "这样我也有时间去看望住在另一座城市的父母。"
+    },
+    {
+     "text": "The only problem is that I might have to work faster on the other four days.",
+     "translation": "唯一的问题是，另外四天我可能得干得更快。"
+    },
+    {
+     "text": "Still, I think I would be happier and healthier.",
+     "translation": "不过，我觉得我会更快乐，也更健康。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 13,
+  "level": "B2",
+  "title": "Why Cities Need More Trees",
+  "titleTranslation": "城市为什么需要更多的树",
+  "paragraphs": [
+   [
+    {
+     "text": "When a city council plans its budget, trees are rarely the first priority.",
+     "translation": "市议会制定预算的时候，种树很少被放在第一位。"
+    },
+    {
+     "text": "Roads, housing and schools seem far more important.",
+     "translation": "道路、住房和学校看起来重要得多。"
+    },
+    {
+     "text": "Yet there are strong reasons why urban areas should plant many more trees.",
+     "translation": "然而，有充分的理由说明，城市地区应该多种很多树。"
+    }
+   ],
+   [
+    {
+     "text": "The first reason is heat.",
+     "translation": "第一个理由是高温。"
+    },
+    {
+     "text": "In summer, streets and buildings store the sun's heat, so a city becomes hotter than the surrounding countryside.",
+     "translation": "夏天，街道和建筑物会储存太阳的热量，所以城市比周围的乡村更热。"
+    },
+    {
+     "text": "Trees provide shade and cool the air, so a street with trees can be several degrees cooler than one without.",
+     "translation": "树能遮阳，还能让空气凉下来，所以有树的街道可能比没树的街道低好几度。"
+    },
+    {
+     "text": "As a result, residents use less electricity to cool their homes.",
+     "translation": "这样一来，居民给家里降温用的电就少了。"
+    }
+   ],
+   [
+    {
+     "text": "The second reason is cleaner air.",
+     "translation": "第二个理由是空气更干净。"
+    },
+    {
+     "text": "The leaves of trees catch dust and harmful gases from traffic, which is why parks are called the lungs of a city.",
+     "translation": "树叶能吸附灰尘和车辆排出的有害气体，所以人们把公园叫作城市的肺。"
+    },
+    {
+     "text": "Furthermore, when it rains heavily, trees and soil take in water and so reduce the risk of floods.",
+     "translation": "此外，下大雨的时候，树木和土壤能吸收雨水，从而降低洪水的风险。"
+    },
+    {
+     "text": "Trees also give food and shelter to birds and other wildlife.",
+     "translation": "树还为鸟类和其他野生动物提供食物和栖身之处。"
+    }
+   ],
+   [
+    {
+     "text": "Finally, trees are good for the mind.",
+     "translation": "最后，树对人的心理也有好处。"
+    },
+    {
+     "text": "Studies suggest that people who live near green spaces feel less stress.",
+     "translation": "研究表明，住在绿地附近的人压力更小。"
+    },
+    {
+     "text": "Of course, it costs money to plant and maintain trees, and the benefits appear only gradually.",
+     "translation": "当然，种树和养护树木都要花钱，而且好处只会慢慢显现。"
+    },
+    {
+     "text": "However, a tree is a long-term investment that will serve a neighborhood for many decades.",
+     "translation": "不过，一棵树是一项长期投资，能为一个街区服务好几十年。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the writer's purpose in this passage?",
+    "options": [
+     "To explain why planting trees is worth the cost for a city",
+     "To compare life in the city with life in the countryside",
+     "To describe how a council decides its budget every year"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "According to the passage, how do trees help when it rains heavily?",
+    "options": [
+     "They stop dust from rising into the air.",
+     "They give people shelter from the rain.",
+     "They take in water along with the soil."
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why are trees probably a low priority for many councils?",
+    "options": [
+     "Residents often complain about falling leaves.",
+     "The benefits of trees take a long time to appear.",
+     "Most trees cannot survive the heat of a city."
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "说说你住的地方树多不多，你希望有什么改变。",
+   "hints": [
+    "In my neighborhood, there are …",
+    "What I like most is …",
+    "I wish there were more …",
+    "If I could change one thing, I would …"
+   ],
+   "sample": [
+    {
+     "text": "In my neighborhood, there are a few old trees along the main road, but not many.",
+     "translation": "在我住的那一带，大路边上有几棵老树，但不多。"
+    },
+    {
+     "text": "What I like most is a small park near my apartment, where I walk after dinner.",
+     "translation": "我最喜欢的是公寓附近的一个小公园，我晚饭后会去那里散步。"
+    },
+    {
+     "text": "In summer, it is much cooler there than on the street.",
+     "translation": "夏天，那里比街上凉快多了。"
+    },
+    {
+     "text": "I wish there were more trees around the parking lot, because the cars get very hot.",
+     "translation": "我希望停车场周围能多种些树，因为车子会被晒得很烫。"
+    },
+    {
+     "text": "If I could change one thing, I would turn the empty space behind our building into a garden.",
+     "translation": "如果能改变一件事，我会把我们楼后面的空地变成花园。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 14,
+  "level": "B2",
+  "title": "Can You Trust Online Reviews?",
+  "titleTranslation": "网上的评价可信吗？",
+  "paragraphs": [
+   [
+    {
+     "text": "Before we buy something online, most of us read the reviews first.",
+     "translation": "在网上买东西之前，我们大多数人都会先看看评价。"
+    },
+    {
+     "text": "We assume that other customers have no reason to lie.",
+     "translation": "我们以为，别的顾客没有理由说谎。"
+    },
+    {
+     "text": "But to what extent can we really rely on what strangers write?",
+     "translation": "可是，陌生人写的东西，我们到底能相信几分呢？"
+    }
+   ],
+   [
+    {
+     "text": "Unfortunately, not every review is sincere.",
+     "translation": "遗憾的是，并不是每条评价都是真心话。"
+    },
+    {
+     "text": "Some companies pay people to write enthusiastic praise, and some even attack their competitors with false criticism.",
+     "translation": "有些公司花钱请人写热情的好评，有些甚至用虚假的差评攻击竞争对手。"
+    },
+    {
+     "text": "Others offer customers a small gift in exchange for five stars.",
+     "translation": "还有一些公司送顾客小礼物，来换取五星好评。"
+    },
+    {
+     "text": "Honest reviews can also give a false picture, because very happy or very angry people write far more often than everyone else.",
+     "translation": "真实的评价也可能给人错误的印象，因为特别满意或特别生气的人写评价的次数比其他人多得多。"
+    }
+   ],
+   [
+    {
+     "text": "Nevertheless, reviews are still useful if you read them carefully.",
+     "translation": "尽管如此，只要仔细读，评价还是有用的。"
+    },
+    {
+     "text": "First, look at the number of reviews, since a high score from only a few people proves little.",
+     "translation": "第一，看评价的数量，因为只有几个人打出的高分说明不了什么。"
+    },
+    {
+     "text": "Second, pay attention to detailed reviews that describe both strengths and weaknesses.",
+     "translation": "第二，留意那些把优点和缺点都写出来的详细评价。"
+    },
+    {
+     "text": "Third, read the critical reviews and see whether the same complaint appears repeatedly.",
+     "translation": "第三，读一读差评，看看同样的抱怨是不是反复出现。"
+    }
+   ],
+   [
+    {
+     "text": "In short, online reviews are neither entirely accurate nor entirely false.",
+     "translation": "总之，网上的评价既不是完全准确，也不是完全虚假。"
+    },
+    {
+     "text": "A review is one piece of evidence, not a guarantee.",
+     "translation": "一条评价只是一份证据，而不是保证。"
+    },
+    {
+     "text": "A careful reader treats reviews as advice from strangers and makes the final judgment alone.",
+     "translation": "细心的读者把评价当作陌生人的建议，最后还是自己做判断。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "Which kind of review does the writer say deserves attention?",
+    "options": [
+     "A short one that gives five stars",
+     "One written by a well-known customer",
+     "One that gives both good and bad points"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What is the main idea of the passage?",
+    "options": [
+     "Online reviews are mostly lies paid for by companies.",
+     "Online reviews help if we read them with care.",
+     "Online reviews are the best proof of quality."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Why does a high score from only a few people prove little?",
+    "options": [
+     "A few reviews may be paid for or unusual.",
+     "People who give high scores hide details.",
+     "Products with few reviews are always new."
+    ],
+    "answer": 0
+   }
+  ],
+  "topic": {
+   "prompt": "你买东西前会看网上的评价吗？说说你的一次经历。",
+   "hints": [
+    "Before I buy something, I usually …",
+    "Last year, I bought …",
+    "It turned out that …",
+    "Since then, I have …"
+   ],
+   "sample": [
+    {
+     "text": "Before I buy something online, I usually read at least ten reviews.",
+     "translation": "在网上买东西之前，我通常至少看十条评价。"
+    },
+    {
+     "text": "Last year, I bought a pair of running shoes because almost everyone gave them five stars.",
+     "translation": "去年，我买了一双跑鞋，因为几乎所有人都给了五星。"
+    },
+    {
+     "text": "It turned out that they were too narrow for my feet, and I had to send them back.",
+     "translation": "结果这双鞋对我的脚来说太窄了，我只好退了回去。"
+    },
+    {
+     "text": "Since then, I have always read the bad reviews first.",
+     "translation": "从那以后，我总是先看差评。"
+    },
+    {
+     "text": "They often tell me more than the good ones.",
+     "translation": "差评告诉我的往往比好评更多。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 15,
+  "level": "B2",
+  "title": "What You Gain and Lose by Working Abroad",
+  "titleTranslation": "去国外工作的得与失",
+  "paragraphs": [
+   [
+    {
+     "text": "Every year, many young people leave home to pursue a career in another country.",
+     "translation": "每年都有很多年轻人离开家乡，到别的国家去发展事业。"
+    },
+    {
+     "text": "Some want a higher income, while others simply want to see the world.",
+     "translation": "有些人是为了更高的收入，而另一些人只是想看看世界。"
+    },
+    {
+     "text": "Yet working abroad brings both gains and losses, and it is wise to think about both before you go.",
+     "translation": "不过，在国外工作有得也有失，出发之前最好两方面都想一想。"
+    }
+   ],
+   [
+    {
+     "text": "The gains are easy to see.",
+     "translation": "收获是显而易见的。"
+    },
+    {
+     "text": "The pay is often higher, and foreign experience looks good to future employers.",
+     "translation": "工资往往更高，而且在未来的雇主看来，国外的经历也很加分。"
+    },
+    {
+     "text": "Living in a different culture also gives you insights that no book can offer.",
+     "translation": "生活在不同的文化里，还会让你得到书本给不了的见识。"
+    },
+    {
+     "text": "You learn to adapt and to solve problems alone, and you gradually gain confidence.",
+     "translation": "你学会适应，学会独自解决问题，也渐渐有了自信。"
+    }
+   ],
+   [
+    {
+     "text": "The losses are less obvious at first.",
+     "translation": "损失在一开始没有那么明显。"
+    },
+    {
+     "text": "Language is a barrier, and even simple tasks such as opening a bank account can become a struggle.",
+     "translation": "语言是一道障碍，就连开银行账户这样的小事也可能变得很费劲。"
+    },
+    {
+     "text": "Friendships at home slowly grow weaker, and you miss weddings, birthdays and holidays.",
+     "translation": "和家乡朋友的感情慢慢变淡，你还会错过婚礼、生日和节日。"
+    },
+    {
+     "text": "Many people also worry about elderly parents they cannot visit often.",
+     "translation": "很多人还会牵挂年迈的父母，因为不能常回去看他们。"
+    }
+   ],
+   [
+    {
+     "text": "So is working abroad worth it?",
+     "translation": "那么，去国外工作值得吗？"
+    },
+    {
+     "text": "The answer depends on your circumstances and your expectations.",
+     "translation": "答案取决于你的处境和你的期望。"
+    },
+    {
+     "text": "If you regard the years abroad as a temporary stage with a clear goal, the gains are usually greater than the losses.",
+     "translation": "如果你把在国外的几年看作一个目标明确的暂时阶段，那么通常是得大于失。"
+    },
+    {
+     "text": "But if you leave only to escape problems at home, you may find that they travel with you.",
+     "translation": "但如果你离开只是为了逃避在家乡遇到的问题，你可能会发现，这些问题会跟着你一起走。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What does the writer probably think about leaving to escape problems?",
+    "options": [
+     "It is the best reason to work abroad.",
+     "It is unlikely to solve those problems.",
+     "It makes the language barrier smaller."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Which loss of working abroad does the passage mention?",
+    "options": [
+     "Losing a good job at home",
+     "Paying more for a place to live",
+     "Missing important days at home"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What is the writer's main message?",
+    "options": [
+     "Think about both sides and go with a clear goal.",
+     "Working abroad is too hard for most young people.",
+     "Everyone should work abroad at least once in life."
+    ],
+    "answer": 0
+   }
+  ],
+  "topic": {
+   "prompt": "如果有机会去国外工作一两年，你会去吗？为什么？",
+   "hints": [
+    "If I had the chance, I would …",
+    "What attracts me most is …",
+    "My biggest worry would be …",
+    "In the end, I think …"
+   ],
+   "sample": [
+    {
+     "text": "If I had the chance, I would work abroad for one or two years.",
+     "translation": "如果有机会，我会去国外工作一两年。"
+    },
+    {
+     "text": "What attracts me most is the opportunity to improve my English and meet people from other cultures.",
+     "translation": "最吸引我的是能提高英语，还能认识来自其他文化的人。"
+    },
+    {
+     "text": "My biggest worry would be my parents, because they are getting older.",
+     "translation": "我最担心的会是我的父母，因为他们年纪越来越大了。"
+    },
+    {
+     "text": "I would call them every weekend and fly home once a year.",
+     "translation": "我会每个周末给他们打电话，每年飞回家一次。"
+    },
+    {
+     "text": "In the end, I think the experience would make me stronger and more independent.",
+     "translation": "归根结底，我觉得这段经历会让我更坚强、更独立。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 16,
+  "level": "B2",
+  "title": "What Sleep Does for Memory",
+  "titleTranslation": "睡眠为记忆做了什么",
+  "paragraphs": [
+   [
+    {
+     "text": "Many people assume that the brain simply switches off when we fall asleep.",
+     "translation": "很多人以为，我们一睡着，大脑就直接关机了。"
+    },
+    {
+     "text": "In fact, researchers have observed that the sleeping brain stays surprisingly busy.",
+     "translation": "事实上，研究人员观察到，睡眠中的大脑出奇地忙碌。"
+    },
+    {
+     "text": "One of its main tasks at night, apparently, is to sort through what we learned during the day.",
+     "translation": "看起来，它夜里的主要任务之一，就是整理我们白天学到的东西。"
+    }
+   ],
+   [
+    {
+     "text": "A classic kind of experiment illustrates this well.",
+     "translation": "有一类经典实验很好地说明了这一点。"
+    },
+    {
+     "text": "Participants study a list of words, and then one group sleeps whereas the other group stays awake.",
+     "translation": "参与者先学习一组单词，然后一组人去睡觉，另一组人保持清醒。"
+    },
+    {
+     "text": "When both groups are tested later, those who slept usually recall more words and make fewer mistakes.",
+     "translation": "之后对两组人进行测试，睡过觉的人通常能回想起更多单词，出错也更少。"
+    },
+    {
+     "text": "Findings like these have been repeated many times, which is why psychologists take them seriously.",
+     "translation": "这样的研究结果被反复验证过很多次，所以心理学家很重视它们。"
+    }
+   ],
+   [
+    {
+     "text": "Why should sleep make such a difference?",
+     "translation": "睡眠为什么会带来这么大的差别？"
+    },
+    {
+     "text": "A common explanation is that new memories are weak at first, like notes written in pencil.",
+     "translation": "一种常见的解释是，新的记忆起初很不牢固，就像用铅笔写下的笔记。"
+    },
+    {
+     "text": "During deep sleep, the brain seems to go over the day's events again and gradually make them permanent.",
+     "translation": "在深度睡眠中，大脑似乎会把白天的事重新过一遍，逐渐把它们变成长久的记忆。"
+    },
+    {
+     "text": "The brain also appears to select what matters, so minor details disappear while important facts are retained.",
+     "translation": "大脑似乎还会挑出重要的内容，于是次要的细节消失了，重要的事实则保留下来。"
+    }
+   ],
+   [
+    {
+     "text": "Nevertheless, sleep is not magic, and scientists still debate how the process actually works.",
+     "translation": "不过，睡眠并不是魔法，这个过程究竟怎样进行，科学家们仍在争论。"
+    },
+    {
+     "text": "What the research does demonstrate is that learning does not stop when the book is closed.",
+     "translation": "这些研究确实表明了一点：合上书本以后，学习并没有停止。"
+    },
+    {
+     "text": "Thus a night of rest is not time taken away from study but a crucial part of it.",
+     "translation": "因此，一夜的休息并不是从学习里挪走的时间，而是学习中至关重要的一部分。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the passage mainly about?",
+    "options": [
+     "How sleep helps the brain keep what it has learned",
+     "Why some people need more sleep than other people",
+     "How people can fall asleep faster before a test"
+    ],
+    "answer": 0
+   },
+   {
+    "question": "In the experiment, how were the two groups different?",
+    "options": [
+     "Only one group studied the list of words.",
+     "Only one group was tested afterward.",
+     "Only one group slept after studying."
+    ],
+    "answer": 2
+   },
+   {
+    "question": "What does the writer probably think of studying all night?",
+    "options": [
+     "It is the best way to prepare for a test.",
+     "It gives the brain no chance to store the lesson.",
+     "It only works for people who learn slowly."
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "说说你的睡眠习惯，以及睡得好不好对你第二天的影响。",
+   "hints": [
+    "I usually go to bed at …",
+    "When I sleep badly, I …",
+    "After a good night's sleep, …",
+    "In my experience, …"
+   ],
+   "sample": [
+    {
+     "text": "I usually go to bed at around midnight, which is later than I would like.",
+     "translation": "我通常半夜十二点左右才睡，比我希望的要晚。"
+    },
+    {
+     "text": "When I sleep badly, I find it hard to concentrate at work the next day.",
+     "translation": "睡不好的时候，我第二天上班很难集中注意力。"
+    },
+    {
+     "text": "I also forget small things, such as where I put my keys.",
+     "translation": "我还会忘记一些小事，比如钥匙放在哪儿了。"
+    },
+    {
+     "text": "After a good night's sleep, my mind feels clear and I learn new things more easily.",
+     "translation": "睡了一个好觉以后，我头脑清楚，学新东西也更容易。"
+    },
+    {
+     "text": "In my experience, sleeping well matters more than studying for one extra hour.",
+     "translation": "根据我的经验，睡个好觉比多学一个小时更重要。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 17,
+  "level": "B2",
+  "title": "Corner Stores in an Online World",
+  "titleTranslation": "网络时代的街角小店",
+  "paragraphs": [
+   [
+    {
+     "text": "On the corner of my street there is a small store that the same family has run for thirty years.",
+     "translation": "我家那条街的拐角有一家小店，同一家人已经经营了三十年。"
+    },
+    {
+     "text": "Ten years ago the store was busy all day, but its income has gradually declined since then.",
+     "translation": "十年前这家店整天都很忙，但从那以后收入逐渐下降。"
+    },
+    {
+     "text": "The reason is not hard to find, because the majority of residents now make their purchases online.",
+     "translation": "原因不难找，因为如今大多数居民都在网上买东西。"
+    }
+   ],
+   [
+    {
+     "text": "It is easy to see why the large online platforms dominate.",
+     "translation": "大型网上平台为什么占了上风，很容易看明白。"
+    },
+    {
+     "text": "They offer a vast range of goods, their prices are low, and delivery often takes less than a day.",
+     "translation": "它们的商品种类极多，价格低，送货常常不到一天。"
+    },
+    {
+     "text": "Because they buy stock in massive quantities, they can operate far more efficiently than any small firm.",
+     "translation": "因为进货量极大，它们的运营效率远远高于任何一家小公司。"
+    },
+    {
+     "text": "For a household on a tight budget, that difference in price truly matters.",
+     "translation": "对一个预算紧张的家庭来说，这样的差价确实很要紧。"
+    }
+   ],
+   [
+    {
+     "text": "Nevertheless, something is lost when a local store closes.",
+     "translation": "然而，一家本地小店关门的时候，有些东西也跟着消失了。"
+    },
+    {
+     "text": "The owner of our corner store knows her customers by name, whereas a platform knows only their data.",
+     "translation": "我们街角小店的店主叫得出顾客的名字，而平台只知道他们的数据。"
+    },
+    {
+     "text": "Elderly residents, who may find websites confusing, rely on her for both food and conversation.",
+     "translation": "年长的居民可能觉得网站让人摸不着头脑，他们买吃的、找人说话都靠她。"
+    },
+    {
+     "text": "Furthermore, the money spent in her store stays in the district instead of going elsewhere.",
+     "translation": "此外，花在她店里的钱会留在这个街区，而不是流到别处。"
+    }
+   ],
+   [
+    {
+     "text": "I do not think small stores can survive by competing on price.",
+     "translation": "我认为小店靠拼价格是活不下去的。"
+    },
+    {
+     "text": "Their potential lies in what a screen cannot provide, such as fresh local food, flexible service and a human bond.",
+     "translation": "它们的潜力在于屏幕给不了的东西，比如新鲜的本地食品、灵活的服务和人与人之间的联系。"
+    },
+    {
+     "text": "Ultimately, though, a street keeps only the stores that its residents are willing to use.",
+     "translation": "不过说到底，一条街上留得住的，只有居民愿意光顾的那些店。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the writer's main point?",
+    "options": [
+     "Online platforms are bad for most households.",
+     "Local stores offer things that platforms cannot.",
+     "Small stores must cut prices to stay in business."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "According to the passage, why are the platforms so efficient?",
+    "options": [
+     "They buy their stock in very large quantities.",
+     "They pay their workers very low wages.",
+     "They sell only a small range of goods."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "What will probably happen if residents stop using the corner store?",
+    "options": [
+     "The owner will start selling online.",
+     "The platforms will raise their prices.",
+     "The store will have to close for good."
+    ],
+    "answer": 2
+   }
+  ],
+  "topic": {
+   "prompt": "你更常在网上买东西，还是去附近的小店？说说原因。",
+   "hints": [
+    "Most of the time, I buy …",
+    "The main reason is that …",
+    "However, I still go to …",
+    "In my opinion, small stores …"
+   ],
+   "sample": [
+    {
+     "text": "Most of the time, I buy clothes and books online.",
+     "translation": "大多数时候，我在网上买衣服和书。"
+    },
+    {
+     "text": "The main reason is that I can compare many products without leaving home.",
+     "translation": "主要原因是我不用出门就能比较很多商品。"
+    },
+    {
+     "text": "However, I still go to the fruit store near my apartment almost every day.",
+     "translation": "不过，我还是几乎每天都去公寓附近的水果店。"
+    },
+    {
+     "text": "The owner always tells me which fruit is the sweetest that week.",
+     "translation": "店主总会告诉我那一周哪种水果最甜。"
+    },
+    {
+     "text": "In my opinion, small stores are worth supporting, even if they cost a little more.",
+     "translation": "在我看来，小店值得支持，哪怕贵一点。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 18,
+  "level": "B2",
+  "title": "My Year as a Community Volunteer",
+  "titleTranslation": "我做社区义工的一年",
+  "paragraphs": [
+   [
+    {
+     "text": "Last spring I registered as a volunteer at a community center in my district.",
+     "translation": "去年春天，我在我们区的一个社区中心登记当了义工。"
+    },
+    {
+     "text": "I must admit that helping others was not my only reason.",
+     "translation": "我得承认，帮助别人并不是我唯一的理由。"
+    },
+    {
+     "text": "I had just moved to the city, and I assumed that volunteering would be an easy way to meet people.",
+     "translation": "我刚搬到这座城市，以为做义工会是认识人的一个简单办法。"
+    }
+   ],
+   [
+    {
+     "text": "Initially, the work was somewhat disappointing.",
+     "translation": "起初，这份工作有点让人失望。"
+    },
+    {
+     "text": "Every Saturday I accompanied elderly residents to the market or helped them fill out forms.",
+     "translation": "每个星期六，我陪年长的居民去市场，或者帮他们填表。"
+    },
+    {
+     "text": "One woman, Mary, refused my help for weeks, insisting that she was capable of carrying her own bags.",
+     "translation": "有一位叫玛丽的女士一连几个星期都不要我帮忙，坚持说她自己拿得动袋子。"
+    },
+    {
+     "text": "I hesitated to continue, but I had promised a full year, so I stayed.",
+     "translation": "我犹豫过要不要继续，可我答应过做满一年，所以留了下来。"
+    }
+   ],
+   [
+    {
+     "text": "By the summer, however, things had gradually changed.",
+     "translation": "不过到了夏天，情况已经渐渐变了。"
+    },
+    {
+     "text": "Mary began to save me a seat at lunch and to ask about my week.",
+     "translation": "玛丽开始在午饭时给我留座位，还问我这一周过得怎么样。"
+    },
+    {
+     "text": "I realized that what the residents valued was not my strength but my constant presence.",
+     "translation": "我意识到，居民们看重的不是我的力气，而是我一直都在。"
+    },
+    {
+     "text": "They did not need a hero, only someone they could rely on to come back.",
+     "translation": "他们不需要英雄，只需要一个靠得住、还会再来的人。"
+    }
+   ],
+   [
+    {
+     "text": "Looking back, I contributed far less than I had expected and gained far more.",
+     "translation": "回头看，我付出的远比预想的少，得到的却多得多。"
+    },
+    {
+     "text": "The year gave me a few sincere friendships and an unexpected insight.",
+     "translation": "这一年给了我几段真诚的友谊，还有一个意想不到的领悟。"
+    },
+    {
+     "text": "Trust cannot be rushed, because it is built from small promises that are kept again and again.",
+     "translation": "信任急不来，因为它是由一次又一次兑现的小承诺建立起来的。"
+    },
+    {
+     "text": "That is why I have already registered for a second year.",
+     "translation": "正因为这样，我已经报名再做一年。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What did the writer mainly learn from the year?",
+    "options": [
+     "That volunteers should be thanked more often",
+     "That elderly people rarely want any help",
+     "That trust grows when small promises are kept"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why did the writer first decide to volunteer?",
+    "options": [
+     "To gain experience for a new job",
+     "To get to know people in a new city",
+     "To keep a promise made to a friend"
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Why did Mary probably start saving a seat for the writer?",
+    "options": [
+     "She saw that the writer kept coming back.",
+     "She could no longer carry her own bags.",
+     "She was asked to do so by the center."
+    ],
+    "answer": 0
+   }
+  ],
+  "topic": {
+   "prompt": "说说你帮助别人或参加志愿活动的一次经历。",
+   "hints": [
+    "A few years ago, I …",
+    "At first, I felt …",
+    "What I learned was …",
+    "If I had the chance again, …"
+   ],
+   "sample": [
+    {
+     "text": "A few years ago, I helped at a weekend reading club for children in my neighborhood.",
+     "translation": "几年前，我在我们小区的一个儿童周末读书会帮忙。"
+    },
+    {
+     "text": "At first, I felt nervous because I had never taught anyone before.",
+     "translation": "一开始我很紧张，因为我以前从没教过别人。"
+    },
+    {
+     "text": "The children were noisy, but they listened closely once the story began.",
+     "translation": "孩子们很吵，可故事一开始，他们就听得很认真。"
+    },
+    {
+     "text": "What I learned was that giving time can matter more than giving money.",
+     "translation": "我学到的是，付出时间有时比付出金钱更重要。"
+    },
+    {
+     "text": "If I had the chance again, I would stay longer than three months.",
+     "translation": "如果再有机会，我会做得比三个月更久。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 19,
+  "level": "B2",
+  "title": "The Interview That Went Wrong",
+  "titleTranslation": "那次搞砸了的面试",
+  "paragraphs": [
+   [
+    {
+     "text": "Two years ago I applied for a senior position at a firm with an excellent reputation.",
+     "translation": "两年前，我申请了一家声誉极好的公司的高级职位。"
+    },
+    {
+     "text": "I had the right experience, so I assumed the interview would be little more than a friendly conversation.",
+     "translation": "我的经验很对口，所以我以为面试不过是一次友好的谈话。"
+    },
+    {
+     "text": "That belief was my first mistake.",
+     "translation": "这个想法是我犯的第一个错误。"
+    }
+   ],
+   [
+    {
+     "text": "A panel of three people asked me to describe a project that had failed and what I had learned from it.",
+     "translation": "由三个人组成的面试小组让我讲一个失败的项目，以及我从中学到了什么。"
+    },
+    {
+     "text": "I had prepared stories about my successes, but nothing about failure.",
+     "translation": "我准备了关于成功的故事，却一点也没准备关于失败的。"
+    },
+    {
+     "text": "My mind went blank, and I stared at the table in silence for what felt like a minute.",
+     "translation": "我脑子一片空白，一声不吭地盯着桌子，感觉过了有一分钟。"
+    },
+    {
+     "text": "Then I rushed through a confused answer and blamed a former colleague for the whole problem.",
+     "translation": "然后我匆匆给出一个乱糟糟的回答，把整个问题都怪到一位前同事头上。"
+    }
+   ],
+   [
+    {
+     "text": "Afterward I felt ashamed, yet I also told myself that the question had been unfair.",
+     "translation": "事后我觉得很羞愧，可我也对自己说，那个问题问得不公平。"
+    },
+    {
+     "text": "Nevertheless, I wrote to the firm to ask for feedback, and the reply was brief but honest.",
+     "translation": "尽管如此，我还是写信请那家公司给我反馈，回信很短，但很坦率。"
+    },
+    {
+     "text": "According to the reply, my skills were not the problem.",
+     "translation": "回信说，问题不在我的能力。"
+    },
+    {
+     "text": "What concerned the panel was that I seemed unable to acknowledge my own faults.",
+     "translation": "让面试小组担心的是，我似乎无法承认自己的过失。"
+    }
+   ],
+   [
+    {
+     "text": "The criticism hurt, but it was accurate.",
+     "translation": "这个批评让人难受，但说得很准。"
+    },
+    {
+     "text": "Before an interview at another firm, I wrote down three real failures and my part in each.",
+     "translation": "去另一家公司面试之前，我写下了三次真实的失败，以及每一次里我自己的责任。"
+    },
+    {
+     "text": "I practiced describing them until I could do so with confidence.",
+     "translation": "我反复练习讲述它们，直到能自信地讲出来。"
+    },
+    {
+     "text": "This time I got the job, and I now regard that bad afternoon as the most useful of my career.",
+     "translation": "这一次我得到了工作，现在我把那个糟糕的下午看作职业生涯中最有用的一个下午。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the main lesson of the passage?",
+    "options": [
+     "Strong skills matter more than good answers.",
+     "Talking honestly about failure takes preparation.",
+     "Interview panels often ask unfair questions."
+    ],
+    "answer": 1
+   },
+   {
+    "question": "What did the writer do after the first interview?",
+    "options": [
+     "Complained to the firm about the panel",
+     "Applied for the same position again",
+     "Asked the firm to comment on the interview"
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Why was the panel probably not impressed by the writer's answer?",
+    "options": [
+     "The writer put the blame on someone else.",
+     "The writer had too little experience.",
+     "The writer talked for far too long."
+    ],
+    "answer": 0
+   }
+  ],
+  "topic": {
+   "prompt": "说说你一次没做好的面试、考试或演讲，以及你学到了什么。",
+   "hints": [
+    "Once, I had to …",
+    "I was so nervous that …",
+    "Looking back, I think …",
+    "Since then, I have always …"
+   ],
+   "sample": [
+    {
+     "text": "Once, I had to give a presentation to forty people at work.",
+     "translation": "有一次，我要在公司给四十个人做演讲。"
+    },
+    {
+     "text": "I was so nervous that I spoke too fast and missed two important points.",
+     "translation": "我太紧张了，说得太快，还漏掉了两个要点。"
+    },
+    {
+     "text": "Looking back, I think I prepared the slides well but never practiced speaking.",
+     "translation": "回头看，我觉得幻灯片准备得不错，却从没练过怎么讲。"
+    },
+    {
+     "text": "Since then, I have always practiced in front of a friend at least twice.",
+     "translation": "从那以后，我总会在朋友面前至少练两遍。"
+    },
+    {
+     "text": "Speaking in public still makes me anxious, but I no longer fear it.",
+     "translation": "当众讲话还是让我不安，但我已经不再害怕了。"
+    }
+   ]
+  }
+ },
+ {
+  "number": 20,
+  "level": "B2",
+  "title": "Learning a Language as an Adult",
+  "titleTranslation": "成年人学语言",
+  "paragraphs": [
+   [
+    {
+     "text": "It is widely assumed that children acquire languages easily, while adults are simply too old to learn.",
+     "translation": "人们普遍认为，孩子学语言很轻松，而成年人就是年纪太大，学不会了。"
+    },
+    {
+     "text": "The truth is somewhat more encouraging.",
+     "translation": "实际情况要更令人鼓舞一些。"
+    },
+    {
+     "text": "Adults are entirely capable of learning a new language, but they face different barriers.",
+     "translation": "成年人完全有能力学会一门新语言，只是他们面对的障碍不一样。"
+    }
+   ],
+   [
+    {
+     "text": "The first barrier is time.",
+     "translation": "第一个障碍是时间。"
+    },
+    {
+     "text": "A child hears the new language all day, whereas an adult has a job, a family and limited energy.",
+     "translation": "孩子整天都听得到新语言，而成年人有工作、有家庭，精力也有限。"
+    },
+    {
+     "text": "The second barrier is fear.",
+     "translation": "第二个障碍是害怕。"
+    },
+    {
+     "text": "Adults are used to sounding intelligent, so they feel ashamed when they can only produce simple sentences.",
+     "translation": "成年人习惯了说话显得有头脑，所以只能说出简单句子的时候，他们会觉得丢脸。"
+    },
+    {
+     "text": "Many hesitate to speak at all, and without speaking, progress is slow.",
+     "translation": "很多人干脆不敢开口，而不开口，进步就慢。"
+    }
+   ],
+   [
+    {
+     "text": "So how can an adult keep going?",
+     "translation": "那么，成年人怎样才能坚持下去呢？"
+    },
+    {
+     "text": "Consistent practice matters more than intense practice.",
+     "translation": "持续不断的练习比高强度的练习更重要。"
+    },
+    {
+     "text": "Fifteen minutes every day builds more than three hours once a week, because the brain retains what it meets often.",
+     "translation": "每天十五分钟比每周一次三小时更见效，因为大脑会记住经常遇到的东西。"
+    },
+    {
+     "text": "Realistic expectations are equally crucial.",
+     "translation": "切合实际的期望同样至关重要。"
+    },
+    {
+     "text": "Nobody masters a language in three months, and people who expect quick results usually abandon the effort.",
+     "translation": "没有人能在三个月里掌握一门语言，指望很快见效的人往往会半途而废。"
+    }
+   ],
+   [
+    {
+     "text": "Ultimately, the adults who succeed are rarely the most talented.",
+     "translation": "说到底，学成的成年人很少是最有天分的。"
+    },
+    {
+     "text": "They are the ones who accept sounding foolish for a while and maintain a steady pace.",
+     "translation": "他们是那些能接受自己一时说得很傻、并且保持稳定节奏的人。"
+    },
+    {
+     "text": "Progress comes gradually, until one day they notice that they have understood a whole conversation without trying.",
+     "translation": "进步是一点一点来的，直到有一天他们发现，自己毫不费力就听懂了一整段对话。"
+    }
+   ]
+  ],
+  "questions": [
+   {
+    "question": "What is the main idea of the passage?",
+    "options": [
+     "Children learn new languages far faster than adults do.",
+     "Adults need many hours of hard study every single week.",
+     "Adults can learn well with steady, realistic practice."
+    ],
+    "answer": 2
+   },
+   {
+    "question": "According to the passage, why do many adults avoid speaking?",
+    "options": [
+     "They feel ashamed of their simple sentences.",
+     "They have nobody to practice speaking with.",
+     "They think reading is more useful than talking."
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Which learner would the writer most probably praise?",
+    "options": [
+     "One who studies for five hours every Sunday",
+     "One who practices for a short time every day",
+     "One who waits to speak until she feels ready"
+    ],
+    "answer": 1
+   }
+  ],
+  "topic": {
+   "prompt": "说说你学英语时遇到的最大困难，以及你怎样坚持下来。",
+   "hints": [
+    "The hardest part for me is …",
+    "I often feel embarrassed when …",
+    "To keep going, I …",
+    "My goal is to …"
+   ],
+   "sample": [
+    {
+     "text": "The hardest part for me is listening, because people speak much faster than my teacher does.",
+     "translation": "对我来说最难的是听力，因为人们说话比我的老师快得多。"
+    },
+    {
+     "text": "I often feel embarrassed when I have to ask someone to repeat a sentence.",
+     "translation": "不得不请别人把一句话再说一遍的时候，我常常觉得不好意思。"
+    },
+    {
+     "text": "To keep going, I listen to a short English story on the train every morning.",
+     "translation": "为了坚持下去，我每天早上在火车上听一个简短的英语故事。"
+    },
+    {
+     "text": "I also write down three new expressions each day and use them in my own sentences.",
+     "translation": "我还每天记下三个新的表达，并用它们造自己的句子。"
+    },
+    {
+     "text": "My goal is to watch a whole movie in English without reading the Chinese words on the screen.",
+     "translation": "我的目标是不看屏幕上的中文，看完一整部英语电影。"
+    }
+   ]
+  }
+ }
+]

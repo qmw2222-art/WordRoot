@@ -1,0 +1,39 @@
+{
+ "lesson": 152,
+ "title": "太空和技术",
+ "words": [
+  {"word": "universe", "pos": "名词", "meaning": "宇宙", "ipa": "ˈjunəˌvɝs", "example": "Nobody knows how big the universe really is.", "translation": "没有人知道宇宙到底有多大。", "cue": "uni 是「一」，万物合成一体就是宇宙。开头和学过的 university 一样，但重音在最前面。", "answers": ["全宇宙", "天地万物"]},
+  {"word": "satellite", "pos": "名词", "meaning": "卫星；人造卫星", "ipa": "ˈsætəˌlaɪt", "example": "This satellite takes pictures of our planet from space.", "translation": "这颗卫星从太空拍摄我们这颗星球的照片。", "cue": "重音在最前，结尾 lite 读成 light。拼写上 t 不双写，l 双写。卫星电视叫 satellite TV。"},
+  {"word": "aircraft", "pos": "名词", "meaning": "飞机；航空器", "ipa": "ˈɛrˌkræft", "example": "The aircraft landed safely in heavy rain.", "translation": "飞机在大雨中安全降落了。", "cue": "air 加 craft，飞机、直升机等的总称，比 plane 正式。单复数同形：two aircraft，不加 s。", "answers": ["飞行器"]},
+  {"word": "tunnel", "pos": "名词", "meaning": "隧道；地道", "ipa": "ˈtʌnəl", "example": "The train goes through a long tunnel under the mountain.", "translation": "火车穿过山下一条长长的隧道。", "cue": "两个 n、一个 l，前半 tun 和 sun 押韵。穿过隧道说 go through a tunnel。", "answers": ["地下通道", "坑道"]},
+  {"word": "cable", "pos": "名词", "meaning": "电缆；线缆", "ipa": "ˈkeɪbəl", "example": "I need a longer cable to charge my phone.", "translation": "我需要一根长一点的线给手机充电。", "cue": "和 table 押韵。充电线、网线、电视线都叫 cable，比学过的 wire 粗，外面包着皮。", "answers": ["电线", "数据线", "缆线"]},
+  {"word": "disk", "pos": "名词", "meaning": "磁盘；圆盘", "ipa": "dɪsk", "example": "All my photos are saved on this disk.", "translation": "我所有的照片都存在这张磁盘上。", "cue": "和 desk 只差一个字母。电脑硬盘叫 hard disk。美式多拼 disk，英式多拼 disc。", "answers": ["光盘", "盘", "碟片"]},
+  {"word": "rubber", "pos": "名词", "meaning": "橡胶", "ipa": "ˈrʌbɚ", "example": "These boots are made of rubber, so they keep water out.", "translation": "这双靴子是橡胶做的，所以不进水。", "cue": "中间两个 b。橡胶手套是 rubber gloves，橡皮筋是 rubber band。英式里还指「橡皮」。"},
+  {"word": "virtual", "pos": "形容词", "meaning": "虚拟的；线上的", "ipa": "ˈvɝtʃuəl", "example": "In this game you can build a virtual city.", "translation": "在这个游戏里，你可以建一座虚拟城市。", "cue": "只存在于电脑和网络里的。virtual reality 是「虚拟现实」，virtual meeting 是线上会议。", "answers": ["网上的", "模拟的"]},
+  {"word": "artificial", "pos": "形容词", "meaning": "人造的；人工的", "ipa": "ˌɑrtəˈfɪʃəl", "example": "These flowers look real, but they are artificial.", "translation": "这些花看着像真的，其实是人造的。", "cue": "和 natural 相反。artificial intelligence 是「人工智能」，简称 AI。重音在 fi。", "answers": ["假的", "仿造的", "人为的"]},
+  {"word": "display", "pos": "动词", "meaning": "显示；陈列；展示", "ipa": "dɪˈspleɪ", "example": "The screen displays the time and the weather.", "translation": "屏幕上显示着时间和天气。", "cue": "dis 加 play，重音在 play。屏幕「显示」、商店「陈列」都用它。作名词指显示屏或展览。", "answers": ["展出", "展览", "显示出"]},
+  {"word": "volume", "pos": "名词", "meaning": "音量；体积；量", "ipa": "ˈvɑljum", "example": "Can you turn down the volume? I'm on the phone.", "translation": "你能把音量调小点吗？我在打电话。", "cue": "遥控器上的 VOL 就是它。调大音量是 turn up the volume，调小是 turn down。", "answers": ["响度", "容积", "容量"]},
+  {"word": "zone", "pos": "名词", "meaning": "区域；地带", "ipa": "zoʊn", "example": "The two cities are in different time zones.", "translation": "这两座城市在不同的时区。", "cue": "和 phone 押韵。time zone 是「时区」。比学过的 area 界线更清楚，是专门划出来的一块。", "answers": ["地区", "区", "分区"]}
+ ],
+ "dialogue": {
+  "title": "虚拟太空之旅",
+  "scene": "朋友去了科学博物馆，你问他那里的新项目怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "Did you try the virtual space tour at the science museum?", "translation": "你试过科学博物馆的虚拟太空之旅了吗？"},
+   {"speaker": "B", "text": "Yes! You sit inside a small aircraft and fly through the universe.", "translation": "试了！你坐在一架小飞行器里，在宇宙中穿行。"},
+   {"speaker": "A", "text": "Are the pictures real?", "translation": "那些画面是真的吗？"},
+   {"speaker": "B", "text": "Some come from a real satellite. The rest are artificial.", "translation": "有些来自真的卫星，其余是人工做出来的。"},
+   {"speaker": "A", "text": "Cool. How big is the display?", "translation": "真酷。显示屏有多大？"},
+   {"speaker": "B", "text": "Huge. It goes all around you, like a tunnel of stars.", "translation": "非常大。它把你整个围在中间，像一条星光隧道。"},
+   {"speaker": "A", "text": "Was the sound good too?", "translation": "音响效果也好吗？"},
+   {"speaker": "B", "text": "Too good. The volume was so loud that I covered my ears.", "translation": "好过头了。音量大得我都捂住了耳朵。"},
+   {"speaker": "A", "text": "I want to try it. Is it open on weekends?", "translation": "我也想试试。周末开吗？"},
+   {"speaker": "B", "text": "Yes. Let's go together on Saturday.", "translation": "开。我们星期六一起去吧。"}
+  ],
+  "questions": [
+   {"question": "朋友在科学博物馆体验了什么？", "options": ["一场关于卫星的讲座", "虚拟太空之旅", "一部关于飞机的电影"], "answer": 1},
+   {"question": "那些画面是从哪里来的？", "options": ["有真的，也有人工做的", "全都是人工做的", "全都是卫星拍的"], "answer": 0},
+   {"question": "朋友为什么捂住了耳朵？", "options": ["旁边的孩子一直在大叫", "里面太冷了", "音量太大了"], "answer": 2}
+  ]
+ }
+}

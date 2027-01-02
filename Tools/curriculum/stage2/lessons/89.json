@@ -1,0 +1,38 @@
+{
+ "lesson": 89,
+ "title": "找工作",
+ "words": [
+  {"word": "application", "pos": "名词", "meaning": "申请；申请书", "ipa": "ˌæpləˈkeɪʃən", "example": "I sent my job application last week.", "translation": "我上周把求职申请交上去了。", "cue": "apply（申请）的名词，y 变成 ic 再加 ation。手机里的 app 就是它，意思是「应用」。", "answers": ["申请表", "申请信"]},
+  {"word": "appointment", "pos": "名词", "meaning": "预约；约定", "ipa": "əˈpɔɪntmənt", "example": "I have a doctor's appointment at three.", "translation": "我三点约了医生。", "cue": "和医生、理发师、客户约好的见面。预约说 make an appointment，和朋友约着玩不用它。", "answers": ["约见", "约会", "预约的时间"]},
+  {"word": "candidate", "pos": "名词", "meaning": "候选人；应聘者", "ipa": "ˈkændədeɪt", "example": "There are five candidates for the job.", "translation": "这份工作有五个应聘者。", "cue": "来应聘或参加选举的人都叫 candidate。重音在开头 can，中间的 di 读得很轻。", "answers": ["求职者", "申请人", "应试者"]},
+  {"word": "employment", "pos": "名词", "meaning": "就业；工作", "ipa": "ɪmˈplɔɪmənt", "example": "Many young people are looking for employment.", "translation": "很多年轻人在找工作。", "cue": "employ（雇用）加 ment 变名词。比 job 正式，指「有工作」这件事，不可数，不加 a。", "answers": ["雇用", "受雇", "职业"]},
+  {"word": "unemployment", "pos": "名词", "meaning": "失业；失业率", "ipa": "ˌʌnɪmˈplɔɪmənt", "example": "Unemployment is very high in this area.", "translation": "这个地区的失业率很高。", "cue": "employment 前面加 un 就是相反的意思：没有工作。失业率高低用 high 和 low。", "answers": ["失业状态", "失业人数"]},
+  {"word": "hire", "pos": "动词", "meaning": "雇用；聘用", "ipa": "ˈhaɪɚ", "example": "The company wants to hire ten new workers.", "translation": "公司想招十名新员工。", "cue": "和 fire 押韵，只差一个字母：hire 是请人来上班，fire 作动词是「解雇」。", "answers": ["招聘", "录用", "雇"]},
+  {"word": "profession", "pos": "名词", "meaning": "职业；行业", "ipa": "prəˈfɛʃən", "example": "Teaching is a difficult but important profession.", "translation": "教书是一份辛苦却重要的职业。", "cue": "学过的 professional 去掉 al。指医生、律师、教师这类需要专门训练的职业。", "answers": ["专业", "行当"]},
+  {"word": "staff", "pos": "名词", "meaning": "全体员工；工作人员", "ipa": "stæf", "example": "The hospital needs more staff at night.", "translation": "这家医院夜里需要更多的工作人员。", "cue": "指一个单位的全体员工，不指某一个人。一名员工说 a staff member，不说 a staff。", "answers": ["员工", "职员", "全体职员"]},
+  {"word": "retire", "pos": "动词", "meaning": "退休", "ipa": "rɪˈtaɪɚ", "example": "My father plans to retire next year.", "translation": "我父亲打算明年退休。", "cue": "re 加 tire，可以联想 tired：累了就退下来休息。从哪里退休用 from。重音在 tire。", "answers": ["退职", "退役"]},
+  {"word": "retired", "pos": "形容词", "meaning": "退休的", "ipa": "rɪˈtaɪɚd", "example": "My grandmother is a retired teacher.", "translation": "我奶奶是一名退休教师。", "cue": "retire 加 d 变形容词。放名词前：a retired doctor；放 be 后：He is retired。", "answers": ["已退休的", "退休了的"]},
+  {"word": "quit", "pos": "动词", "meaning": "辞职；停止；戒掉", "ipa": "kwɪt", "example": "He quit his job to travel around the world.", "translation": "他辞掉工作去环游世界了。", "cue": "过去式还是 quit，不加 ed。quit a job 是辞职，quit smoking 是戒烟。qu 读 kw。", "answers": ["辞掉", "离职", "放弃", "退出"]}
+ ],
+ "dialogue": {
+  "title": "周五去面试",
+  "scene": "你的朋友最近在找工作，你问他进展怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How is the job search going?", "translation": "工作找得怎么样了？"},
+   {"speaker": "B", "text": "Pretty well. I sent an application to a big hotel last week.", "translation": "还不错。我上周向一家大酒店递了申请。"},
+   {"speaker": "A", "text": "Did you hear back from them?", "translation": "他们回复你了吗？"},
+   {"speaker": "B", "text": "Yes. I have an appointment with the manager on Friday.", "translation": "回复了。我周五约了经理见面。"},
+   {"speaker": "A", "text": "That's great. Are there many candidates?", "translation": "太好了。应聘的人多吗？"},
+   {"speaker": "B", "text": "About twenty, and they will only hire two.", "translation": "大概二十个，而他们只招两个。"},
+   {"speaker": "A", "text": "Don't worry. You have worked in this profession for years.", "translation": "别担心。你在这一行已经干了很多年了。"},
+   {"speaker": "B", "text": "True. But I quit my last job six months ago.", "translation": "是啊。可我六个月前把上一份工作辞了。"},
+   {"speaker": "A", "text": "Just tell them why. Why did you quit, by the way?", "translation": "把原因告诉他们就行。对了，你当时为什么辞职？"},
+   {"speaker": "B", "text": "My boss retired, and half the staff left after that.", "translation": "我老板退休了，之后一半的员工都走了。"}
+  ],
+  "questions": [
+   {"question": "他向哪里递了工作申请？", "options": ["一家医院", "一所学校", "一家大酒店"], "answer": 2},
+   {"question": "这家酒店打算招几个人？", "options": ["两个", "二十个", "六个"], "answer": 0},
+   {"question": "他为什么辞掉了上一份工作？", "options": ["工资太低了", "老板退休后很多同事都走了", "他想去环游世界"], "answer": 1}
+  ]
+ }
+}

@@ -1,0 +1,582 @@
+[
+ {
+  "level": "B1",
+  "grammar": [
+   {
+    "lesson": 1,
+    "text": "I ____ my keys, so I can't open the door.",
+    "translation": "我把钥匙弄丢了，所以开不了门。",
+    "options": [
+     "lose",
+     "have lost",
+     "am losing"
+    ],
+    "answer": 1
+   },
+   {
+    "lesson": 2,
+    "text": "When the lights went out, we ____ dinner.",
+    "translation": "停电的时候，我们正在吃晚饭。",
+    "options": [
+     "were having",
+     "have",
+     "are having"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 3,
+    "text": "My father ____ smoke, but he stopped ten years ago.",
+    "translation": "我爸爸以前抽烟，不过十年前戒了。",
+    "options": [
+     "is used to",
+     "uses to",
+     "used to"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 4,
+    "text": "This bridge ____ in nineteen ninety.",
+    "translation": "这座桥建于一九九〇年。",
+    "options": [
+     "was built",
+     "built",
+     "was building"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 5,
+    "text": "The woman ____ lives next door is a nurse.",
+    "translation": "住在隔壁的那位女士是护士。",
+    "options": [
+     "which",
+     "she",
+     "who"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 6,
+    "text": "If it ____ tomorrow, we'll stay at home.",
+    "translation": "要是明天下雨，我们就待在家里。",
+    "options": [
+     "will rain",
+     "rains",
+     "rained"
+    ],
+    "answer": 1
+   },
+   {
+    "lesson": 6,
+    "text": "If I ____ you, I would talk to her first.",
+    "translation": "我要是你，就先跟她谈谈。",
+    "options": [
+     "were",
+     "am",
+     "will be"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 7,
+    "text": "Anna said she ____ tired and wanted to go home.",
+    "translation": "安娜说她累了，想回家。",
+    "options": [
+     "is",
+     "be",
+     "was"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 8,
+    "text": "We decided ____ a taxi to the airport.",
+    "translation": "我们决定打车去机场。",
+    "options": [
+     "taking",
+     "to take",
+     "take"
+    ],
+    "answer": 1
+   },
+   {
+    "lesson": 9,
+    "text": "The lights are off, so they ____ be at home.",
+    "translation": "灯都关着，他们肯定不在家。",
+    "options": [
+     "must",
+     "would",
+     "can't"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 10,
+    "text": "Please wait here until I ____ back.",
+    "translation": "请在这儿等到我回来。",
+    "options": [
+     "come",
+     "will come",
+     "came"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 8,
+    "text": "Would you mind ____ the window?",
+    "translation": "你介意把窗户打开吗？",
+    "options": [
+     "to open",
+     "opening",
+     "open"
+    ],
+    "answer": 1
+   }
+  ],
+  "listening": {
+   "kind": "朋友留言",
+   "sentences": [
+    {
+     "text": "Hi Lily, this is Jack.",
+     "translation": "嗨，莉莉，我是杰克。"
+    },
+    {
+     "text": "I'm calling about our trip to the lake on Saturday.",
+     "translation": "我打电话是想说说我们星期六去湖边的事。"
+    },
+    {
+     "text": "I just checked the weather, and it's going to rain all morning.",
+     "translation": "我刚查了天气，那天整个上午都要下雨。"
+    },
+    {
+     "text": "So I think we should go on Sunday instead.",
+     "translation": "所以我觉得我们还是改成星期天去吧。"
+    },
+    {
+     "text": "The bus leaves at eight, so let's meet at the station at seven forty.",
+     "translation": "大巴八点发车，我们七点四十在车站碰头吧。"
+    },
+    {
+     "text": "I've already bought the tickets, so you don't need to pay for anything.",
+     "translation": "票我已经买好了，你什么钱都不用付。"
+    },
+    {
+     "text": "Please bring a warm jacket, because it gets cold near the water.",
+     "translation": "请带一件暖和的外套，水边会冷。"
+    },
+    {
+     "text": "I'll bring sandwiches and coffee for both of us.",
+     "translation": "我会带上我们两个人的三明治和咖啡。"
+    },
+    {
+     "text": "If Sunday doesn't work for you, call me back tonight before ten.",
+     "translation": "要是星期天你不方便，今晚十点以前给我回个电话。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why does Jack want to change the day?",
+     "options": [
+      "Because the bus is full.",
+      "Because it is going to rain.",
+      "Because he has to work."
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What time will they meet at the station?",
+     "options": [
+      "At seven forty.",
+      "At eight.",
+      "At ten."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What should Lily bring?",
+     "options": [
+      "Sandwiches and coffee.",
+      "Money for the tickets.",
+      "A warm jacket."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "reading": {
+   "title": "Learning to Swim at Forty",
+   "titleTranslation": "四十岁学游泳",
+   "sentences": [
+    {
+     "text": "Last spring, my doctor told me that I needed more exercise.",
+     "translation": "去年春天，医生跟我说我需要多运动。"
+    },
+    {
+     "text": "I had never learned to swim, so I decided to take lessons at the pool near my office.",
+     "translation": "我从来没学过游泳，于是决定去公司附近的游泳池上课。"
+    },
+    {
+     "text": "At first, I was afraid of putting my head under the water.",
+     "translation": "一开始，我不敢把头放到水下。"
+    },
+    {
+     "text": "My teacher, a patient young woman, told me to relax and breathe slowly.",
+     "translation": "我的老师是一位很有耐心的年轻女士，她叫我放松，慢慢呼吸。"
+    },
+    {
+     "text": "For the first month, I stayed where the water was not deep.",
+     "translation": "头一个月，我只待在水不深的地方。"
+    },
+    {
+     "text": "The other students were much younger than me, but nobody laughed.",
+     "translation": "别的学员都比我年轻得多，可是没有人笑话我。"
+    },
+    {
+     "text": "After two months, I swam across the pool for the first time.",
+     "translation": "两个月以后，我第一次游到了泳池的另一头。"
+    },
+    {
+     "text": "I was so happy that I called my wife from the parking lot.",
+     "translation": "我高兴极了，在停车场就给妻子打了电话。"
+    },
+    {
+     "text": "Now I swim three times a week before work.",
+     "translation": "现在我每周上班前游三次。"
+    },
+    {
+     "text": "I sleep better, and my back doesn't hurt anymore.",
+     "translation": "我睡得更好了，背也不疼了。"
+    },
+    {
+     "text": "I used to think that I was too old to learn something new.",
+     "translation": "我以前总觉得自己年纪太大，学不了新东西。"
+    },
+    {
+     "text": "Now I know that it is never too late to start.",
+     "translation": "现在我知道，什么时候开始都不算晚。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why did the writer start swimming lessons?",
+     "options": [
+      "His doctor said he needed more exercise.",
+      "His wife wanted him to learn.",
+      "His office had a new pool."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "How did the writer feel at first?",
+     "options": [
+      "He was bored by the lessons.",
+      "He was angry at the teacher.",
+      "He was afraid of the water."
+     ],
+     "answer": 2
+    },
+    {
+     "question": "What has changed for the writer now?",
+     "options": [
+      "He works fewer hours.",
+      "He sleeps better.",
+      "He swims every day."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ },
+ {
+  "level": "B2",
+  "grammar": [
+   {
+    "lesson": 11,
+    "text": "By the time we reached the theater, the movie ____.",
+    "translation": "等我们赶到电影院的时候，电影已经开始了。",
+    "options": [
+     "has already started",
+     "already starts",
+     "had already started"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 12,
+    "text": "My legs hurt because I ____ all afternoon.",
+    "translation": "我腿疼，因为我走了一下午。",
+    "options": [
+     "am walking",
+     "have been walking",
+     "walk"
+    ],
+    "answer": 1
+   },
+   {
+    "lesson": 13,
+    "text": "At ten tomorrow morning, I ____ my driving test.",
+    "translation": "明天上午十点，我正好在考驾照。",
+    "options": [
+     "will be taking",
+     "took",
+     "have taken"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 14,
+    "text": "If you had asked me, I ____ you the money.",
+    "translation": "要是你当时问我，我就把钱借给你了。",
+    "options": [
+     "would lend",
+     "would have lent",
+     "will lend"
+    ],
+    "answer": 1
+   },
+   {
+    "lesson": 14,
+    "text": "We wouldn't have gotten lost if we ____ a map.",
+    "translation": "要是我们带了地图，就不会迷路了。",
+    "options": [
+     "had brought",
+     "would bring",
+     "bring"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 15,
+    "text": "I wish I ____ play the piano, but I never learned how.",
+    "translation": "要是我会弹钢琴就好了，可我从来没学过。",
+    "options": [
+     "can",
+     "will",
+     "could"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 16,
+    "text": "The ground is wet. It ____ last night.",
+    "translation": "地上是湿的，昨晚一定下过雨。",
+    "options": [
+     "must rain",
+     "should rain",
+     "must have rained"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 17,
+    "text": "Sorry about the noise. The road outside ____ this week.",
+    "translation": "抱歉这么吵，外面的路这个星期正在修。",
+    "options": [
+     "is being repaired",
+     "is repairing",
+     "has repaired"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 18,
+    "text": "My car is very dirty. I need to ____ this weekend.",
+    "translation": "我的车太脏了，这个周末得找人洗一下。",
+    "options": [
+     "wash it by someone",
+     "have it washed",
+     "have washed it"
+    ],
+    "answer": 1
+   },
+   {
+    "lesson": 19,
+    "text": "My sister, ____ lives in London, is visiting us next month.",
+    "translation": "我姐姐住在伦敦，她下个月来看我们。",
+    "options": [
+     "who",
+     "that",
+     "which"
+    ],
+    "answer": 0
+   },
+   {
+    "lesson": 20,
+    "text": "She asked me where ____.",
+    "translation": "她问我在哪儿工作。",
+    "options": [
+     "did I work",
+     "do I work",
+     "I worked"
+    ],
+    "answer": 2
+   },
+   {
+    "lesson": 20,
+    "text": "The teacher told us ____ our phones during the test.",
+    "translation": "老师叫我们考试的时候不要用手机。",
+    "options": [
+     "don't use",
+     "not to use",
+     "to not using"
+    ],
+    "answer": 1
+   }
+  ],
+  "listening": {
+   "kind": "社区会议发言",
+   "sentences": [
+    {
+     "text": "Good evening, and thank you for coming to tonight's community meeting.",
+     "translation": "晚上好，感谢大家来参加今晚的社区会议。"
+    },
+    {
+     "text": "As many of you know, the city plans to reduce the library's opening hours next year.",
+     "translation": "很多人已经知道，市里打算明年缩短图书馆的开放时间。"
+    },
+    {
+     "text": "The reason is simple: the building costs more to run than the city can afford.",
+     "translation": "原因很简单：这栋楼的运营费用超出了市里的承受能力。"
+    },
+    {
+     "text": "However, more than two thousand residents use the library every week.",
+     "translation": "可是，每个星期有两千多位居民使用图书馆。"
+    },
+    {
+     "text": "Many of them are students who have no quiet place to study at home.",
+     "translation": "其中很多是学生，他们家里没有安静的地方学习。"
+    },
+    {
+     "text": "Our group has proposed a different solution to the city.",
+     "translation": "我们这个小组向市里提出了另一个解决办法。"
+    },
+    {
+     "text": "Volunteers would keep the library open on evenings and weekends at no extra cost.",
+     "translation": "由志愿者在晚上和周末维持图书馆开放，不增加任何费用。"
+    },
+    {
+     "text": "The city will make its final decision at the end of this month.",
+     "translation": "市里将在这个月底做出最后决定。"
+    },
+    {
+     "text": "If you want to support our plan, please sign the letter by the door before you leave.",
+     "translation": "如果你想支持我们的方案，请在离开前到门口的信上签名。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why does the city want to reduce the library's hours?",
+     "options": [
+      "Too few people use it.",
+      "It costs too much to run.",
+      "The building is too old."
+     ],
+     "answer": 1
+    },
+    {
+     "question": "What does the group suggest?",
+     "options": [
+      "Volunteers keep it open at no extra cost.",
+      "Students pay to use it.",
+      "The city builds a new library."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What should people do to support the plan?",
+     "options": [
+      "Call the city office.",
+      "Come back at the end of the month.",
+      "Sign the letter by the door."
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "reading": {
+   "title": "The Shop That Repairs Instead of Sells",
+   "titleTranslation": "只修不卖的小店",
+   "sentences": [
+    {
+     "text": "On a quiet street in my neighborhood, there is a small shop that sells almost nothing.",
+     "translation": "在我住的街区，一条安静的街上有一家几乎什么都不卖的小店。"
+    },
+    {
+     "text": "Instead, people bring in broken lamps, radios and chairs, and volunteers help repair them for free.",
+     "translation": "人们把坏了的台灯、收音机和椅子拿来，志愿者免费帮忙修理。"
+    },
+    {
+     "text": "The shop was started three years ago by a retired engineer who hated seeing useful things thrown away.",
+     "translation": "这家店是三年前一位退休工程师开的，他见不得有用的东西被扔掉。"
+    },
+    {
+     "text": "He believed that most objects are abandoned not because they are worn out, but because nobody knows how to fix them.",
+     "translation": "他认为，大多数东西被丢弃，不是因为用坏了，而是因为没人知道怎么修。"
+    },
+    {
+     "text": "At first, only a few neighbors came, and some doubted that the idea would survive.",
+     "translation": "起初只有几位邻居来，还有人怀疑这个主意撑不下去。"
+    },
+    {
+     "text": "Then a local newspaper published an article about the shop, and everything changed.",
+     "translation": "后来当地一家报纸登了一篇关于这家店的文章，一切都变了。"
+    },
+    {
+     "text": "Now more than fifty people visit every Saturday, and many of them stay to learn.",
+     "translation": "现在每个星期六有五十多人来，其中不少人留下来学手艺。"
+    },
+    {
+     "text": "Visitors are expected to sit next to the volunteer and watch how the repair is done.",
+     "translation": "来的人要坐在志愿者旁边，看东西是怎么修好的。"
+    },
+    {
+     "text": "As a result, they often leave with a new skill as well as a working lamp.",
+     "translation": "结果，他们带走的常常不只是一盏能亮的台灯，还有一门新本事。"
+    },
+    {
+     "text": "The shop has also had an effect that nobody predicted.",
+     "translation": "这家店还带来了一个谁也没料到的结果。"
+    },
+    {
+     "text": "Neighbors who had never spoken to each other now meet there regularly and have become friends.",
+     "translation": "以前从没说过话的邻居，现在经常在那儿见面，成了朋友。"
+    },
+    {
+     "text": "The engineer says that this, and not the repaired objects, is what he is most proud of.",
+     "translation": "那位工程师说，最让他自豪的是这一点，而不是修好的那些东西。"
+    }
+   ],
+   "questions": [
+    {
+     "question": "Why did the engineer start the shop?",
+     "options": [
+      "He hated seeing useful things thrown away.",
+      "He wanted to sell old radios.",
+      "He needed a job after he retired."
+     ],
+     "answer": 0
+    },
+    {
+     "question": "What made more people come to the shop?",
+     "options": [
+      "A discount on repairs.",
+      "A visit from a famous writer.",
+      "An article in a local newspaper."
+     ],
+     "answer": 2
+    },
+    {
+     "question": "What is the engineer most proud of?",
+     "options": [
+      "The number of objects repaired.",
+      "The friendships between neighbors.",
+      "The money the shop has saved."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+]

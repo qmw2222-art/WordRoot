@@ -1,0 +1,38 @@
+{
+ "lesson": 100,
+ "title": "显然、也许、尤其",
+ "words": [
+  {"word": "obviously", "pos": "副词", "meaning": "显然；明显地", "ipa": "ˈɑbviəsli", "example": "He is obviously tired after the long trip.", "translation": "长途旅行之后，他显然很累。", "cue": "obvious 是「明显的」，加 ly 变副词。b 和 v 都要读出来。常放句首：Obviously, …", "answers": ["明显", "很明显", "显而易见"]},
+  {"word": "personally", "pos": "副词", "meaning": "就我个人而言；亲自", "ipa": "ˈpɝsənəli", "example": "Personally, I like the old design better.", "translation": "就我个人来说，我更喜欢原来的设计。", "cue": "学过的 personal 加 ly。放句首表示「这只是我自己的看法」，语气更客气。", "answers": ["个人认为", "就个人而言", "我个人觉得"]},
+  {"word": "possibly", "pos": "副词", "meaning": "可能；也许", "ipa": "ˈpɑsəbli", "example": "This is possibly the best restaurant in town.", "translation": "这可能是城里最好的餐厅。", "cue": "possible 把 e 换成 y。把握比 probably 小：probably 很可能，possibly 只是也许。", "answers": ["或许", "有可能", "说不定"]},
+  {"word": "surely", "pos": "副词", "meaning": "想必；一定", "ipa": "ˈʃʊrli", "example": "Surely you remember the name of your first teacher.", "translation": "你总该记得你第一位老师的名字吧。", "cue": "sure 加 ly。放句首是「总该…吧」，带点不敢相信的语气，没有 certainly 那么肯定。", "answers": ["肯定", "无疑", "必定"]},
+  {"word": "seriously", "pos": "副词", "meaning": "严重地；认真地", "ipa": "ˈsɪriəsli", "example": "Nobody was seriously hurt in the accident.", "translation": "事故中没有人受重伤。", "cue": "serious 加 ly。take it seriously 是「认真对待」。单说 Seriously? 是「真的吗？」", "answers": ["严肃地", "认真", "严重"]},
+  {"word": "simply", "pos": "副词", "meaning": "只是；简单地", "ipa": "ˈsɪmpli", "example": "I simply forgot to call you back.", "translation": "我只是忘了给你回电话。", "cue": "simple 把 e 换成 y。放在动词前相当于 just：I simply forgot 是「我就是忘了」。", "answers": ["仅仅", "只不过", "就是", "简单"]},
+  {"word": "naturally", "pos": "副词", "meaning": "自然地；当然", "ipa": "ˈnætʃɚəli", "example": "Try to smile naturally for the photo.", "translation": "拍照的时候尽量笑得自然一点。", "cue": "natural 加 ly，两个 l。放句首是「当然、不出所料」：Naturally, she said yes。", "answers": ["自然", "天然地", "理所当然"]},
+  {"word": "necessarily", "pos": "副词", "meaning": "必然；一定", "ipa": "ˌnɛsəˈsɛrəli", "example": "Expensive food is not necessarily better.", "translation": "贵的食物不一定更好。", "cue": "necessary 变 y 为 i 加 ly，重音移到 sar。最常说 not necessarily「不一定」。", "answers": ["必然地", "必定", "势必"]},
+  {"word": "particularly", "pos": "副词", "meaning": "尤其；特别", "ipa": "pɚˈtɪkjəlɚli", "example": "I like this city, particularly in the spring.", "translation": "我喜欢这座城市，尤其是在春天。", "cue": "particular 加 ly，和 especially 意思一样。not particularly 是「不怎么」。", "answers": ["特别地", "尤其是", "格外"]},
+  {"word": "specifically", "pos": "副词", "meaning": "明确地；专门地", "ipa": "spəˈsɪfɪkli", "example": "I specifically asked for a room with a window.", "translation": "我明确要求过要一间有窗户的房间。", "cue": "specific 后面加 ally，但结尾读成 kli，al 不出声。强调说得明确，一点不含糊。", "answers": ["特意", "专门", "具体地", "明确"]},
+  {"word": "similarly", "pos": "副词", "meaning": "同样地；类似地", "ipa": "ˈsɪməlɚli", "example": "The two brothers look different but dress similarly.", "translation": "两兄弟长得不像，穿着却差不多。", "cue": "similar 加 ly。写文章时放句首加逗号：Similarly, …，表示「同样，…」。", "answers": ["相似地", "同样", "类似"]},
+  {"word": "successfully", "pos": "副词", "meaning": "成功地", "ipa": "səkˈsɛsfəli", "example": "She successfully passed her driving test.", "translation": "她顺利通过了驾照考试。", "cue": "success、successful、successfully 一步步加长。cc、ss、ll 都是双写。", "answers": ["顺利地", "成功", "顺利"]}
+ ],
+ "dialogue": {
+  "title": "他终于考过了",
+  "scene": "你和朋友聊起汤姆刚拿到驾照的事。",
+  "lines": [
+   {"speaker": "A", "text": "Did you hear? Tom successfully passed his driving test.", "translation": "你听说了吗？汤姆顺利通过驾照考试了。"},
+   {"speaker": "B", "text": "Seriously? He failed it three times before.", "translation": "真的假的？他之前三次都没过。"},
+   {"speaker": "A", "text": "I know. Obviously, he practiced a lot this time.", "translation": "我知道。显然他这次练了很多。"},
+   {"speaker": "B", "text": "Surely he will want to drive us everywhere now.", "translation": "这下他肯定想开车带我们到处跑了吧。"},
+   {"speaker": "A", "text": "Possibly. Personally, I would rather take the bus.", "translation": "有可能。就我个人来说，我宁愿坐公交车。"},
+   {"speaker": "B", "text": "Why? Don't you feel safe with him?", "translation": "为什么？你坐他的车觉得不安全吗？"},
+   {"speaker": "A", "text": "It's not necessarily him. I simply get nervous in small cars.", "translation": "倒不一定是因为他。我只是一坐小车就紧张。"},
+   {"speaker": "B", "text": "I see. Anyway, I'm really happy for him.", "translation": "明白了。不管怎样，我真为他高兴。"},
+   {"speaker": "A", "text": "Me too. Let's buy him a small present.", "translation": "我也是。我们给他买个小礼物吧。"}
+  ],
+  "questions": [
+   {"question": "汤姆刚刚做成了什么事？", "options": ["通过了驾照考试", "买了一辆新车", "找到了新工作"], "answer": 0},
+   {"question": "A 为什么宁愿坐公交车？", "options": ["觉得汤姆开车不安全", "一坐小车就紧张", "公交车更便宜"], "answer": 1},
+   {"question": "最后他们打算做什么？", "options": ["一起去学开车", "请汤姆开车带他们出去", "给汤姆买个小礼物"], "answer": 2}
+  ]
+ }
+}

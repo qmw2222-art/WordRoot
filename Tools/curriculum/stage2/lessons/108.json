@@ -1,0 +1,38 @@
+{
+ "lesson": 108,
+ "title": "好看和难看",
+ "words": [
+  {"word": "ugly", "pos": "形容词", "meaning": "丑的；难看的", "ipa": "ˈʌɡli", "example": "I think that yellow building is really ugly.", "translation": "我觉得那栋黄色的楼真难看。", "cue": "beautiful 的反义词。开头的 u 读短音，和 up 一样。说人 ugly 很不礼貌。", "answers": ["丑陋的", "丑", "不好看的"]},
+  {"word": "pale", "pos": "形容词", "meaning": "苍白的；浅色的", "ipa": "peɪl", "example": "You look pale. Are you feeling sick?", "translation": "你脸色苍白，是不是不舒服？", "cue": "脸上没有血色。也指颜色浅：pale blue 是淡蓝色。和 sale、tail 押韵。", "answers": ["脸色苍白的", "淡的", "浅的", "淡色的"]},
+  {"word": "tiny", "pos": "形容词", "meaning": "极小的；微小的", "ipa": "ˈtaɪni", "example": "The baby has tiny hands and feet.", "translation": "宝宝的手和脚都小小的。", "cue": "比 small 小得多，是「一丁点儿大」。i 读长音，开头的 ti 读得像 tie。", "answers": ["很小的", "小小的", "非常小的"]},
+  {"word": "giant", "pos": "形容词", "meaning": "巨大的", "ipa": "ˈdʒaɪənt", "example": "We watched the game on a giant screen.", "translation": "我们在一块巨大的屏幕上看了比赛。", "cue": "g 读成 j 的音。本来是故事里的「巨人」，当形容词就是像巨人一样大。", "answers": ["特大的", "庞大的", "极大的"]},
+  {"word": "shiny", "pos": "形容词", "meaning": "闪亮的；有光泽的", "ipa": "ˈʃaɪni", "example": "He cleaned his shoes until they were shiny.", "translation": "他把鞋擦得亮亮的。", "cue": "shine「发光」去掉 e 加 y。擦过的鞋、新硬币、刚洗的头发都可以说 shiny。", "answers": ["发亮的", "光亮的", "亮闪闪的", "锃亮的"]},
+  {"word": "odd", "pos": "形容词", "meaning": "奇怪的；古怪的", "ipa": "ɑd", "example": "It is odd that nobody answered the phone.", "translation": "没人接电话，真奇怪。", "cue": "和 strange 差不多，口语里常说 That's odd。odd numbers 是 1、3、5 这样的单数。", "answers": ["怪的", "反常的", "怪异的"]},
+  {"word": "fancy", "pos": "形容词", "meaning": "高档的；花哨的", "ipa": "ˈfænsi", "example": "They took us to a fancy restaurant for dinner.", "translation": "他们带我们去了一家高档餐厅吃晚饭。", "cue": "形容又贵又讲究的地方或东西：a fancy hotel、a fancy car。反义词是 simple。", "answers": ["豪华的", "精致的", "讲究的", "高级的"]},
+  {"word": "fashionable", "pos": "形容词", "meaning": "时髦的；流行的", "ipa": "ˈfæʃənəbəl", "example": "Short hair is fashionable again this year.", "translation": "今年又流行短发了。", "cue": "学过的 fashion 加 able，重音还在最前面。人、衣服、地方都可以说 fashionable。", "answers": ["时尚的", "新潮的", "入时的"]},
+  {"word": "old-fashioned", "pos": "形容词", "meaning": "老式的；过时的", "ipa": "ˌoʊldˈfæʃənd", "example": "Some people think writing letters is old-fashioned.", "translation": "有些人觉得写信已经过时了。", "cue": "old 加 fashion 再加 ed，中间有连字符。意思和 fashionable 正好相反。", "answers": ["旧式的", "老派的", "守旧的"]},
+  {"word": "pleasant", "pos": "形容词", "meaning": "令人愉快的；宜人的", "ipa": "ˈplɛzənt", "example": "We had a pleasant evening with old friends.", "translation": "我们和老朋友度过了一个愉快的夜晚。", "cue": "来自 please，但 ea 读短音，和 present 押韵。天气、地方、人都能用它形容。", "answers": ["愉快的", "舒适的", "惬意的", "和气的"]},
+  {"word": "horrible", "pos": "形容词", "meaning": "糟糕的；可怕的", "ipa": "ˈhɔrəbəl", "example": "The weather was horrible, so we stayed home.", "translation": "天气糟透了，所以我们待在家里。", "cue": "上一课的 horror 是名词，这是它的形容词。口语里多指「糟透了」，像 terrible。", "answers": ["糟透的", "恐怖的", "极讨厌的", "很糟的"]},
+  {"word": "fascinating", "pos": "形容词", "meaning": "极有趣的；迷人的", "ipa": "ˈfæsəˌneɪtɪŋ", "example": "The book is full of fascinating facts about space.", "translation": "这本书里全是关于太空的有趣知识。", "cue": "比 interesting 强得多，有趣到让人入迷。sc 只读 s，重音在最前面。", "answers": ["引人入迷的", "非常有趣的", "吸引人的", "有吸引力的"]}
+ ],
+ "dialogue": {
+  "title": "朋友的新公寓",
+  "scene": "朋友刚搬了家，你第一次去看他的新公寓。",
+  "lines": [
+   {"speaker": "A", "text": "So this is your new apartment. It's tiny!", "translation": "这就是你的新公寓啊。好小！"},
+   {"speaker": "B", "text": "I know. But look at the kitchen. Everything is new and shiny.", "translation": "我知道。不过你看看厨房，什么都是新的，亮闪闪的。"},
+   {"speaker": "A", "text": "It's nice. But why is there a giant picture of a cat on the wall?", "translation": "挺好的。可是墙上怎么有一幅巨大的猫的画？"},
+   {"speaker": "B", "text": "It was here when I moved in. A bit odd, right?", "translation": "我搬进来的时候它就在这儿了。有点怪，对吧？"},
+   {"speaker": "A", "text": "Honestly, it's ugly. And those chairs look old-fashioned.", "translation": "说实话，挺丑的。还有那些椅子看着很老式。"},
+   {"speaker": "B", "text": "Old-fashioned things are fashionable again, you know.", "translation": "你知道吗，老式的东西现在又流行起来了。"},
+   {"speaker": "A", "text": "Maybe. Well, the street is quiet, and your neighbors seem pleasant.", "translation": "也许吧。嗯，这条街很安静，你的邻居看起来也挺和气。"},
+   {"speaker": "B", "text": "Yes. My last place was horrible, so I'm happy here.", "translation": "是啊。我上一个住处糟透了，所以我在这儿很开心。"},
+   {"speaker": "A", "text": "Good. You don't need a fancy apartment to be happy.", "translation": "那就好。不用住高档公寓也能过得开心。"}
+  ],
+  "questions": [
+   {"question": "来看房子的人一进门觉得这套公寓怎么样？", "options": ["非常小", "非常高档", "非常吵"], "answer": 0},
+   {"question": "墙上那幅巨大的猫的画是怎么来的？", "options": ["朋友自己买的", "邻居送的礼物", "朋友搬进来时就在那儿"], "answer": 2},
+   {"question": "朋友为什么在这里住得开心？", "options": ["因为家具都很时髦", "因为上一个住处很糟糕", "因为公寓又大又新"], "answer": 1}
+  ]
+ }
+}

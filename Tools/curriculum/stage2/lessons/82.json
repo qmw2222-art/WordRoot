@@ -1,0 +1,39 @@
+{
+ "lesson": 82,
+ "title": "受伤和治疗",
+ "words": [
+  {"word": "symptom", "pos": "名词", "meaning": "症状", "ipa": "ˈsɪmptəm", "example": "A headache and a cough are common symptoms of a cold.", "translation": "头痛和咳嗽是感冒的常见症状。", "cue": "身体不舒服时发出的「信号」。常说 symptoms of a cold，重音在前面的 sym。", "answers": ["病症", "征兆"]},
+  {"word": "treatment", "pos": "名词", "meaning": "治疗；对待", "ipa": "ˈtritmənt", "example": "He is getting treatment for his back pain at the hospital.", "translation": "他正在医院治疗背痛。", "cue": "treat 加 ment 变成名词。治什么病用 for：treatment for a cold。", "answers": ["疗法", "医治", "待遇"]},
+  {"word": "treat", "pos": "动词", "meaning": "治疗；对待", "ipa": "trit", "example": "The doctor treated her broken arm right away.", "translation": "医生马上给她治疗了骨折的手臂。", "cue": "和 eat 押韵。治病、治伤都用它；treat someone well 是「待人好」。", "answers": ["医治", "诊治", "看待"]},
+  {"word": "injure", "pos": "动词", "meaning": "使受伤；伤害", "ipa": "ˈɪndʒɚ", "example": "He injured his knee playing soccer last week.", "translation": "他上周踢足球时伤了膝盖。", "cue": "多指在事故或运动中伤到身体，比 hurt 正式。重音在前，ure 读得很轻。", "answers": ["弄伤", "损伤", "受伤"]},
+  {"word": "injured", "pos": "形容词", "meaning": "受伤的", "ipa": "ˈɪndʒɚd", "example": "The injured driver was taken to the hospital.", "translation": "受伤的司机被送进了医院。", "cue": "injure 加 d。be badly injured 是「伤得很重」，the injured 指「伤员」。", "answers": ["负伤的", "受了伤的"]},
+  {"word": "painful", "pos": "形容词", "meaning": "疼痛的；令人痛苦的", "ipa": "ˈpeɪnfəl", "example": "My foot is still painful when I walk.", "translation": "我走路的时候脚还是疼。", "cue": "pain 加 ful，「充满疼痛」。说的是哪里疼，不说人：不说 I am painful。", "answers": ["疼的", "痛的", "痛苦的"]},
+  {"word": "mental", "pos": "形容词", "meaning": "精神的；心理的", "ipa": "ˈmɛntəl", "example": "Sleep is important for your mental health.", "translation": "睡眠对你的心理健康很重要。", "cue": "和 physical「身体的」相对。最常见的搭配是 mental health「心理健康」。", "answers": ["思想的", "脑力的", "心智的"]},
+  {"word": "breathe", "pos": "动词", "meaning": "呼吸", "ipa": "brið", "example": "Open the window. I can't breathe in here.", "translation": "把窗户打开，我在这里面喘不过气。", "cue": "名词 breath 是短音，加了 e 变动词：ea 读长音，th 也变成浊音。", "answers": ["喘气", "透气"]},
+  {"word": "breathing", "pos": "名词", "meaning": "呼吸", "ipa": "ˈbriðɪŋ", "example": "The doctor listened to my breathing.", "translation": "医生听了听我的呼吸。", "cue": "breathe 去掉 e 加 ing，指呼吸这个动作。slow breathing 是「慢呼吸」。", "answers": ["呼吸声", "喘气"]},
+  {"word": "fitness", "pos": "名词", "meaning": "体能；健康", "ipa": "ˈfɪtnəs", "example": "She goes to the gym to improve her fitness.", "translation": "她去健身房是为了增强体能。", "cue": "fit「健康的」加 ness 变名词。fitness center 就是「健身中心」。", "answers": ["健身", "体质", "身体素质"]},
+  {"word": "strength", "pos": "名词", "meaning": "力量；体力", "ipa": "strɛŋkθ", "example": "I don't have the strength to lift this box.", "translation": "我没有力气搬起这个箱子。", "cue": "strong 的名词，o 变成 e。只有一个元音，结尾 ngth 连着读，要多练几遍。", "answers": ["力气", "强度", "实力"]},
+  {"word": "drunk", "pos": "形容词", "meaning": "喝醉的", "ipa": "drʌŋk", "example": "He was too drunk to drive home.", "translation": "他醉得没法开车回家。", "cue": "本来是 drink 的过去分词，当形容词就是「喝醉的」。get drunk 是「喝醉」。", "answers": ["醉的", "醉酒的", "喝醉了"]}
+ ],
+ "dialogue": {
+  "title": "膝盖好点了吗",
+  "scene": "朋友上周伤了膝盖，你问他恢复得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How's your knee? I heard you injured it last week.", "translation": "你的膝盖怎么样了？我听说你上周受伤了。"},
+   {"speaker": "B", "text": "It's still painful, but the doctor is treating it.", "translation": "还疼着呢，不过医生正在给我治。"},
+   {"speaker": "A", "text": "What kind of treatment are you getting?", "translation": "你在做什么样的治疗？"},
+   {"speaker": "B", "text": "Some medicine, and exercises to build strength in my leg.", "translation": "吃点药，还要做一些增强腿部力量的练习。"},
+   {"speaker": "A", "text": "That sounds hard. Can you still go to the gym?", "translation": "听起来挺辛苦的。你还能去健身房吗？"},
+   {"speaker": "B", "text": "Not yet. I'm worried about losing my fitness.", "translation": "还不行。我担心体能会下降。"},
+   {"speaker": "A", "text": "Take your time. Rest is good for your mental health too.", "translation": "慢慢来。休息对你的心理健康也有好处。"},
+   {"speaker": "B", "text": "You're right. I do some slow breathing every morning.", "translation": "你说得对。我每天早上都做一会儿慢呼吸。"},
+   {"speaker": "A", "text": "Good idea. Just breathe and relax.", "translation": "好主意。就这样呼吸、放松。"},
+   {"speaker": "B", "text": "Thanks. I hope to play again next month.", "translation": "谢谢。我希望下个月能重新上场。"}
+  ],
+  "questions": [
+   {"question": "他的膝盖现在怎么样？", "options": ["还在疼", "已经完全好了", "比上周更严重了"], "answer": 0},
+   {"question": "他现在担心什么？", "options": ["治疗太贵", "体能会下降", "医生不肯给他治"], "answer": 1},
+   {"question": "他每天早上做什么？", "options": ["去健身房锻炼", "去医院看医生", "做慢呼吸练习"], "answer": 2}
+  ]
+ }
+}

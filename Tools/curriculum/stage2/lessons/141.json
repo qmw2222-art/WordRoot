@@ -1,0 +1,38 @@
+{
+ "lesson": 141,
+ "title": "大体上、偶尔",
+ "words": [
+  {"word": "largely", "pos": "副词", "meaning": "主要地；在很大程度上", "ipa": "ˈlɑrdʒli", "example": "Our success was largely due to her hard work.", "translation": "我们的成功主要归功于她的努力。", "cue": "large 加 ly，但不是「大大地」，而是「主要、多半」，接近 mostly。常说 largely due to。", "answers": ["大部分", "很大程度上", "多半"]},
+  {"word": "occasionally", "pos": "副词", "meaning": "偶尔；有时", "ipa": "əˈkeɪʒənəli", "example": "We occasionally eat out on weekends.", "translation": "我们周末偶尔出去吃饭。", "cue": "学过的 occasion 加 al 再加 ly，次数比 sometimes 还少。两个 c、一个 s、两个 l。", "answers": ["有时候", "间或", "时不时"]},
+  {"word": "partly", "pos": "副词", "meaning": "部分地；在一定程度上", "ipa": "ˈpɑrtli", "example": "It was partly my fault that we were late.", "translation": "我们迟到，有一部分是我的错。", "cue": "part「部分」加 ly。说原因时很好用：partly because… 是「部分是因为…」。", "answers": ["部分", "有几分", "在某种程度上"]},
+  {"word": "rapidly", "pos": "副词", "meaning": "迅速地；快速地", "ipa": "ˈræpədli", "example": "The small town is rapidly growing into a city.", "translation": "这个小镇正迅速发展成一座城市。", "cue": "意思同 quickly，更正式，多说变化、增长得快：grow rapidly、change rapidly。", "answers": ["迅速", "很快地", "飞快地", "急速地"]},
+  {"word": "relatively", "pos": "副词", "meaning": "相对地；比较", "ipa": "ˈrɛlətɪvli", "example": "The test was relatively easy this time.", "translation": "这次考试相对容易一些。", "cue": "relative 除了「亲戚」还有「相对的」之意，加 ly 成副词，表示「跟别的比起来」。", "answers": ["相对来说", "相对而言", "相当"]},
+  {"word": "truly", "pos": "副词", "meaning": "真正地；确实", "ipa": "ˈtruli", "example": "I am truly sorry for what I said.", "translation": "我真心为我说过的话道歉。", "cue": "true 去掉 e 再加 ly，别写成 truely。信的结尾常写 Yours truly。", "answers": ["真正", "真诚地", "的确", "真的"]},
+  {"word": "ultimately", "pos": "副词", "meaning": "最终；归根结底", "ipa": "ˈʌltəmətli", "example": "Ultimately, you have to decide for yourself.", "translation": "最终，你还是得自己做决定。", "cue": "比 finally 更强调「到头来、说到底」。重音在开头 ul，结尾的 mate 读轻，像 mit。", "answers": ["最后", "终究", "说到底", "到头来"]},
+  {"word": "widely", "pos": "副词", "meaning": "广泛地；普遍地", "ipa": "ˈwaɪdli", "example": "This app is widely used in schools.", "translation": "这款应用在学校里用得很广。", "cue": "wide「宽的」加 ly，意思变成「范围广」。常接过去分词：widely used、widely known。", "answers": ["广泛", "普遍", "大范围地"]},
+  {"word": "upward", "pos": "副词", "meaning": "向上", "ipa": "ˈʌpwɚd", "example": "Prices have moved upward again this year.", "translation": "今年物价又往上走了。", "cue": "up 加 ward「朝…方向」，和学过的 backward 是一类。也作形容词「向上的」。", "answers": ["往上", "朝上", "向上地"]},
+  {"word": "downward", "pos": "副词", "meaning": "向下", "ipa": "ˈdaʊnwɚd", "example": "The path leads downward to the lake.", "translation": "这条小路向下通到湖边。", "cue": "down 加 ward，和 upward 相反。英式常写 downwards，美式一般不加 s。", "answers": ["往下", "朝下", "向下地"]},
+  {"word": "overall", "pos": "副词", "meaning": "总的来说；总体上", "ipa": "ˈoʊvɚˌɔl", "example": "Overall, the trip was a great success.", "translation": "总的来说，这次旅行非常成功。", "cue": "over 加 all，把全部算在一起看。也作形容词：the overall cost 是「总费用」。", "answers": ["总体来说", "大体上", "整体上", "总的说来"]},
+  {"word": "long-term", "pos": "形容词", "meaning": "长期的", "ipa": "ˌlɔŋˈtɝm", "example": "Do you have any long-term plans for your career?", "translation": "你对自己的职业有什么长期规划吗？", "cue": "long 加 term「期限」，中间有连字符，放在名词前。相反的是 short-term「短期的」。", "answers": ["长远的", "长久的"]}
+ ],
+ "dialogue": {
+  "title": "在上海的生活",
+  "scene": "朋友搬到上海半年了，你问他过得怎么样。",
+  "lines": [
+   {"speaker": "A", "text": "How do you like living in Shanghai?", "translation": "你觉得在上海生活怎么样？"},
+   {"speaker": "B", "text": "Overall, I love it. The city is changing rapidly.", "translation": "总的来说，我很喜欢。这座城市变化很快。"},
+   {"speaker": "A", "text": "Isn't it expensive?", "translation": "那里不是很贵吗？"},
+   {"speaker": "B", "text": "Rent is relatively high, and prices keep moving upward.", "translation": "房租相对较高，物价也一直在往上走。"},
+   {"speaker": "A", "text": "So do you eat out a lot?", "translation": "那你经常在外面吃吗？"},
+   {"speaker": "B", "text": "Only occasionally. That's largely because I'm saving money.", "translation": "只是偶尔。主要是因为我在存钱。"},
+   {"speaker": "A", "text": "Smart. Do you have a long-term plan?", "translation": "聪明。你有长期的打算吗？"},
+   {"speaker": "B", "text": "I truly want to stay. Ultimately, I hope to buy a small apartment.", "translation": "我真心想留下来。最终，我希望能买一套小公寓。"},
+   {"speaker": "A", "text": "Good luck. I'm sure you can do it.", "translation": "祝你好运。我相信你能做到。"}
+  ],
+  "questions": [
+   {"question": "朋友总体上觉得上海怎么样？", "options": ["不太喜欢，想离开", "很喜欢", "觉得一般，没什么特别"], "answer": 1},
+   {"question": "朋友为什么只是偶尔在外面吃饭？", "options": ["主要是因为在存钱", "附近没有好餐馆", "他吃不惯外面的菜"], "answer": 0},
+   {"question": "朋友的长期打算是什么？", "options": ["搬回老家", "换一份工作", "买一套小公寓"], "answer": 2}
+  ]
+ }
+}

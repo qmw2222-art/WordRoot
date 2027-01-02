@@ -256,6 +256,7 @@ struct TransferPracticeView: View {
                 } label: {
                     Label(reveal ? "收起示范" : (meaningCheck ? "看看一种解释" : "听一种说法"), systemImage: meaningCheck ? "text.bubble" : "speaker.wave.2").frame(minHeight: 44)
                 }.accessibilityIdentifier("transfer.reveal")
+                    .prepares(meaningCheck ? [] : [prompt.answer])
                 if reveal {
                     Text(prompt.answer).font(.system(.title3, design: .serif)).accessibilityIdentifier("transfer.model")
                     Text(prompt.translation).foregroundStyle(MapStyle.secondary)

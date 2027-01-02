@@ -70,9 +70,10 @@ struct SpeakingRoundView: View {
                             .english(word.word, pronunciation: word.pronunciation), .english(word.example, pauseBefore: 0.3)
                         ])
                     } label: {
-                        Image(systemName: speaker.activeID == "speaking.answer" ? "stop.circle.fill" : "speaker.wave.2.circle.fill")
+                        SoundIcon(id: "speaking.answer", idle: "speaker.wave.2.circle.fill", active: "stop.circle.fill")
                             .font(.title2).foregroundStyle(MapStyle.accent).frame(width: 44, height: 44)
-                    }.buttonStyle(.plain).accessibilityLabel("听单词和例句")
+                    }.buttonStyle(.plain).accessibilityLabel("听单词和例句").soundState(of: "speaking.answer")
+                        .prepares([word.example])
                 }
                 if audioFailed { Text("声音暂时无法播放，请再点一次。").font(.footnote).foregroundStyle(MapStyle.secondary) }
                 Button { advance(word, matched: matched) } label: {
